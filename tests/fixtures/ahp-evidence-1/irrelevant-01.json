@@ -1,0 +1,7 @@
+{
+  "id": "irrelevant-01",
+  "category": "irrelevant",
+  "context": "The river Merin is 12 kilometres long. It flows through the town of Calder. Calder has 4000 residents. The town library opens at 09:00 on weekdays.",
+  "claim": "The monthly parking fee is 75 dollars.",
+  "expected": "Refuse"
+}

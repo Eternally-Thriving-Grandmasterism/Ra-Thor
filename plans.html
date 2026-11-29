@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Plans — Ra-Thor</title>
+  <meta name="description" content="Ra-Thor plans: a self-serve commercial licence for small organisations, an optional one-time Supporter Pass, and free personal, educational, research, and non-commercial creative use under AG-SML v1.2.">
+  <meta name="theme-color" content="#050505">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rathor.ai/plans.html">
+  <meta property="og:title" content="Plans — Ra-Thor">
+  <meta property="og:description" content="Commercial licence, optional Supporter Pass, and free personal and research use.">
+  <meta property="og:image" content="https://rathor.ai/icons/ra-thor-og-1200x630.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://rathor.ai/icons/ra-thor-og-1200x630.png">
+  <link rel="canonical" href="https://rathor.ai/plans.html">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icons/ra-thor-icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="/icons/ra-thor-icon-192.png">
+  <link rel="stylesheet" href="/css/rathor-theme.css">
+  <script>
+    (function () {
+      try { document.documentElement.setAttribute('data-theme', localStorage.getItem('rathor-theme') || 'dark');
+      } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }
+    })();
+  </script>
+  <style>
+    body { font-family: Inter, system-ui, sans-serif; }
+    .title-font { font-family: Inter, system-ui, sans-serif; }
+    .thunder-glow { text-shadow: 0 0 40px #ffd700, 0 0 80px #ffaa00; }
+    .rt-plans-offers { display: grid; gap: 1.25rem; align-items: start; }
+    @media (min-width: 1024px) {
+      .rt-plans-offers { grid-template-columns: 1fr 1fr; }
+    }
+    .rt-plans-choose { display: grid; gap: 0.85rem; }
+    @media (min-width: 640px) {
+      .rt-plans-choose { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    .rt-plans-choose .card-link { text-align: left; }
+    /* Same look as the landing FAQ accordion, without the class
+       that js/science-map-lock.js injectFaq() listens for. */
+    .rt-plans-faq { direction: inherit; text-align: start; }
+    .rt-plans-faq details { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid transparent; }
+    .rt-plans-faq details[open] { border-color: rgba(240, 211, 106, 0.45); box-shadow: 0 12px 28px -16px rgba(201, 162, 39, 0.35); }
+    .rt-plans-faq summary { cursor: pointer; list-style: none; display: flex; flex-direction: row; flex-wrap: nowrap; justify-content: flex-start; align-items: flex-start; gap: 0.7rem; text-align: start; }
+    .rt-plans-faq summary::-webkit-details-marker { display: none; }
+    .rt-plans-faq details[open] summary { color: var(--rt-gold); text-shadow: none; }
+    .rt-plans-faq .lightning-icon { flex: 0 0 auto; line-height: 1.45; }
+    .rt-plans-faq summary .faq-q { flex: 1 1 auto; min-width: 0; text-align: start; line-height: 1.45; font-weight: 650; letter-spacing: 0.04em; text-decoration: none; text-transform: none; }
+    .rt-plans-faq .faq-content { margin-top: 0.85rem; padding-inline-start: 1.85rem; text-align: start; }
+  </style>
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16" id="rt-family-main" dir="ltr" lang="en">
+
+    <section id="plans-top" class="text-center mb-12" aria-labelledby="plans-heading">
+      <figure class="rt-art-hero rounded-2xl rt-art-hero-slim">
+        <img src="/assets/art/hero-legal-hall-records-768.webp" srcset="/assets/art/hero-legal-hall-records-768.webp 768w, /assets/art/hero-legal-hall-records-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 768px" width="1280" height="720" alt="A quiet hall of records at night with scrolls, an open ledger and brass scales on a dark marble table beneath tall arched windows." loading="eager" fetchpriority="high" decoding="async">
+      </figure>
+      <h1 id="plans-heading" class="title-font text-4xl sm:text-5xl font-black tracking-tighter thunder-glow mb-3">Plans</h1>
+      <p class="text-lg sm:text-xl text-amber-300 max-w-3xl mx-auto leading-relaxed">Personal, educational, research, and non-commercial creative use is free under AG-SML v1.2 when it earns no revenue. Organization use, or anything under LICENSE §2, needs a paid licence. You can buy a one-time Supporter Pass below. What it is not: no licence, ownership, product, feature, content, support or say in decisions, now or later. No cash value.</p>
+    </section>
+
+    <section id="choose" class="mb-12" aria-label="Choose a plan">
+      <div class="rt-plans-choose">
+        <div class="card-link rt-card-uniform rt-plan-choice rounded-2xl p-6">
+          <h2 class="text-xl font-semibold text-amber-300 mb-2">For your organisation</h2>
+          <p class="text-sm text-white/80 leading-relaxed">Small organisations can buy a self-serve 12-month commercial licence. You can renew anytime by buying a new licence; nothing renews automatically.</p>
+          <a class="stretched-link mt-4 inline-flex text-amber-300 font-semibold" href="#business">Commercial licence</a>
+        </div>
+        <div class="card-link rt-card-uniform rt-plan-choice rounded-2xl p-6">
+          <h2 class="text-xl font-semibold text-amber-300 mb-2">Supporter Pass</h2>
+          <p class="text-sm text-white/80 leading-relaxed">You can buy a one-time Supporter Pass below. You can renew anytime by buying a new pass; nothing renews automatically.</p>
+          <a class="stretched-link mt-4 inline-flex text-amber-300 font-semibold" href="#supporter-pass">Supporter Pass</a>
+        </div>
+        <div class="card-link rt-card-uniform rt-plan-choice rounded-2xl p-6">
+          <h2 class="text-xl font-semibold text-amber-300 mb-2">Free for personal and research</h2>
+          <p class="text-sm text-white/80 leading-relaxed">Any individual using Ra-Thor for personal needs, education, research, or non-commercial creative work — not for revenue-earning use (see LICENSE §1A).</p>
+          <a class="stretched-link mt-4 inline-flex text-amber-300 font-semibold" href="#free">Free use</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="rt-plans-offers mb-12">
+    <section id="business" class="rt-card-uniform bg-zinc-950 border border-amber-300/20 rounded-3xl p-8 sm:p-10" aria-labelledby="business-heading">
+      <h2 id="business-heading" class="text-xl font-semibold text-amber-300 mb-4">For your organisation</h2>
+      <p class="text-white/80 leading-relaxed mb-3">You need a Ra-Thor Commercial Licence if you are an organization using Ra-Thor or Rathor.ai, or if you sell it, a fork, a wrapper or a hosted instance, host the Software for profit, bundle it into a paid product, or run large-scale public multiplayer hosting of it for revenue or advertising, whichever AI model you run it with — for example Grok, Claude, ChatGPT, or others. Those names are examples only; no vendor is our partner, endorser, or affiliate. Use for personal, educational, research, or non-commercial creative work stays free under AG-SML v1.2 when non-revenue.</p>
+      <p class="text-white/70 text-sm leading-relaxed mb-4">See <a href="https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/blob/main/LICENSE" class="text-amber-300 underline" target="_blank" rel="noopener">LICENSE</a> §2 for the full list.</p>
+      <p class="text-white/80 leading-relaxed mb-4"><strong class="text-amber-300">Online checkout is open.</strong> You can buy a self-serve 12-month commercial licence below, at the prices shown. Paid once. You can renew anytime by buying a new licence; nothing renews automatically.</p>
+      <div class="grid sm:grid-cols-2 gap-4 mb-4">
+        <div class="card-link rt-card-uniform rt-plan-choice rt-price-choice block rounded-2xl p-5">
+          <p class="font-semibold text-amber-100">Commercial Licence — up to 5 users — USD $100 for 12 months.</p>
+          <p class="text-sm text-white/80 mt-2">One organisation, up to 5 users, and under USD $250,000 a year of revenue earned with Ra-Thor.</p>
+          <div class="rt-cta-row mt-3">
+            <a class="rt-btn-ghost" href="https://buy.stripe.com/bJe28qbty6QM7cR3rH8N200" rel="noopener" target="_blank" data-golive-link="PAYLINK_100" data-checkout-href="https://buy.stripe.com/bJe28qbty6QM7cR3rH8N200">Buy licence, USD $100, no automatic renewal</a>
+          </div>
+        </div>
+        <div class="card-link rt-card-uniform rt-plan-choice rt-price-choice block rounded-2xl p-5">
+          <p class="font-semibold text-amber-100">Commercial Licence — up to 25 users — USD $400 for 12 months.</p>
+          <p class="text-sm text-white/80 mt-2">One organisation, up to 25 users, and under USD $1,000,000 a year of revenue earned with Ra-Thor.</p>
+          <div class="rt-cta-row mt-3">
+            <a class="rt-btn-ghost" href="https://buy.stripe.com/cNifZg1SY8YUbt73rH8N201" rel="noopener" target="_blank" data-golive-link="PAYLINK_400" data-checkout-href="https://buy.stripe.com/cNifZg1SY8YUbt73rH8N201">Buy licence, USD $400, no automatic renewal</a>
+          </div>
+        </div>
+      </div>
+      <ul class="space-y-2 text-white/70 text-sm mb-4">
+        <li>• Paid once. You can renew anytime by buying a new licence; nothing renews automatically.</li>
+        <li>• Full refund on request within 30 days of payment: email <a href="mailto:info@Rathor.ai" class="text-amber-300 underline">info@Rathor.ai</a>.</li>
+        <li>• For businesses only. At checkout you give your business name and confirm that you are buying for business purposes (a required field). The person buying must be 18 or older and able to bind the organisation.</li>
+        <li>• Not available for now to buyers in the European Union, the United Kingdom, Russia, or sanctioned countries and regions.</li>
+        <li>• Bigger, hosted, OEM, multi-entity or different use is quote-only: email <a href="mailto:info@Rathor.ai" class="text-amber-300 underline">info@Rathor.ai</a>.</li>
+      </ul>
+      <p class="text-white/70 text-sm mb-4">Sold by Autonomicity Games Inc. Read the <a href="/terms-of-sale.html" class="text-amber-300 underline">Terms of Sale</a>, the <a href="/privacy.html" class="text-amber-300 underline">Privacy</a> page and <a href="/third-party-models.html" class="text-amber-300 underline">Third-party models and software</a>.</p>
+      <p class="text-white/60 text-xs mb-3">Contact: <a href="mailto:info@Rathor.ai" class="text-amber-300 underline">info@Rathor.ai</a><br>US: <a href="tel:+16504447224" class="text-amber-300 underline">+1 650-444-7224</a><br>Canada: <a href="tel:+14169047332" class="text-amber-300 underline">+1 416-904-7332</a></p>
+      <p class="text-white/80 leading-relaxed text-sm mb-2">For a bigger or different licence, or a time-boxed pilot, write to <a href="mailto:info@Rathor.ai" class="text-amber-300 underline">info@Rathor.ai</a> with intended use, scale, and timeline. See the <a href="/pilot.html" class="text-amber-300 underline">2–6 week pilot</a>.</p>
+      <p class="text-white/80 leading-relaxed text-sm mb-4">You may also use the <a href="/contact.html#commercial-inquiry" class="text-amber-300 underline">commercial inquiry form</a> on the contact page.</p>
+      <p class="text-white/70 text-sm">Small organisations can buy a self-serve 12-month commercial licence on the <a href="/licence.html" class="text-amber-300 underline">licence page</a>.</p>
+    </section>
+
+  <section id="supporter-pass" class="max-w-4xl mx-auto px-6 mt-10" aria-labelledby="supporter-pass-heading">
+    <h2 id="supporter-pass-heading" class="text-2xl sm:text-3xl font-semibold tracking-tight text-center mb-3 text-white">Ra-Thor Supporter Pass</h2>
+    <p class="text-zinc-200 text-sm sm:text-[15px] leading-relaxed text-center max-w-2xl mx-auto mb-6"><strong class="text-amber-300">Online checkout is open.</strong> You can buy a one-time Supporter Pass below. You can renew anytime by buying a new pass; nothing renews automatically.</p>
+    <div class="grid sm:grid-cols-3 gap-4">
+      <div class="card-link rt-card-uniform rt-plan-choice rt-price-choice block rounded-2xl p-5" data-rt-supporter-pass="1m">
+        <p class="font-semibold text-amber-100">Supporter Pass: 1 month</p>
+        <p class="text-sm text-white/80 mt-2">US $5, paid once. Nothing renews automatically.</p>
+        <p class="text-xs text-white/70 mt-2">Optional, for your term only: your chosen name on our public supporters page, and a Supporter role on the AGi Discord server.</p>
+        <p class="text-xs text-white/70 mt-2">What it is not: no licence, ownership, product, feature, content, support or say in decisions, now or later. No cash value.</p>
+        <div class="rt-cta-row mt-3">
+          <a class="rt-btn-ghost" href="https://buy.stripe.com/dRm6oG1SYfni68N1jz8N202" rel="noopener" target="_blank" data-golive-link="PAYLINK_SP_1M" data-checkout-href="https://buy.stripe.com/dRm6oG1SYfni68N1jz8N202">Buy 1-month pass, USD $5, no automatic renewal</a>
+        </div>
+      </div>
+      <div class="card-link rt-card-uniform rt-plan-choice rt-price-choice block rounded-2xl p-5" data-rt-supporter-pass="3m">
+        <p class="font-semibold text-amber-100">Supporter Pass: 3 months</p>
+        <p class="text-sm text-white/80 mt-2">US $12, paid once. Nothing renews automatically.</p>
+        <p class="text-xs text-white/70 mt-2">Optional, for your term only: your chosen name on our public supporters page, and a Supporter role on the AGi Discord server.</p>
+        <p class="text-xs text-white/70 mt-2">What it is not: no licence, ownership, product, feature, content, support or say in decisions, now or later. No cash value.</p>
+        <div class="rt-cta-row mt-3">
+          <a class="rt-btn-ghost" href="https://buy.stripe.com/14AbJ0apu2Aw7cR1jz8N203" rel="noopener" target="_blank" data-golive-link="PAYLINK_SP_3M" data-checkout-href="https://buy.stripe.com/14AbJ0apu2Aw7cR1jz8N203">Buy 3-month pass, USD $12, no automatic renewal</a>
+        </div>
+      </div>
+      <div class="card-link rt-card-uniform rt-plan-choice rt-price-choice block rounded-2xl p-5" data-rt-supporter-pass="12m">
+        <p class="font-semibold text-amber-100">Supporter Pass: 12 months</p>
+        <p class="text-sm text-white/80 mt-2">US $35, paid once. Nothing renews automatically.</p>
+        <p class="text-xs text-white/70 mt-2">Optional, for your term only: your chosen name on our public supporters page, and a Supporter role on the AGi Discord server.</p>
+        <p class="text-xs text-white/70 mt-2">What it is not: no licence, ownership, product, feature, content, support or say in decisions, now or later. No cash value.</p>
+        <div class="rt-cta-row mt-3">
+          <a class="rt-btn-ghost" href="https://buy.stripe.com/4gMdR80OU5MI54Jfap8N204" rel="noopener" target="_blank" data-golive-link="PAYLINK_SP_12M" data-checkout-href="https://buy.stripe.com/4gMdR80OU5MI54Jfap8N204">Buy 12-month pass, USD $35, no automatic renewal</a>
+        </div>
+      </div>
+    </div>
+    <div class="rt-card-uniform rounded-2xl p-5 mt-4 text-sm text-white/80 leading-relaxed" data-rt-supporter-disclosure="a">
+      <p>Ra-Thor Supporter Pass: 1 month US $5 / 3 months US $12 / 12 months US $35, paid once.<br>No GST/HST is charged at checkout at this time. No other charges from us. Your bank may add a currency-conversion fee.</p>
+      <p class="mt-3">What you get, only if you want it, for your term only:</p>
+      <ul class="space-y-1 mt-1">
+        <li>• your chosen name on our public supporters page (optional box at checkout; leave blank to opt out)</li>
+        <li>• a Supporter role on the AGi Discord server (optional box at checkout for your Discord username)</li>
+      </ul>
+      <p class="mt-1">Removable any time: email <a href="mailto:info@Rathor.ai" class="text-amber-300 underline">info@Rathor.ai</a>.</p>
+      <p class="mt-3">What it is not: no licence, ownership, product, feature, content, support or say in decisions, now or later. No cash value.</p>
+      <p class="mt-3">Starts the day you pay. You can renew anytime by buying a new pass; nothing renews automatically. You will never be charged again.<br>Full refund for any reason within 30 days: email <a href="mailto:info@Rathor.ai" class="text-amber-300 underline">info@Rathor.ai</a>.<br>18+ only. Canada and US residents only.</p>
+      <p class="mt-3">Seller: Autonomicity Games Inc., 73 Kingmount Cres, Richmond Hill, ON, Canada L4B 3X4 · <a href="mailto:info@Rathor.ai" class="text-amber-300 underline">info@Rathor.ai</a> · US <a href="tel:+16504447224" class="text-amber-300 underline">+1 650-444-7224</a> · Canada <a href="tel:+14169047332" class="text-amber-300 underline">+1 416-904-7332</a><br>Terms (printable, version 1.0): <a href="/supporter-terms.html" class="text-amber-300 underline">https://rathor.ai/supporter-terms.html</a> · Saved PDF: https://rathor.ai/terms/supporter-pass-v1.0.pdf · Privacy: <a href="/privacy.html" class="text-amber-300 underline">https://rathor.ai/privacy.html</a></p>
+    </div>
+  </section>
+    </div>
+
+    <section id="free" class="rt-card-uniform bg-zinc-950 border border-amber-300/20 rounded-3xl p-8 sm:p-10 mb-8" aria-labelledby="free-heading">
+      <h2 id="free-heading" class="text-xl font-semibold text-amber-300 mb-4">Free for personal and research</h2>
+      <p class="text-white/80 leading-relaxed mb-3">Yes, for personal, educational, research, and non-commercial creative use under AG-SML v1.2. Any revenue or income from using, running, or outputs of the Software requires a paid commercial licence (see LICENSE §1A and §2).</p>
+      <p class="text-white/80 leading-relaxed mb-6">Any individual using Ra-Thor for personal needs, education, research, or non-commercial creative work — not for revenue-earning use (see LICENSE §1A).</p>
+      <p class="flex flex-wrap gap-3">
+        <a href="/chat.html" class="rt-btn-ghost">Open Lattice Chat</a>
+        <a href="/employ.html" class="rt-btn-ghost">How to employ</a>
+        <a href="https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor" class="rt-btn-ghost" target="_blank" rel="noopener">Source on GitHub</a>
+      </p>
+    </section>
+
+    <section id="questions" class="max-w-4xl mx-auto py-8" aria-labelledby="questions-heading">
+      <h2 id="questions-heading" class="text-2xl sm:text-3xl font-semibold tracking-tight text-center mb-8 text-white">Licensing, access, and architecture</h2>
+      <div class="space-y-4 max-w-3xl mx-auto rt-plans-faq">
+      <details><summary><span class="lightning-icon text-amber-300" aria-hidden="true">⚡</span><span class="faq-q">Is Ra-Thor free to use?</span></summary><div class="faq-content text-white/80 leading-relaxed">Yes, for personal, educational, research, and non-commercial creative use under AG-SML v1.2. Any revenue or income from using, running, or outputs of the Software requires a paid commercial licence (see LICENSE §1A and §2).</div></details>
+      <details><summary><span class="lightning-icon text-amber-300" aria-hidden="true">⚡</span><span class="faq-q">When is a paid license required?</span></summary><div class="faq-content text-white/80 leading-relaxed">When use is by a corporation, agency, studio, or other organization, or otherwise falls under LICENSE §2. The default path is a time-bounded paid pilot, then a <a href="/licence.html" class="text-amber-300 hover:underline">commercial license</a> from Autonomicity Games Inc.</div></details>
+      <details><summary><span class="lightning-icon text-amber-300" aria-hidden="true">⚡</span><span class="faq-q">Who qualifies for free use?</span></summary><div class="faq-content text-white/80 leading-relaxed">Any individual using Ra-Thor for personal needs, education, research, or non-commercial creative work — not for revenue-earning use (see LICENSE §1A).</div></details>
+      <details><summary><span class="lightning-icon text-amber-300" aria-hidden="true">⚡</span><span class="faq-q">How does an organization license Ra-Thor?</span></summary><div class="faq-content text-white/80 leading-relaxed">Small organisations can buy a self-serve 12-month commercial licence on the <a href="/licence.html" class="text-amber-300 hover:underline">licence page</a>. You can renew anytime by buying a new licence; nothing renews automatically. For a bigger or different licence, or a time-boxed pilot, write to <a href="mailto:info@Rathor.ai" class="text-amber-300 hover:underline">info@Rathor.ai</a> with intended use, scale, and timeline. See the <a href="/pilot.html" class="text-amber-300 hover:underline">2–6 week pilot</a>. Replies use bounded-evaluation language.</div></details>
+      </div>
+    </section>
+
+    <section id="contact" class="rt-card-uniform bg-zinc-950 border border-amber-300/20 rounded-3xl p-8 sm:p-10 mb-8" aria-labelledby="contact-heading">
+      <h2 id="contact-heading" class="text-xl font-semibold text-amber-300 mb-4">Contact</h2>
+      <p class="text-white/80 leading-relaxed mb-3">Contact: <a href="mailto:info@Rathor.ai" class="text-amber-300 underline">info@Rathor.ai</a><br>US: <a href="tel:+16504447224" class="text-amber-300 underline">+1 650-444-7224</a><br>Canada: <a href="tel:+14169047332" class="text-amber-300 underline">+1 416-904-7332</a></p>
+      <p class="text-white/80 leading-relaxed text-sm mb-3">You may also use the <a href="/contact.html#commercial-inquiry" class="text-amber-300 underline">commercial inquiry form</a> on the contact page.</p>
+      <p class="text-white/80 leading-relaxed text-sm">Prefer a time-boxed start? See the <a href="/pilot.html" class="text-amber-300 underline">2–6 week pilot</a> page, then use this form.</p>
+    </section>
+
+    <p class="text-white/50 text-sm text-center">Inspectable research software. No warranty. This page makes no capability or safety claims.</p>
+  </main>
+  <script src="/i18n/en.js?v=20260924a"></script>
+  <script src="/js/i18n-chrome.js?v=20260924a"></script>
+  <script src="/js/i18n-essay.js?v=20260924a"></script>
+  <script src="/js/week-window.js"></script>
+  <script src="/js/rathor-theme.js"></script>
+  <script src="/js/pwa-install.js"></script>
+  <script src="/js/family-nav-2026-08-22.js"></script>
+  <script src="/js/site-lock-2026-08-22.js"></script>
+  <script src="/js/checkout-proxy-1.js"></script>
+</body>
+</html>
