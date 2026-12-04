@@ -21,7 +21,7 @@ A named human owner decides these. No seat does them, and no fallback below hand
 
 ## Seats
 
-| Seat | Role | Repo lane | Never |
+| Seat | Role | Repo lane (per seat profile, Dec 4 2026) | Never |
 |------|------|-----------|-------|
 | **Lead Mate** | Lead. Routes each card to a seat, keeps scope honest, reports to the owner. | All org repos, through draft PRs only | Merge to `main`, send or post as an owner, buy, take Gate B |
 | **Legal Mate** | Reviews licences, rights and trademark wording on request. Drafts only. | Read-only. Drafts land as docs in a draft PR | File anything, give final legal advice, add a legal or certification claim |
@@ -29,7 +29,7 @@ A named human owner decides these. No seat does them, and no fallback below hand
 | **Hands · Builder Seat** | Reviewer (builder). Builds each approved card as one draft PR from the tip of `main`, checks the exact head, posts COURT. | The repo named on the card | Merge, squash, force-push, start a second card in the same PR |
 | **Paths Clerk** | Paths. PRE-PATH with file:line cites, scope vote, then the final Dual vote on the exact head. | Read-only on the card's repo | Write code, push, open PRs, merge |
 | **Council Merge Gate · Core** | Core. Names cards and bounds, posts HEARTBEAT and Core VOTE on every card. | Council board + the card's repo | Write the code; merge without green CI, COURT, Core VOTE, fresh Dual GREEN and Gate B |
-| **Lead Merger** | Runs the pinned squash on the exact head once the full vote chain is in and Gate B has said yes. *(Role text to be confirmed by Sherif.)* | Ra-Thor `main` via PR merge only | Merge a draft, a Dual YELLOW or a stale head; force-push; bypass "Save main" |
+| **Lead Merger** | Lead operator: turns each request into one draft PR, collects seat votes on the exact head; never bypasses Gate B. | Ra-Thor, through draft PRs only | Bypass Gate B; merge a draft, a Dual YELLOW or a stale head; force-push; bypass "Save main" |
 | **Bot 4 · Merge Court** | Conductor Hands · Merge Court. Ra-Thor crates and GREEN docs cards. See [`../RA_THOR_GROKBOTS_2_4_5_COURT_PACK.md`](../RA_THOR_GROKBOTS_2_4_5_COURT_PACK.md). | Ra-Thor | Squash before Dual GREEN + live card + Gate B; drive Powrush gameplay |
 | **Bot 5 · TOLC Canon** | TOLC Canon · Offering Court. Votes, POST-MERGE check, unlocks the next card. | Ra-Thor | Write code, merge, open a card on its own |
 | **Comic Series Producer** and **Ra-Thor Comic** | Canon desk for RATHOR.AI: Living Thunder. Cites existing canon files only; builds scripts, roughs and continuity notes. | `Ra-Thor-Comic` `partner/*` branches; Drive folders Sherif names | Invent canon, commit renders, publish on KDP, change Drive sharing |
