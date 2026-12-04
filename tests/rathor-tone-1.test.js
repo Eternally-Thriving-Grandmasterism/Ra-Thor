@@ -15,7 +15,8 @@ function read(rel) {
 
 var css = read('css/rathor-theme.css');
 assert(css.indexOf('--text-calm: #a9a59d;') !== -1, 'dark calm grey is the footer composite');
-assert(css.indexOf('--text-calm: #4a3b28;') !== -1, 'light calm grey matches the sand muted brown');
+// LIGHT-PALETTE-2: light calm text moves to deep royal purple (Sherif's 2026-10-03 palette ruling).
+assert(css.indexOf('--text-calm: #3b1a6b;') !== -1, 'light calm text is deep royal purple (LIGHT-PALETTE-2)');
 assert(css.indexOf('--rt-muted: var(--text-calm);') !== -1, 'muted aliases the one token');
 assert(css.indexOf('--rt-faint: var(--text-calm);') !== -1, 'faint aliases the one token');
 assert(css.indexOf('color: var(--text-calm) !important;') !== -1, 'body uses the calm token');
