@@ -13,6 +13,7 @@ Contact: info@Rathor.ai
 - inspectable software
 - optional Grok session under operator / PATSAGi gates
 - draft aid with human review
+- not affiliated with, sponsored by, or endorsed by xAI
 - current version only: **14.15.6**
 - AG-SML v1.2 personal / research / non-revenue personal use; commercial use needs a paid license
 - family walk: Home · Chat · Launch · Shard · Forge · Contact · Privacy
@@ -44,3 +45,7 @@ Dual-repo `SoftFeedbackEvent` is an engineering contract. It is not proof that a
 ## Human override
 
 Operator accepts, edits, or rejects. Counsel may redline further. HOLD any certification application.
+
+---
+
+_Note, 2026-12-04: the "not affiliated with, sponsored by, or endorsed by xAI" bullet under "Allowed on public surfaces" is retired under the Band B ruling (Lead Mate council, Dec 4, 2026, 12:13 PM ET; XAI-CLAIM-LOCK-1). The dated record above stays as written; do not use that wording on any public surface._
