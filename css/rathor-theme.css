@@ -696,9 +696,7 @@ html[data-theme="light"] :is(
   .bg-amber-400,
   .bg-amber-500,
   .bg-yellow-400,
-  .bg-yellow-500,
-  .bg-emerald-500,
-  .bg-emerald-600
+  .bg-yellow-500
 ) {
   border: 1px solid var(--rt-gold-deep) !important;
 }
