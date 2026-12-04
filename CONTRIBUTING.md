@@ -55,7 +55,7 @@ The `main` branch is kept protected and release-ready at all times.
 - Conductor **v14 only**. Do not revive `lattice-conductor-v13`.
 - GitHub reads: `path_filter`, no recursive root, `per_page` ≤ 100, prefer `get_file_contents_safe`. Truncated trees are errors.
 - Contact **info@Rathor.ai** only. HOLD mass `ceo@acitygames.com` rewrites unless PATSAGi opens that sweep.
-- Independent of xAI. No certification / EU AI Act / AGSi-warranty claims. Human override on research drafts.
+- No certification / EU AI Act / AGSi-warranty claims. Human override on research drafts.
 
 ---
 

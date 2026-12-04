@@ -17,7 +17,7 @@
 | Monorepo | https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor |
 | License | Autonomicity Games Sovereign Mercy License (AG-SML v1.0) |
 
-Ra-Thor is an **independent** project. It is not owned, operated, sponsored, or endorsed by xAI.
+Ra-Thor is a project of Autonomicity Games Inc.
 
 ---
 

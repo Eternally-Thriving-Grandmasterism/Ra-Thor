@@ -23,8 +23,6 @@ Workspace identity is **14.15.6**.
 
 An optional Grok session may sit under operator / PATSAGi gates.
 
-Ra-Thor is independent of xAI.
-
 Outputs are drafts.
 
 A human reviews them before filing, sale, or public claims.

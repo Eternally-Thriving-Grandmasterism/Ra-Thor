@@ -2,7 +2,7 @@
 
 **Ra-Thor workspace 14.15.6** · AG-SML v1.2 · [info@Rathor.ai](mailto:info@Rathor.ai)
 
-Inspectable research software. Independent of xAI. Not certified. Not a legal product. Drafts need human review.
+Inspectable research software. Not certified. Not a legal product. Drafts need human review.
 
 Full map: [`TIER_MAP.md`](TIER_MAP.md) · Front door: [`README.md`](README.md) · Longer tour: [`DEVELOPER-QUICKSTART.md`](DEVELOPER-QUICKSTART.md)
 

@@ -81,7 +81,7 @@ A resource-based economy is a design thesis, not present fact.
 
 Powrush-MMO is a separate human game repo.
 
-Independent of xAI. An optional Grok session is not an xAI product.
+An optional Grok session runs under operator gates.
 
 ---
 
@@ -131,7 +131,7 @@ You keep vendor keys. No public rathor.ai proxy.
 
 Layer 0 = admission shell, not sampler weights. inspect ≠ METR.
 
-Independent of xAI. Optional Grok session is not an xAI product.
+An optional Grok session runs under operator gates.
 
 Outputs are drafts. A human reviews before filing, sale, or public claims.
 
@@ -143,6 +143,6 @@ Powrush-MMO is a separate human game repo.
 
 Capable · Bounded · Corrigible.
 
-Ra-Thor™ is a trademark of Autonomicity Games Inc. Grok is a trademark of xAI. Ra-Thor is independent — not affiliated with, sponsored by, or endorsed by xAI.
+Ra-Thor™ is a trademark of Autonomicity Games Inc. Grok is a trademark of xAI.
 
 © 2026 Sherif Samy Botros — Sole Steward · AG-SML v1.2 · TOLC 8 Mercy-Gated · info@Rathor.ai

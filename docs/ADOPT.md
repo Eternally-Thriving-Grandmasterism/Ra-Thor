@@ -5,7 +5,7 @@
 **Spine:** [`EMPLOY.md`](EMPLOY.md) · [`OPTIONAL_MODEL.md`](OPTIONAL_MODEL.md)  
 **Lock:** [`PUBLIC_CLAIM.lock.md`](../PUBLIC_CLAIM.lock.md)
 
-How a stranger wraps Grok, Claude, ChatGPT, Gemini, Ollama, or any OpenAI-compatible host under Ra-Thor. Outputs remain **drafts**. inspect ≠ METR. Independent of xAI.
+How a stranger wraps Grok, Claude, ChatGPT, Gemini, Ollama, or any OpenAI-compatible host under Ra-Thor. Outputs remain **drafts**. inspect ≠ METR.
 
 Four-edge wrap path: [`WRAP_FOUR_EDGES.md`](WRAP_FOUR_EDGES.md).
 

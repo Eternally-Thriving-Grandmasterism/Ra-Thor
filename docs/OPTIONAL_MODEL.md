@@ -13,7 +13,7 @@ Ra-Thor is inspectable research software. The lattice is the Mercy-Checks. The s
 
 You may stay on-device (Lattice Chat / Sovereign Shard) or copy context into any model you already run: Ollama, LM Studio, llama.cpp, OpenRouter, Claude, Gemini, ChatGPT, Grok, Nous Hermes models, or a local OpenAI-compatible server.
 
-An optional Grok session is **not** an xAI product and does not make Ra-Thor an xAI partner.
+An optional Grok session runs under operator gates.
 
 ## What this file is not
 
@@ -57,7 +57,7 @@ Expected fields on the way back: `choices[0].message.content` as a **draft**. No
 
 System content the host should inject (short form):
 
-> You are sitting under Ra-Thor employ loop 14.15.6. Outputs are drafts. Layer 0 is an admission shell, not sampler weights. inspect ≠ METR. Independent of xAI. Human review before filing, sale, or public claims. Contact info@Rathor.ai.
+> You are sitting under Ra-Thor employ loop 14.15.6. Outputs are drafts. Layer 0 is an admission shell, not sampler weights. inspect ≠ METR. Human review before filing, sale, or public claims. Contact info@Rathor.ai.
 
 ## Skill pack
 
