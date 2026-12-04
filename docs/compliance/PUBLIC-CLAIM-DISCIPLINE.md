@@ -13,7 +13,7 @@ Contact: info@Rathor.ai
 - inspectable software
 - optional Grok session under operator / PATSAGi gates
 - draft aid with human review
-- not affiliated with, sponsored by, or endorsed by xAI
+- ~~not affiliated with, sponsored by, or endorsed by xAI~~ (retired Dec 4, 2026, Band B ruling; see note at end)
 - current version only: **14.15.6**
 - AG-SML v1.2 personal / research / non-revenue personal use; commercial use needs a paid license
 - family walk: Home · Chat · Launch · Shard · Forge · Contact · Privacy
