@@ -25,7 +25,7 @@ var footer = src.slice(start, end);
 // 1. Every translatable footer element carries its pack key, next to its original English.
 var EXPECT = [
   ['footerTrademarksTitle', "'<h4' + fk('footerTrademarksTitle') + '>Trademarks</h4>'"],
-  ['footerTrademarksText', "'<p class=\"rt-legal\"' + fk('footerTrademarksText') + '>AlphaProMega® is a registered trademark of AlphaProMega Media Inc. in Canada. Powrush®, Autonomicity Games® and the Autonomicity Games logo are registered trademarks of Autonomicity Games Inc. in Canada. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc. <br>Grok is a trademark of xAI. X is a trademark of X Corp.</p>'"],
+  ['footerTrademarksText', "'<p class=\"rt-legal\"' + fk('footerTrademarksText') + '>Powrush®, Autonomicity Games® and the Autonomicity Games logo are registered trademarks of Autonomicity Games Inc. in Canada. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc. <br>Grok is a trademark of xAI. X is a trademark of X Corp.</p>'"],
   ['footerPrivacyTitle', "'<h4' + fk('footerPrivacyTitle') + '>Privacy</h4>'"],
   ['homeFooterPrivacy', "'<p class=\"rt-legal\"' + fk('homeFooterPrivacy') + '>The site itself collects no personal data. Computations stay in your browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.</p>'"],
   ['footerWorkspaceTitle', "'<h4' + fk('footerWorkspaceTitle') + '>Workspace</h4>'"],
@@ -92,11 +92,12 @@ files.forEach(function (f) {
 // STALE-VERSION-SYNC-1: privacyUpdated date digits → 2026-11-28 in every pack; English privacyData5, privacyRight1 and privacyRight2
 // name the storage the code uses (localStorage, sessionStorage, Cache Storage; IndexedDB only for clean-up). Other packs: date digits only.
 // TM-MARKS-1: English footerTrademarksText marks registered names with ® and adds RATHOR.AI™; every pack drops the Ra-Thor "application pending" parenthetical; English adds "in Canada" to the registered marks.
+// ALPHAPROMEGA-ATTRIB-1: English footerTrademarksText drops the AlphaProMega® / AlphaProMega Media Inc. sentence (owner: not shipping under AlphaProMega Media); other packs never carried it.
 var PACKS = {
   'ar.js': '5548d09a488052502a8090f1d78b6292f37b8da893dfe9d17bfcdf3d7c1270ae',
   'de.js': 'b1688cc719a20a2be930b9b45fd5577e84d324a432b17cf7b2c75c2b3ff2912a',
   'el.js': '8e6e9604c18975b1fc531970d67d761f458c2c0d73f0bec6604a73f2cce7161d',
-  'en.js': '2b63686a404458f916bdcc19ba49503f86717a4e38265ff6ab2d9ac3ba75fbdf',
+  'en.js': 'dea0f8757e5beb0d3ffe8c98ecc883aafb113fb6e4336686ce8c8ec304a1553e',
   'es.js': '78197f4427ed0d1537f96d922cd848c1e8c298cb97df2ec8760685b9649c9b26',
   'fa.js': '69adbc57b339e33dd3f9a37efeed026051943bb68510b593dc7d6c45f942dac6',
   'fr.js': '2ef396b67be956658afd5383903e066e041644b52ba63a080240363b85f4e3bf',
