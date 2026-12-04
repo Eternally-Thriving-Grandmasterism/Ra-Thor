@@ -2,6 +2,19 @@
 
 ---
 
+## 2026-11-29 — public baseline `332a25f` + "Save main" ruleset
+
+Workspace identity **14.15.6**. Conductor **v14 only**. Not certified. Not a legal product. No invented eval scores.
+
+- **Fresh history.** `main` restarted as one commit: `332a25f` "Ra-Thor public baseline (fresh history, 2026-11-29)" by Sherif Botros, 2026-11-29 00:33 (UTC-5), 9,055 files.
+- **"Save main" ruleset.** Active on the default branch since 2026-11-29 11:41 (UTC-5). It blocks branch deletion and non-fast-forward (force) pushes. No bypass actors. Changes still land as one draft PR per card through the dual gate (`docs/cursor-teams/MERGE_AUTHORITY.md`).
+- **Pre-baseline history.** Every `#NNN` PR or issue number in the entries below, and in older docs (for example #390–#393, #433–#441, #447–#476), belongs to the history before `332a25f`. Those numbers do not resolve as PRs in this repo any more. Read them as history labels, not links.
+- PR numbers restarted at #1 after the baseline. The first merged PR on the new history is #7 (TM-MARKS-1, `3b608a39`).
+
+No `Cargo.toml` change. No crate change. No new public claim.
+
+Contact: info@Rathor.ai
+
 ## 2026-09-13 — R7 / T1 / honesty + R8 AG-SML stamp
 
 Workspace identity **14.15.6**. Conductor **v14 only**. Independent of xAI. Not certified. Not a legal product. No invented eval scores.
