@@ -10,7 +10,7 @@
  * COPY-RENEW-1: index.html and licence.html re-pinned for renewal wording and copy polish, then for the restored "You will never be charged again." line; hero markup unchanged.
  * CHECKOUT-PROXY-1: index.html and licence.html re-pinned for data-checkout-href on the five Buy buttons and the checkout-proxy-1.js script tag; hero markup unchanged.
  * PLANS-CARD-STATE-1: index.html re-pinned for the shared rt-plan-choice class on the two landing Plans cards; hero markup unchanged.
- * TM-MARKS-1: index.html re-pinned for the footer trademark line (® on registered marks, RATHOR.AI™) and the comics credit in the companies line; licence.html re-pinned for the same comics credit; hero markup unchanged. */
+ * TM-MARKS-1: index.html re-pinned for the footer trademark line (® on registered marks, RATHOR.AI™) and the comics credit in the companies line; licence.html re-pinned for the same comics credit; index.html again for "in Canada"; hero markup unchanged. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -70,7 +70,7 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "b29b52f978f28bbf47347f363eaf3be3c9767d2386a8780dffa7bb5ed512e467",
+  "index.html": "bfdd8a44e4ce0f8ce56367bc3b866fb91f081d13510f28d5fd385f18de918072",
   "licence.html": "e768af9dbd6805eba03479e7833b8d50576e2d6f417648e40c18ba027d3683bd",
   "third-party-models.html": "653c32d1a932f3478ce7655e1232a530f5518dde10a741fd272dbb0783be4931",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
