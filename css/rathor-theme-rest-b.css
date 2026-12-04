@@ -397,7 +397,7 @@ html[data-theme="dark"] .rt-celestial-moon,
 html[data-theme="light"] .rt-celestial-sun { opacity: 1; transform: rotate(0deg) scale(1); }
 html[data-theme="dark"] .rt-celestial-sun,
 html[data-theme="light"] .rt-celestial-moon { opacity: 0; transform: rotate(-40deg) scale(0.55); }
-html[data-theme="light"] .rt-theme-orb { background: rgba(201, 162, 39, 0.16); color: var(--rt-gold-deep); }
+html[data-theme="light"] .rt-theme-orb { background: rgba(59, 26, 107, 0.1); color: var(--rt-gold-deep); }
 #rt-human-feedback {
   position: fixed;
   left: 50%;
