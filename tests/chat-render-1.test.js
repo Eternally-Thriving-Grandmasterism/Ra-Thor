@@ -39,8 +39,8 @@ assert(chat.indexOf("./vendor/web-llm/0.2.85/index.js") !== -1, 'WebLLM pin stay
 assert(chat.indexOf('max_tokens: budget.maxTokens') !== -1, 'completions use the reply budget');
 assert(chat.indexOf('max_tokens: 500') === -1, 'WebLLM no longer hard-codes max_tokens 500');
 assert(chat.indexOf('max_tokens: 900') === -1, 'Local Server no longer hard-codes max_tokens 900');
-// SW-PREPAGES-1: LOCK bumped to 20261118a; update this assertion when LOCK changes again
-assert(sw.indexOf("var LOCK = '20261118a';") !== -1, 'service worker LOCK is 20261118a (SW-PREPAGES-1; was 20261022f)');
+// LIGHT-PALETTE-1: LOCK bumped to 20261204a (was 20261204a, SW-PREPAGES-1); update this assertion when LOCK changes again
+assert(sw.indexOf("var LOCK = '20261204a';") !== -1, 'service worker LOCK is 20261204a (LIGHT-PALETTE-1; was 20261204a)');
 
 var promptMarker = 'const SYSTEM_PROMPT = `';
 var promptAt = chat.indexOf(promptMarker);
