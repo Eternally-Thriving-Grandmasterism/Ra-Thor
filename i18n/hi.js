@@ -84,7 +84,7 @@ window.translations["hi"] = {
   "mapTitle": "\u0905\u0928\u0941\u0915\u094d\u0930\u092e\u093f\u0924 \u091c\u093e\u0932\u0940 (\u0938\u093e\u0930\u094d\u0935\u091c\u0928\u093f\u0915)",
   "mapBody": "कार्यक्षेत्र 14.15.6 संस्करण का सत्य है। Lattice Chat इस साइट पर एक सतह है, अलग उत्पाद संख्या के बिना। सक्षम · सीमित · सुधार योग्य।",
   "footerTrademarksTitle": "\u091f\u094d\u0930\u0947\u0921\u092e\u093e\u0930\u094d\u0915",
-  "footerTrademarksText": "Ra-Thor\u2122 Autonomicity Games Inc. (आवेदन लंबित) \u0915\u093e \u091f\u094d\u0930\u0947\u0921\u092e\u093e\u0930\u094d\u0915 \u0939\u0948\u0964 <br>Grok xAI \u0915\u093e \u091f\u094d\u0930\u0947\u0921\u092e\u093e\u0930\u094d\u0915 \u0939\u0948\u0964 X, X Corp. \u0915\u093e \u091f\u094d\u0930\u0947\u0921\u092e\u093e\u0930\u094d\u0915 \u0939\u0948\u0964",
+  "footerTrademarksText": "Ra-Thor\u2122 Autonomicity Games Inc. \u0915\u093e \u091f\u094d\u0930\u0947\u0921\u092e\u093e\u0930\u094d\u0915 \u0939\u0948\u0964 <br>Grok xAI \u0915\u093e \u091f\u094d\u0930\u0947\u0921\u092e\u093e\u0930\u094d\u0915 \u0939\u0948\u0964 X, X Corp. \u0915\u093e \u091f\u094d\u0930\u0947\u0921\u092e\u093e\u0930\u094d\u0915 \u0939\u0948\u0964",
   "footerPrivacyTitle": "\u0917\u094b\u092a\u0928\u0940\u092f\u0924\u093e",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "\u0905\u0928\u0941\u092a\u093e\u0932\u0928",

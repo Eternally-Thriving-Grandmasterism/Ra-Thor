@@ -84,7 +84,7 @@ window.translations["he"] = {
   "mapTitle": "סריג מאונדקס (ציבורי)",
   "mapBody": "Workspace 14.15.6 הוא אמת הגרסה. Lattice Chat הוא משטח באתר זה, בלי מספר מוצר נפרד. מסוגל · תחום · בר-תיקון.",
   "footerTrademarksTitle": "סימני מסחר",
-  "footerTrademarksText": "Ra-Thor™ הוא סימן מסחר של Autonomicity Games Inc. (הבקשה בהמתנה). <br>Grok הוא סימן מסחר של xAI. X הוא סימן מסחר של X Corp.",
+  "footerTrademarksText": "Ra-Thor™ הוא סימן מסחר של Autonomicity Games Inc. <br>Grok הוא סימן מסחר של xAI. X הוא סימן מסחר של X Corp.",
   "footerPrivacyTitle": "פרטיות",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "ציות",

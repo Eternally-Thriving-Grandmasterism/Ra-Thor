@@ -84,7 +84,7 @@ window.translations["tr"] = {
   "mapTitle": "Dizinlenmiş örgü (kamu)",
   "mapBody": "Çalışma alanı 14.15.6 sürüm gerçeğidir. Lattice Chat bu sitede bir yüzeydir, ayrı bir ürün numarası yoktur. Yetenekli · sınırlı · düzeltilebilir.",
   "footerTrademarksTitle": "Ticari markalar",
-  "footerTrademarksText": "Ra-Thor™, Autonomicity Games Inc.'in ticari markasıdır (başvuru beklemede). <br>Grok, xAI'nin ticari markasıdır. X, X Corp.'un ticari markasıdır.",
+  "footerTrademarksText": "Ra-Thor™, Autonomicity Games Inc.'in ticari markasıdır. <br>Grok, xAI'nin ticari markasıdır. X, X Corp.'un ticari markasıdır.",
   "footerPrivacyTitle": "Gizlilik",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Uyumluluk",

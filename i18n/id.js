@@ -84,7 +84,7 @@ window.translations["id"] = {
   "mapTitle": "Kisi terindeks (publik)",
   "mapBody": "Workspace 14.15.6 adalah kebenaran versi. Lattice Chat adalah permukaan di situs ini, tanpa nomor produk terpisah. Mampu · berbatas · dapat dikoreksi.",
   "footerTrademarksTitle": "Merek dagang",
-  "footerTrademarksText": "Ra-Thor™ adalah merek dagang Autonomicity Games Inc. (permohonan tertunda). <br>Grok adalah merek dagang xAI. X adalah merek dagang X Corp.",
+  "footerTrademarksText": "Ra-Thor™ adalah merek dagang Autonomicity Games Inc. <br>Grok adalah merek dagang xAI. X adalah merek dagang X Corp.",
   "footerPrivacyTitle": "Privasi",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Kepatuhan",

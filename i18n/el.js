@@ -84,7 +84,7 @@ window.translations["el"] = {
   "mapTitle": "Ευρετηριασμένο πλέγμα (δημόσιο)",
   "mapBody": "Το Workspace 14.15.6 είναι η αλήθεια έκδοσης. Το Lattice Chat είναι επιφάνεια σε αυτόν τον ιστότοπο, χωρίς ξεχωριστό αριθμό προϊόντος. Ικανό · οριοθετημένο · διορθώσιμο.",
   "footerTrademarksTitle": "Εμπορικά σήματα",
-  "footerTrademarksText": "Το Ra-Thor™ είναι εμπορικό σήμα της Autonomicity Games Inc. (η αίτηση εκκρεμεί). <br>Το Grok είναι εμπορικό σήμα της xAI. Το X είναι εμπορικό σήμα της X Corp.",
+  "footerTrademarksText": "Το Ra-Thor™ είναι εμπορικό σήμα της Autonomicity Games Inc. <br>Το Grok είναι εμπορικό σήμα της xAI. Το X είναι εμπορικό σήμα της X Corp.",
   "footerPrivacyTitle": "Απόρρητο",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Συμμόρφωση",

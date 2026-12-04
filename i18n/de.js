@@ -84,7 +84,7 @@ window.translations["de"] = {
   "mapTitle": "Indexiertes Gitter (\u00f6ffentlich)",
   "mapBody": "Workspace 14.15.6 ist die Versionswahrheit. Lattice Chat ist eine Oberfläche auf dieser Site, ohne eigene Produktnummer. Fähig · begrenzt · korrigierbar.",
   "footerTrademarksTitle": "Marken",
-  "footerTrademarksText": "Ra-Thor\u2122 ist eine Marke von Autonomicity Games Inc. (Anmeldung anhängig). <br>Grok ist eine Marke von xAI. X ist eine Marke von X Corp.",
+  "footerTrademarksText": "Ra-Thor\u2122 ist eine Marke von Autonomicity Games Inc. <br>Grok ist eine Marke von xAI. X ist eine Marke von X Corp.",
   "footerPrivacyTitle": "Datenschutz",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Compliance",

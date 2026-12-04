@@ -84,7 +84,7 @@ window.translations["fa"] = {
   "mapTitle": "بافته‌ی نمایه‌شده (عمومی)",
   "mapBody": "Workspace 14.15.6 حقیقت نسخه است. Lattice Chat سطحی در این سایت است، بدون شمارهٔ محصول جدا. توانا · کران‌مند · اصلاح‌پذیر.",
   "footerTrademarksTitle": "علائم تجاری",
-  "footerTrademarksText": "Ra-Thor™ علامت تجاری Autonomicity Games Inc. (درخواست در انتظار) است. <br>Grok علامت تجاری xAI است. X علامت تجاری X Corp است.",
+  "footerTrademarksText": "Ra-Thor™ علامت تجاری Autonomicity Games Inc. است. <br>Grok علامت تجاری xAI است. X علامت تجاری X Corp است.",
   "footerPrivacyTitle": "حریم خصوصی",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "انطباق",

@@ -84,7 +84,7 @@ window.translations["uk"] = {
   "mapTitle": "Індексована ґратка (публічна)",
   "mapBody": "Робочий простір 14.15.6 — істина версії. Lattice Chat — поверхня на цьому сайті, без окремого номера продукту. Здатний · Обмежений · Виправлюваний.",
   "footerTrademarksTitle": "Торговельні марки",
-  "footerTrademarksText": "Ra-Thor™ є торговельною маркою Autonomicity Games Inc. (заявка на розгляді). <br>Grok є торговельною маркою xAI. X є торговельною маркою X Corp.",
+  "footerTrademarksText": "Ra-Thor™ є торговельною маркою Autonomicity Games Inc. <br>Grok є торговельною маркою xAI. X є торговельною маркою X Corp.",
   "footerPrivacyTitle": "Приватність",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Відповідність",

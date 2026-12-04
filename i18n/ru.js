@@ -86,7 +86,7 @@ window.translations["ru"] = {
   "mapTitle": "\u041f\u0440\u043e\u0438\u043d\u0434\u0435\u043a\u0441\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u0430\u044f \u0440\u0435\u0448\u0451\u0442\u043a\u0430 (\u043e\u0442\u043a\u0440\u044b\u0442\u0430\u044f)",
   "mapBody": "Рабочее пространство 14.15.6 — источник истины версии. Lattice Chat — поверхность на этом сайте, без отдельного номера продукта. Способен · Ограничен · Исправим.",
   "footerTrademarksTitle": "\u0422\u043e\u0432\u0430\u0440\u043d\u044b\u0435 \u0437\u043d\u0430\u043a\u0438",
-  "footerTrademarksText": "Ra-Thor\u2122 \u2014 \u0442\u043e\u0432\u0430\u0440\u043d\u044b\u0439 \u0437\u043d\u0430\u043a Autonomicity Games Inc. (заявка на рассмотрении). <br>Grok \u2014 \u0437\u043d\u0430\u043a xAI. X \u2014 \u0437\u043d\u0430\u043a X Corp.",
+  "footerTrademarksText": "Ra-Thor\u2122 \u2014 \u0442\u043e\u0432\u0430\u0440\u043d\u044b\u0439 \u0437\u043d\u0430\u043a Autonomicity Games Inc. <br>Grok \u2014 \u0437\u043d\u0430\u043a xAI. X \u2014 \u0437\u043d\u0430\u043a X Corp.",
   "footerPrivacyTitle": "\u041a\u043e\u043d\u0444\u0438\u0434\u0435\u043d\u0446\u0438\u0430\u043b\u044c\u043d\u043e\u0441\u0442\u044c",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "\u0421\u043e\u043e\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0438\u0435",
