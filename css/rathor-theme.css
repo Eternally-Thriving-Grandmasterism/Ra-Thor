@@ -26,9 +26,9 @@ html[data-theme="dark"] {
 }
 html[data-theme="light"] {
   color-scheme: light;
-  --rt-bg: #f0d7a8;
-  --rt-bg-elev: #f6e4bc;
-  --rt-bg-card: #fff4dc;
+  --rt-bg: #eff0f3;
+  --rt-bg-elev: #f7f7f9;
+  --rt-bg-card: #ffffff;
   --rt-ink: #241a10;
   --text-calm: #4a3b28;
   --rt-muted: var(--text-calm);
@@ -41,7 +41,7 @@ html[data-theme="light"] {
   --rt-wash: rgba(212, 120, 24, 0.1);
   --rt-shadow: 0 14px 28px -16px rgba(36, 26, 16, 0.24);
   --rt-on-gold: #fff8ed;
-  --rt-nav-bg: rgba(246, 228, 188, 0.94);
+  --rt-nav-bg: rgba(247, 247, 249, 0.94);
 }
 html {
   background: var(--rt-bg);
