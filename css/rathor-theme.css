@@ -679,3 +679,26 @@ html :is(#ct-x, .rt-card-grid--md).rt-card-grid--md > * { padding: 1.75rem !impo
 }
 html .rt-card-grid--md .rt-card-action { align-self: stretch; }
 html .rt-card-grid--md .rt-card-action > :is(a, span) { width: 100%; box-sizing: border-box; }
+
+/* LIGHT-PALETTE-2 v3: gold fills (#c9a227) are 2.12:1 on silver #eff0f3, below WCAG 1.4.11's 3:1 for non-text UI. A 1px deep-purple edge (--rt-gold-deep, #2e1257) is 13.75:1 on #eff0f3 and 6.48:1 on the gold fill. Dark-purple text on gold is unchanged (7.33:1). */
+html[data-theme="light"] :is(
+  .rt-btn,
+  .rt-btn-primary,
+  .lang-tab.active,
+  #lang-selector button.active,
+  a[aria-current="page"],
+  #send-btn,
+  #forge-btn,
+  #rathor-hero-install,
+  #rathor-lattice-install,
+  .preset-btn.active,
+  .message.user,
+  .bg-amber-400,
+  .bg-amber-500,
+  .bg-yellow-400,
+  .bg-yellow-500,
+  .bg-emerald-500,
+  .bg-emerald-600
+) {
+  border: 1px solid var(--rt-gold-deep) !important;
+}
