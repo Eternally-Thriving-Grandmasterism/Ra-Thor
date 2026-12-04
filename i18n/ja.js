@@ -86,7 +86,7 @@ window.translations["ja"] = {
   "mapTitle": "\u7d22\u5f15\u6e08\u307f\u683c\u5b50\uff08\u516c\u958b\uff09",
   "mapBody": "ワークスペース 14.15.6 が版の真実。Lattice Chat はこのサイト上の表面であり、別の製品番号はない。能力あり · 境界あり · 訂正可能。",
   "footerTrademarksTitle": "\u5546\u6a19",
-  "footerTrademarksText": "Ra-Thor\u2122 \u306f Autonomicity Games Inc. \u306e\u5546\u6a19\u3067\u3059（出願中）。 <br>Grok \u306f xAI \u306e\u5546\u6a19\u3002X \u306f X Corp. \u306e\u5546\u6a19\u3002",
+  "footerTrademarksText": "Ra-Thor\u2122 \u306f Autonomicity Games Inc. \u306e\u5546\u6a19\u3067\u3059。 <br>Grok \u306f xAI \u306e\u5546\u6a19\u3002X \u306f X Corp. \u306e\u5546\u6a19\u3002",
   "footerPrivacyTitle": "\u30d7\u30e9\u30a4\u30d0\u30b7\u30fc",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "\u30b3\u30f3\u30d7\u30e9\u30a4\u30a2\u30f3\u30b9",

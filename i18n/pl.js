@@ -84,7 +84,7 @@ window.translations["pl"] = {
   "mapTitle": "Indeksowana siatka (publiczna)",
   "mapBody": "Przestrzeń robocza 14.15.6 jest prawdą wersji. Lattice Chat to powierzchnia na tej stronie, bez osobnego numeru produktu. Zdolny · ograniczony · korygowalny.",
   "footerTrademarksTitle": "Znaki towarowe",
-  "footerTrademarksText": "Ra-Thor™ jest znakiem towarowym Autonomicity Games Inc. (zgłoszenie w toku). <br>Grok jest znakiem towarowym xAI. X jest znakiem towarowym X Corp.",
+  "footerTrademarksText": "Ra-Thor™ jest znakiem towarowym Autonomicity Games Inc. <br>Grok jest znakiem towarowym xAI. X jest znakiem towarowym X Corp.",
   "footerPrivacyTitle": "Prywatność",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Zgodność",

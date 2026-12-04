@@ -84,7 +84,7 @@ window.translations["zh"] = {
   "mapTitle": "已索引晶格（公开）",
   "mapBody": "工作区 14.15.6 是版本事实。Lattice Chat 是本站上的一个表面，没有单独的产品号。有能力 · 有边界 · 可纠正。",
   "footerTrademarksTitle": "商标",
-  "footerTrademarksText": "Ra-Thor™ 是 Autonomicity Games Inc. 的商标（申请中）。 <br>Grok 是 xAI 的商标。X 是 X Corp. 的商标。",
+  "footerTrademarksText": "Ra-Thor™ 是 Autonomicity Games Inc. 的商标。 <br>Grok 是 xAI 的商标。X 是 X Corp. 的商标。",
   "footerPrivacyTitle": "隐私",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "合规",

@@ -84,7 +84,7 @@ window.translations["nl"] = {
   "mapTitle": "Ge\u00efndexeerd lattice (openbaar)",
   "mapBody": "Workspace 14.15.6 is de versiewaarheid. Lattice Chat is een oppervlak op deze site, zonder apart productnummer. Bekwaam · begrensd · corrigeerbaar.",
   "footerTrademarksTitle": "Handelsmerken",
-  "footerTrademarksText": "Ra-Thor\u2122 is een handelsmerk van Autonomicity Games Inc. (aanvraag aanhangig). <br>Grok is een handelsmerk van xAI. X is een handelsmerk van X Corp.",
+  "footerTrademarksText": "Ra-Thor\u2122 is een handelsmerk van Autonomicity Games Inc. <br>Grok is een handelsmerk van xAI. X is een handelsmerk van X Corp.",
   "footerPrivacyTitle": "Privacy",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Naleving",

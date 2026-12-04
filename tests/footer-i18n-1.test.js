@@ -25,7 +25,7 @@ var footer = src.slice(start, end);
 // 1. Every translatable footer element carries its pack key, next to its original English.
 var EXPECT = [
   ['footerTrademarksTitle', "'<h4' + fk('footerTrademarksTitle') + '>Trademarks</h4>'"],
-  ['footerTrademarksText', "'<p class=\"rt-legal\"' + fk('footerTrademarksText') + '>AlphaProMega® is a registered trademark of AlphaProMega Media Inc. Powrush®, Autonomicity Games® and the Autonomicity Games logo are registered trademarks of Autonomicity Games Inc. Ra-Thor™ (application pending) and RATHOR.AI™ are trademarks of Autonomicity Games Inc. <br>Grok is a trademark of xAI. X is a trademark of X Corp.</p>'"],
+  ['footerTrademarksText', "'<p class=\"rt-legal\"' + fk('footerTrademarksText') + '>AlphaProMega® is a registered trademark of AlphaProMega Media Inc. Powrush®, Autonomicity Games® and the Autonomicity Games logo are registered trademarks of Autonomicity Games Inc. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc. <br>Grok is a trademark of xAI. X is a trademark of X Corp.</p>'"],
   ['footerPrivacyTitle', "'<h4' + fk('footerPrivacyTitle') + '>Privacy</h4>'"],
   ['homeFooterPrivacy', "'<p class=\"rt-legal\"' + fk('homeFooterPrivacy') + '>The site itself collects no personal data. Computations stay in your browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.</p>'"],
   ['footerWorkspaceTitle', "'<h4' + fk('footerWorkspaceTitle') + '>Workspace</h4>'"],
@@ -91,31 +91,31 @@ files.forEach(function (f) {
 // set to the same new English in every pack (translations pending); browsing still collects no personal data.
 // STALE-VERSION-SYNC-1: privacyUpdated date digits → 2026-11-28 in every pack; English privacyData5, privacyRight1 and privacyRight2
 // name the storage the code uses (localStorage, sessionStorage, Cache Storage; IndexedDB only for clean-up). Other packs: date digits only.
-// TM-MARKS-1: English footerTrademarksText marks registered names with ® and adds RATHOR.AI™. Other packs untouched.
+// TM-MARKS-1: English footerTrademarksText marks registered names with ® and adds RATHOR.AI™; every pack drops the Ra-Thor "application pending" parenthetical.
 var PACKS = {
-  'ar.js': '0ccb06b70e95dd950492f7842d51cf90d5f6866155c9c61d31d342d64496e191',
-  'de.js': 'bf529ed5f2212f0fc45dcdf796cd6000491d621f43950ec8dd71577cf4252a9a',
-  'el.js': 'f34c5512eb0169873fc57e7c62adba736937965ed6040d1c66880c9ca958805d',
-  'en.js': 'd2252f50ca51a5e7b84401fc34aca947047a49147dad7fd5bcc3d16f72eed7b8',
-  'es.js': 'b9ae28da03f8d03a637098d9b65dd1be1199e1313d740116ef272e6a70c9bede',
-  'fa.js': '88aac8b2151c7da100de24885faa2364b46f83d66259e1f87c2f8c0c95b95022',
-  'fr.js': '07e5c8afb375fea92dab13c1f54c0e28b5177552409dd370c10a2905fa48932e',
-  'he.js': 'f8fb68684157cd92cdfe8b0f3a62c55764a38002b380463cb17c3a04527bb452',
-  'hi.js': 'ebb878168b4f799c1d44c8d255b97c32a35afe2528954b9c12a4966c49d0e844',
-  'id.js': '9bc960035e4370600847cbe7dbf05b323983e95f8453fda4a501ccfe6116c579',
-  'it.js': 'f13380f62c121549daabaa6859f442bc000d5ce0f4f2c5808d64d834fb22a760',
-  'ja.js': '2c6ca617b3c4f1df7757744f17bd0d1c27ad6f1a0d9c18a5b2533a5f31b9fa0b',
-  'ko.js': '6f5427a01ac88fdf034720607b1d085194cbdbac67c328ca805490cd16e06266',
-  'nl.js': '0ac292837104257bac43df430012aeb7b384f7df60778288a02ebaa0a1c94028',
-  'pl.js': '4537cc399e4eaf183051b27d2938f272563b36763e492b76d167b1ae064c83cc',
-  'pt.js': 'bf2eb9f405d511f93872addab22c3e2c81de2e1818861a4956b7e76f11427a23',
-  'ru.js': 'd466bfe7c60d1a247bfd1182f7fd5e9dc92ff085dd8f1aa72704317ec9cac84c',
-  'sv.js': '4a9e693b75cc6a6af1825b2925af73a9f799e0a551bbcf6e3bc77132a8ce70d1',
-  'th.js': '1fb74d6bd91a98050e0ef8b49332ea1796442c342ce81748fa9fd4214937b69b',
-  'tr.js': '42b4dde80ccbaf56b7d2f08e0a4144353bad3864a4636bb075d1ba4679233763',
-  'uk.js': '2f8eb5170f302591bfd471bfb0f67f27ae38d4bf45ba9fc39890db44e448356c',
-  'vi.js': 'b859b0fc870bac6648e35c694db2f6d12375d4fddc4419bd08018630e755cd95',
-  'zh.js': '71ae35e0fcb1c33053910fdf97df3f8d44762df8aa1f34b75397f1386fa5ee53',
+  'ar.js': '5548d09a488052502a8090f1d78b6292f37b8da893dfe9d17bfcdf3d7c1270ae',
+  'de.js': 'b1688cc719a20a2be930b9b45fd5577e84d324a432b17cf7b2c75c2b3ff2912a',
+  'el.js': '8e6e9604c18975b1fc531970d67d761f458c2c0d73f0bec6604a73f2cce7161d',
+  'en.js': '9361dac0e651a7a867c7ea4dcb6429ef11ca923e8018cce51e20f106b54f2643',
+  'es.js': '78197f4427ed0d1537f96d922cd848c1e8c298cb97df2ec8760685b9649c9b26',
+  'fa.js': '69adbc57b339e33dd3f9a37efeed026051943bb68510b593dc7d6c45f942dac6',
+  'fr.js': '2ef396b67be956658afd5383903e066e041644b52ba63a080240363b85f4e3bf',
+  'he.js': 'fd06da707f508b9da17ee6e42d1bb7d652cee938fadc27b2187b31f10d2bd9ae',
+  'hi.js': 'ed5cffc24898e5460b31a04cb4ff2a3fb6396db36e1e0b8f5e3e444687ad9075',
+  'id.js': '74f9907b4db4aad24838ea7ac1e2a6464c8bef5b7987a0612dfba85c6455ec8f',
+  'it.js': '1a60b4316e33ae71d8979300dc507189acaee8e110a1e452269be9f637b321d1',
+  'ja.js': '7f17cb38c094fe5d1a89638d1c1cde48d0cc2e886d76437653c850fc872eff05',
+  'ko.js': 'a297dbbe4e324a7bf7160a84a679c962354c17b013d78572cecd180bc2f23719',
+  'nl.js': '6ea50c69fe803ca5ec1945d66555be163cfd0b0af8ffcbba4f977d31ab0616a7',
+  'pl.js': '5afa4c31043da8784abc9d06b2cc3be62808de661870f8a1c644e1dc68765cf4',
+  'pt.js': '5444e02c0c1d5a8934bae747a0cd2259aa2f62804afde19d891d6cbc44f077e2',
+  'ru.js': 'cea9a9435ff4f5f876900b189a410d087bb07001d741c534ca98cf52ced56f0d',
+  'sv.js': 'd51bd4f8a7af1e542f802771db3a29ca82fa7646d75caf41eda75cc5022df1ba',
+  'th.js': '747c19b3a945da707dc581f63897a983b6bb6fd2a45c5e49b0c208fee3539737',
+  'tr.js': '8d59283f8d0701a20faf4ce4c1fd1d6e5046e0b11da41f82a8c296a5f19e1e25',
+  'uk.js': '34a0573fb5a60162b9ab6e7e065d4a71d1681e5492da93ab81cc983e7e7ae1bc',
+  'vi.js': '6b6448fbe72013aa93e0ee22f4b5dc0e7a4427aaa64aa17c9e99d7d6d66bf2c3',
+  'zh.js': '9d29c496678101f93d3cb2c7f788f25297e3a86d073563ae71c8c1e91c1f7c2a',
 };
 assert(Object.keys(PACKS).length === 23, 'pack manifest must list 23 packs');
 files.forEach(function (f) {

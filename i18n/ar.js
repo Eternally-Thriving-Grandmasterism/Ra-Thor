@@ -86,7 +86,7 @@ window.translations["ar"] = {
   "mapTitle": "الشبكة المفهرسة (عامة)",
   "mapBody": "مساحة العمل 14.15.6 مصدر حقيقة الإصدار. Lattice Chat سطح على هذا الموقع بلا رقم منتج منفصل. قادر · محدود · قابل للتصحيح.",
   "footerTrademarksTitle": "العلامات",
-  "footerTrademarksText": "را-ثور™ علامة تجارية لشركة Autonomicity Games Inc. (الطلب قيد الانتظار). <br>Grok علامة لـ xAI. X علامة لـ X Corp.",
+  "footerTrademarksText": "را-ثور™ علامة تجارية لشركة Autonomicity Games Inc. <br>Grok علامة لـ xAI. X علامة لـ X Corp.",
   "footerPrivacyTitle": "الخصوصية",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "الامتثال",

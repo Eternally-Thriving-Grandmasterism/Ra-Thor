@@ -84,7 +84,7 @@ window.translations["ko"] = {
   "mapTitle": "색인된 격자(공개)",
   "mapBody": "워크스페이스 14.15.6이 버전 진실입니다. Lattice Chat은 이 사이트의 표면이며, 별도의 제품 번호는 없습니다. 능력 있음 · 경계 있음 · 교정 가능.",
   "footerTrademarksTitle": "상표",
-  "footerTrademarksText": "Ra-Thor™는 Autonomicity Games Inc.의 상표입니다(출원 중). <br>Grok은 xAI의 상표입니다. X는 X Corp.의 상표입니다.",
+  "footerTrademarksText": "Ra-Thor™는 Autonomicity Games Inc.의 상표입니다. <br>Grok은 xAI의 상표입니다. X는 X Corp.의 상표입니다.",
   "footerPrivacyTitle": "프라이버시",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "규정 준수",

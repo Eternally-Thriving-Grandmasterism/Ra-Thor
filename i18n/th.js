@@ -84,7 +84,7 @@ window.translations["th"] = {
   "mapTitle": "โครงข่ายที่มีดัชนี (สาธารณะ)",
   "mapBody": "เวิร์กสเปซ 14.15.6 คือความจริงของเวอร์ชัน Lattice Chat เป็นพื้นผิวบนไซต์นี้ ไม่มีหมายเลขผลิตภัณฑ์แยก มีความสามารถ · มีขอบเขต · แก้ไขได้",
   "footerTrademarksTitle": "เครื่องหมายการค้า",
-  "footerTrademarksText": "Ra-Thor™ เป็นเครื่องหมายการค้าของ Autonomicity Games Inc. (คำขออยู่ระหว่างพิจารณา). <br>Grok เป็นเครื่องหมายการค้าของ xAI X เป็นเครื่องหมายการค้าของ X Corp.",
+  "footerTrademarksText": "Ra-Thor™ เป็นเครื่องหมายการค้าของ Autonomicity Games Inc. <br>Grok เป็นเครื่องหมายการค้าของ xAI X เป็นเครื่องหมายการค้าของ X Corp.",
   "footerPrivacyTitle": "ความเป็นส่วนตัว",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "การปฏิบัติตาม",

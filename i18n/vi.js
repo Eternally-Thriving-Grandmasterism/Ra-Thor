@@ -84,7 +84,7 @@ window.translations["vi"] = {
   "mapTitle": "Lưới đã lập chỉ mục (công khai)",
   "mapBody": "Workspace 14.15.6 là sự thật phiên bản. Lattice Chat là một bề mặt trên trang này, không có số sản phẩm riêng. Có năng lực · có biên · có thể sửa.",
   "footerTrademarksTitle": "Nhãn hiệu",
-  "footerTrademarksText": "Ra-Thor™ là nhãn hiệu của Autonomicity Games Inc. (đơn đang chờ). <br>Grok là nhãn hiệu của xAI. X là nhãn hiệu của X Corp.",
+  "footerTrademarksText": "Ra-Thor™ là nhãn hiệu của Autonomicity Games Inc. <br>Grok là nhãn hiệu của xAI. X là nhãn hiệu của X Corp.",
   "footerPrivacyTitle": "Quyền riêng tư",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Tuân thủ",
