@@ -84,7 +84,7 @@ assert(blocked.effect === null, 'the Heavy gate still blocks');
 assert(api.webllmTierFromVram(Number(vram[1])) === 'Heavy' && api.heavyGateRequired('Heavy') === true, 'the 7B row is Heavy and goes through the Heavy gate');
 
 // 5. Out-of-scope files stay put.
-// LIGHT-PALETTE-1: LOCK bumped to 20261204a (was 20261204a, SW-PREPAGES-1); update this assertion when LOCK changes again
-assert(sw.indexOf("var LOCK = '20261204a';") !== -1, 'sw.js LOCK is 20261204a (LIGHT-PALETTE-1; was 20261204a)');
+// LIGHT-PALETTE-1: LOCK bumped to 20261204a (was 20261118a, SW-PREPAGES-1); update this assertion when LOCK changes again
+assert(sw.indexOf("var LOCK = '20261204a';") !== -1, 'sw.js LOCK is 20261204a (LIGHT-PALETTE-1; was 20261118a)');
 
 console.log('picker-step-1: phone rows 1 (Qwen2.5-0.5B); desktop adds ' + NEW_ID + ' (pin vram_required_MB ' + vram[1] + '); label "' + LABEL + '"');
