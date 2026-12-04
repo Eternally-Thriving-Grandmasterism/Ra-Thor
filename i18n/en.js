@@ -91,7 +91,7 @@ window.translations["en"] = {
   "mapTitle": "Site map",
   "mapBody": "Lattice Chat is part of this site and has no separate version number.",
   "footerTrademarksTitle": "Trademarks",
-  "footerTrademarksText": "AlphaProMega is a trademark of AlphaProMega Media Inc. Powrush, Autonomicity Games and the Autonomicity Games logo are trademarks of Autonomicity Games Inc. Ra-Thor\u2122 is a trademark of Autonomicity Games Inc. (application pending). <br>Grok is a trademark of xAI. X is a trademark of X Corp.",
+  "footerTrademarksText": "AlphaProMega\u00ae is a registered trademark of AlphaProMega Media Inc. Powrush\u00ae, Autonomicity Games\u00ae and the Autonomicity Games logo are registered trademarks of Autonomicity Games Inc. Ra-Thor\u2122 (application pending) and RATHOR.AI\u2122 are trademarks of Autonomicity Games Inc. <br>Grok is a trademark of xAI. X is a trademark of X Corp.",
   "footerPrivacyTitle": "Privacy",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Compliance",

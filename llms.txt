@@ -98,6 +98,6 @@ For a direct chat with any model, a person can paste this longer form:
 - [Tier map](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/blob/main/TIER_MAP.md): which crates are the Tier-1 product core and which are research.
 - [innovate CLI](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/blob/main/crates/innovations-generator/README.md): ranks at most three idea seeds from JSON base ideas. Pairing is in [idea-recycling](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/blob/main/crates/idea-recycling/README.md).
 
-Trademarks: AlphaProMega is a trademark of AlphaProMega Media Inc. Powrush, Autonomicity Games and the Autonomicity Games logo are trademarks of Autonomicity Games Inc. Ra-Thor™ is a trademark of Autonomicity Games Inc. (application pending).
+Trademarks: AlphaProMega® is a registered trademark of AlphaProMega Media Inc. Powrush®, Autonomicity Games® and the Autonomicity Games logo are registered trademarks of Autonomicity Games Inc. Ra-Thor™ (application pending) and RATHOR.AI™ are trademarks of Autonomicity Games Inc.
 
 Contact: info@Rathor.ai

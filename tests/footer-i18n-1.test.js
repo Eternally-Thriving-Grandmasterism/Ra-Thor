@@ -25,7 +25,7 @@ var footer = src.slice(start, end);
 // 1. Every translatable footer element carries its pack key, next to its original English.
 var EXPECT = [
   ['footerTrademarksTitle', "'<h4' + fk('footerTrademarksTitle') + '>Trademarks</h4>'"],
-  ['footerTrademarksText', "'<p class=\"rt-legal\"' + fk('footerTrademarksText') + '>AlphaProMega is a trademark of AlphaProMega Media Inc. Powrush, Autonomicity Games and the Autonomicity Games logo are trademarks of Autonomicity Games Inc. Ra-Thor™ is a trademark of Autonomicity Games Inc. (application pending). <br>Grok is a trademark of xAI. X is a trademark of X Corp.</p>'"],
+  ['footerTrademarksText', "'<p class=\"rt-legal\"' + fk('footerTrademarksText') + '>AlphaProMega® is a registered trademark of AlphaProMega Media Inc. Powrush®, Autonomicity Games® and the Autonomicity Games logo are registered trademarks of Autonomicity Games Inc. Ra-Thor™ (application pending) and RATHOR.AI™ are trademarks of Autonomicity Games Inc. <br>Grok is a trademark of xAI. X is a trademark of X Corp.</p>'"],
   ['footerPrivacyTitle', "'<h4' + fk('footerPrivacyTitle') + '>Privacy</h4>'"],
   ['homeFooterPrivacy', "'<p class=\"rt-legal\"' + fk('homeFooterPrivacy') + '>The site itself collects no personal data. Computations stay in your browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.</p>'"],
   ['footerWorkspaceTitle', "'<h4' + fk('footerWorkspaceTitle') + '>Workspace</h4>'"],
@@ -91,11 +91,12 @@ files.forEach(function (f) {
 // set to the same new English in every pack (translations pending); browsing still collects no personal data.
 // STALE-VERSION-SYNC-1: privacyUpdated date digits → 2026-11-28 in every pack; English privacyData5, privacyRight1 and privacyRight2
 // name the storage the code uses (localStorage, sessionStorage, Cache Storage; IndexedDB only for clean-up). Other packs: date digits only.
+// TM-MARKS-1: English footerTrademarksText marks registered names with ® and adds RATHOR.AI™. Other packs untouched.
 var PACKS = {
   'ar.js': '0ccb06b70e95dd950492f7842d51cf90d5f6866155c9c61d31d342d64496e191',
   'de.js': 'bf529ed5f2212f0fc45dcdf796cd6000491d621f43950ec8dd71577cf4252a9a',
   'el.js': 'f34c5512eb0169873fc57e7c62adba736937965ed6040d1c66880c9ca958805d',
-  'en.js': '9e1d4a4184a11e9a058305fc3b341c6095d98c639a33c8adc15aff0fda199b89',
+  'en.js': 'd2252f50ca51a5e7b84401fc34aca947047a49147dad7fd5bcc3d16f72eed7b8',
   'es.js': 'b9ae28da03f8d03a637098d9b65dd1be1199e1313d740116ef272e6a70c9bede',
   'fa.js': '88aac8b2151c7da100de24885faa2364b46f83d66259e1f87c2f8c0c95b95022',
   'fr.js': '07e5c8afb375fea92dab13c1f54c0e28b5177552409dd370c10a2905fa48932e',
