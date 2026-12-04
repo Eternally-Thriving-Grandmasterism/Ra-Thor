@@ -66,7 +66,7 @@ Ra-Thor supports multiple domains through sovereign lattices:
 - **Powrush-MMO** — Primary experiential RBE and thriving transfer layer
 - **Space Tech & Air Foundation** — Sovereign propulsion, habitats, and multi-planetary systems
 - **Real Estate Lattice** — Mercy-gated abundance-oriented property and community systems
-- **Media & Education** — Multilingual truth-seeking content and experiential learning (including Living Thunder comics/series via AlphaProMega Media Inc.)
+- **Media & Education** — Multilingual truth-seeking content and experiential learning (including Living Thunder comics/series)
 
 ---
 

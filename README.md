@@ -342,7 +342,7 @@ AG-SML v1.2 is the sole public grant for Ra-Thor (source-available, not OSI).
 
 Ra-Thor is an independent source-available project. It works tremendously well with Grok and similar models for research and practical use, especially on public X.
 
-**Trademarks:** AlphaProMega® is a registered trademark of AlphaProMega Media Inc. in Canada. Powrush®, Autonomicity Games® and the Autonomicity Games logo are registered trademarks of Autonomicity Games Inc. in Canada. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc.
+**Trademarks:** Powrush®, Autonomicity Games® and the Autonomicity Games logo are registered trademarks of Autonomicity Games Inc. in Canada. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc.
 
 Contact: **info@Rathor.ai**
 
