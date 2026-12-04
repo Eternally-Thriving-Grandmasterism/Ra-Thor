@@ -69,7 +69,6 @@ Keep warmth. Cut unverifiable superlatives.
 Must keep if you edit
 - inspectable research software
 - Layer 0 = admission shell, not sampler weights
-- not affiliated with xAI
 - Powrush-MMO is a separate human game repo
 - AG-SML v1.2 + info@Rathor.ai
 - existing Install / Lattice / Employ CTAs
