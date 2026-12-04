@@ -50,7 +50,7 @@ html[data-theme="light"] #shard-card .text-zinc-400 {
   color: var(--rt-ink) !important;
 }
 html[data-theme="light"] #shard-card .bg-zinc-800 {
-  background-color: rgba(36, 26, 16, 0.16) !important;
+  background-color: rgba(59, 26, 107, 0.16) !important;
 }
 html[data-theme="light"] span.w-1\.5[class*="bg-emerald"],
 html[data-theme="light"] span.animate-pulse[class*="bg-emerald"] {

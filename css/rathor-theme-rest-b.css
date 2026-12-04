@@ -436,6 +436,10 @@ html[data-theme] .message.user {
   background: linear-gradient(135deg, var(--rt-gold-hot), var(--rt-gold-deep)) !important;
   color: var(--rt-on-gold) !important;
 }
+/* LIGHT-PALETTE-2: light gold-deep is now deep purple, so the light user bubble is flat gold under deep-purple text (AA). */
+html[data-theme="light"] .message.user {
+  background: var(--rt-gold-hot) !important;
+}
 html[data-theme] a.text-cyan-300,
 html[data-theme] a.text-cyan-300\/90,
 html[data-theme] a.text-cyan-400,
