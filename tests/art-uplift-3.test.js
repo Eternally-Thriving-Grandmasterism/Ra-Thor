@@ -12,7 +12,8 @@
  * PLANS-CARD-STATE-1: index.html re-pinned for the shared rt-plan-choice class on the two landing Plans cards; hero markup unchanged.
  * TM-MARKS-1: index.html re-pinned for the footer trademark line (® on registered marks, RATHOR.AI™) and the comics credit in the companies line; licence.html re-pinned for the same comics credit; index.html again for "in Canada"; hero markup unchanged.
  * HERO-FRAME-1: index.html re-pinned for the light-mode hero, tile and X-reel frame shadows (brown rgba to deep royal purple and gold alpha, CSS values only); hero markup unchanged.
- * ALPHAPROMEGA-ATTRIB-1 + LOGO-TM-1: index.html re-pinned for the footer trademark line (AlphaProMega® owner Sherif Botros; the Autonomicity Games logo is a trademark, no ®); hero markup unchanged. */
+ * ALPHAPROMEGA-ATTRIB-1 + LOGO-TM-1: index.html re-pinned for the footer trademark line (AlphaProMega® owner Sherif Botros; the Autonomicity Games logo is a trademark, no ®); hero markup unchanged.
+ * TM-REGISTER-1: index.html re-pinned for the footer trademark line ("Autonomicity Games Inc.®" in place of "Autonomicity Games®"); hero markup unchanged. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -72,7 +73,7 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "35b1004321ea9ac89f2a6a9a98a8f3bf61e7e41b1224eecb9490836c9d825781",
+  "index.html": "a5d9fc11328d6d79ffd40124a11b292b7bb3557b225e84943b526da1ced7c20c",
   "licence.html": "e768af9dbd6805eba03479e7833b8d50576e2d6f417648e40c18ba027d3683bd",
   "third-party-models.html": "653c32d1a932f3478ce7655e1232a530f5518dde10a741fd272dbb0783be4931",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
