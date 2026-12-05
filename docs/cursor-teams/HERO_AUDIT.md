@@ -7,4 +7,4 @@ Week window still stamps 2026-09-08 → 2026-09-15 (stale as of 2026-09-18). Lef
 
 ---
 
-_Note, 2026-12-04: the "not affiliated with xAI" wording in this 2026-09-18 audit is retired under the Band B ruling (Lead Mate council, Dec 4, 2026, 12:13 PM ET; XAI-CLAIM-LOCK-1). The dated record above stays as written; do not use that wording on any public surface._
+_Note, 2026-12-04: the "not affiliated with xAI" wording in this 2026-09-18 audit is retired under Sherif t2763u (Dec 4, 2026, 11:45 PM ET) and the Lead Mate council orders (11:49 PM ET; XAI-CLAIM-LOCK-1). The dated record above stays as written; do not use that wording on any public surface._
