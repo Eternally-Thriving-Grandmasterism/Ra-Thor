@@ -30,10 +30,10 @@ html[data-theme="light"] {
   --rt-bg-elev: #f7f7f9;
   --rt-bg-card: #ffffff;
   --rt-ink: #1e0f3a;
-  --text-calm: #3b1a6b;
+  --text-calm: #5a2ca0;
   --rt-muted: var(--text-calm);
   --rt-faint: var(--text-calm);
-  --rt-gold: #4b1f8a;
+  --rt-gold: #5a2ca0;
   --rt-gold-hot: #c9a227;
   --rt-gold-deep: #2e1257;
   --rt-line: rgba(59, 26, 107, 0.22);
@@ -42,6 +42,8 @@ html[data-theme="light"] {
   --rt-shadow: 0 14px 28px -16px rgba(30, 15, 58, 0.24);
   --rt-on-gold: #1e0f3a;
   --rt-nav-bg: rgba(247, 247, 249, 0.94);
+  /* LIGHT-PALETTE-2: light focus outlines use gold-deep (13.75:1 on #eff0f3); dark mode falls back to gold-hot. */
+  --rt-focus: var(--rt-gold-deep);
 }
 html {
   background: var(--rt-bg);
@@ -312,13 +314,13 @@ html[data-theme] :is(
   text-decoration-line: none !important;
 }
 html[data-theme] :is(a, button, .lang-tab, .preset-btn, .ctrl-btn, summary):focus-visible {
-  outline: 2px solid var(--rt-gold-hot);
+  outline: 2px solid var(--rt-focus, var(--rt-gold-hot));
   outline-offset: 2px;
 }
 html[data-theme] .rt-follow-list a:focus-visible,
 html[data-theme] #rt-family-nav a:focus-visible,
 html[data-theme] #product-paths a:focus-visible {
-  outline: 2px solid var(--rt-gold-hot);
+  outline: 2px solid var(--rt-focus, var(--rt-gold-hot));
   outline-offset: 2px;
 }
 /* Light gold-hot fails 3:1 on sand and card. Focus rings use gold-deep there.
@@ -399,7 +401,7 @@ html[data-theme="light"] .rt-worlds a.rt-world-card:hover {
     0 20px 36px -16px rgba(30, 15, 58, 0.45);
 }
 html[data-theme] .rt-worlds a.rt-world-card:focus-visible {
-  outline: 3px solid var(--rt-gold-hot) !important;
+  outline: 3px solid var(--rt-focus, var(--rt-gold-hot)) !important;
   outline-offset: 3px !important;
 }
 html[data-theme="light"] .rt-worlds a.rt-world-card:focus-visible {
@@ -491,11 +493,11 @@ html[data-theme] .card-link :has(a.stretched-link) { position: static; }
 /* Hover feedback on the card itself: a thin ring that keeps the card's own shadow.
    Gated to hover-capable pointers so a tap on touch does not leave a sticky ring. */
 @media (hover: hover) {
-  .card-link:hover { outline: 1px solid var(--rt-gold-hot); outline-offset: 3px; }
+  .card-link:hover { outline: 1px solid var(--rt-focus, var(--rt-gold-hot)); outline-offset: 3px; }
 }
 
 html[data-theme] .card-link:has(.stretched-link:focus-visible) {
-  outline: 2px solid var(--rt-gold-hot);
+  outline: 2px solid var(--rt-focus, var(--rt-gold-hot));
   outline-offset: 3px;
 }
 html[data-theme="light"] .card-link:has(.stretched-link:focus-visible) {

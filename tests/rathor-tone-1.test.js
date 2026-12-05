@@ -15,8 +15,8 @@ function read(rel) {
 
 var css = read('css/rathor-theme.css');
 assert(css.indexOf('--text-calm: #a9a59d;') !== -1, 'dark calm grey is the footer composite');
-// LIGHT-PALETTE-2: light calm text moves to deep royal purple (Sherif's 2026-10-03 palette ruling).
-assert(css.indexOf('--text-calm: #3b1a6b;') !== -1, 'light calm text is deep royal purple (LIGHT-PALETTE-2)');
+// LIGHT-PALETTE-2: light calm text is a lighter royal purple (Sherif, Oct 3, 2026: "Make the purple text lighter color, especially for light mode").
+assert(css.indexOf('--text-calm: #5a2ca0;') !== -1, 'light calm text is lighter royal purple #5a2ca0 (LIGHT-PALETTE-2)');
 assert(css.indexOf('--rt-muted: var(--text-calm);') !== -1, 'muted aliases the one token');
 assert(css.indexOf('--rt-faint: var(--text-calm);') !== -1, 'faint aliases the one token');
 assert(css.indexOf('color: var(--text-calm) !important;') !== -1, 'body uses the calm token');
@@ -31,7 +31,8 @@ assert(css.indexOf('a.rt-btn,') !== -1, 'button links are excluded from the unde
 assert(css.indexOf('a[class*="rounded-full"]') !== -1, 'pill links are excluded from the underline');
 assert(css.indexOf('text-transform: uppercase !important;') !== -1, 'section headings take the footer label case');
 assert(css.indexOf('letter-spacing: 0.04em !important;') !== -1, 'titles use the footer tracking');
-assert(css.indexOf('outline: 2px solid var(--rt-gold-hot);') !== -1, 'keyboard focus keeps a visible ring');
+assert(css.indexOf('outline: 2px solid var(--rt-focus, var(--rt-gold-hot));') !== -1, 'keyboard focus keeps a visible ring (--rt-focus, falls back to gold-hot)');
+assert(css.indexOf('--rt-focus: var(--rt-gold-deep);') !== -1, 'light focus token is gold-deep (LIGHT-PALETTE-2)');
 assert(css.indexOf('.message.user a') !== -1, 'user-bubble links stay readable on gold');
 
 function sliceFrom(src, start, end) {

@@ -22,8 +22,8 @@ var vendor = read('js/vendor/web-llm/0.2.85/index.js');
 
 assert(chat.indexOf("./vendor/web-llm/0.2.85/index.js") !== -1, 'WebLLM pin stays 0.2.85');
 assert(chat.indexOf('0.2.86') === -1, 'this card must not bump the WebLLM pin');
-// LIGHT-PALETTE-2: LOCK bumped to 20261205a (was 20261204a, LIGHT-PALETTE-1); update this assertion when LOCK changes again
-assert(sw.indexOf("var LOCK = '20261205a';") !== -1, 'service worker LOCK is 20261205a (LIGHT-PALETTE-2; was 20261204a)');
+// LIGHT-PALETTE-2: LOCK bumped to 20261205b (was 20261205a); update this assertion when LOCK changes again
+assert(sw.indexOf("var LOCK = '20261205b';") !== -1, 'service worker LOCK is 20261205b (LIGHT-PALETTE-2; was 20261205a)');
 assert(chat.indexOf('DeepSeek') === -1, 'no DeepSeek id is pinned');
 assert(chat.indexOf('<think>') === -1, 'no think-tag model is introduced');
 assert(chat.indexOf('@huggingface/hub') === -1, 'no custom Hugging Face loader');

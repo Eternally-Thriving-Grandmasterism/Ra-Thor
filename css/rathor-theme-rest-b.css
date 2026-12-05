@@ -376,7 +376,7 @@ html[data-theme="light"] .golden-star { opacity: 0.12 !important; color: #5c4308
 .rt-theme-orb:hover,
 .rt-install-orb:hover { background: rgba(240, 211, 106, 0.18); border-color: var(--rt-gold-hot); }
 .rt-theme-orb:focus-visible,
-.rt-install-orb:focus-visible { outline: 2px solid var(--rt-gold-hot); outline-offset: 2px; }
+.rt-install-orb:focus-visible { outline: 2px solid var(--rt-focus, var(--rt-gold-hot)); outline-offset: 2px; }
 .rt-install-orb svg { width: 15px; height: 15px; }
 .rt-celestial-stack { position: relative; width: 16px; height: 16px; display: block; }
 .rt-celestial-sun,
@@ -696,7 +696,7 @@ a.rt-gtranslate-btn:hover,
 .rt-gtranslate-btn:focus-visible,
 a.rt-gtranslate-btn:focus-visible {
   border-color: var(--rt-gold-hot);
-  outline: 2px solid var(--rt-gold-hot);
+  outline: 2px solid var(--rt-focus, var(--rt-gold-hot));
   outline-offset: 2px;
   color: var(--rt-gold);
 }
