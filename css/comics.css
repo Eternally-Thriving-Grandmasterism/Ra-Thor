@@ -33,9 +33,9 @@
 html[data-theme="light"] .comics-sheet {
   background: #f6f3fd;
   color: #1e1446;
-  --cm-head: #1e1446;
+  --cm-head: var(--text-calm, #5a2ca0);
   --cm-ink: #1e1446;
-  --cm-link: #2f2766;
+  --cm-link: var(--text-calm, #5a2ca0);
   --cm-focus: #1e1446;
   --cm-shadow: 0 0 0 1px rgba(30, 20, 70, 0.4), 0 0 22px rgba(168, 130, 40, 0.2), 0 16px 32px -16px rgba(30, 20, 70, 0.35);
 }
