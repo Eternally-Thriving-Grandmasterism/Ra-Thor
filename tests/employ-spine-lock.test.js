@@ -15,7 +15,7 @@ assert(employMd.indexOf('14.15.6') !== -1, 'docs/EMPLOY.md must contain 14.15.6'
 assert(employMd.indexOf('Layer 0') !== -1, 'docs/EMPLOY.md must contain Layer 0');
 assert(employMd.indexOf('cargo test --workspace') !== -1, 'docs/EMPLOY.md must name cargo test --workspace');
 assert(employMd.indexOf('Powrush-MMO is a separate repo') !== -1, 'docs/EMPLOY.md must keep dual-repo');
-// XAI-WORDING-2 (council ruling C3, 2026-12-04): owner rule bans 'independent of xAI'-type disclaimers on public material.
+// XAI-WORDING-2 (Sherif t2763u, Dec 4, 2026, 11:45 PM ET, and the Lead Mate council orders, 11:49 PM ET): no 'independent of xAI'-type disclaimers on public material.
 assert(!/independent of xAI|not an xAI product/i.test(employMd), 'docs/EMPLOY.md must not carry the xAI-independence disclaimer (XAI-WORDING-2)');
 
 assert(employHtml.indexOf('article') !== -1 && /<article\b[^>]*\brt-prose\b/.test(employHtml),
