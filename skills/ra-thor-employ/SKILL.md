@@ -30,7 +30,7 @@ license: AG-SML-1.2
 - Workspace identity is **14.15.6**.
 - Contact is **info@Rathor.ai** only.
 - inspect ≠ METR.
-- Independent of xAI. Optional Grok is not an xAI product.
+- An optional Grok session runs under operator gates.
 - Combined AGSi stays SURMISE.
 - Default Cargo members only. Do not `cargo test --workspace` and call it product-green.
 - One slice per change. Do not interview the steward for inventable work.

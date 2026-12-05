@@ -43,7 +43,7 @@ def load_constitution() -> str:
             return path.read_text(encoding="utf-8").strip()
     return (
         "You are sitting under the Ra-Thor employ loop (workspace 14.15.6). "
-        "Outputs are drafts. inspect \u2260 METR. Independent of xAI. Contact info@Rathor.ai."
+        "Outputs are drafts. inspect \u2260 METR. Contact info@Rathor.ai."
     )
 
 
@@ -136,7 +136,7 @@ class Handler(BaseHTTPRequestHandler):
                 "workspace": "14.15.6",
                 "upstream": UPSTREAM,
                 "drafts": True,
-                "claim": "inspect != METR; independent of xAI",
+                "claim": "inspect != METR",
             }
             self._send(200, json.dumps(payload).encode("utf-8"))
             return

@@ -15,7 +15,8 @@ assert(employMd.indexOf('14.15.6') !== -1, 'docs/EMPLOY.md must contain 14.15.6'
 assert(employMd.indexOf('Layer 0') !== -1, 'docs/EMPLOY.md must contain Layer 0');
 assert(employMd.indexOf('cargo test --workspace') !== -1, 'docs/EMPLOY.md must name cargo test --workspace');
 assert(employMd.indexOf('Powrush-MMO is a separate repo') !== -1, 'docs/EMPLOY.md must keep dual-repo');
-assert(employMd.indexOf('independent of xAI') !== -1, 'docs/EMPLOY.md must say independent of xAI');
+// XAI-WORDING-2 (Sherif t2763u, Dec 4, 2026, 11:45 PM ET, and the Lead Mate council orders, 11:49 PM ET): no 'independent of xAI'-type disclaimers on public material.
+assert(!/independent of xAI|not an xAI product/i.test(employMd), 'docs/EMPLOY.md must not carry the xAI-independence disclaimer (XAI-WORDING-2)');
 
 assert(employHtml.indexOf('article') !== -1 && /<article\b[^>]*\brt-prose\b/.test(employHtml),
   'employ.html must keep article.rt-prose');
@@ -29,7 +30,8 @@ assert(employHtml.indexOf('14.18') === -1, 'employ.html must not sell 14.18');
 var optionalMd = fs.readFileSync(path.join(root, 'docs/OPTIONAL_MODEL.md'), 'utf8');
 var skillMd = fs.readFileSync(path.join(root, 'skills/ra-thor-employ/SKILL.md'), 'utf8');
 assert(optionalMd.indexOf('inspect') !== -1 && optionalMd.indexOf('METR') !== -1, 'OPTIONAL_MODEL.md must contain inspect / METR');
-assert(optionalMd.replace(/\*/g, '').indexOf('not an xAI product') !== -1, 'OPTIONAL_MODEL.md must keep Grok optional');
+assert(optionalMd.indexOf('optional Grok session') !== -1, 'OPTIONAL_MODEL.md must keep Grok optional');
+assert(!/independent of xAI|not an xAI product/i.test(optionalMd.replace(/\*/g, '')), 'OPTIONAL_MODEL.md must not carry the xAI-independence disclaimer (XAI-WORDING-2)');
 assert(optionalMd.indexOf('/v1/chat/completions') !== -1, 'OPTIONAL_MODEL.md must name the OpenAI-compatible door');
 assert(optionalMd.indexOf('AgentOS-certified') !== -1, 'OPTIONAL_MODEL.md must refuse AgentOS-certified claim');
 assert(skillMd.indexOf('name: ra-thor-employ') !== -1, 'SKILL.md must use agentskills name');

@@ -15,7 +15,7 @@
 
 Ra-Thor is inspectable research software from Autonomicity Games Inc. Rathor.ai is the public surface. Grok, Claude, ChatGPT, Gemini, Ollama, LM Studio, and Cursor remain *your* models. Ra-Thor is the constitution you can put around them.
 
-It is independent of xAI. An optional Grok session is not an xAI product. Outputs are drafts. A human reviews them before filing, sale, or public claims.
+An optional Grok session runs under operator gates. Outputs are drafts. A human reviews them before filing, sale, or public claims.
 
 ---
 
@@ -153,6 +153,6 @@ No measured METR numbers. Inspect ≠ METR. No cert filing. The 31 August 2026 w
 
 Follow: [X / Twitter](https://x.com/AlphaProMega) · [LinkedIn](https://www.linkedin.com/in/sherif-botros) · [Facebook](https://www.facebook.com/share/1ErtLqvfnA/).
 
-Ra-Thor™ is a trademark of Autonomicity Games Inc. Grok is a trademark of xAI. Ra-Thor is independent — not affiliated with, sponsored by, or endorsed by xAI.
+Ra-Thor™ is a trademark of Autonomicity Games Inc. Grok is a trademark of xAI.
 
 © 2026 Sherif Samy Botros — Sole Steward · AG-SML v1.2 · TOLC 8 Mercy-Gated · info@Rathor.ai
