@@ -1,0 +1,95 @@
+/* COMICS-1: the RATHOR.AI(TM): Living Thunder comics page.
+   House brand: regal metallic gold main, deep royal purple outlines and links,
+   ruby red rare accent, embossed bevelled cards and buttons, light and dark modes.
+   The content sits on its own "sheet" so contrast is fixed in both themes:
+   dark mode is near-black violet with gold headings; light mode is a cool
+   lavender-white with deep purple ink. The purple card panel never changes. */
+.comics-sheet {
+  --cm-outline: #1e1446;
+  --cm-panel: linear-gradient(160deg, #3b3080 0%, #30276e 48%, #281f60 100%);
+  --cm-panel-ink: #f2edff;
+  --cm-panel-soft: #ddd4fa;
+  --cm-gold: #f0d36a;
+  --cm-gold-deep: #c9a227;
+  --cm-ruby: #9b111e;
+  --cm-ruby-ink: #ffffff;
+  --cm-frame: linear-gradient(135deg, #7a5a14 0%, #c9a227 16%, #f0d36a 34%, #fffbe8 50%, #f5c84a 66%, #c9a227 84%, #6e5012 100%);
+  --cm-title-fill: linear-gradient(180deg, #fff6d6 0%, #f8e39a 22%, #f0d36a 42%, #fffbe8 52%, #f5c84a 64%, #d9ad3a 84%, #c9a227 100%);
+  --cm-focus: #f5c84a;
+  box-sizing: border-box;
+  max-width: 64rem;
+  margin: 1.5rem auto 2rem;
+  padding: 1.5rem 1rem 2rem;
+  border-radius: 1.15rem;
+  border: 2px solid var(--cm-outline);
+  background: #0b0816;
+  color: #f2edff;
+  --cm-head: #f0d36a;
+  --cm-ink: #f2edff;
+  --cm-link: #f0d36a;
+  --cm-shadow: 0 0 0 1px rgba(240, 211, 106, 0.38), 0 0 30px rgba(212, 168, 60, 0.22), 0 18px 40px -18px rgba(0, 0, 0, 0.7);
+  box-shadow: var(--cm-shadow);
+}
+html[data-theme="light"] .comics-sheet {
+  background: #f6f3fd;
+  color: #1e1446;
+  --cm-head: #1e1446;
+  --cm-ink: #1e1446;
+  --cm-link: #2f2766;
+  --cm-focus: #1e1446;
+  --cm-shadow: 0 0 0 1px rgba(30, 20, 70, 0.4), 0 0 22px rgba(168, 130, 40, 0.2), 0 16px 32px -16px rgba(30, 20, 70, 0.35);
+}
+.comics-sheet *, .comics-sheet *::before, .comics-sheet *::after { box-sizing: border-box; }
+.comics-sheet a { color: var(--cm-link); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+.comics-sheet a:hover { text-decoration-thickness: 2px; }
+.comics-sheet a:focus-visible,
+.comics-sheet button:focus-visible { outline: 3px solid var(--cm-focus); outline-offset: 3px; }
+
+.comics-kicker { margin: 0 0 0.35rem; font: 700 0.8rem/1.2 Inter, system-ui, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; color: var(--cm-ink); }
+.comics-h1 { margin: 0 0 0.5rem; font: 800 clamp(1.8rem, 4.5vw, 2.8rem)/1.15 'Cinzel', Georgia, serif; letter-spacing: 0.03em; color: var(--cm-head); }
+html:not([data-theme="light"]) .comics-h1 { text-shadow: 0 1px 0 #7a5a14, 0 2px 0 #3d2a08, 0 4px 6px rgba(0, 0, 0, 0.55); }
+.comics-lead { margin: 0 0 1.25rem; font: 600 1.15rem/1.4 Inter, system-ui, sans-serif; color: var(--cm-ink); }
+
+.comics-card { margin: 0 0 1.75rem; }
+.comics-card-frame { padding: 5px; background: var(--cm-frame); border: 2px solid var(--cm-outline); border-radius: 1.15rem; box-shadow: var(--cm-shadow); }
+.comics-card-inner { display: grid; grid-template-columns: minmax(0, 1fr); overflow: hidden; background: var(--cm-panel); border: 2px solid var(--cm-outline); border-radius: 0.85rem; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 rgba(0, 0, 0, 0.45); }
+.comics-cover { margin: 0; padding: 1.25rem; display: flex; justify-content: center; align-items: center; background: #120d2e; line-height: 0; }
+.comics-cover img { display: block; width: 100%; max-width: 20rem; height: auto; border: 3px solid var(--cm-gold-deep); border-radius: 0.35rem; box-shadow: 0 0 0 2px var(--cm-outline), 0 10px 24px rgba(0, 0, 0, 0.6); }
+.comics-body { display: flex; flex-direction: column; align-items: flex-start; gap: 0.8rem; min-width: 0; padding: 1.25rem 1.2rem 1.4rem; color: var(--cm-panel-ink); }
+.comics-body h2 { margin: 0; font: 700 clamp(1.5rem, 3vw, 2.05rem)/1.2 'Cinzel', Georgia, serif; letter-spacing: 0.04em; color: var(--cm-gold); overflow-wrap: anywhere; text-shadow: 0 1px 0 #7a5a14, 0 2px 0 #3d2a08, 0 4px 6px rgba(0, 0, 0, 0.55); }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .comics-body h2 { background-image: var(--cm-title-fill); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; text-shadow: none; filter: drop-shadow(0 -1px 0 rgba(255, 246, 214, 0.5)) drop-shadow(0 1px 0 #7a5a14) drop-shadow(0 2px 0 #3d2a08) drop-shadow(0 4px 6px rgba(0, 0, 0, 0.55)); }
+}
+.comics-subtitle { margin: 0; font: 700 1.15rem/1.35 Inter, system-ui, sans-serif; color: var(--cm-panel-ink); font-style: italic; }
+.comics-body p { margin: 0; font: 500 1rem/1.6 Inter, system-ui, sans-serif; color: var(--cm-panel-ink); max-width: 38rem; }
+.comics-body p.comics-hook { font-weight: 700; color: var(--cm-gold); }
+.comics-body a { color: #f0d36a; }
+
+.comics-badge { justify-self: start; padding: 0.2rem 0.7rem; border-radius: 999px; border: 2px solid #ffffff; background: var(--cm-ruby); color: var(--cm-ruby-ink); font: 800 0.75rem/1.3 Inter, system-ui, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 2px 0 #0f0a26; }
+
+.comics-fine { margin: 0; font: 500 0.9rem/1.55 Inter, system-ui, sans-serif; color: var(--cm-ink); }
+
+@media (min-width: 760px) {
+  .comics-sheet { padding: 2rem 2rem 2.25rem; }
+  .comics-card-inner { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr); }
+  .comics-cover { padding: 1.75rem 1.25rem; }
+  .comics-body { justify-content: center; padding: 1.8rem 1.9rem; }
+}
+
+/* COMICS-1: rathor-theme.css recolours headings and paragraphs per theme (brown in light mode).
+   These rules keep the sheet on the house palette in both themes. */
+html[data-theme] .comics-sheet .comics-kicker,
+html[data-theme] .comics-sheet .comics-lead,
+html[data-theme] .comics-sheet .comics-fine { color: var(--cm-ink) !important; }
+html[data-theme] .comics-sheet .comics-h1 { color: var(--cm-head) !important; }
+html[data-theme] .comics-sheet .comics-fine a { color: var(--cm-link) !important; }
+html[data-theme] .comics-sheet .comics-body p,
+html[data-theme] .comics-sheet .comics-body .comics-subtitle { color: var(--cm-panel-ink) !important; }
+html[data-theme] .comics-sheet .comics-body p.comics-hook { color: var(--cm-gold) !important; }
+html[data-theme] .comics-sheet .comics-body h2 { color: var(--cm-gold) !important; }
+html[data-theme] .comics-sheet .comics-body h2 { -webkit-text-fill-color: transparent; }
+@supports not ((-webkit-background-clip: text) or (background-clip: text)) {
+  html[data-theme] .comics-sheet .comics-body h2 { -webkit-text-fill-color: currentColor; }
+}
+html[data-theme] .comics-sheet .comics-badge { color: var(--cm-ruby-ink) !important; }
+html[data-theme] .comics-sheet .comics-body a { color: #f0d36a !important; }
