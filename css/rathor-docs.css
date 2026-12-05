@@ -43,7 +43,7 @@ html[data-theme="light"] .rt-doc-bar a.rt-doc-raw { color: var(--rt-gold-deep) !
 .rt-doc-toc a:focus-visible,
 .rt-doc-more a:focus-visible,
 .rt-doc-table:focus-visible {
-  outline: 2px solid var(--rt-gold-hot);
+  outline: 2px solid var(--rt-focus, var(--rt-gold-hot));
   outline-offset: 2px;
 }
 

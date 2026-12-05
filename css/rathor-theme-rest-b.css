@@ -376,7 +376,7 @@ html[data-theme="light"] .golden-star { opacity: 0.12 !important; color: #5c4308
 .rt-theme-orb:hover,
 .rt-install-orb:hover { background: rgba(240, 211, 106, 0.18); border-color: var(--rt-gold-hot); }
 .rt-theme-orb:focus-visible,
-.rt-install-orb:focus-visible { outline: 2px solid var(--rt-gold-hot); outline-offset: 2px; }
+.rt-install-orb:focus-visible { outline: 2px solid var(--rt-focus, var(--rt-gold-hot)); outline-offset: 2px; }
 .rt-install-orb svg { width: 15px; height: 15px; }
 .rt-celestial-stack { position: relative; width: 16px; height: 16px; display: block; }
 .rt-celestial-sun,
@@ -397,7 +397,7 @@ html[data-theme="dark"] .rt-celestial-moon,
 html[data-theme="light"] .rt-celestial-sun { opacity: 1; transform: rotate(0deg) scale(1); }
 html[data-theme="dark"] .rt-celestial-sun,
 html[data-theme="light"] .rt-celestial-moon { opacity: 0; transform: rotate(-40deg) scale(0.55); }
-html[data-theme="light"] .rt-theme-orb { background: rgba(201, 162, 39, 0.16); color: var(--rt-gold-deep); }
+html[data-theme="light"] .rt-theme-orb { background: rgba(59, 26, 107, 0.1); color: var(--rt-gold-deep); }
 #rt-human-feedback {
   position: fixed;
   left: 50%;
@@ -435,6 +435,10 @@ html[data-theme] .message.rathor {
 html[data-theme] .message.user {
   background: linear-gradient(135deg, var(--rt-gold-hot), var(--rt-gold-deep)) !important;
   color: var(--rt-on-gold) !important;
+}
+/* LIGHT-PALETTE-2: light gold-deep is now deep purple, so the light user bubble is flat gold under deep-purple text (AA). */
+html[data-theme="light"] .message.user {
+  background: var(--rt-gold-hot) !important;
 }
 html[data-theme] a.text-cyan-300,
 html[data-theme] a.text-cyan-300\/90,
@@ -692,7 +696,7 @@ a.rt-gtranslate-btn:hover,
 .rt-gtranslate-btn:focus-visible,
 a.rt-gtranslate-btn:focus-visible {
   border-color: var(--rt-gold-hot);
-  outline: 2px solid var(--rt-gold-hot);
+  outline: 2px solid var(--rt-focus, var(--rt-gold-hot));
   outline-offset: 2px;
   color: var(--rt-gold);
 }
