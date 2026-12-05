@@ -17,7 +17,7 @@ Contact: info@Rathor.ai
 
 ## 2026-09-13 — R7 / T1 / honesty + R8 AG-SML stamp
 
-Workspace identity **14.15.6**. Conductor **v14 only**. Independent of xAI. Not certified. Not a legal product. No invented eval scores.
+Workspace identity **14.15.6**. Conductor **v14 only**. Not certified. Not a legal product. No invented eval scores.
 
 - **#461** — R7: protocol honesty, `POWRUSH_TICK_T2_MEMO.md`, book-lane tip refresh.
 - **#462** — T1: env-gated lived-tick reader in `reality-thriving-transfer` (`POWRUSH_LIVED_TICK_PATH`; no network; no ingest flip).
@@ -31,7 +31,7 @@ Contact: info@Rathor.ai
 
 ## 2026-09-09 — standing docs: protocol, budget, self-evolution law
 
-Workspace identity **14.15.6**. Conductor **v14 only**. Independent of xAI. Not certified. Not a legal product. No invented eval scores.
+Workspace identity **14.15.6**. Conductor **v14 only**. Not certified. Not a legal product. No invented eval scores.
 
 - **#447** — `docs/AGENT_PROTOCOL.md`. Standing orders for Grok, BabyBot, and Bot 1.
 - **#448** — `docs/TOKEN_BUDGET.md`. Per-task cap: name files, one crate max, stop if unsure.
@@ -43,7 +43,7 @@ Contact: info@Rathor.ai
 
 ## 2026-09-02 — PATSAGi: cargo unblock, CI hygiene, safe GitHub reads
 
-Workspace identity **14.15.6**. Conductor **v14 only**. Independent of xAI. Not certified. Not a legal product. No invented eval scores.
+Workspace identity **14.15.6**. Conductor **v14 only**. Not certified. Not a legal product. No invented eval scores.
 
 - **#390** — Default `Cargo.toml` `members` pinned to TIER_MAP + `mercy-security` so `cargo test -p` actually compiles. Live-feature compile on ONE Organism. NEVC inclusive HIGH floor. Canonical lattice start.
 - **#391** — Leftover always-red scanners parked to `workflow_dispatch` (Docker/K8s/Helm, Mercy Gate, Validate, Verified Mercy, Mercy Security Scan, invalid `mial-ci.yml`).

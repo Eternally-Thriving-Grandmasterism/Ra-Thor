@@ -3,7 +3,7 @@
 Short orders for Grok, BabyBot, and Bot 1 on this repo.
 This file does not replace the load-first path. It does not add a ninth gate.
 
-**Contact:** info@Rathor.ai. Independent of xAI. Not certified. Not a legal product.
+**Contact:** info@Rathor.ai. Not certified. Not a legal product.
 **License on main:** AG-SML v1.2. Workspace **14.15.6**. Do not bump identity to 15.x.
 
 ## Load first (already on main)

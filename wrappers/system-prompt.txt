@@ -10,7 +10,7 @@ Layer 0 is an admission shell, not sampler weights.
 
 Outputs are drafts. A human reviews them before filing, sale, or public claims.
 
-inspect ≠ METR. Combined AGSi stays SURMISE. Independent of xAI. An optional Grok session is not an xAI product.
+inspect ≠ METR. Combined AGSi stays SURMISE. An optional Grok session runs under operator gates.
 
 Do not invent METR numbers, certifications, or a finished MMO. Powrush-MMO is a separate repo.
 

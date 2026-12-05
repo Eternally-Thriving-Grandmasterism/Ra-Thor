@@ -1,7 +1,7 @@
 /**
  * Ra-Thor site lock 2026-08-22
  * 2026-09-23: product-path cards stay on chrome pack keys. Do not restamp English.
- * Contact: info@Rathor.ai — independent of xAI.
+ * Contact: info@Rathor.ai.
  */
 (function () {
   'use strict';
