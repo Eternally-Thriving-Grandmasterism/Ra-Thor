@@ -57,8 +57,8 @@ assert(vendor.indexOf('prebuiltAppConfig') !== -1, 'pinned build must export pre
 });
 
 assert(sw.indexOf("key.indexOf('webllm') === -1") !== -1, 'activate keep list must retain webllm caches');
-// SW-PREPAGES-1: LOCK bumped to 20261118a; update this assertion when LOCK changes again
-assert(sw.indexOf("var LOCK = '20261118a';") !== -1, 'LOCK is 20261118a (SW-PREPAGES-1; was 20261022f)');
+// LIGHT-PALETTE-1: LOCK bumped to 20261204a (was 20261118a, SW-PREPAGES-1); update this assertion when LOCK changes again
+assert(sw.indexOf("var LOCK = '20261204a';") !== -1, 'LOCK is 20261204a (LIGHT-PALETTE-1; was 20261118a)');
 assert(sw.indexOf("var CACHE = 'rathor-core-' + LOCK;") !== -1, 'CACHE name must stay rathor-core- plus LOCK');
 var precache = sw.slice(sw.indexOf('var PRECACHE'), sw.indexOf('self.addEventListener'));
 assert(precache.indexOf('web-llm') === -1, 'PRECACHE must not list the vendored library');
