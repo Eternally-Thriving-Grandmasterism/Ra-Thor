@@ -42,6 +42,10 @@ STOP. No WRAP-4.
 
 ---
 
-HOLD: family walk, info@Rathor.ai, inspect ≠ METR, independent of xAI, no COEP change, no i18n packs, no Cargo bump, no hosted proxy.
+HOLD: family walk, info@Rathor.ai, inspect ≠ METR, no COEP change, no i18n packs, no Cargo bump, no hosted proxy.
 
 Never claim METR, an xAI product, AgentOS-certified, or RBE as a present fact. Never send email. Do not interview.
+
+---
+
+_Note, 2026-12-04: the "Independent of xAI" wording in the dated WRAP-1 record above is retired under Sherif t2763u (Dec 4, 2026, 11:45 PM ET) and the Lead Mate council orders (11:49 PM ET; XAI-CLAIM-LOCK-1). The record stays as written; do not repeat that wording on any surface._
