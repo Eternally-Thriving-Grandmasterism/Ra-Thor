@@ -1,6 +1,7 @@
-// RATHORAI-HERO-HIDE-1: the character hero and the winged-hammer reel are parked in <template> elements
-// (not deleted, art files untouched); the home hero is the RATHOR.AI wordmark with the bolt, and the
-// reel grid keeps its two lattice reels. Restore = move the figures out of the templates.
+// RATHORAI-HERO-HIDE-1: the character hero and the winged-hammer reel were parked in <template> elements
+// (not deleted, art files untouched).
+// RATHORAI-HERO-V3-1 (WRAR-43): the canon v3 hero figure is unparked. The old Thunder Stand art and the winged-hammer
+// reel stay parked or on disk, byte-identical, and the winged-hammer reel is still parked in its template.
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -11,10 +12,13 @@ var html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 function outsideTemplates(src) { return src.replace(/<template[\s\S]*?<\/template>/g, ''); }
 var live = outsideTemplates(html);
 
-assert(/<template id="rt-home-hero-parked">[\s\S]*id="rt-home-hero"[\s\S]*<\/template>/.test(html), 'hero figure is parked in a template');
+// The hero figure is live (not in a template) and shows the canon v3 poster; the old hero art is not live.
+assert(html.indexOf('<template id="rt-home-hero-parked">') === -1, 'the hero is no longer parked in a template');
+assert(live.indexOf('id="rt-home-hero"') !== -1, 'the hero figure is live');
+assert(live.indexOf('rathorai-hero-v3-loop-poster.jpg') !== -1, 'the live hero uses the v3 poster');
 assert(live.indexOf('rathor-hero-thunder-stand') === -1, 'no live thunder-stand art on the home page');
-assert(live.indexOf('id="rt-home-hero"') === -1, 'no live hero figure');
-assert(live.indexOf('class="rt-home-hero-layout rt-hero-bolt-only"') !== -1, 'layout uses the bolt-only class');
+assert(live.indexOf('class="rt-home-hero-layout"') !== -1, 'layout no longer uses the bolt-only class');
+assert(live.indexOf('rt-hero-bolt-only') === -1, 'no live bolt-only layout class');
 assert(/<h1 id="hero-headline"[^>]*>RATHOR\.AI™<\/h1>\s*<span class="hero-bolt"/.test(live), 'wordmark with the bolt stays');
 
 assert(/<template id="rt-x-reel-parked-hammer">[\s\S]*data-rt-reel="hammer"[\s\S]*<\/template>/.test(html), 'hammer reel is parked in a template');
