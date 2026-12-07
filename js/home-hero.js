@@ -10,8 +10,10 @@
   // /assets/art, kept unchanged for a later revert or for another page:
   // rathor-hero-thunder-stand.mp4 and .jpg, and
   // rathor-hero-living-thunder.mp4 and .jpg.
-  var MP4 = '/assets/art/rathorai-hero-v3-loop.mp4';
-  var POSTER = '/assets/art/rathorai-hero-v3-loop-poster.jpg';
+  // HERO-V3-CAPE-1: the cape canon loop is the live hero. The first v3 loop
+  // (rathorai-hero-v3-loop.mp4 and -poster.jpg) stays on disk, unchanged.
+  var MP4 = '/assets/art/rathorai-hero-cape-loop.mp4';
+  var POSTER = '/assets/art/rathorai-hero-cape-loop-poster.jpg';
 
   function heroVideoAllowed(env) {
     env = env || {};

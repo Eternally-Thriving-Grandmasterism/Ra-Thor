@@ -15,7 +15,7 @@ var live = outsideTemplates(html);
 // The hero figure is live (not in a template) and shows the canon v3 poster; the old hero art is not live.
 assert(html.indexOf('<template id="rt-home-hero-parked">') === -1, 'the hero is no longer parked in a template');
 assert(live.indexOf('id="rt-home-hero"') !== -1, 'the hero figure is live');
-assert(live.indexOf('rathorai-hero-v3-loop-poster.jpg') !== -1, 'the live hero uses the v3 poster');
+assert(live.indexOf('rathorai-hero-cape-loop-poster.jpg') !== -1, 'the live hero uses the cape v3 poster');
 assert(live.indexOf('rathor-hero-thunder-stand') === -1, 'no live thunder-stand art on the home page');
 assert(live.indexOf('class="rt-home-hero-layout"') !== -1, 'layout no longer uses the bolt-only class');
 assert(live.indexOf('rt-hero-bolt-only') === -1, 'no live bolt-only layout class');

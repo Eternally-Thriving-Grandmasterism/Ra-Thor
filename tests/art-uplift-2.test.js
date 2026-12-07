@@ -184,9 +184,9 @@ fs.readdirSync(path.join(root, 'assets/art')).filter(function (n) { return n.ind
 /* 4. Locked files: landing hero, reels, crossfade helper, service worker, claim lock, chat prompt. */
 var LOCKED = {
   'js/home-x-reel.js': '1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e',
-  'js/home-hero.js': '9a4a64a4ef36dc00912bd59b744770f34222185571173f97d11fb529fff7b7f8',
+  'js/home-hero.js': 'f548ea1140d87ae25934c00057268ed850e9c79538fa8051bf0f3e974db43bb3',
   'js/loop-xfade.js': '751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757',
-  'sw.js': '843985b2261180693e18066125a2240eb2c57d62009028a1cefc953cbe278dfc',
+  'sw.js': '997df834e425af9775df4ee4b8553d71f59408e401b84110b37ba8dce522321c',
   'PUBLIC_CLAIM.lock.md': '0512587025bbe5a86ea2e505b40a1742792eb28c6344bd3b449716d3bc6ee22f',
   'js/chat.js': '817ec1c2d235f4cb587e3926c0659a24d7e00a7ae51d66bbce7eb72f3a82548c',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
@@ -205,8 +205,9 @@ Object.keys(LOCKED).forEach(function (rel) {
 });
 var home = read('index.html');
 // RATHORAI-HERO-V3-1: video tags re-pinned; only the hero video's poster changed (the v3 poster).
+// HERO-V3-CAPE-1: re-pinned; only the hero video's poster changed (the cape poster).
 var vids = home.match(/<video\b[^>]*>/g) || [];
-assert(vids.length === 8 && sha(vids.join('\n')) === 'ec4eacb4e846593157e88c80f9852d0efa4cedbf92a10700c4a4b3c5d50ba850',
+assert(vids.length === 8 && sha(vids.join('\n')) === '9a23df8e3a6e2c3580d5d1c0d1f26c39a4fb88ba8f9fe1892c157894bf1166d4',
   'home video tags (hero, 4 session reels, 3 X reels) incl. data-loop-xfade stay byte-identical');
 
 console.log('art-uplift-2.test.js ok (' + HERO_PAGES.length + ' heroes, ' + Object.keys(usedThumbs).length + ' thumbnail files)');

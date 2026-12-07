@@ -41,7 +41,8 @@ var heroAt = html.indexOf('id="rt-home-hero"');
 var hero = html.slice(heroAt, html.indexOf('</figure>', heroAt));
 assert(hero.indexOf('data-loop-xfade') === -1, 'landing hero has its crossfade baked into the mp4');
 // RATHORAI-HERO-V3-1: hero markup re-pinned for the canon v3 figure (unparked; new alt and v3 poster).
-assert(sha(hero) === '7b9bbc57ed8079605092080c7ac60fbdc8b003e0426209be773c2a1aa92e9918', 'hero markup byte-identical');
+// HERO-V3-CAPE-1: re-pinned for the cape canon poster, its 640x960 size and the cape alt.
+assert(sha(hero) === '107c1799b8cd03f3babd2e93e5e851dd576f82be40d60c28f5f90f6a78e3a82f', 'hero markup byte-identical');
 
 // Hash of each session-card block on main 90fc7a14; the only change allowed is the attribute.
 // RATHORAI-COPY-1: handshake and xsession re-pinned after the card titles and subtitle moved to RATHOR.AI / Rathor.ai (text only; reels, posters, hrefs and JS unchanged).
@@ -66,7 +67,7 @@ Object.keys(CARDS).forEach(function (k) {
 
 var FILES = {
   'js/home-x-reel.js': '1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e',
-  'js/home-hero.js': '9a4a64a4ef36dc00912bd59b744770f34222185571173f97d11fb529fff7b7f8',
+  'js/home-hero.js': 'f548ea1140d87ae25934c00057268ed850e9c79538fa8051bf0f3e974db43bb3',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
   'assets/art/reel-grok-x.mp4': '893e9f8ec3cf932d10b9bd2957654395cf1e4e268aef9897de8bcd8ace42549d',
