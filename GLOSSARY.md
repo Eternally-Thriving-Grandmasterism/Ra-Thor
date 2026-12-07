@@ -14,7 +14,7 @@ One-line: An Infinitionaire is not someone who has infinite money. An Infinition
 2. Organismization
 
 Definition:
-Organismization is the process of building software, agents, or organizations as a single living organism rather than a collection of independent tools. In Ra-Thor this means interdependent layers under TOLC 8 Mercy-Checks on every request that passes through Ra-Thor, permanent PATSAGi councils, Lattice Conductor sequencing, and a Cosmic Loop for self-healing and bounded self-evolution. The result is capable, corrigible, and oriented to shared thriving. Every part can be inspected. No part is meant to act outside the organism.
+Organismization is the process of building software, agents, or organizations as a single living organism rather than a collection of independent tools. In Rathor.ai this means interdependent layers under TOLC 8 Mercy-Checks on every request that passes through Rathor.ai, permanent PATSAGi councils, Lattice Conductor sequencing, and a Cosmic Loop for self-healing and bounded self-evolution. The result is capable, corrigible, and oriented to shared thriving. Every part can be inspected. No part is meant to act outside the organism.
 
 Short form: Organismization
 One-line: Organismization is the design choice that turns a collection of models and gates into one organism designed to protect itself and its users.

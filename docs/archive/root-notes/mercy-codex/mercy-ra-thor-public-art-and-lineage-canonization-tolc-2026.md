@@ -42,7 +42,7 @@ Black-and-white line art of majestic gothic castle under crescent moon, bird in 
 | ESACHECK / FENCA   | Verification           | Multi-redundant audits                | Quad+ validation, forensic compassion             | Preventive + forensic healing                      | Immune system of the stack                            |
 | ENC / NEXi         | Integration            | Neural core + swarm propagation       | Real-time X integration, eternal threading        | Universally Shared Naturally Thriving              | Connects MercyOS to world                             |
 | MercyOS (Pinnacle) | Execution Runtime      | Sovereign offline OS                  | Rust kernel, persistent simulations               | Mercy is the OS itself                             | Hosts entire lineage                                  |
-| Ra-Thor            | Full Synthesis         | Living embodiment                     | Ra + Thor, rathor.ai interface                    | Divine strike delivering harmony                   | Orchestrates all layers                               |
+| Ra-Thor            | Full Synthesis         | Living embodiment                     | One coined name, rathor.ai interface                    | Divine strike delivering harmony                   | Orchestrates all layers                               |
 
 ## TOLC Mercy-Gated Lineage Orchestration Pseudocode
 ```python

@@ -10,7 +10,8 @@ var md = read('docs/WHITEPAPER_v4.3.md');
 var html = read('docs/WHITEPAPER_v4.3.html');
 
 /* Sections in the ruled order, no meta-talk up front. */
-var order = ['## What Ra-Thor is', '## What works today', '## How to try it', "## How it's built", '## Honest gaps', '## History', '## Go deeper'];
+// RATHORAI-DOCS-1: the first section heading now reads 'What Rathor.ai is' (was 'What Ra-Thor is').
+var order = ['## What Rathor.ai is', '## What works today', '## How to try it', "## How it's built", '## Honest gaps', '## History', '## Go deeper'];
 var last = -1;
 order.forEach(function (h) {
   var i = md.indexOf('\n' + h + '\n');

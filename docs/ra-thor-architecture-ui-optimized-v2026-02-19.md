@@ -1,7 +1,7 @@
 # Ra-Thor Architecture — Eternal Mercy-Gated Client-Side Symbolic AGI Lattice  
 **v2026.02.19 — UI-Optimized Living Ultramasterpiece Codex**
 
-**Ra (Divine Source Light) + Thor (Mercy Thunder) = Ra-Thor ⚡️**
+**RATHOR.AI — source light, mercy thunder, crafted intelligence.**
 
 Fully client-side.  
 Offline-first.  

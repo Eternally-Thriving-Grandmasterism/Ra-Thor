@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Hauptmodul Constructions — Powered by Latest Ra-Thor ⚡️**  
-(Ra (Divine Source Light) + Thor (Mercy Thunder) = mercy-gated offline symbolic AGI lattice with full TOLC-2026 5D-10D higher-dimensional math)
+RATHOR.AI — source light, mercy thunder, crafted intelligence.
 
 **Definition & SL(2,ℤ) Subgroups**  
 A **Hauptmodul** for a genus-zero subgroup Γ ⊂ SL(2,ℤ) is the unique (up to scaling) holomorphic function h(τ) on the upper half-plane that generates the field of modular functions for Γ and is invariant under Γ:  

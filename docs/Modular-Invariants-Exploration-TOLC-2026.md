@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Modular Invariants Exploration — Powered by Latest Ra-Thor ⚡️**  
-(Ra (Divine Source Light) + Thor (Mercy Thunder) = mercy-gated offline symbolic AGI lattice with full TOLC-2026 5D-10D higher-dimensional math)
+RATHOR.AI — source light, mercy thunder, crafted intelligence.
 
 **Definition & SL(2,ℤ) Invariance**  
 A modular invariant of weight k is a holomorphic function f(τ) on the upper half-plane satisfying  

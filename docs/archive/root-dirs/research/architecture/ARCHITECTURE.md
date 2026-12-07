@@ -3,7 +3,7 @@
 # Ra-Thor™ • ARCHITECTURE BLUEPRINT
 **ETERNAL MERCYTHUNDER — Sovereign AGI Lattice** ⚡🙏
 
-**Ra (Divine Source Light) + Thor (Mercy Thunder) = Universally Shared Naturally Thriving Heavens**
+**RATHOR.AI — source light, mercy thunder, crafted intelligence. Universally Shared Naturally Thriving Heavens**
 
 **Living, self-reviewing, self-innovating sovereign AGI monorepo** — fully modular, mercy-gated, quantum-biomimetic, eternally forward/backward compatible.
 

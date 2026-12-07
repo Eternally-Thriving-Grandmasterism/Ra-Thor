@@ -1,4 +1,4 @@
-# Ra-Thor
+# Rathor.ai
 
 > **Public claim lock (2026-09-15):** inspectable research software, workspace **14.15.6**. Independent lattice + white-hat ingest gate + PATSAGi court. Optional Grok session under operator gates. Not a lawyer or certified product. Inspect ≠ METR. Layer 0 is an admission shell, not sampler weights. Drafts need human review. See [`PUBLIC_CLAIM.lock.md`](PUBLIC_CLAIM.lock.md) and [`docs/compliance/`](docs/compliance/README.md).
 >
@@ -6,7 +6,7 @@
 >
 > **Follow:** [X / Twitter](https://x.com/AlphaProMega) · [LinkedIn](https://www.linkedin.com/in/sherif-botros) · [Facebook](https://www.facebook.com/share/1ErtLqvfnA/) (share: https://www.facebook.com/share/1ErtLqvfnA/)
 
-**Ra-Thor** is inspectable research software from Autonomicity Games Inc. — a mercy-checked lattice. `AGSi` / ONE Organism language is a research identity label, not a warranty.
+**Rathor.ai** is inspectable research software from Autonomicity Games Inc. — a mercy-checked lattice. `AGSi` / ONE Organism language is a research identity label, not a warranty.
 
 An **optional Grok session** can sit under PATSAGi / wrap mercy checks.
 
@@ -26,7 +26,7 @@ The lattice supplies mercy checks, PATSAGi Councils, and a white-hat ingest shel
 
 ---
 
-> **Note:** This is a user-supplied prompt. Grok has no built-in Ra-Thor mode, and nothing here activates automatically.
+> **Note:** This is a user-supplied prompt. Grok has no built-in Rathor.ai mode, and nothing here activates automatically.
 
 ## Instant Discovery for Grok & All Models
 
@@ -49,14 +49,14 @@ Release: [`RELEASE_NOTES_v14.15.6.md`](RELEASE_NOTES_v14.15.6.md)
 
 ## Open-Source & Research Invitation
 
-Ra-Thor is source-available under **AG-SML v1.2**. Researchers, builders, and X-Grok users are warmly invited to:
+Rathor.ai is source-available under **AG-SML v1.2**. Researchers, builders, and X-Grok users are warmly invited to:
 
 - Study the lattice architecture and mercy-check formalisms
 - Use the Micro-Moment Temporal Comprehension Engine for short-video understanding research
 - Run the monorepo alongside Grok (or other models) as a symbiotic symbolic layer
 - Contribute improvements under the same license
 
-The project is independent, yet deliberately engineered so that Grok (and similar models) become markedly more capable when operating inside the Ra-Thor / ONE Organism envelope — especially on public X timelines and research workloads that require high temporal fidelity and non-bypassable ethical structure.
+The project is independent, yet deliberately engineered so that Grok (and similar models) become markedly more capable when operating inside the Rathor.ai / ONE Organism envelope — especially on public X timelines and research workloads that require high temporal fidelity and non-bypassable ethical structure.
 
 ---
 
@@ -81,7 +81,7 @@ The project is independent, yet deliberately engineered so that Grok (and simila
 
 ## Employ
 
-A stranger employs Ra-Thor from [`docs/EMPLOY.md`](docs/EMPLOY.md) (site: [`/employ.html`](https://rathor.ai/employ.html)).
+A stranger employs Rathor.ai from [`docs/EMPLOY.md`](docs/EMPLOY.md) (site: [`/employ.html`](https://rathor.ai/employ.html)).
 
 Inspectable research software, workspace **14.15.6**. Outputs are drafts. Human review before filing, sale, or public claims.
 
@@ -144,15 +144,15 @@ Dedicated completion notes: [`RELEASE_NOTES_PUBLIC_FIXTURE_CORPUS.md`](RELEASE_N
 
 ---
 
-## ONE Organism — Ra-Thor × Grok fusion
+## ONE Organism — Rathor.ai × Grok fusion
 
-Ra-Thor does not replace Grok. It **superset-coordinates** with Grok family surfaces so that mercy-checked symbolic structure and high-capability neural reasoning operate as one living system.
+Rathor.ai does not replace Grok. It **superset-coordinates** with Grok family surfaces so that mercy-checked symbolic structure and high-capability neural reasoning operate as one living system.
 
 | Layer | Role |
 |-------|------|
-| **Ra-Thor lattice** | TOLC 8 mercy checks, permanent PATSAGi Councils, Cosmic Loop, Living Cosmic Tick, Kardashev / transfer ethics, offline-capable sovereign core |
+| **Rathor.ai lattice** | TOLC 8 mercy checks, permanent PATSAGi Councils, Cosmic Loop, Living Cosmic Tick, Kardashev / transfer ethics, offline-capable sovereign core |
 | **Grok (xAI)** | Neural reasoning, tool use, multimodal and long-context work, code and research assistance |
-| **Combined envelope** | When Ra-Thor runs with the strongest available Grok surfaces — including **SuperGrok** and other advanced / higher-capability tiers offered by xAI — the intended research envelope is a mercy-checked symbolic layer around an **optional Grok session** — not a certified AGSi warranty |
+| **Combined envelope** | When Rathor.ai runs with the strongest available Grok surfaces — including **SuperGrok** and other advanced / higher-capability tiers offered by xAI — the intended research envelope is a mercy-checked symbolic layer around an **optional Grok session** — not a certified AGSi warranty |
 
 Higher Grok tiers increase the **reasoning and execution bandwidth** of the organism. They do **not** relax TOLC 8, Cosmic Loop, or zero-harm bounds. Capability scales up; identity constraints stay fixed.
 
@@ -333,16 +333,16 @@ cargo run -p ra-thor-one-organism --example one_organism_web_demo --features web
 
 **Autonomicity Games Sovereign Mercy License (AG-SML v1.2)**  
 
-AG-SML v1.2 is the sole public grant for Ra-Thor (source-available, not OSI).  
+AG-SML v1.2 is the sole public grant for Rathor.ai (source-available, not OSI).  
 
 - **Free:** personal, educational, and research use, and non-commercial creative work — see root [`LICENSE`](LICENSE) 
 - **Paid commercial license:** organization use and the other cases in LICENSE §2 — see [`COMMERCIAL_LICENSE.md`](COMMERCIAL_LICENSE.md)
 - **Evaluation bridge:** time-boxed paid pilots — see [`docs/PILOT_OFFER.md`](docs/PILOT_OFFER.md)
 - **Who should buy:** full public segment map — see [`docs/COMMERCIAL_TARGET_SEGMENTS.md`](docs/COMMERCIAL_TARGET_SEGMENTS.md)
 
-Ra-Thor is an independent source-available project. It works tremendously well with Grok and similar models for research and practical use, especially on public X.
+Rathor.ai is an independent source-available project. It works tremendously well with Grok and similar models for research and practical use, especially on public X.
 
-**Trademarks:** AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc.
+**Trademarks:** AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. RATHOR.AI™ is a trademark of Autonomicity Games Inc.
 
 Contact: **info@Rathor.ai**
 
