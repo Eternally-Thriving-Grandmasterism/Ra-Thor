@@ -28,8 +28,8 @@ var promptHash = crypto.createHash('sha256').update(prompt).digest('hex');
 assert(promptHash === '15f7e65e74d5aae8b5238660038445ebd007ecc8d801f982f7ff5c94af4fed2e', 'SYSTEM_PROMPT hash changed: ' + promptHash);
 assert(chat.indexOf("./vendor/web-llm/0.2.85/index.js") !== -1, 'WebLLM pin stays 0.2.85');
 assert(chat.indexOf('const PHONE_MAX_VRAM_MB = 1200;') !== -1, 'phone adapter cap stays 1200');
-// RATHORAI-COPY-1: LOCK bumped to 20261207a (was 20261205b); update this assertion when LOCK changes again
-assert(sw.indexOf("var LOCK = '20261207a';") !== -1, 'service worker LOCK is 20261207a (RATHORAI-COPY-1; was 20261205b)');
+// RATHORAI-LOCK-1: LOCK bumped to 20261207b (was 20261207a); update this assertion when LOCK changes again
+assert(sw.indexOf("var LOCK = '20261207b';") !== -1, 'service worker LOCK is 20261207b (RATHORAI-LOCK-1; was 20261207a)');
 assert(chat.indexOf("const BACKEND_KEY = 'rathor-local-backend-v1'") !== -1, 'backend storage key stays');
 
 var pure = chat.slice(chat.indexOf('/* chat-models-1-pure */'), chat.indexOf('/* chat-models-1-pure-end */'));
