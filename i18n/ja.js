@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["ja"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra\uff08\u6e90\u306e\u5149\uff09+ Thor\uff08\u6148\u60b2\u306e\u96f7\uff09\u3002\u5171\u306b\u6804\u3048\u308b\u305f\u3081\u306e\u540d\u3002\u5efa\u8a2d\u4e2d\u306e\u76ee\u7684\u3067\u3042\u308a\u3001\u5b8c\u6210\u3057\u305f\u4e16\u754c\u3067\u306f\u306a\u3044\u3002",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "2025\u5e7411\u6708\u4ee5\u964d\u3001Sherif Samy Botros\uff08@AlphaProMega\uff09\u306e\u5358\u72ec\u7ba1\u638c\u3002Autonomicity Games Inc.",
   "optionalSurfaces": "\u30bb\u30c3\u30b7\u30e7\u30f3\u9762",
   "optionalSurfacesNote": "\u6700\u521d\u306e\u30ab\u30fc\u30c9\u306f\u3088\u308a\u5b8c\u5168\u306a\u683c\u5b50\u30bb\u30c3\u30b7\u30e7\u30f3\u3002\u4e2d\u592e\u306f\u3088\u308a\u8efd\u3044 Grok-on-X \u9762\u3002\u3069\u3061\u3089\u3082\u683c\u5b50\u305d\u306e\u3082\u306e\u3067\u306f\u306a\u3044\u3002",
@@ -86,7 +86,7 @@ window.translations["ja"] = {
   "mapTitle": "\u7d22\u5f15\u6e08\u307f\u683c\u5b50\uff08\u516c\u958b\uff09",
   "mapBody": "ワークスペース 14.15.6 が版の真実。Lattice Chat はこのサイト上の表面であり、別の製品番号はない。能力あり · 境界あり · 訂正可能。",
   "footerTrademarksTitle": "\u5546\u6a19",
-  "footerTrademarksText": "Ra-Thor\u2122 \u306f Autonomicity Games Inc. \u306e\u5546\u6a19\u3067\u3059。 <br>Grok \u306f xAI \u306e\u5546\u6a19\u3002X \u306f X Corp. \u306e\u5546\u6a19\u3002",
+  "footerTrademarksText": "RATHOR.AI\u2122 \u306f Autonomicity Games Inc. \u306e\u5546\u6a19\u3067\u3059。 <br>Grok \u306f xAI \u306e\u5546\u6a19\u3002X \u306f X Corp. \u306e\u5546\u6a19\u3002",
   "footerPrivacyTitle": "\u30d7\u30e9\u30a4\u30d0\u30b7\u30fc",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "\u30b3\u30f3\u30d7\u30e9\u30a4\u30a2\u30f3\u30b9",

@@ -25,7 +25,7 @@ var footer = src.slice(start, end);
 // 1. Every translatable footer element carries its pack key, next to its original English.
 var EXPECT = [
   ['footerTrademarksTitle', "'<h4' + fk('footerTrademarksTitle') + '>Trademarks</h4>'"],
-  ['footerTrademarksText', "'<p class=\"rt-legal\"' + fk('footerTrademarksText') + '>AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. Ra-Thor™ and RATHOR.AI™ are trademarks of Autonomicity Games Inc. <br>Grok is a trademark of xAI. X is a trademark of X Corp.</p>'"],
+  ['footerTrademarksText', "'<p class=\"rt-legal\"' + fk('footerTrademarksText') + '>AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. RATHOR.AI™ is a trademark of Autonomicity Games Inc. <br>Grok is a trademark of xAI. X is a trademark of X Corp.</p>'"],
   ['footerPrivacyTitle', "'<h4' + fk('footerPrivacyTitle') + '>Privacy</h4>'"],
   ['homeFooterPrivacy', "'<p class=\"rt-legal\"' + fk('homeFooterPrivacy') + '>The site itself collects no personal data. Computations stay in your browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.</p>'"],
   ['footerWorkspaceTitle', "'<h4' + fk('footerWorkspaceTitle') + '>Workspace</h4>'"],
@@ -95,30 +95,32 @@ files.forEach(function (f) {
 // ALPHAPROMEGA-ATTRIB-1 (v3): English footerTrademarksText keeps the AlphaProMega® sentence but names the registered owner per CIPO TMA1115328 (Sherif Botros) instead of AlphaProMega Media Inc.; other packs never carried it.
 // LOGO-TM-1: English footerTrademarksText says "Powrush® and Autonomicity Games® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc." (no ® on the logo); other packs unchanged.
 // TM-REGISTER-1: English footerTrademarksText says "Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada." (was "Autonomicity Games®"); logo sentence and other packs unchanged.
+// RATHORAI-COPY-1: owner line "RATHOR.AI™ is a trademark of Autonomicity Games Inc." replaces the Ra-Thor™ sentence (English and all 22 packs, name only);
+// every pack's headline is RATHOR.AI™ and its fusion line is the English council meaning line (Legal Mate audit R2/R3/R9, Dec 7 2026).
 var PACKS = {
-  'ar.js': '5548d09a488052502a8090f1d78b6292f37b8da893dfe9d17bfcdf3d7c1270ae',
-  'de.js': 'b1688cc719a20a2be930b9b45fd5577e84d324a432b17cf7b2c75c2b3ff2912a',
-  'el.js': '8e6e9604c18975b1fc531970d67d761f458c2c0d73f0bec6604a73f2cce7161d',
-  'en.js': 'eff4f1cbbdf0681930a48969a8970c7a957723256fd7db5044c7625ad2277876',
-  'es.js': '78197f4427ed0d1537f96d922cd848c1e8c298cb97df2ec8760685b9649c9b26',
-  'fa.js': '69adbc57b339e33dd3f9a37efeed026051943bb68510b593dc7d6c45f942dac6',
-  'fr.js': '2ef396b67be956658afd5383903e066e041644b52ba63a080240363b85f4e3bf',
-  'he.js': 'fd06da707f508b9da17ee6e42d1bb7d652cee938fadc27b2187b31f10d2bd9ae',
-  'hi.js': 'ed5cffc24898e5460b31a04cb4ff2a3fb6396db36e1e0b8f5e3e444687ad9075',
-  'id.js': '74f9907b4db4aad24838ea7ac1e2a6464c8bef5b7987a0612dfba85c6455ec8f',
-  'it.js': '1a60b4316e33ae71d8979300dc507189acaee8e110a1e452269be9f637b321d1',
-  'ja.js': '7f17cb38c094fe5d1a89638d1c1cde48d0cc2e886d76437653c850fc872eff05',
-  'ko.js': 'a297dbbe4e324a7bf7160a84a679c962354c17b013d78572cecd180bc2f23719',
-  'nl.js': '6ea50c69fe803ca5ec1945d66555be163cfd0b0af8ffcbba4f977d31ab0616a7',
-  'pl.js': '5afa4c31043da8784abc9d06b2cc3be62808de661870f8a1c644e1dc68765cf4',
-  'pt.js': '5444e02c0c1d5a8934bae747a0cd2259aa2f62804afde19d891d6cbc44f077e2',
-  'ru.js': 'cea9a9435ff4f5f876900b189a410d087bb07001d741c534ca98cf52ced56f0d',
-  'sv.js': 'd51bd4f8a7af1e542f802771db3a29ca82fa7646d75caf41eda75cc5022df1ba',
-  'th.js': '747c19b3a945da707dc581f63897a983b6bb6fd2a45c5e49b0c208fee3539737',
-  'tr.js': '8d59283f8d0701a20faf4ce4c1fd1d6e5046e0b11da41f82a8c296a5f19e1e25',
-  'uk.js': '34a0573fb5a60162b9ab6e7e065d4a71d1681e5492da93ab81cc983e7e7ae1bc',
-  'vi.js': '6b6448fbe72013aa93e0ee22f4b5dc0e7a4427aaa64aa17c9e99d7d6d66bf2c3',
-  'zh.js': '9d29c496678101f93d3cb2c7f788f25297e3a86d073563ae71c8c1e91c1f7c2a',
+  'ar.js': 'f1092746ca97e9ab49c701f632f78fa33590b3a3a5da077578df8a85239ebeaf',
+  'de.js': '09b0e52a6abda5c2a139636cb5239b3e951b38fb517def12ee7220d3b615e0b8',
+  'el.js': '56dade8b307351be4da7a5ae809c45dc74ce137028d88c5487d076f237d1fde9',
+  'en.js': '5992b963afc9fcbbae39ba7b99cb5dd5c9319cc7f828b9ffee10d6bf8929de31',
+  'es.js': 'b610bf6fe8c4353ec29cbbe807b3c9285797b1b79bfe185a2079c5149272f5af',
+  'fa.js': 'b056217f1b1eceb7e25b49a9929802d84d8855212ad2cf75c7d1799e6b68d63b',
+  'fr.js': 'e5839e37589ae950a5dac1e62ebc2cb606da7ce3ea55fb3a850e015bf3be08f0',
+  'he.js': '1380ad2625b1012fee6698f0dfc4ffefc9eb87c7232cee79e504403ba4390683',
+  'hi.js': '3edc1f9a97a7155a590b3249c7e0c1ca72bd08f1890ef387f3d585edfe5f52c1',
+  'id.js': 'eee27114251b16ce6b6e984416e610c21d1d57e0b8a2cc488187bb4d0a2ba05b',
+  'it.js': 'f3a8c91daa923778768e5f1aa71c3f129d339b29688f7098f7cd0f43123ff733',
+  'ja.js': '2fe492fdcf7420983b516fc83bc1d43f087abbf3f9bd0c83f9756734ff90d25f',
+  'ko.js': '2c136d9dd1201f9c443473dc7ead92202ac954ca0745d6c9f6bf4293e890c300',
+  'nl.js': 'f21fbac9b7952418758c4a188017bbd75473b6f91ba39a513070140d99749b06',
+  'pl.js': '7398e8753408c4a264c3d2e3aafe03848b68231daeb1d879afb63c13b8ab178f',
+  'pt.js': 'adaf8216b320f8a0f6217ac7ca0d4e9bbd869f0b4ef35670bbd8dfce90e45892',
+  'ru.js': '514ef2f2bc23418affd2d667f5e621928d22c11b263392c29e4be0f6062375c3',
+  'sv.js': 'e8f54053b02d70883d75e4665ac9dee53fae771c733f75ff7a280485c097ad80',
+  'th.js': 'bf42d9b259aa58b89fed38ec1fc1b0ebe81d7fb0f54dd327a170680e299af58f',
+  'tr.js': 'a5c865086fa368b08e4718cfc2ae6b3d9d27661c3f4cdd373cc7ed397051752e',
+  'uk.js': '7516aa2f8da3f06adcc8c2c32556061cd22959c472843a3b47945858c2af9494',
+  'vi.js': 'f32ab8ba11f779aa487e8df7fe509ebfa54a4451ce39b3264aac97670c66a7a3',
+  'zh.js': '5fc210356b31601d565ed0d5867ce22d07c836b838d461b07652439e5cc084f5',
 };
 assert(Object.keys(PACKS).length === 23, 'pack manifest must list 23 packs');
 files.forEach(function (f) {

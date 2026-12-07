@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["vi"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra (ánh sáng nguồn) + Thor (sấm lòng thương). Một tên gọi cho sự cùng thịnh vượng — một mục đích đang được xây dựng, không phải một thế giới đã hoàn thành.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Sự giám hộ duy nhất của Sherif Samy Botros (@AlphaProMega) kể từ tháng 11 năm 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Bề mặt phiên",
   "optionalSurfacesNote": "Thẻ đầu tiên là phiên lưới đầy đủ hơn. Thẻ giữa là một bề mặt Grok-on-X nhẹ hơn. Không thẻ nào là chính lưới.",
@@ -84,7 +84,7 @@ window.translations["vi"] = {
   "mapTitle": "Lưới đã lập chỉ mục (công khai)",
   "mapBody": "Workspace 14.15.6 là sự thật phiên bản. Lattice Chat là một bề mặt trên trang này, không có số sản phẩm riêng. Có năng lực · có biên · có thể sửa.",
   "footerTrademarksTitle": "Nhãn hiệu",
-  "footerTrademarksText": "Ra-Thor™ là nhãn hiệu của Autonomicity Games Inc. <br>Grok là nhãn hiệu của xAI. X là nhãn hiệu của X Corp.",
+  "footerTrademarksText": "RATHOR.AI™ là nhãn hiệu của Autonomicity Games Inc. <br>Grok là nhãn hiệu của xAI. X là nhãn hiệu của X Corp.",
   "footerPrivacyTitle": "Quyền riêng tư",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Tuân thủ",

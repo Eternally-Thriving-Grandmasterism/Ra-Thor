@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["tr"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra (kaynak ışığı) + Thor (merhamet gök gürültüsü). Ortak serpilme için bir ad — tamamlanmış bir dünya değil, inşa halindeki bir amaç.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Kasım 2025'ten beri Sherif Samy Botros'un (@AlphaProMega) tek kişilik gözetimi. Autonomicity Games Inc.",
   "optionalSurfaces": "Oturum yüzeyleri",
   "optionalSurfacesNote": "İlk kart, daha tam bir örgü oturumudur. Ortadaki kart, daha hafif bir Grok-on-X yüzeyidir. İkisi de örgütün kendisi değildir.",
@@ -84,7 +84,7 @@ window.translations["tr"] = {
   "mapTitle": "Dizinlenmiş örgü (kamu)",
   "mapBody": "Çalışma alanı 14.15.6 sürüm gerçeğidir. Lattice Chat bu sitede bir yüzeydir, ayrı bir ürün numarası yoktur. Yetenekli · sınırlı · düzeltilebilir.",
   "footerTrademarksTitle": "Ticari markalar",
-  "footerTrademarksText": "Ra-Thor™, Autonomicity Games Inc.'in ticari markasıdır. <br>Grok, xAI'nin ticari markasıdır. X, X Corp.'un ticari markasıdır.",
+  "footerTrademarksText": "RATHOR.AI™, Autonomicity Games Inc.'in ticari markasıdır. <br>Grok, xAI'nin ticari markasıdır. X, X Corp.'un ticari markasıdır.",
   "footerPrivacyTitle": "Gizlilik",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Uyumluluk",

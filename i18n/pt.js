@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["pt"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra (luz fonte) + Thor (trov\u00e3o de miseric\u00f3rdia). Um nome para a prosperidade partilhada: um prop\u00f3sito em constru\u00e7\u00e3o, n\u00e3o um mundo acabado.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Administra\u00e7\u00e3o exclusiva de Sherif Samy Botros (@AlphaProMega) desde novembro de 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Superf\u00edcies de sess\u00e3o",
   "optionalSurfacesNote": "O primeiro cart\u00e3o \u00e9 a sess\u00e3o de rede mais completa. O do meio \u00e9 uma superf\u00edcie Grok-no-X mais leve. Nenhum \u00e9 a rede em si.",
@@ -84,7 +84,7 @@ window.translations["pt"] = {
   "mapTitle": "Rede indexada (p\u00fablica)",
   "mapBody": "O workspace 14.15.6 é a fonte de verdade da versão. Lattice Chat é uma superfície neste sítio, sem um número de produto à parte. Capaz · delimitado · corrigível.",
   "footerTrademarksTitle": "Marcas",
-  "footerTrademarksText": "Ra-Thor\u2122 \u00e9 uma marca da Autonomicity Games Inc. <br>Grok \u00e9 uma marca da xAI. X \u00e9 uma marca da X Corp.",
+  "footerTrademarksText": "RATHOR.AI\u2122 \u00e9 uma marca da Autonomicity Games Inc. <br>Grok \u00e9 uma marca da xAI. X \u00e9 uma marca da X Corp.",
   "footerPrivacyTitle": "Privacidade",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Conformidade",

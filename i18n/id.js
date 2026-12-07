@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["id"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra (cahaya sumber) + Thor (guntur belas kasih). Sebuah nama bagi kemakmuran bersama — sebuah tujuan yang sedang dibangun, bukan dunia yang sudah selesai.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Penatalayanan tunggal Sherif Samy Botros (@AlphaProMega) sejak November 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Permukaan sesi",
   "optionalSurfacesNote": "Kartu pertama adalah sesi kisi yang lebih lengkap. Kartu tengah adalah permukaan Grok-on-X yang lebih ringan. Keduanya bukan kisi itu sendiri.",
@@ -84,7 +84,7 @@ window.translations["id"] = {
   "mapTitle": "Kisi terindeks (publik)",
   "mapBody": "Workspace 14.15.6 adalah kebenaran versi. Lattice Chat adalah permukaan di situs ini, tanpa nomor produk terpisah. Mampu · berbatas · dapat dikoreksi.",
   "footerTrademarksTitle": "Merek dagang",
-  "footerTrademarksText": "Ra-Thor™ adalah merek dagang Autonomicity Games Inc. <br>Grok adalah merek dagang xAI. X adalah merek dagang X Corp.",
+  "footerTrademarksText": "RATHOR.AI™ adalah merek dagang Autonomicity Games Inc. <br>Grok adalah merek dagang xAI. X adalah merek dagang X Corp.",
   "footerPrivacyTitle": "Privasi",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Kepatuhan",

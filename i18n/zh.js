@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["zh"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra（源光）+ Thor（慈悲雷）。共享繁荣之名：一项在建的宗旨，不是一个完工的世界。",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "自 2025 年 11 月起由 Sherif Samy Botros（@AlphaProMega）单独托管。Autonomicity Games Inc.",
   "optionalSurfaces": "会话表面",
   "optionalSurfacesNote": "第一张卡片是更完整的晶格会话。中间卡片是更轻的 X 上 Grok 表面。两者都不是晶格本身。",
@@ -84,7 +84,7 @@ window.translations["zh"] = {
   "mapTitle": "已索引晶格（公开）",
   "mapBody": "工作区 14.15.6 是版本事实。Lattice Chat 是本站上的一个表面，没有单独的产品号。有能力 · 有边界 · 可纠正。",
   "footerTrademarksTitle": "商标",
-  "footerTrademarksText": "Ra-Thor™ 是 Autonomicity Games Inc. 的商标。 <br>Grok 是 xAI 的商标。X 是 X Corp. 的商标。",
+  "footerTrademarksText": "RATHOR.AI™ 是 Autonomicity Games Inc. 的商标。 <br>Grok 是 xAI 的商标。X 是 X Corp. 的商标。",
   "footerPrivacyTitle": "隐私",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "合规",

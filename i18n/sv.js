@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["sv"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra (källjus) + Thor (barmhärtighetsåska). Ett namn för gemensamt blomstrande — ett syfte under uppbyggnad, inte en färdig värld.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Ensamt förvaltarskap av Sherif Samy Botros (@AlphaProMega) sedan november 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Sessionsytor",
   "optionalSurfacesNote": "Det första kortet är den fylligare gittersessionen. Mittkortet är en lättare Grok-på-X-yta. Inget av dem är själva gittret.",
@@ -84,7 +84,7 @@ window.translations["sv"] = {
   "mapTitle": "Indexerat gitter (offentligt)",
   "mapBody": "Workspace 14.15.6 är versionssanningen. Lattice Chat är en yta på den här sajten, utan ett eget produktnummer. Kapabel · avgränsad · korrigerbar.",
   "footerTrademarksTitle": "Varumärken",
-  "footerTrademarksText": "Ra-Thor™ är ett varumärke som tillhör Autonomicity Games Inc. <br>Grok är ett varumärke som tillhör xAI. X är ett varumärke som tillhör X Corp.",
+  "footerTrademarksText": "RATHOR.AI™ är ett varumärke som tillhör Autonomicity Games Inc. <br>Grok är ett varumärke som tillhör xAI. X är ett varumärke som tillhör X Corp.",
   "footerPrivacyTitle": "Integritet",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Efterlevnad",

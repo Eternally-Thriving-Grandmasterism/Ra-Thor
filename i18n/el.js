@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["el"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra (φως πηγής) + Thor (βροντή ελέους). Ένα όνομα για μοιρασμένη ευημερία — σκοπός υπό κατασκευή, όχι τελειωμένος κόσμος.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Αποκλειστική επιστασία του Sherif Samy Botros (@AlphaProMega) από τον Νοέμβριο του 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Επιφάνειες συνεδρίας",
   "optionalSurfacesNote": "Η πρώτη κάρτα είναι η πληρέστερη συνεδρία πλέγματος. Η μεσαία κάρτα είναι ελαφρύτερη επιφάνεια Grok στο X. Καμία δεν είναι το ίδιο το πλέγμα.",
@@ -84,7 +84,7 @@ window.translations["el"] = {
   "mapTitle": "Ευρετηριασμένο πλέγμα (δημόσιο)",
   "mapBody": "Το Workspace 14.15.6 είναι η αλήθεια έκδοσης. Το Lattice Chat είναι επιφάνεια σε αυτόν τον ιστότοπο, χωρίς ξεχωριστό αριθμό προϊόντος. Ικανό · οριοθετημένο · διορθώσιμο.",
   "footerTrademarksTitle": "Εμπορικά σήματα",
-  "footerTrademarksText": "Το Ra-Thor™ είναι εμπορικό σήμα της Autonomicity Games Inc. <br>Το Grok είναι εμπορικό σήμα της xAI. Το X είναι εμπορικό σήμα της X Corp.",
+  "footerTrademarksText": "Το RATHOR.AI™ είναι εμπορικό σήμα της Autonomicity Games Inc. <br>Το Grok είναι εμπορικό σήμα της xAI. Το X είναι εμπορικό σήμα της X Corp.",
   "footerPrivacyTitle": "Απόρρητο",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Συμμόρφωση",
