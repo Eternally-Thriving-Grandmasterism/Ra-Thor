@@ -35,7 +35,7 @@ var DOCS = [
 /* ART-UPLIFT-1: one shared doc cover scene; each page differs by crop and tint only.
  * Sits between .rt-doc-bar and .rt-doc-layout, outside the article, so wording parity holds. */
 var COVER = '/assets/art/' + 'hero-docs-archive-light'; /* split so only built pages carry the full URL */
-var COVER_ALT = 'Ra-Thor in dark gold-trimmed armour with a winged helm and an emerald eye seal on the shoulder reads a glowing open book in a candlelit library as loose pages lift on threads of blue lightning.';
+var COVER_ALT = 'Rathor.ai lattice art: a glowing open book in a candlelit library as loose pages lift on threads of blue lightning.';
 var COVER_VARIANT = {
   'docs/WHITEPAPER_v4.3.html': '',
   'docs/FAQ.html': ' rt-art-hero-wide rt-art-hero-warm',
@@ -317,13 +317,13 @@ function page(doc, r) {
     '<head>',
     '  <meta charset="UTF-8">',
     '  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">',
-    '  <title>' + esc(title) + ' — Ra-Thor</title>',
+    '  <title>' + esc(title) + ' — Rathor.ai</title>',
     '  <meta name="description" content="' + esc(desc) + '">',
     '  <meta name="theme-color" content="#050505">',
     '  <meta name="color-scheme" content="dark light">',
     '  <meta property="og:type" content="article">',
     '  <meta property="og:url" content="' + esc(url) + '">',
-    '  <meta property="og:title" content="' + esc(title) + ' — Ra-Thor">',
+    '  <meta property="og:title" content="' + esc(title) + ' — Rathor.ai">',
     '  <meta property="og:description" content="' + esc(desc) + '">',
     '  <meta property="og:image" content="https://rathor.ai/icons/ra-thor-og-1200x630.png">',
     '  <meta name="twitter:card" content="summary_large_image">',
