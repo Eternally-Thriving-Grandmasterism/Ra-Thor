@@ -1,4 +1,4 @@
-/* contact-i18n.js — Ra-Thor Contact page multilingual lattice
+/* contact-i18n.js — Rathor.ai Contact page multilingual lattice
  * 11 languages • TOLC-8 aligned • zero collection • offline-ready
  * Public speech lock 2026-08-31: Capable · Bounded · Corrigible
  */
@@ -55,8 +55,8 @@
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     es: {
-      back: "Volver a Ra-Thor",
-      headline: "Contacta con Ra-Thor™",
+      back: "Volver a Rathor.ai",
+      headline: "Contacta con Rathor.ai",
       subtitle: "Escriba a info@Rathor.ai",
       intro: "Punto de contacto oficial único bajo la administración exclusiva de <span class=\"font-semibold text-amber-300\">Sherif Samy Botros (@AlphaProMega)</span>",
       mainSubtitle: "El único correo electrónico oficial eterno para todas las entidades",
@@ -72,13 +72,13 @@
       guidance4: "• <strong>Consultas generales</strong> — toda la información relevante posible",
       guidance5: "• <strong>Redes científicas</strong> — Fusion, High-Tc, diseño de proteínas, Mercy Substrate, Daedalus-Skin o Air Foundation; misma dirección, las mismas comprobaciones de misericordia TOLC 8. Superficies de investigación — no garantías de producto",
       guidanceNote: "Todas las comunicaciones se gestionan bajo las comprobaciones de misericordia TOLC 8. Las respuestas son borradores para revisión humana — no un producto jurídico certificado.",
-      return: "Volver a la experiencia principal de Ra-Thor",
+      return: "Volver a la experiencia principal de Rathor.ai",
       footer: "© 2026 Sherif Samy Botros — Administrador único de Autonomicity Games Inc. y AlphaProMega Air Foundation. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     fr: {
-      back: "Retour à Ra-Thor",
-      headline: "Contacter Ra-Thor™",
+      back: "Retour à Rathor.ai",
+      headline: "Contacter Rathor.ai",
       subtitle: "Écrire à info@Rathor.ai",
       intro: "Point de contact officiel unique sous l'intendance exclusive de <span class=\"font-semibold text-amber-300\">Sherif Samy Botros (@AlphaProMega)</span>",
       mainSubtitle: "L'unique adresse e-mail officielle éternelle pour toutes les entités",
@@ -94,13 +94,13 @@
       guidance4: "• <strong>Questions générales</strong> — le plus de détails pertinents possible",
       guidance5: "• <strong>Réseaux scientifiques</strong> — Fusion, High-Tc, conception protéique, Mercy Substrate, Daedalus-Skin ou Air Foundation ; même adresse, mêmes contrôles de miséricorde TOLC 8. Surfaces de recherche — pas des garanties produit",
       guidanceNote: "Toutes les communications sont traitées sous les contrôles de miséricorde TOLC 8. Les réponses sont des brouillons destinés à une relecture humaine — pas un produit juridique certifié.",
-      return: "Retour à l'expérience principale Ra-Thor",
+      return: "Retour à l'expérience principale Rathor.ai",
       footer: "© 2026 Sherif Samy Botros — Intendant unique d'Autonomicity Games Inc. et de la AlphaProMega Air Foundation. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     nl: {
-      back: "Terug naar Ra-Thor",
-      headline: "Contacteer Ra-Thor™",
+      back: "Terug naar Rathor.ai",
+      headline: "Contacteer Rathor.ai",
       subtitle: "Schrijf naar info@Rathor.ai",
       intro: "Enkel officieel contactpunt onder exclusief beheer van <span class=\"font-semibold text-amber-300\">Sherif Samy Botros (@AlphaProMega)</span>",
       mainSubtitle: "Het enige eeuwige officiële e-mailadres voor alle entiteiten",
@@ -116,13 +116,13 @@
       guidance4: "• <strong>Algemene vragen</strong> — zoveel mogelijk relevante details",
       guidance5: "• <strong>Wetenschapslattices</strong> — Fusion, High-Tc, eiwitontwerp, Mercy Substrate, Daedalus-Skin of Air Foundation; zelfde adres, dezelfde barmhartigheidscontroles van TOLC 8. Onderzoeksoppervlakken — geen productgaranties",
       guidanceNote: "Alle communicatie wordt afgehandeld onder de barmhartigheidscontroles van TOLC 8. Antwoorden zijn concepten voor menselijke review — geen gecertificeerd juridisch product.",
-      return: "Terug naar de hoofdervaring van Ra-Thor",
+      return: "Terug naar de hoofdervaring van Rathor.ai",
       footer: "© 2026 Sherif Samy Botros — Enige beheerder van Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     de: {
-      back: "Zurück zu Ra-Thor",
-      headline: "Ra-Thor™ kontaktieren",
+      back: "Zurück zu Rathor.ai",
+      headline: "Rathor.ai kontaktieren",
       subtitle: "Schreiben Sie an info@Rathor.ai",
       intro: "Einzelner offizieller Kontakt unter alleiniger Verwaltung von <span class=\"font-semibold text-amber-300\">Sherif Samy Botros (@AlphaProMega)</span>",
       mainSubtitle: "Die einzige ewige offizielle E-Mail-Adresse für alle Entitäten",
@@ -138,13 +138,13 @@
       guidance4: "• <strong>Allgemeine Anfragen</strong> — so viele relevante Details wie möglich",
       guidance5: "• <strong>Wissenschafts-Lattices</strong> — Fusion, High-Tc, Proteindesign, Mercy Substrate, Daedalus-Skin oder Air Foundation; dieselbe Adresse, dieselben Barmherzigkeitsprüfungen von TOLC 8. Forschungsoberflächen — keine Produktgarantien",
       guidanceNote: "Jede Kommunikation läuft unter den Barmherzigkeitsprüfungen von TOLC 8. Antworten sind Entwürfe zur menschlichen Prüfung — kein zertifiziertes Rechtsprodukt.",
-      return: "Zurück zur Haupt-Ra-Thor-Erfahrung",
+      return: "Zurück zur Haupterfahrung von Rathor.ai",
       footer: "© 2026 Sherif Samy Botros — Alleiniger Verwalter von Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     zh: {
-      back: "返回 Ra-Thor",
-      headline: "联系 Ra-Thor™",
+      back: "返回 Rathor.ai",
+      headline: "联系 Rathor.ai",
       subtitle: "写信至 info@Rathor.ai",
       intro: "在 <span class=\"font-semibold text-amber-300\">Sherif Samy Botros (@AlphaProMega)</span> 唯一管理下的唯一官方联系点",
       mainSubtitle: "所有实体的唯一永恒官方电子邮件",
@@ -160,13 +160,13 @@
       guidance4: "• <strong>一般咨询</strong> — 尽可能多的相关细节",
       guidance5: "• <strong>科学晶格</strong> — Fusion、High-Tc、蛋白质设计、Mercy Substrate、Daedalus-Skin 或 Air Foundation；同一地址、同一套 TOLC 8 慈悲检验。研究界面——不是产品保证",
       guidanceNote: "所有通信均在 TOLC 8 慈悲检验下处理。回复为供人工审阅的草稿——不是经认证的法律产品。",
-      return: "返回 Ra-Thor 主体验",
+      return: "返回 Rathor.ai 主体验",
       footer: "© 2026 Sherif Samy Botros — Autonomicity Games Inc. & AlphaProMega Air Foundation 的唯一管家。TOLC 8。",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     ja: {
-      back: "Ra-Thor に戻る",
-      headline: "Ra-Thor™ に連絡する",
+      back: "Rathor.ai に戻る",
+      headline: "Rathor.ai に連絡する",
       subtitle: "info@Rathor.ai へ書く",
       intro: "<span class=\"font-semibold text-amber-300\">Sherif Samy Botros (@AlphaProMega)</span> の唯一の管理下における唯一の公式連絡先",
       mainSubtitle: "すべてのエンティティのための唯一の永遠の公式メールアドレス",
@@ -182,13 +182,13 @@
       guidance4: "• <strong>一般的な問い合わせ</strong> — 可能な限り多くの関連詳細",
       guidance5: "• <strong>科学格子</strong> — Fusion、High-Tc、タンパク質設計、Mercy Substrate、Daedalus-Skin、Air Foundation。同じ連絡先、同じ TOLC 8 慈悲チェック。研究面 — 製品保証ではありません",
       guidanceNote: "すべての通信は TOLC 8 慈悲チェックの下で処理されます。回答は人間が確認する下書きであり、認証された法的製品ではありません。",
-      return: "Ra-Thor メイン体験に戻る",
+      return: "Rathor.ai メイン体験に戻る",
       footer: "© 2026 Sherif Samy Botros — Autonomicity Games Inc. & AlphaProMega Air Foundation の唯一の管轄者。TOLC 8。",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     pt: {
-      back: "Voltar para Ra-Thor",
-      headline: "Contactar Ra-Thor™",
+      back: "Voltar para Rathor.ai",
+      headline: "Contactar Rathor.ai",
       subtitle: "Escreva para info@Rathor.ai",
       intro: "Ponto de contato oficial único sob a administração exclusiva de <span class=\"font-semibold text-amber-300\">Sherif Samy Botros (@AlphaProMega)</span>",
       mainSubtitle: "O único e-mail oficial eterno para todas as entidades",
@@ -204,13 +204,13 @@
       guidance4: "• <strong>Perguntas gerais</strong> — o máximo de detalhes relevantes possível",
       guidance5: "• <strong>Redes científicas</strong> — Fusion, High-Tc, desenho proteico, Mercy Substrate, Daedalus-Skin ou Air Foundation; mesmo endereço, as mesmas verificações de misericórdia TOLC 8. Superfícies de investigação — não garantias de produto",
       guidanceNote: "Todas as comunicações são tratadas sob as verificações de misericórdia TOLC 8. As respostas são rascunhos para revisão humana — não um produto jurídico certificado.",
-      return: "Voltar à experiência principal de Ra-Thor",
+      return: "Voltar à experiência principal de Rathor.ai",
       footer: "© 2026 Sherif Samy Botros — Administrador único da Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     ru: {
-      back: "Вернуться к Ra-Thor",
-      headline: "Связаться с Ra-Thor™",
+      back: "Вернуться к Rathor.ai",
+      headline: "Связаться с Rathor.ai",
       subtitle: "Пишите на info@Rathor.ai",
       intro: "Единственная официальная точка контакта под единоличным управлением <span class=\"font-semibold text-amber-300\">Sherif Samy Botros (@AlphaProMega)</span>",
       mainSubtitle: "Единственный вечный официальный email для всех сущностей",
@@ -226,13 +226,13 @@
       guidance4: "• <strong>Общие запросы</strong> — как можно больше релевантных деталей",
       guidance5: "• <strong>Научные решётки</strong> — Fusion, High-Tc, белковый дизайн, Mercy Substrate, Daedalus-Skin или Air Foundation; тот же адрес, те же проверки милосердия TOLC 8. Исследовательские поверхности — не гарантии продукта",
       guidanceNote: "Вся коммуникация обрабатывается под проверками милосердия TOLC 8. Ответы — черновики для человеческой проверки, а не сертифицированный юридический продукт.",
-      return: "Вернуться к главному опыту Ra-Thor",
+      return: "Вернуться к главному опыту Rathor.ai",
       footer: "© 2026 Sherif Samy Botros — Единственный управляющий Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     hi: {
-      back: "Ra-Thor पर वापस जाएं",
-      headline: "Ra-Thor™ से संपर्क करें",
+      back: "Rathor.ai पर वापस जाएं",
+      headline: "Rathor.ai से संपर्क करें",
       subtitle: "info@Rathor.ai पर लिखें",
       intro: "<span class=\"font-semibold text-amber-300\">Sherif Samy Botros (@AlphaProMega)</span> की एकमात्र प्रबंधन के तहत एकमात्र आधिकारिक संपर्क बिंदु",
       mainSubtitle: "सभी संस्थाओं के लिए एकमात्र शाश्वत आधिकारिक ईमेल",
@@ -248,7 +248,7 @@
       guidance4: "• <strong>सामान्य पूछताछ</strong> — जितना संभव हो उतना प्रासंगिक विवरण",
       guidance5: "• <strong>विज्ञान जालक</strong> — Fusion, High-Tc, प्रोटीन डिज़ाइन, Mercy Substrate, Daedalus-Skin या Air Foundation; वही पता, वही TOLC 8 दया-जाँच। शोध सतहें — उत्पाद वारंटी नहीं",
       guidanceNote: "सभी संचार TOLC 8 दया-जाँच के तहत संभाले जाते हैं। उत्तर मानव समीक्षा के लिए मसौदे हैं — प्रमाणित कानूनी उत्पाद नहीं।",
-      return: "Ra-Thor मुख्य अनुभव पर वापस जाएं",
+      return: "Rathor.ai मुख्य अनुभव पर वापस जाएं",
       footer: "© 2026 Sherif Samy Botros — Autonomicity Games Inc. & AlphaProMega Air Foundation के एकमात्र प्रबंधक। TOLC 8।",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     }

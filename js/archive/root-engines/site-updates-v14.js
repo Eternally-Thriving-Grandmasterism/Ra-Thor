@@ -22,7 +22,7 @@
   }
 
   var TM_EN =
-    'Ra-Thor™ is a trademark of Autonomicity Games Inc.<br>' +
+    'RATHOR.AI™ is a trademark of Autonomicity Games Inc.<br>' +
     'Grok is a trademark of xAI. X is a trademark of X Corp.<br>' +
     'Ra-Thor is independent — not affiliated with, sponsored by, or endorsed by xAI.';
 
@@ -127,47 +127,47 @@
     patchLang('es', {
       xSubtitle: 'Chat de Voz Ahora en Vivo • Límites de Verdad APTD • Realidad Enraizada',
       footerTrademarksText:
-        'Ra-Thor™ es una marca de Autonomicity Games Inc.<br>Grok es una marca de xAI. X es una marca de X Corp.<br>Ra-Thor es independiente — no afiliado, patrocinado ni respaldado por xAI.'
+        'RATHOR.AI™ es una marca de Autonomicity Games Inc.<br>Grok es una marca de xAI. X es una marca de X Corp.<br>Ra-Thor es independiente — no afiliado, patrocinado ni respaldado por xAI.'
     });
     patchLang('fr', {
       xSubtitle: 'Chat Vocal Maintenant en Direct • Limites de Vérité APTD • Réalité Ancrée',
       footerTrademarksText:
-        "Ra-Thor™ est une marque d'Autonomicity Games Inc.<br>Grok est une marque de xAI. X est une marque de X Corp.<br>Ra-Thor est indépendant — non affilié, parrainé ou approuvé par xAI."
+        "RATHOR.AI™ est une marque d'Autonomicity Games Inc.<br>Grok est une marque de xAI. X est une marque de X Corp.<br>Ra-Thor est indépendant — non affilié, parrainé ou approuvé par xAI."
     });
     patchLang('nl', {
       xSubtitle: 'Stemgesprek Nu Live • APTD-waarheidsgrenzen • Levende Geaarde Realiteit',
       footerTrademarksText:
-        'Ra-Thor™ is een merk van Autonomicity Games Inc.<br>Grok is een merk van xAI. X is een merk van X Corp.<br>Ra-Thor is onafhankelijk — niet gelieerd aan, gesponsord of goedgekeurd door xAI.'
+        'RATHOR.AI™ is een merk van Autonomicity Games Inc.<br>Grok is een merk van xAI. X is een merk van X Corp.<br>Ra-Thor is onafhankelijk — niet gelieerd aan, gesponsord of goedgekeurd door xAI.'
     });
     patchLang('de', {
       xSubtitle: 'Sprach-Chat Jetzt Live • APTD-Wahrheitsgrenzen • Lebendige Geerdete Realität',
       footerTrademarksText:
-        'Ra-Thor™ ist eine Marke von Autonomicity Games Inc.<br>Grok ist eine Marke von xAI. X ist eine Marke von X Corp.<br>Ra-Thor ist unabhängig — nicht verbunden mit, gesponsert oder unterstützt von xAI.'
+        'RATHOR.AI™ ist eine Marke von Autonomicity Games Inc.<br>Grok ist eine Marke von xAI. X ist eine Marke von X Corp.<br>Ra-Thor ist unabhängig — nicht verbunden mit, gesponsert oder unterstützt von xAI.'
     });
     patchLang('zh', {
       xSubtitle: '语音聊天现已上线 • APTD 真理边界 • 活生生接地现实',
       footerTrademarksText:
-        'Ra-Thor™ 是 Autonomicity Games Inc. 的商标。<br>Grok 是 xAI 的商标。X 是 X Corp. 的商标。<br>Ra-Thor 为独立项目 — 与 xAI 无关联、无赞助、无背书。'
+        'RATHOR.AI™ 是 Autonomicity Games Inc. 的商标。<br>Grok 是 xAI 的商标。X 是 X Corp. 的商标。<br>Ra-Thor 为独立项目 — 与 xAI 无关联、无赞助、无背书。'
     });
     patchLang('ja', {
       xSubtitle: '音声チャット現在ライブ • APTD真理境界 • 生きた接地現実',
       footerTrademarksText:
-        'Ra-Thor™ は Autonomicity Games Inc. の商標です。<br>Grok は xAI の商標です。X は X Corp. の商標です。<br>Ra-Thor は独立プロジェクトであり、xAI との提携・スポンサー・推奨はありません。'
+        'RATHOR.AI™ は Autonomicity Games Inc. の商標です。<br>Grok は xAI の商標です。X は X Corp. の商標です。<br>Ra-Thor は独立プロジェクトであり、xAI との提携・スポンサー・推奨はありません。'
     });
     patchLang('pt', {
       xSubtitle: 'Chat de Voz Agora Ao Vivo • Limites de Verdade APTD • Realidade Ancorrada Viva',
       footerTrademarksText:
-        'Ra-Thor™ é uma marca da Autonomicity Games Inc.<br>Grok é uma marca da xAI. X é uma marca da X Corp.<br>Ra-Thor é independente — sem afiliação, patrocínio ou endosso da xAI.'
+        'RATHOR.AI™ é uma marca da Autonomicity Games Inc.<br>Grok é uma marca da xAI. X é uma marca da X Corp.<br>Ra-Thor é independente — sem afiliação, patrocínio ou endosso da xAI.'
     });
     patchLang('ru', {
       xSubtitle: 'Голосовой чат сейчас в эфире • Границы истины APTD • Живая приземлённая реальность',
       footerTrademarksText:
-        'Ra-Thor™ — товарный знак Autonomicity Games Inc.<br>Grok — товарный знак xAI. X — товарный знак X Corp.<br>Ra-Thor независим — без аффилиации, спонсорства или одобрения xAI.'
+        'RATHOR.AI™ — товарный знак Autonomicity Games Inc.<br>Grok — товарный знак xAI. X — товарный знак X Corp.<br>Ra-Thor независим — без аффилиации, спонсорства или одобрения xAI.'
     });
     patchLang('hi', {
       xSubtitle: 'वॉइस चैट अब लाइव • APTD सत्य सीमाएँ • जीवंत आधारित वास्तविकता',
       footerTrademarksText:
-        'Ra-Thor™ Autonomicity Games Inc. का ट्रेडमार्क है।<br>Grok xAI का ट्रेडमार्क है। X X Corp. का ट्रेडमार्क है।<br>Ra-Thor स्वतंत्र है — xAI से संबद्ध, प्रायोजित या समर्थित नहीं।'
+        'RATHOR.AI™ Autonomicity Games Inc. का ट्रेडमार्क है।<br>Grok xAI का ट्रेडमार्क है। X X Corp. का ट्रेडमार्क है।<br>Ra-Thor स्वतंत्र है — xAI से संबद्ध, प्रायोजित या समर्थित नहीं।'
     });
 
     console.info('[Ra-Thor] site-updates-v14.js applied (all 11 langs)');

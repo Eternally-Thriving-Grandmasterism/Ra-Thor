@@ -88,7 +88,7 @@
           '<p class="text-center text-sm text-white/60 mb-6 max-w-2xl mx-auto" data-i18n="worksLead">A constellation around two flagships. Linked repositories are public source. Applied science and aviation repositories are research and engineering studies — not plants, drugs, chains, ships, or certified aircraft.</p>' +
           '<p class="text-xs uppercase tracking-wide text-amber-300/80 mb-3" data-i18n="worksFlagships">Flagships</p>' +
           '<div class="grid sm:grid-cols-2 gap-4 mb-6">' +
-          workCard('https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor', 'workRaThor', 'Ra-Thor', 'workRaThorNote', 'Core monorepo: mercy checks, PATSAGi Councils, Lattice Conductor, Offline Lattice Chat.', 'border-amber-300/40') +
+          workCard('https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor', 'workRaThor', 'Rathor.ai', 'workRaThorNote', 'Core monorepo: mercy checks, PATSAGi Councils, Lattice Conductor, Offline Lattice Chat.', 'border-amber-300/40') +
           workCard('https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO', 'workPowrush', 'Powrush-MMO', 'workPowrushNote', 'Dual-repo world simulator. Software — not a live massively-multiplayer service promise.', 'border-amber-300/40') +
           '</div>' +
           '<p class="text-xs uppercase tracking-wide text-amber-300/80 mb-3" data-i18n="worksCore">Core stack</p>' +
