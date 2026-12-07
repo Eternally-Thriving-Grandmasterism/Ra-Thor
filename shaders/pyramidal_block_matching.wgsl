@@ -6,7 +6,7 @@
 //
 // TOLC 8 Mercy Gated | Valence Modulated | PATSAGi Visual Council Primitive | ONE Organism
 // Production-ready for Powrush-MMO vision, Lattice Conductor visual nodes, camera/WebCodecs input
-// AG-SML v1.0 | Eternally-Thriving-Grandmasterism 2026
+// AG-SML v1.2 | Eternally-Thriving-Grandmasterism 2026
 
 struct FrameParams {
     width: u32,

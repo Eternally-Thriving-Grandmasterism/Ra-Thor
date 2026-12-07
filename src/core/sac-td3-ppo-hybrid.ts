@@ -2,7 +2,7 @@
 // Soft Actor-Critic + Twin Delayed DDPG + Proximal Policy Optimization fusion
 // Clipped double Q-learning + delayed policy updates + clipped surrogate objective
 // Valence-shaped advantage & entropy regularization, mercy gating, continuous control
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { currentValence } from '@/core/valence-tracker';
 import { mercyGate } from '@/core/mercy-gate';

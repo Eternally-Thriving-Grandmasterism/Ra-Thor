@@ -2,7 +2,7 @@
  * Powrush MMO Core - Production Grade MMO Simulation Layer
  * 
  * Eternally-Thriving-Grandmasterism / Ra-Thor Monorepo
- * AG-SML v1.0 Licensed (Autonomicity Games Sovereign Mercy License)
+ * AG-SML v1.2 Licensed (Autonomicity Games Sovereign Mercy License)
  * 
  * PATSAGi Council Approved Expansion: Full production-grade Powrush-MMO core.
  * Integrates with existing simulation.rs, economy.rs, player.rs, resources.rs, tolc_integration.rs, mercy.rs.

@@ -3,7 +3,7 @@
 // PolyhedralHarmonicEngine v14.3 — Deepened Dual Resonance + U57 Riemannian Gateway
 // ONE Organism Geometric Intelligence Layer
 //
-// AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+// AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 // PATSAGi Councils (13+ branches) consulted and aligned.
 //
 // This module implements the geometric harmonic foundation of the ONE Organism.

@@ -1,7 +1,7 @@
 //! feature_flag.rs
 //! Soft feature-flag control for Cross-Substrate Epiphany Bridge
 //! Phase E — Living Valence Organism
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 pub const EPIPHANY_BRIDGE_FLAG: &str = "epiphany_bridge";
 

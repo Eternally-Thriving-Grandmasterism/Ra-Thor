@@ -7,7 +7,7 @@
 //!
 //! Living Cosmic Tick aligned. Permanent deliberation posture.
 //! Contact: info@Rathor.ai
-//! AG-SML v1.0
+//! AG-SML v1.2
 
 #[cfg(test)]
 use crate::test_mercy::MercyEngine;

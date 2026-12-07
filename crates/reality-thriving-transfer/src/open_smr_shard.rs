@@ -5,7 +5,7 @@
 //! safety-case checklists, and abundance-oriented planning — **not** a licensed
 //! reactor, hardware authorization, or physical readiness claim.
 //!
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 use serde::{Deserialize, Serialize};
 
@@ -83,7 +83,7 @@ pub struct OpenProtocolSurface {
 impl Default for OpenProtocolSurface {
     fn default() -> Self {
         Self {
-            license_tag: "AG-SML v1.0".into(),
+            license_tag: "AG-SML v1.2".into(),
             protocol_version: "open-smr-shard-0.1.0".into(),
             control_logic_open: true,
             safety_args_open: true,

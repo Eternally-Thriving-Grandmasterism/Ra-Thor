@@ -1,6 +1,6 @@
 // mercy-anchor-events-blueprint.js – sovereign Mercy Anchor Events Handling Blueprint v1
 // anchor-added/updated/removed lifecycle, mercy-gated reactions, valence-modulated feedback
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { fuzzyMercy } from './fuzzy-mercy-logic.js';
 import { mercyHaptic } from './mercy-haptic-feedback-engine.js';

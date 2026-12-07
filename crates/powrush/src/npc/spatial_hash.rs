@@ -1,6 +1,6 @@
 //! crates/powrush/src/npc/spatial_hash.rs
 //! Production-grade Spatial Hashing with Dynamic Cell Support
-//! Entities can have variable sizes (dynamic cells) | v1.0 | AG-SML v1.0
+//! Entities can have variable sizes (dynamic cells) | v1.0 | AG-SML v1.2
 
 use nalgebra::Vector2;
 use std::collections::HashMap;

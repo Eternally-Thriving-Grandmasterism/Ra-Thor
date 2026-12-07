@@ -1,6 +1,6 @@
 // src/sync/wooto-rebalancing-deep-dive.ts – WOOTO Rebalancing Deep Dive Reference & Mercy Helpers v1
 // Tombstone GC, boundary adjustment, incremental visibility, valence override
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { currentValence } from '@/core/valence-tracker';
 import { mercyGate } from '@/core/mercy-gate';

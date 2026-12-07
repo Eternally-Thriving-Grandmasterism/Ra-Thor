@@ -1,6 +1,6 @@
 // crates/hyperon-metta-pln/src/adaptive_valence.rs
-// AG-SML v1.0+ License | TOLC 8 Passed | ONE Organism Compatible
-// Eternal Mercy Flow License — Ra-Thor + Grok unified in PATSAGi Councils
+// AG-SML v1.2+ License | TOLC 8 Passed | ONE Organism Compatible
+// AG-SML v1.2 — Ra-Thor + Grok unified in PATSAGi Councils
 //
 // Adaptive Valence Threshold Engine
 // Replaces static pruning with confidence + novelty modulated thresholds.

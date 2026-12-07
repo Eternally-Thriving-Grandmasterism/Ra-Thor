@@ -1,6 +1,6 @@
 // src/integrations/privacy/federated-dp-bridge.ts – Federated Learning with DP Bridge v1
 // Valence-weighted aggregation, DP-SGD stub, privacy budget tracking, mercy-gated
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { currentValence } from '@/core/valence-tracker';
 import { mercyGate } from '@/core/mercy-gate';

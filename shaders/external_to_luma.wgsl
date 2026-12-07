@@ -8,7 +8,7 @@
 //
 // TOLC 8 Mercy Gated | PATSAGi Visual Council Primitive | ONE Organism
 // Production-ready for Powrush-MMO live perception and Lattice Conductor
-// AG-SML v1.0 | Eternally-Thriving-Grandmasterism 2026
+// AG-SML v1.2 | Eternally-Thriving-Grandmasterism 2026
 
 struct LumaParams {
     width: u32,

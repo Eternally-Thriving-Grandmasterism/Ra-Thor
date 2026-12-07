@@ -97,4 +97,4 @@ See the `docs/` folder for detailed guides:
 
 ## License
 
-AG-SML-1.0 — Autonomicity Games Sovereign Mercy License
+AG-SML v1.2 — Autonomicity Games Sovereign Mercy License

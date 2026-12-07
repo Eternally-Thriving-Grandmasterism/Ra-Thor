@@ -1,7 +1,7 @@
 //! crates/powrush/src/npc/npc_spawning.rs
 //! NPC Factory for v15 Hybrid AI System
 //! Templates (basic, merchant, guardian) with patrol path init + batch helpers
-//! Mercy-first initialization | ONE Organism + PATSAGi ready | AG-SML v1.0
+//! Mercy-first initialization | ONE Organism + PATSAGi ready | AG-SML v1.2
 
 use super::behavior::NpcAgent;
 use super::patrol::{PatrolManager, PatrolPath, Position};

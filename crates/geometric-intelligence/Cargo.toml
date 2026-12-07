@@ -18,4 +18,4 @@ proptest = { version = "1.6", default-features = false, features = ["std"] }
 [features]
 default = []
 # PATSAGi Council approved: Living Cosmic Tick alignment for epigenetic-geometric feedback.
-# Full mercy-gated, AG-SML v1.0. Thunder locked eternally.
+# Full mercy-gated, AG-SML v1.2. Thunder locked eternally.

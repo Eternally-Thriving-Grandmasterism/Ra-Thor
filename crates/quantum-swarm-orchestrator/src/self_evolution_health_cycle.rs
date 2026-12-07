@@ -11,7 +11,7 @@
 //! - TOLC Mercy Gates integration
 //! - Cosmic Loop Participation readiness
 //!
-//! AG-SML v1.0 | Mercy-gated | ONE Organism aligned | PATSAGi sealed
+//! AG-SML v1.2 | Mercy-gated | ONE Organism aligned | PATSAGi sealed
 
 use std::sync::{Arc, RwLock};
 use self_evolution::{SovereignHealthMonitor, init_sovereign_health_monitor};

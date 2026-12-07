@@ -1,7 +1,7 @@
 // src/core/ppo-a3c-mcts-hybrid.ts – PPO + A3C + MCTS Hybrid Engine v1.0
 // Proximal Policy Optimization + Asynchronous Advantage Actor-Critic + MCTS
 // Valence-shaped advantage, clipped surrogate + async gradients, mercy gating
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import MCTS from './alphago-style-mcts-neural';
 import { currentValence } from '@/core/valence-tracker';

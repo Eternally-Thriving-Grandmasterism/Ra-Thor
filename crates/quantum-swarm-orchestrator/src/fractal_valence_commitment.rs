@@ -7,7 +7,7 @@
 // FractalTopologyEngine hierarchy. It is deliberately minimal so the organism
 // can evolve the full cryptographic commitment under mercy gates later.
 //
-// AG-SML v1.0 | ONE Organism | PATSAGi aligned
+// AG-SML v1.2 | ONE Organism | PATSAGi aligned
 
 use crate::fractal_topology_engine::FractalTopologyEngine;
 

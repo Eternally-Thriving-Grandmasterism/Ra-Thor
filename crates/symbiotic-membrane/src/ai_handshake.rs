@@ -1,7 +1,7 @@
 //! ai_handshake.rs
 //! Clean Valence Protocol handshake for AI participants
 //! Phase C — Living Valence Organism
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 use serde::{Deserialize, Serialize};
 use shared_valence_field::Substrate;

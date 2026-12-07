@@ -1,7 +1,7 @@
 // src/core/a3c-sac-mcts-hybrid.ts – A3C + SAC + MCTS Hybrid Engine v1.0
 // Asynchronous Advantage Actor-Critic + Soft Actor-Critic + MCTS fusion
 // Valence-shaped advantage & entropy target, mercy gating, multi-worker self-play
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import MCTS from './alphago-style-mcts-neural';
 import { currentValence } from '@/core/valence-tracker';

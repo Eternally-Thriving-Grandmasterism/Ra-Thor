@@ -1,5 +1,5 @@
 // biological_unifier — Complete biological system unifier for Ra-Thor lattice
-// AG-SML v1.0 | Full Mercy-gated | TOLC SER | ProposalHandler + PATSAGi routing
+// AG-SML v1.2 | Full Mercy-gated | TOLC SER | ProposalHandler + PATSAGi routing
 // Neural plasticity (Hebbian/BCM/STDP/metaplasticity) | Von Neumann biosignatures | Epigenetic blessing | Powrush RBE bio-trading
 
 use std::collections::HashMap;

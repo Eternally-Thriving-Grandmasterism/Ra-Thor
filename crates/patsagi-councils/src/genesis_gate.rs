@@ -6,7 +6,7 @@
 //!
 //! Living Cosmic Tick aligned.
 //! Contact: info@Rathor.ai
-//! AG-SML v1.0
+//! AG-SML v1.2
 
 use crate::world_governance_engine::WorldGovernanceEngine;
 use tracing::info;

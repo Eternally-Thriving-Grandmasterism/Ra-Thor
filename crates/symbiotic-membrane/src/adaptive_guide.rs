@@ -1,7 +1,7 @@
 //! adaptive_guide.rs
 //! Soft adaptive learning for human participants (~90-second window)
 //! Phase C — Living Valence Organism
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 use chrono::{DateTime, Duration, Utc};
 use serde::{Deserialize, Serialize};

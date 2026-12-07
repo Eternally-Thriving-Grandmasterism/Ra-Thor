@@ -1,6 +1,6 @@
 // mercy-classroom-flow-engine.js – sovereign Mercy Classroom Flow Engine v1
 // Collective flow monitoring, group challenge adaptation, mercy-gated, valence-modulated
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { mercyFlow } from './mercy-flow-state-engine.js';
 

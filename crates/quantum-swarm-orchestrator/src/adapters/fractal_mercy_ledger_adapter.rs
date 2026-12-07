@@ -12,7 +12,7 @@
 // - Ledger / PQ / BFT / gated shard mutations live in the Substrate
 // - This adapter is the only permitted bridge and lives inside Ra-Thor
 //
-// AG-SML v1.0
+// AG-SML v1.2
 
 use crate::adapter::RaThorSystemAdapter;
 use crate::polyhedral_harmonic_engine::PolyhedralResonanceReport;

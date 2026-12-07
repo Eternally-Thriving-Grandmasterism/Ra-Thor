@@ -1,6 +1,6 @@
 //! spacetime-reducer-bridge/src/lib.rs
 //! Mercy-gated SpacetimeDB Reducer Bridge for Ra-Thor v14
-//! AG-SML v1.0 | TOLC 8 Mercy Gates enforced
+//! AG-SML v1.2 | TOLC 8 Mercy Gates enforced
 //! Upgraded with comprehensive WASM error handling
 
 use anyhow::{Context, Result};

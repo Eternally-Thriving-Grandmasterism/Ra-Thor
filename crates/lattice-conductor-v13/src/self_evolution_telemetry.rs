@@ -4,7 +4,7 @@
 
 **Version**: v0.1  
 **Date**: 2026-07-11
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2
 
 ## Purpose
 This module provides the Lattice Conductor with structured handling of

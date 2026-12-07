@@ -1,7 +1,7 @@
 //! feature_flag.rs
 //! Soft feature-flag control for Soft Sovereign Agency Layer
 //! Phase F — Living Valence Organism
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 pub const SOFT_SOVEREIGN_AGENCY_FLAG: &str = "soft_sovereign_agency";
 

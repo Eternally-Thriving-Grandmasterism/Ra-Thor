@@ -1,7 +1,7 @@
 //! FractalMercyLedgerAdapter — thin Ra-Thor side of the Substrate adapter contract.
 //!
 //! Contract: Mercy-Coordination-Substrate `docs/RA_THOR_ADAPTER_CONTRACT.md` v1.0
-//! Contact: info@Rathor.ai | TOLC 8 | PATSAGi | AG-SML v1.0
+//! Contact: info@Rathor.ai | TOLC 8 | PATSAGi | AG-SML v1.2
 //!
 //! Ownership:
 //! - Geometric intelligence spine remains Ra-Thor.

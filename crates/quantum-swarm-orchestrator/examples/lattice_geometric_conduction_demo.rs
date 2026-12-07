@@ -7,7 +7,7 @@
 //! Run with:
 //!   cargo run --example lattice_geometric_conduction_demo -p ra-thor-quantum-swarm-orchestrator
 //!
-//! AG-SML v1.0 | ONE Organism geometric spine in action
+//! AG-SML v1.2 | ONE Organism geometric spine in action
 
 use lattice_conductor::{
     LatticeConductor, RealEstateOffer, Valence,

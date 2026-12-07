@@ -2,7 +2,7 @@
 // Resonance Gear Particle System — Powrush RBE
 // Eternal Autonomous Iteration v14.5.2 — PATSAGi Council Priority #4: Epigenetic + Geometric Feedback Loops + RREL Hook Completion
 // Builds on consolidated PR #192/#193/#194 foundation. Long-lived iteration branch for PR #195.
-// AG-SML v1.0 | TOLC 8 aligned | ONE Organism visual resonance | Mercy-gated evolution
+// AG-SML v1.2 | TOLC 8 aligned | ONE Organism visual resonance | Mercy-gated evolution
 //
 // v14.5 Canonical Integration:
 // Now wired to geometric-intelligence::EpigeneticModulation and layer transition logic.

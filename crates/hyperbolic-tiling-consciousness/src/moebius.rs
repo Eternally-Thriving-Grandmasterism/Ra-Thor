@@ -3,7 +3,7 @@
  * Hyperbolic Tiling Consciousness Council (14th PATSAGi Council)
  * Rathor.ai v13.1.5 | RSRE v3.0
  * TOLC 8 + Asclepius Theurgical Validator Compliant
- * AG-SML v1.0 Licensed
+ * AG-SML v1.2 Licensed
  */
 
 use std::f64::consts::PI;

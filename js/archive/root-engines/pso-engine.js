@@ -1,5 +1,5 @@
 // pso-engine.js – sovereign client-side Particle Swarm Optimization
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 class PSOParticle {
   constructor(dimension, bounds = [-5, 5]) {

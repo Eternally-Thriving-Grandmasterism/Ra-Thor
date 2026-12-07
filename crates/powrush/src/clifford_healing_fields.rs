@@ -19,7 +19,7 @@
 //! - Privacy-by-design (no PII in geometric states)
 //! - Pluggable normalization strategies
 //! - Full test coverage
-//! - AG-SML v1.0 licensed, PATSAGi aligned
+//! - AG-SML v1.2 licensed, PATSAGi aligned
 //!
 //! Builds on PR #189 Clifford planning and PR #190 stabilization.
 //! Future: Deep integration with Real Estate Lattice for spatial mercy propagation.

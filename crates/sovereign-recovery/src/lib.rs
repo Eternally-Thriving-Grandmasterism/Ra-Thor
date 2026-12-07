@@ -3,7 +3,7 @@
 //! Packaged from root `sovereign_recovery_protocol_v1.rs`.
 //! Standalone-compilable: no circular deps on organism / kardashev / transfer harness.
 //!
-//! AG-SML v1.0 | TOLC 8 + 7 Living Mercy Gates
+//! AG-SML v1.2 | TOLC 8 + 7 Living Mercy Gates
 
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;

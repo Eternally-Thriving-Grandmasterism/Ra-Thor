@@ -7,7 +7,7 @@
 //!
 //! Living Cosmic Tick aligned. Used by Genesis Gate v2 and Self-Evolving Mercy Core.
 //! Contact: info@Rathor.ai
-//! AG-SML v1.0
+//! AG-SML v1.2
 
 use tracing::{info, warn};
 

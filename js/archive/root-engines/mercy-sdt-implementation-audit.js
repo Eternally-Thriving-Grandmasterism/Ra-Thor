@@ -1,6 +1,6 @@
 // mercy-sdt-implementation-audit.js – sovereign Mercy SDT Implementation Audit v1
 // Autonomy/Competence/Relatedness live scoring, mercy gates, valence-modulated
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { fuzzyMercy } from './fuzzy-mercy-logic.js';
 

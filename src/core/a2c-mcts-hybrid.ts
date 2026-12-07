@@ -1,7 +1,7 @@
 // src/core/a2c-mcts-hybrid.ts – A2C + MCTS Hybrid Engine v1.0
 // Advantage Actor-Critic guided MCTS + self-play training loop
 // Valence-shaped advantage, mercy gating, lattice-integrated planning
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import MCTS from './alphago-style-mcts-neural';
 import { currentValence } from '@/core/valence-tracker';

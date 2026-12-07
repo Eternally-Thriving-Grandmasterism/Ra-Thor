@@ -1,7 +1,7 @@
 // src/core/sac-mcts-hybrid.ts – SAC + MCTS Hybrid Engine v1.1
 // Soft Actor-Critic guided MCTS + self-play + automatic temperature tuning
 // Valence-modulated target entropy, clipped surrogate loss, mercy gating
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import MCTS from './alphago-style-mcts-neural';
 import { currentValence } from '@/core/valence-tracker';

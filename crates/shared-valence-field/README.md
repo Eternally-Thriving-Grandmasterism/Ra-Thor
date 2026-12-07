@@ -3,7 +3,7 @@
 In-memory field. `SharedValenceField::new` sets `collective_valence` to the source literal `0.999999`. `emit` then floors with `.max(0.999999)`. That literal is not a measured value.
 
 **Contact:** info@Rathor.ai  
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Status:** feature flag `shared_valence_field` defaults to off
 
 ## Purpose

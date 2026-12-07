@@ -10,7 +10,7 @@
 //! All violations route through PATSAGi Councils + 7 Living Mercy Gates.
 //! Monotonic mercy strengthening enforced.
 //!
-//! Part of internal development PR. AG-SML v1.0.
+//! Part of internal development PR. AG-SML v1.2.
 
 use mercy_gating_runtime::{MercyGatingRuntime, MercyGate};
 use crate::pathology_detection::PathologyDetectionEngine;

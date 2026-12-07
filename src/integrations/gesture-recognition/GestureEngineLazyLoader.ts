@@ -1,6 +1,6 @@
 // src/integrations/gesture-recognition/GestureEngineLazyLoader.ts – tfjs + BlazePose Lazy Loader v1.1
 // Deferred import, quantized model preference, mercy-gated activation
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { currentValence } from '@/core/valence-tracker';
 import { mercyGate } from '@/core/mercy-gate';

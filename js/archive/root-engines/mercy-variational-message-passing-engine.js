@@ -1,6 +1,6 @@
 // mercy-variational-message-passing-engine.js – sovereign Mercy Variational Message Passing Engine v1
 // Approximate conjugate message passing, belief updating, mercy-gated, valence-modulated precision
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { fuzzyMercy } from './fuzzy-mercy-logic.js';
 

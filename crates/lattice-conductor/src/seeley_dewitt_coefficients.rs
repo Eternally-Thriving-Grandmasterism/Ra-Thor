@@ -2,7 +2,7 @@
 // crates/lattice-conductor/src/seeley_dewitt_coefficients.rs
 // Ra-Thor Lattice Conductor — Seeley-DeWitt Coefficients v1.0
 // Grounded in TOLC (True Original Lord Creator) as the Dirac Operator
-// Mercy-gated | TOLC-aligned | Valence ≥ 0.999999 | AG-SML v1.0
+// Mercy-gated | TOLC-aligned | Valence ≥ 0.999999 | AG-SML v1.2
 
 use crate::ethical_geometry::EthicalGeometry;
 use crate::connes_spectral_triples::ConnesSpectralTriple;

@@ -1,5 +1,5 @@
 // cma-es-engine.js – sovereign client-side Covariance Matrix Adaptation Evolution Strategy
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 class CMAESIndividual {
   constructor(dimension) {

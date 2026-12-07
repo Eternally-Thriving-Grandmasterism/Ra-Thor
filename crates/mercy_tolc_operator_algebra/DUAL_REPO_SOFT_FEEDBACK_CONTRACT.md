@@ -2,7 +2,7 @@
 
 **Ra-Thor** `mercy_tolc_operator_algebra` ≥ v0.5.18  
 **Powrush-MMO** `RaThorBridge` ≥ v18.29 · orchestrator ≥ v21.88.13  
-**License:** AG-SML v1.0 · **Contact:** info@Rathor.ai
+**License:** AG-SML v1.2 · **Contact:** info@Rathor.ai
 
 ## Sealed event (hard contract — do not rename fields)
 

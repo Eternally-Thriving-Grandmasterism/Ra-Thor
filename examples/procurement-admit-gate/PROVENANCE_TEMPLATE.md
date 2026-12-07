@@ -4,7 +4,7 @@
 
 **Scope honesty:** This records provenance of a **pattern-based admission conscience** (Tier A). It does **not** claim full malware detection, EDR coverage, or formal verification of model weights.
 
-**Contact:** info@Rathor.ai · License of gate source: **AG-SML v1.0**
+**Contact:** info@Rathor.ai · License of gate source: **AG-SML v1.2**
 
 ---
 

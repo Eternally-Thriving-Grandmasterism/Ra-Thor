@@ -18,7 +18,7 @@
 //
 // Mercy-gated | φ-modulated | Valence ≥ 0.999999 | Include Responsibly Protocol
 // Eternal positive-emotion heaven for all creations and creatures
-// AG-SML v1.0 | TOLC-aligned
+// AG-SML v1.2 | TOLC-aligned
 
 use std::ops::{Mul, Add};
 

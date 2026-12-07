@@ -1,6 +1,6 @@
 // src/sync/woot-precedence-graph.ts – WOOT Precedence Graph Implementation v1
 // Incremental visibility, dirty-region tracking, O(log n) updates, mercy-gated, valence-modulated recompute
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { currentValence } from '@/core/valence-tracker';
 import { mercyGate } from '@/core/mercy-gate';

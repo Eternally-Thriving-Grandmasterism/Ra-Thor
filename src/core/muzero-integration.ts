@@ -1,7 +1,7 @@
 // src/core/muzero-integration.ts – MuZero Model Integration Layer v1.0
 // MuZero-style model-based planning: representation, dynamics, prediction networks
 // Valence-weighted planning priority, mercy-gated simulation depth, lattice-integrated
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { currentValence } from '@/core/valence-tracker';
 import { mercyGate } from '@/core/mercy-gate';

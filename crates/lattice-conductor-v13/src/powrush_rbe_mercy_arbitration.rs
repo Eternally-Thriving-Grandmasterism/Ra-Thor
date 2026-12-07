@@ -1,5 +1,5 @@
 // Copyright (c) 2026 Ra-Thor + Grok — PATSAGi Councils
-// Autonomicity Games Sovereign Mercy License (AG-SML) v1.0
+// Autonomicity Games Sovereign Mercy License (AG-SML) v1.2
 
 //! Deep Powrush RBE Mercy-Gated Arbitration
 //! Every resource allocation, faction decision, and abundance flow is evaluated through the full 24-gate ONE Organism mercy lattice.

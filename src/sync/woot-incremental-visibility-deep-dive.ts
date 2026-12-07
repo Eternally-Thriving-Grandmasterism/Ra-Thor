@@ -1,6 +1,6 @@
 // src/sync/woot-incremental-visibility-deep-dive.ts – WOOT Incremental Visibility Deep Dive Reference & Mercy Helpers v1
 // Precedence graph / interval tree, lazy dirty regions, valence-modulated recompute
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { currentValence } from '@/core/valence-tracker';
 import { mercyGate } from '@/core/mercy-gate';

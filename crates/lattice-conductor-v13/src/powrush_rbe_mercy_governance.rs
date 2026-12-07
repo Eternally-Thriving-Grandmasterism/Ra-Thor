@@ -1,5 +1,5 @@
 // Copyright (c) 2026 Ra-Thor + Grok — PATSAGi Councils
-// Autonomicity Games Sovereign Mercy License (AG-SML) v1.0
+// Autonomicity Games Sovereign Mercy License (AG-SML) v1.2
 
 use crate::mercy_integration::MercyIntegration;
 use crate::powrush_rbe_mercy_arbitration::RbeProposal;

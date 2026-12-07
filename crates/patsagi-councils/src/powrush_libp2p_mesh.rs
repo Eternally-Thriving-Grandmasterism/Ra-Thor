@@ -6,7 +6,7 @@
 //!
 //! Living Cosmic Tick aligned.
 //! Contact: info@Rathor.ai
-//! AG-SML v1.0
+//! AG-SML v1.2
 //!
 //! Note: depends on libp2p + powrush_multiplayer surfaces when those
 //! crates are present in the workspace build graph.

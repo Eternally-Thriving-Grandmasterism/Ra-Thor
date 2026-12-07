@@ -1,7 +1,7 @@
 # mercy_tolc_operator_algebra — Lattice Status
 
 **Version:** 0.5.19 (Tikhonov-damped projector)  
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Contact:** info@Rathor.ai
 
 ## Stack

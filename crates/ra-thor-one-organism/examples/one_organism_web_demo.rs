@@ -3,7 +3,7 @@
 //! Run:
 //!   cargo run -p ra-thor-one-organism --example one_organism_web_demo --features web-demo
 //!
-//! AG-SML v1.0 | TOLC 8 | Cosmic Loop is MANDATORY IDENTITY.
+//! AG-SML v1.2 | TOLC 8 | Cosmic Loop is MANDATORY IDENTITY.
 //! Contact: info@Rathor.ai
 
 use axum::{

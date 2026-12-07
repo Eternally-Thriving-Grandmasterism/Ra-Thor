@@ -1,6 +1,6 @@
 //! crates/powrush/src/npc/relationship.rs
 //! Production-grade Relationship & Reputation System for Powrush NPCs
-//! Mercy, Ascension, and TOLC as first-class modifiers | v1.0 | AG-SML v1.0
+//! Mercy, Ascension, and TOLC as first-class modifiers | v1.0 | AG-SML v1.2
 
 use serde::{Serialize, Deserialize};
 

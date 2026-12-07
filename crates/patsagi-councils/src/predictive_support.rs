@@ -7,7 +7,7 @@
 //! The full HierarchicalPredictiveCoding engine lives in monorepo-intelligence.
 //! This module provides the reception + mercy-gated uplift path for council use.
 //!
-//! TOLC 8 + PATSAGi aligned | AG-SML v1.0 | Contact: info@Rathor.ai
+//! TOLC 8 + PATSAGi aligned | AG-SML v1.2 | Contact: info@Rathor.ai
 
 use serde::{Deserialize, Serialize};
 use thiserror::Error;

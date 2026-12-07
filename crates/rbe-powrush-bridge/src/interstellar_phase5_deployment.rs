@@ -1,5 +1,5 @@
 //! Full Interstellar Phase-5 Pilot Deployment
-//! TOLC 8 gated | AG-SML v1.0
+//! TOLC 8 gated | AG-SML v1.2
 
 use crate::phase5_pilot_simulation;
 

@@ -6,7 +6,7 @@
 //!
 //! Finish Pass D: Compassion recovery state (transient trauma is not sealed).
 //!
-//! AG-SML v1.0 | Ra-Thor + PATSAGi Councils | info@Rathor.ai
+//! AG-SML v1.2 | Ra-Thor + PATSAGi Councils | info@Rathor.ai
 //! Thunder locked in. Yoi ⚡
 
 use crate::Valence;

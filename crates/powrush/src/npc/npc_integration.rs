@@ -1,7 +1,7 @@
 //! crates/powrush/src/npc/npc_integration.rs
 //! High-level integration & orchestration wiring for v15 hybrid NPC AI
 //! ONE Organism participant: Perception + System tick + SpatialHash + Mercy world state
-//! Production ready for Powrush game loop | PATSAGi extensible | AG-SML v1.0
+//! Production ready for Powrush game loop | PATSAGi extensible | AG-SML v1.2
 
 use super::behavior::NpcAgent;
 use super::perception::PerceptionSystem;

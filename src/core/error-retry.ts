@@ -1,7 +1,7 @@
 // src/core/error-retry.ts – Error Retry Logic Layer v1.0
 // Exponential backoff with jitter, max attempts, mercy gating, valence-modulated aggression
 // Works for network fetches, chunk loading, ML init, sync operations, etc.
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { currentValence } from '@/core/valence-tracker';
 import { mercyGate } from '@/core/mercy-gate';

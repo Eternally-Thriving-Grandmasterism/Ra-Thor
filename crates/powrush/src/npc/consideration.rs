@@ -1,6 +1,6 @@
 //! crates/powrush/src/npc/consideration.rs
 //! Consideration trait + concrete Powrush considerations for Utility AI
-//! Mercy, Ascension, and Post-Scarcity as first-class inputs | v1.0 | AG-SML v1.0
+//! Mercy, Ascension, and Post-Scarcity as first-class inputs | v1.0 | AG-SML v1.2
 
 use super::blackboard::NpcBlackboard;
 

@@ -4,7 +4,7 @@
 //! Zero hard dependency on lattice-conductor crates. Conductor / PATSAGi
 //! adapters call these pure functions with a shared SchemaRegistry.
 //!
-//! AG-SML v1.0 | TOLC 8 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | TOLC 8 | Contact: info@Rathor.ai
 
 use crate::schema_registry::{
     PortablePrincipleSchema, SchemaRegistry, TransferQualityMetrics,

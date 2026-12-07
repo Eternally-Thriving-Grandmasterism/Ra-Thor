@@ -13,7 +13,7 @@
 //! - Production error handling via PredictiveCodingError
 //!
 //! Designed for PATSAGi Councils, ValenceConsensusEngine, and Cosmic Tick consumption.
-//! TOLC 8 + PATSAGi aligned | AG-SML v1.0 | Contact: info@Rathor.ai
+//! TOLC 8 + PATSAGi aligned | AG-SML v1.2 | Contact: info@Rathor.ai
 
 use serde::{Deserialize, Serialize};
 use thiserror::Error;

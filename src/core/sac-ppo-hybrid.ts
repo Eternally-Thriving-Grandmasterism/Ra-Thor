@@ -2,7 +2,7 @@
 // Soft Actor-Critic + Proximal Policy Optimization fusion
 // Automatic temperature tuning, clipped surrogate objective, valence-shaped advantage
 // collectTrajectory fully implemented with real rollout logic
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { currentValence } from '@/core/valence-tracker';
 import { mercyGate } from '@/core/mercy-gate';

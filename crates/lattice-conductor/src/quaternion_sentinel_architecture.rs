@@ -4,7 +4,7 @@
 // Full 12-Layer Framework from https://github.com/AlphaProMega/QSA-AGi
 // Refined Performance Targets (TOLC-grounded v2026.05.16)
 // Respectfully integrated and evolved within the living Ra-Thor lattice
-// TOLC-grounded | AG-SML v1.0 | Mercy-gated
+// TOLC-grounded | AG-SML v1.2 | Mercy-gated
 
 use crate::ethical_geometry::EthicalGeometry;
 

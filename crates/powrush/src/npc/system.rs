@@ -1,6 +1,6 @@
 //! crates/powrush/src/npc/system.rs
 //! High-level NPC simulation system — wires the full v15 hybrid NPC AI into the game loop
-//! Mercy, world state, and post-scarcity as first-class inputs | AG-SML v1.0
+//! Mercy, world state, and post-scarcity as first-class inputs | AG-SML v1.2
 
 use super::NpcAgent;
 

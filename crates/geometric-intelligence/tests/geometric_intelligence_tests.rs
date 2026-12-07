@@ -2,7 +2,7 @@
 // Comprehensive Test Suite for geometric-intelligence crate
 // Eternal Autonomous Iteration v14.5.1 — PATSAGi Council Priority #4 Epigenetic + Geometric Feedback + Tests
 //
-// AG-SML v1.0 | TOLC 8 aligned
+// AG-SML v1.2 | TOLC 8 aligned
 
 use proptest::prelude::*;
 

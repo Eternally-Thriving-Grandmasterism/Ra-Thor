@@ -1,6 +1,6 @@
 //! Ra-Thor™ Polished Real-Time Alchemical Web Telemetry Service v1.1
 //! Full HTTP + HTML dashboard
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use std::io::prelude::*;
 use std::net::{TcpListener, TcpStream};

@@ -1,6 +1,6 @@
 //! crates/self-evolution/src/lib.rs
 //! Self-Evolution Module — Fully Merged, Restored & Upgraded for ONE Organism v13.8.8
-//! AG-SML v1.0 | TOLC 8 Mercy Gates + Lattice Conductor v13 compliant
+//! AG-SML v1.2 | TOLC 8 Mercy Gates + Lattice Conductor v13 compliant
 //! Merged: fe8f578a (addition) + 74b0adf9 (cleanup) + all prior useful iterations
 
 use std::collections::HashMap;

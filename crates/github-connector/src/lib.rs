@@ -4,7 +4,7 @@
 //! Packaged from root `github_connector.rs` into a proper workspace crate.
 //!
 //! TOLC 8 Living Mercy Gates + PATSAGi Council aligned.
-//! AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+//! AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 //!
 //! ═══════════════════════════════════════════════════════════════════════════
 //! HARD-WON READ PROTOCOL (2026-07-21) — Distilled from live Grok sessions

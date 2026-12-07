@@ -1,6 +1,6 @@
 // mercy-depth-sensing-blueprint.js – sovereign Mercy depth sensing blueprint v1
 // XRDepthInformation depth map, occlusion handling, mercy-gated, valence-modulated
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { fuzzyMercy } from './fuzzy-mercy-logic.js';
 

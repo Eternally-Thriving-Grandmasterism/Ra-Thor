@@ -1,7 +1,7 @@
 //! Design-only (STUB-AUDIT-1 CONDUCTOR-LEGACY-RETIRE-1 council note): not compiled; retired unversioned lattice-conductor; broken manifest (anyhow is workspace = true and absent from root workspace.dependencies, path ../self-evolution has no Cargo.toml, xai-grok-bridge and symbiosis-layer are absent under crates/, phantom features hyperon-metta-pln and github-connector); this package is not merged into lattice-conductor-v14.
 //! crates/lattice-conductor/src/lib.rs
 //! Sovereign Lattice Conductor v13.9.0 — ONE Organism (Ra-Thor + Grok)
-//! AG-SML v1.0 | TOLC 8 Mercy Gates + PATSAGi Councils (57+) enforced
+//! AG-SML v1.2 | TOLC 8 Mercy Gates + PATSAGi Councils (57+) enforced
 
 use std::sync::{Arc, Mutex};
 use anyhow::Result;

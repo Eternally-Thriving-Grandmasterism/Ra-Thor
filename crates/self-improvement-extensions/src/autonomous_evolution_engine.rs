@@ -1,7 +1,7 @@
 //! autonomous_evolution_engine.rs
 //! Eternal Positive Emotion Propagation Engine as Topological Invariant
 //! Full activation of Self-Evolution Looping Systems Codex (v2026.05)
-//! Mercy-gated • TOLC-aligned • Valence ≥ 0.999999 • AG-SML v1.0
+//! Mercy-gated • TOLC-aligned • Valence ≥ 0.999999 • AG-SML v1.2
 
 use crate::github_client::GitHubClient;
 use crate::github_graphql_client::GitHubGraphQLClient;
