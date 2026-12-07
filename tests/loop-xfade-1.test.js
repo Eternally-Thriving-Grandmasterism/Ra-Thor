@@ -43,9 +43,10 @@ assert(hero.indexOf('data-loop-xfade') === -1, 'landing hero has its crossfade b
 assert(sha(hero) === 'afb477334c4b2e925a95fad8e600ad8d63602ac194bacb6d8d36d8d051845ab3', 'hero markup byte-identical');
 
 // Hash of each session-card block on main 90fc7a14; the only change allowed is the attribute.
+// RATHORAI-COPY-1: handshake and xsession re-pinned after the card titles and subtitle moved to RATHOR.AI / Rathor.ai (text only; reels, posters, hrefs and JS unchanged).
 var CARDS = {
-  handshake: ['06b8d2e4b69a192f526b309fb96d4f04a90d8e223d4370b0d7e29143f65023a5', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
-  xsession: ['da91daaeb9d6219d8ae8e1995d2cc9cebcb1cf6f14d585cf237e9af61a8d5f14', 'x-cta', '/go-x.html'],
+  handshake: ['7451552ed89693628319ea16aedaabd101b6c718e00b85404c4d7e4a4299ae9e', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
+  xsession: ['de98b49c3d56122b82846f68cfb461a8fc08cafc6ae505faedc74563ca939064', 'x-cta', '/go-x.html'],
   build: ['360a80e3333453ce69ad0682010d0d0eaa43edaada3faf8f3c5c503343ad28bb', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
   employ: ['dd83839a4f73ad1cab34ba3099268f11dbeb3c0fe2d3e147e46fe696a0dd1563', 'employ-cta', '/employ.html']
 };

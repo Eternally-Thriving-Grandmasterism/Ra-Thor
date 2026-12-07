@@ -1,9 +1,9 @@
 /* sw.js — Ra-Thor vanilla offline worker
- * Workspace 14.15.6 · LOCK 20261205b · i18n pack token 20260924a
+ * Workspace 14.15.6 · LOCK 20261207a · i18n pack token 20260924a
  * Pass-through documents. Fetch handler present for Chrome installability.
  * Contact: info@Rathor.ai
  */
-var LOCK = '20261205b'; /* LIGHT-PALETTE-2: bumped 2026-12-05 — refresh cached light-mode CSS after lighter text and focus outlines (was 20261205a) */
+var LOCK = '20261207a'; /* RATHORAI-COPY-1: bumped 2026-12-07 — refresh cached pages, manifest and en.js after the Rathor.ai name change (was 20261205b) */
 var CACHE = 'rathor-core-' + LOCK;
 var PRECACHE = [
   '/', '/index.html', '/chat.html', '/contact.html', '/privacy.html', '/licence.html',

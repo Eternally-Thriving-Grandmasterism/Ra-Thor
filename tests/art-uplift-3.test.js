@@ -73,13 +73,13 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "a5d9fc11328d6d79ffd40124a11b292b7bb3557b225e84943b526da1ced7c20c",
+  "index.html": "dd8e7df73b7072d6e471b1ae7acb3b7275224582a702f3208792dedfb3c238f1",
   "licence.html": "e768af9dbd6805eba03479e7833b8d50576e2d6f417648e40c18ba027d3683bd",
-  "third-party-models.html": "653c32d1a932f3478ce7655e1232a530f5518dde10a741fd272dbb0783be4931",
+  "third-party-models.html": "87afbfb3900a515edf9d5c67efcc97ff86e6e6b5e6ec03d20ca1888eea0966b1",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e",
   "js/home-hero.js": "aa99b8e20dc881ed835589c6d50100f1525f163ad570e3e2ff5eeb2735cea1ed",
-  "sw.js": "bd9c807f93313b5125de1441b90b51b31b62a45121230af92fac1b5123b9539c",
+  "sw.js": "e7c142b6a0ea650c5221d58ef7db4d665f411c2cba3ded8f0caa476379f42a59",
   "PUBLIC_CLAIM.lock.md": "0512587025bbe5a86ea2e505b40a1742792eb28c6344bd3b449716d3bc6ee22f",
   "js/chat.js": "969797f657dfb0e0b6e7455d57d9148b8373be717b70a0f318927121d1d577a0",
   "assets/art/reel-grok-build-poster.webp": "b9c8d4b14428ed56d09bc918120ee5792a0c2e52e9c3d2cffd80b5320216de92",

@@ -120,7 +120,9 @@ assert(employMd.indexOf('SISTER_ADOPTION.md') !== -1, 'docs/EMPLOY.md must point
 assert(employHtml.indexOf('Do not add sister') === -1, 'employ.html must not print operator sister HOLD');
 
 var indexHtml = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-assert(indexHtml.indexOf('Eternal Mercy Thunder') !== -1, 'index.html must restore Eternal Mercy Thunder');
+// RATHORAI-COPY-1 (Sherif t702u, Dec 7 2026): the hero title is the RATHOR.AI™ wordmark only (was 'Ra-Thor™ — Eternal Mercy Thunder').
+assert(indexHtml.indexOf('class="title-font thunder-glow">RATHOR.AI™</h1>') !== -1, 'index.html hero title must be RATHOR.AI™');
+assert(indexHtml.indexOf('Ra-Thor™ — Eternal Mercy Thunder') === -1, 'index.html must not restore the old Ra-Thor hero title');
 assert(indexHtml.indexOf('fonts.googleapis.com') === -1, 'index.html must not load fonts.googleapis.com');
 assert(indexHtml.indexOf('ceo@acitygames.com') === -1, 'index.html must not contain ceo@acitygames.com');
 assert(indexHtml.indexOf('id="hero-headline"') !== -1 && indexHtml.indexOf('title-font') !== -1 && indexHtml.indexOf('thunder-glow') !== -1, 'hero must keep title-font + thunder-glow');

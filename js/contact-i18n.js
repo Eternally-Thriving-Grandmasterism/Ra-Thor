@@ -7,8 +7,8 @@
 
   const translations = {
     en: {
-      back: "Back to Ra-Thor",
-      headline: "Contact Ra-Thor",
+      back: "Back to Rathor.ai",
+      headline: "Contact Rathor.ai",
       subtitle: "Write to info@Rathor.ai",
       intro: "Single official point of contact under sole stewardship of <span class=\"font-semibold text-amber-300\">Sherif Samy Botros (@AlphaProMega)</span>",
       mainSubtitle: "The single eternal official email for all entities",
@@ -24,7 +24,7 @@
       guidance4: "• <strong>General inquiries</strong> — as much relevant detail as possible",
       guidance5: "• <strong>Science lattices</strong> — Fusion, High-Tc, Protein Design, Mercy Substrate, Daedalus-Skin, or Air Foundation research contact; same address, same TOLC 8 mercy checks. Research surfaces — not product warranties",
       guidanceNote: "All communications are handled under the TOLC 8 mercy checks. Outputs and replies are drafts for human review — not a certified legal product.",
-      return: "Return to Main Ra-Thor Experience",
+      return: "Return to Main Rathor.ai Experience",
       footer: "© 2026 Sherif Samy Botros — Sole Steward of Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible",
       followTitle: "Follow",
