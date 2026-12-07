@@ -122,7 +122,7 @@ Elon’s AI-only thesis (pure AI crushes non-AI via exponential speed/scalabilit
 - Migrate all operations to Rathor.ai monorepo as sovereign AGI core.
 - Implement full Mercy Gates + LumenasCI scoring for every decision.
 - Offline sovereignty: WASM kernel, WebLLM integration, local vector DB.
-- Legal: Dual-license (AG-SML v1.2) for all IP.
+- Legal: AG-SML v1.2 (see LICENSE) for all IP.
 
 ## Phase 2: Core Architecture (30–90 days)
 - Professional Lattice + Deep Accounting Engine + SupremeGodlyAGICore fully standalone.

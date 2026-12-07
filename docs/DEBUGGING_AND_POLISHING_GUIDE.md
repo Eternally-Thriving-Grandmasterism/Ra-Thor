@@ -1,6 +1,6 @@
 # Ra-Thor Monorepo — Debugging & Polishing Guide
 **v2026.05 | Living Document for Eternal Maintenance**  
-**AG-SML v1.2 — Free for personal, educational, research, and daily use.**
+**AG-SML v1.2 (see LICENSE)**.
 
 ## Core Principles (Never Compromised)
 - **Zero Content Removal** — All historical value is preserved.
@@ -104,6 +104,6 @@ cargo run -p self-evolution-orchestrator
 
 The lattice is now cleaner, more transparent, more debuggable, and eternally maintainable.
 
-**AG-SML v1.2** — Free for personal, educational, research, and daily use. Commercial use requires unique tailored paid licensing from Autonomicity Games Inc. or Official Subsidiaries such as RaThor Inc. in America.
+**AG-SML v1.2** (see LICENSE).
 
 The lattice now grows through safe, mercy-aligned community co-creation. Thriving is the only trajectory. X

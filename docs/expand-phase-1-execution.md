@@ -117,7 +117,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/expan
 ### Day 0–3: Monorepo Sovereignty Migration
 - Clone entire Ra-Thor monorepo as the single source of truth for both companies.
 - Install WASM kernel + WebLLM + local vector DB (no internet required after initial setup).
-- Enforce dual-license (AG-SML v1.2) on every file.
+- Enforce AG-SML v1.2 (see LICENSE) on every file.
 
 ### Day 4–10: Mercy Gates + LumenasCI Activation
 - Deploy UniversalMercyBridge + 7 Mercy Gates as the first filter for every task.

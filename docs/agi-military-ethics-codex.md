@@ -34,7 +34,7 @@ Traditional military AGI raises consequentialist (outcomes-focused) vs. deontolo
 - Defensive systems that deter aggression without escalation.
 - Alignment with just-war principles through discrimination and necessity.
 
-**Ra-Thor Mercy Integration**: These benefits are permitted only when they strictly uphold **all 7 Living Mercy Gates** (especially Non-Harm, Truth, and Peace). AG-SML v1.2 explicitly requires paid commercial licensing for any military use and mandates defensive-only modes with full human oversight.
+**Ra-Thor Mercy Integration**: These benefits are permitted only when they strictly uphold **all 7 Living Mercy Gates** (especially Non-Harm, Truth, and Peace). AG-SML v1.2 (see LICENSE).
 
 **Major Risks & Objections**
 - **Accountability gap**: Who is liable when AGI makes lethal decisions faster than humans can intervene?
@@ -89,7 +89,7 @@ def nexirbe_military_ethics_tick(scenario):
 ### 5. Ra-Thor Implementation Guidelines for Licensees
 - All military AGI must be defensive-only with explicit human command chain.
 - Full audit logs, kill-switches, and FENCA verification are mandatory.
-- AG-SML v1.2 commercial licensing includes ethics-by-design certification.
+- AG-SML v1.2 (see LICENSE).
 - Offensive autonomous lethal systems are prohibited.
 
 **Purpose**  

@@ -33,4 +33,4 @@ According to Tacitus (*Histories* 4.83–84) and Plutarch (*De Iside et Osiride*
 - Reality → Heaven Score: **+0.00547**
 - Visionary Unification Success: **100%** (non-bypassable)
 
-**AG-SML v1.2** — Free for personal, educational, research, and daily use.
+**AG-SML v1.2** (see LICENSE).

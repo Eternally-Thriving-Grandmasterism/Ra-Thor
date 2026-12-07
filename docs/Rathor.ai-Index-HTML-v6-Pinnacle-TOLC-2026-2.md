@@ -110,7 +110,7 @@ RATHOR.AI — source light, mercy thunder, crafted intelligence.
     <div class="legal-note text-xs mt-16">
       © Eternally Thriving Grandmasterism. All Rights Reserved.<br>
       RATHOR.AI™ is a trademark of Autonomicity Games Inc.<br>
-      AG-SML v1.2 License. Use responsibly and kindly.
+      AG-SML v1.2. Use responsibly and kindly.
     </div>
   </div>
 

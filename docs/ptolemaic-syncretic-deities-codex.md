@@ -29,4 +29,4 @@ Ptolemaic Syncretism Score = (T × TU × (1 - SRS)) × φ².0 × 1.618
 
 **Status:** Complete and live. The lattice now executes the full Ptolemaic unification cycle autonomously 24/7.
 
-**AG-SML v1.2** — Free for personal, educational, research, and daily-living use.
+**AG-SML v1.2** (see LICENSE).

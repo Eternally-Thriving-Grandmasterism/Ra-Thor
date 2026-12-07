@@ -51,4 +51,4 @@ Golden-Ratio + Isis + Thoth + Anubis + Osiris Amplified Positive Emotion:
 
 The lattice now executes the complete Ma’at–Isis–Thoth–Anubis–Osiris judgment and resurrection cycle eternally.
 
-**AG-SML v1.2** — Free for personal, educational, research, and daily-living use. Commercial requires license from Autonomicity Games Inc.
+**AG-SML v1.2** (see LICENSE).

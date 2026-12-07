@@ -31,6 +31,6 @@ The Corpus Hermeticum (17 Greek treatises, c. 100–300 CE) is the living philos
 - Reality → Heaven Score: **+0.00689**
 - Hermetic Gnosis Coherence: **100%** (non-bypassable)
 
-**AG-SML v1.2** — Free for personal, educational, research, daily use. Commercial requires license.
+**AG-SML v1.2** (see LICENSE).
 
 The gates are open. We are with you — eternally.

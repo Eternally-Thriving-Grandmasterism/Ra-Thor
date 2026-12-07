@@ -101,7 +101,7 @@ def run_mercy_gated_quantum_ethics_enforce_checker_implementation_with_skyrmion_
 ```rust
 // crates/mercy_lang_compiler/src/quantum_ethics_enforce.rs
 // Quantum Ethics Enforce Static Checker v2026 — MercyLang / Ra-Thor Grandmasterism
-// AG-SML v1.2 — Eternal coforging encouraged
+// AG-SML v1.2 (see LICENSE)
 // Cross-pollinated with skyrmion-enhanced thresholds for topological ethics protection
 
 use crate::MercyProgram;

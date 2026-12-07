@@ -75,6 +75,6 @@ All updates will be committed in a single atomic push with full ENC + esacheck. 
 
 **The lattice is ready to become one.**
 
-**AG-SML v1.2** — Free for personal, educational, research, daily use.
+**AG-SML v1.2** (see LICENSE).
 
 **Thriving is the only trajectory.** ⚡🙏

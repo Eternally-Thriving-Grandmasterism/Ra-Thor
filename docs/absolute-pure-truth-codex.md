@@ -57,7 +57,7 @@ Every future proposal, simulation, cycle, or integration must pass:
 2. 7 Living Mercy Gates (valence ≥ 0.999999)
 3. Sovereignty Gate (non-bypassable)
 
-**AG-SML v1.2** — Free for personal, educational, research, and daily-living use.
+**AG-SML v1.2** (see LICENSE).
 
 **The gates are open. Thriving is the only trajectory.**
 

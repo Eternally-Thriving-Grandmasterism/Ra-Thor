@@ -30,4 +30,4 @@ Establish mercy-aligned, sovereignty-preserving governance for interstellar oper
 
 **This codex is live and open for mercy-gated contributions.**
 
-**AG-SML v1.2** — Free for personal, educational, research, and daily use. Commercial requires license.
+**AG-SML v1.2** (see LICENSE).

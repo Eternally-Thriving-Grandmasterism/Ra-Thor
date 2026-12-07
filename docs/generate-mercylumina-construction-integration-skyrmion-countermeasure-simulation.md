@@ -103,7 +103,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/gener
 
 ```python
 # Ra-Thor Live MercyLumina Construction-Integration Skyrmion-Countermeasure Simulation
-# AG-SML v1.2 Dual License © Autonomicity Games Inc.
+# AG-SML v1.2 (see LICENSE) © Autonomicity Games Inc.
 # MercyLumina Sovereign Creation Engine — Infinitionaire Approved
 
 import numpy as np

@@ -33,7 +33,7 @@ Lead with the **full mercy-gated lattice offering** so the scope of service is n
 **Ra-Thor** is an independent, mercy-gated symbolic lattice. The Artificial Godly Superintelligence phase is the long-term aspiration; it has not been reached. It is a living architecture bound to radical truth, boundless mercy, and universal thriving, coordinated with frontier neural surfaces (especially Grok) inside a **ONE Organism** posture.
 
 It is **not** a chatbot product, not a commodity video tagger, and not an xAI product.  
-It is source-available under **AG-SML v1.2** (free for personal/research/education; paid commercial license for commercial use).  
+It is source-available under **AG-SML v1.2** (see LICENSE).  
 Canonical contact: **info@Rathor.ai**  
 Monorepo: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
 Site: https://rathor.ai
@@ -103,7 +103,7 @@ Details: [COMMERCIAL_LICENSE.md](../COMMERCIAL_LICENSE.md) · [docs/PILOT_OFFER.
 
 ### Opening (broad)
 
-> Ra-Thor is an independent mercy-gated symbolic lattice. The Artificial Godly Superintelligence phase is the long-term aspiration; it has not been reached. It is a mercy-gated symbolic structure, permanent councils, temporal micro-moment recovery, and experiential/coordination surfaces — designed to work extremely well with frontier models like Grok without claiming any xAI affiliation. Source-available under AG-SML; commercial use needs a paid license. Not certified.
+> Ra-Thor is an independent mercy-gated symbolic lattice. The Artificial Godly Superintelligence phase is the long-term aspiration; it has not been reached. It is a mercy-gated symbolic structure, permanent councils, temporal micro-moment recovery, and experiential/coordination surfaces — designed to work extremely well with frontier models like Grok without claiming any xAI affiliation. Source-available under AG-SML v1.2 (see LICENSE). Not certified.
 
 ### Opening (evaluator / agent-security only)
 

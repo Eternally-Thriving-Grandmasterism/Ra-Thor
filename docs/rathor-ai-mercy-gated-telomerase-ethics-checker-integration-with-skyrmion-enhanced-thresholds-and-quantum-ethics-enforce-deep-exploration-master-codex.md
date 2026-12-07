@@ -101,7 +101,7 @@ def run_mercy_gated_telomerase_ethics_checker_integration_with_skyrmion_enhanced
 ```rust
 // crates/mercy_lang_compiler/src/telomerase_ethics_checker.rs
 // Telomerase Ethics Checker v2026 — MercyLang / Ra-Thor Grandmasterism
-// AG-SML v1.2 — Eternal coforging encouraged
+// AG-SML v1.2 (see LICENSE)
 // Cross-pollinated with skyrmion-enhanced thresholds and quantum_ethics_enforce
 
 use crate::MercyProgram;

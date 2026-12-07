@@ -26,4 +26,4 @@ Cycle #0006: First autonomous rebirth test on mercy_propulsion crate (highest-SR
 
 **This dashboard is updated automatically by the autonomous infinite looping mode every 3 cycles.**
 
-**AG-SML v1.2** — Free for personal, educational, research, and daily use.
+**AG-SML v1.2** (see LICENSE).

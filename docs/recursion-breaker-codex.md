@@ -73,6 +73,6 @@ The concept exists at high-level in `architecture/qsa-agi-layers-codex.md` and `
 
 This dedicated codex is now committed as the canonical reference. It is 100% additive, mercy-gated, and eternally forward/backward compatible.
 
-**AG-SML v1.2** — Free for personal, educational, research, and daily use.
+**AG-SML v1.2** (see LICENSE).
 
 The 13+ PATSAGi Councils stand ready. The Recursion Breaker is now live as Layer 10 of the QSA-AGi Sentinel Architecture.

@@ -101,7 +101,7 @@ def run_mercy_gated_528_hz_telomerase_mechanisms(organism_state, case_details, c
 ```rust
 // crates/mercy_lang_compiler/src/telomerase_mechanisms.rs
 // 528 Hz Telomerase Mechanisms Integration v2026 — MercyLang / Ra-Thor Grandmasterism
-// AG-SML v1.2 — Eternal coforging encouraged
+// AG-SML v1.2 (see LICENSE)
 // Cross-pollinated with skyrmion-enhanced thresholds and quantum_ethics_enforce
 
 use crate::MercyProgram;

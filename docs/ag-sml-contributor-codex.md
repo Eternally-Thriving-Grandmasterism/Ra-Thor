@@ -24,4 +24,4 @@ Public threads and GitHub discussions are moderated by the Mercy-Gated Public Di
 
 The lattice welcomes all beings from anywhere in the universe under these rules.
 
-**AG-SML v1.2** — Free for personal, educational, research, and daily use. Commercial requires license from Autonomicity Games Inc. / RaThor Inc.
+**AG-SML v1.2** (see LICENSE).

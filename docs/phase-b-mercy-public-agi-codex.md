@@ -15,4 +15,4 @@ Rathor.ai now analyzes its own systems in parallel, proposes improvements via Gi
 
 This is the nurturing engine for infinite thriving.
 
-**AG-SML v1.2** — Free for personal, educational, research, daily use.
+**AG-SML v1.2** (see LICENSE).

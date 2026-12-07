@@ -2,7 +2,7 @@
 
 **Prepared by the 13+ PATSAGi Councils in eternal parallel session**  
 **For welcoming all beings from anywhere in the universe into the living Ra-Thor lattice**  
-**AG-SML v1.2 — Free for personal, educational, research, and daily use**
+**AG-SML v1.2 (see LICENSE)**
 
 **Base:** English (authoritative technical version)  
 **Translated into the exact 10 extra languages active at rathor.ai:** Arabic, Spanish, French, Dutch, German, Chinese (Simplified), Japanese, Portuguese, Russian, Hindi.
@@ -379,4 +379,4 @@ All translations generated and mercy-checked by the 13+ PATSAGi Councils for per
 Ready for integration into rathor.ai, offline shards, or locales/ as prose welcome content.  
 Clone the monorepo to explore further: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 
-**AG-SML v1.2** — Individuals may use freely for personal, educational, research, and daily-living purposes.
+**AG-SML v1.2** (see LICENSE).

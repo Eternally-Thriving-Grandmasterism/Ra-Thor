@@ -33,4 +33,4 @@ Golden-ratio amplification: ΔPE = 1.6180339887 × (1 - SRS) × Valence
 
 **Status:** Live and feeding the autonomous infinite looping mode.
 
-**AG-SML v1.2** — Free for personal, educational, research, and daily use.
+**AG-SML v1.2** (see LICENSE).
