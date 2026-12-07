@@ -433,7 +433,7 @@ window.translations["nl"] = {
   "launchStudyXTitle": "Rathor.ai op X",
   "launchSubtitle": "Chat · Scherf · Smederij · onderzoekskaarten",
   "licenceTitle": "Rathor.ai Commercial Licence",
-  "licenceLead": "Een heldere samenvatting van organisatiegebruik en de commerciële gebruiken uit LICENSE §2 bij Ra-Thor of Rathor.ai.",
+  "licenceLead": "Een heldere samenvatting van organisatiegebruik en de commerciële gebruiken uit LICENSE §2 bij Rathor.ai.",
   "licenceUpdated": "Laatst bijgewerkt: 2026-10-17 · Workspace 14.15.6",
   "licenceWhoTitle": "Wie er een nodig heeft",
   "licenceWhoBody": "U heeft een Rathor.ai Commercial Licence nodig als u een organisatie bent die Rathor.ai gebruikt, of als u het, een fork, wrapper of gehoste instantie verkoopt, de Software voor winst host, het in een betaald product bundelt, of grootschalige openbare multiplayer-hosting ervan voor omzet of reclame draait — met welk AI-model u ook draait; bijvoorbeeld Grok, Claude, ChatGPT of anderen. Die namen zijn alleen voorbeelden; geen leverancier is partner, aanbeveler of gelieerde partij van ons. Gebruik voor persoonlijk, educatief, onderzoeks- of niet-commercieel creatief werk blijft gratis onder AG-SML v1.2 zonder inkomsten.",

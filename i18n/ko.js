@@ -433,7 +433,7 @@ window.translations["ko"] = {
   "launchStudyXTitle": "X 위의 Rathor.ai",
   "launchSubtitle": "채팅 · 파편 · 대장간 · 연구 카드",
   "licenceTitle": "Rathor.ai Commercial Licence",
-  "licenceLead": "Ra-Thor 또는 Rathor.ai 사용 시 조직 이용 및 LICENSE §2에 열거된 상업적 이용에 대한 간단한 요약입니다.",
+  "licenceLead": "Rathor.ai 사용 시 조직 이용 및 LICENSE §2에 열거된 상업적 이용에 대한 간단한 요약입니다.",
   "licenceUpdated": "최종 업데이트: 2026-10-17 · Workspace 14.15.6",
   "licenceWhoTitle": "누가 필요한가",
   "licenceWhoBody": "Rathor.ai를 사용하는 조직이거나, 이를·포크·래퍼·호스팅 인스턴스를 판매하거나, 이익을 위해 소프트웨어를 호스팅하거나, 유료 제품에 포함하거나, 수익이나 광고를 위해 대규모 공개 멀티플레이어 호스팅을 운영하는 경우 Rathor.ai Commercial Licence가 필요합니다 — Grok, Claude, ChatGPT 등 어떤 AI 모델을 쓰든. 이 이름들은 예시이며, 어떤 공급자도 우리의 파트너·지지자·제휴가 아닙니다. 개인·교육·연구·비상업적 창작 목적의 이용은 수익이 없을 때 AG-SML v1.2 아래 무료로 남습니다.",

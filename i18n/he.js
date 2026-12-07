@@ -433,7 +433,7 @@ window.translations["he"] = {
   "launchStudyXTitle": "Rathor.ai ב-X",
   "launchSubtitle": "צ'אט · שבר · כור · כרטיסי מחקר",
   "licenceTitle": "Rathor.ai Commercial Licence",
-  "licenceLead": "סיכום פשוט לשימוש ארגוני ולשימושים מסחריים המפורטים ב-LICENSE §2 בעת שימוש ב-Ra-Thor או Rathor.ai.",
+  "licenceLead": "סיכום פשוט לשימוש ארגוני ולשימושים מסחריים המפורטים ב-LICENSE §2 בעת שימוש ב-Rathor.ai.",
   "licenceUpdated": "עודכן לאחרונה: 2026-10-17 · Workspace 14.15.6",
   "licenceWhoTitle": "מי צריך רישיון",
   "licenceWhoBody": "נדרשת Rathor.ai Commercial Licence אם אתם ארגון המשתמש ב-Rathor.ai, או אם אתם מוכרים אותו, fork, wrapper או מופע מתארח, מארחים את התוכנה למטרות רווח, מצרפים אותו למוצר בתשלום, או מפעילים אירוח מרובה משתתפים ציבורי בקנה מידה גדול לצורכי הכנסה או פרסום — בכל מודל AI שאתם מריצים; למשל Grok, Claude, ChatGPT ואחרים. השמות הם דוגמאות בלבד; אף ספק אינו שותף, תומך או קשור אלינו. שימוש לצרכים אישיים, חינוכיים, מחקריים או יצירתיים לא מסחריים נשאר חינם תחת AG-SML v1.2 ללא הכנסה.",

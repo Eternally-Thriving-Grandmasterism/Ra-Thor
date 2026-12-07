@@ -433,7 +433,7 @@ window.translations["vi"] = {
   "launchStudyXTitle": "Rathor.ai trên X",
   "launchSubtitle": "Trò chuyện · Mảnh · Lò rèn · thẻ nghiên cứu",
   "licenceTitle": "Rathor.ai Commercial Licence",
-  "licenceLead": "Tóm tắt rõ ràng về dùng tổ chức và các trường hợp thương mại trong LICENSE §2 khi dùng Ra-Thor hoặc Rathor.ai.",
+  "licenceLead": "Tóm tắt rõ ràng về dùng tổ chức và các trường hợp thương mại trong LICENSE §2 khi dùng Rathor.ai.",
   "licenceUpdated": "Cập nhật lần cuối: 2026-10-17 · Workspace 14.15.6",
   "licenceWhoTitle": "Ai cần",
   "licenceWhoBody": "Bạn cần Rathor.ai Commercial Licence nếu là tổ chức dùng Rathor.ai, hoặc nếu bán nó, fork, wrapper hoặc bản hosted, host Phần mềm để thu lợi nhuận, gói vào sản phẩm trả phí, hoặc vận hành hosting multiplayer công cộng quy mô lớn để kiếm doanh thu hoặc quảng cáo — dù chạy mô hình AI nào; ví dụ Grok, Claude, ChatGPT hoặc khác. Các tên chỉ là ví dụ; không nhà cung cấp nào là đối tác, người ủng hộ hay liên kết của chúng tôi. Dùng cho cá nhân, giáo dục, nghiên cứu hoặc sáng tạo phi thương mại vẫn miễn phí theo AG-SML v1.2 khi không có doanh thu.",
