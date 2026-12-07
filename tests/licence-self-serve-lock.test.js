@@ -204,10 +204,13 @@ assert(tos.indexOf('within 15 days') !== -1, 'terms: copy within 15 days (O. Reg
 assert(tos.indexOf('buying for business purposes') !== -1, 'terms: business-purpose confirmation');
 assert(tos.indexOf('European Union, the United Kingdom, Russia, or sanctioned countries') !== -1, 'terms: EU/UK/Russia/sanctions block');
 assert(!/TEST_PAYMENT_LINK/.test(licence), 'no checkout placeholder left in licence.html');
+// RATHORAI-LEGAL-1b: product name reads Rathor.ai in the privacy and terms pages (name only; wording otherwise unchanged); terms title is 'Rathor.ai Commercial Licence Terms of Sale'.
+assert(tos.indexOf('<title>Rathor.ai Commercial Licence Terms of Sale — Rathor.ai</title>') !== -1 && tos.indexOf('Rathor.ai Commercial Licence Terms of Sale</h1>') !== -1, 'terms title and h1 match LICENSE §2 name');
+assert(licence.indexOf('acceptance of the Rathor.ai (formerly Ra-Thor) Commercial Licence Terms of Sale at checkout') !== -1, 'licence page quotes LICENSE §2 word for word');
 var priv = read('privacy.html');
 assert(priv.indexOf('id="licence-purchases"') !== -1, 'privacy.html must carry Licence purchases');
 assert(priv.indexOf('collects no personal data whatsoever') === -1, 'privacy.html must not keep the unqualified claim');
-assert(priv.indexOf('The site itself collects no personal data: no sign-in, cookies, analytics or Ra-Thor server. Lattice Chat keeps your sessions in this browser’s localStorage on your device. If you choose an optional third-party service (opening Grok or X, Google Translate, downloading an on-device model, or a model server you configure), that service handles what you send under its own policy.') !== -1, 'privacy browsing claim');
+assert(priv.indexOf('The site itself collects no personal data: no sign-in, cookies, analytics or Rathor.ai server. Lattice Chat keeps your sessions in this browser’s localStorage on your device. If you choose an optional third-party service (opening Grok or X, Google Translate, downloading an on-device model, or a model server you configure), that service handles what you send under its own policy.') !== -1, 'privacy browsing claim');
 ['Accountability.', 'What we collect.', 'Why.', 'Consent.', 'Where it is processed.', 'How long we keep it.', 'Safeguards.', 'Access and correction.', 'Questions and complaints.'].forEach(function (h) {
   assert(priv.indexOf('<strong class="text-amber-300">' + h + '</strong>') !== -1, 'privacy Licence purchases must cover PIPEDA point: ' + h);
 });
@@ -221,7 +224,7 @@ assert(tos.indexOf('paid once for 12 months. No GST/HST is charged at checkout a
 assert(tos.indexOf('small supplier') === -1 && tos.indexOf('C$30,000') === -1, 'terms carry no small-supplier claim (accountant to confirm)');
 assert(tos.indexOf('[TAX LINE') === -1, 'tax-line placeholder is gone');
 assert(tos.indexOf('make up the whole agreement between us') !== -1, 'terms 19 grammar');
-assert(tos.indexOf('this does not include offering Ra-Thor itself to others as hosting, a SaaS or an API') !== -1, 'terms 4 own-products clause excludes SaaS / hosting / API for others');
+assert(tos.indexOf('this does not include offering Rathor.ai itself to others as hosting, a SaaS or an API') !== -1, 'terms 4 own-products clause excludes SaaS / hosting / API for others');
 assert(priv.indexOf('that service handles what you send under its own policy') !== -1, 'privacy names optional third-party services');
 // Supporter Pass privacy (v5).
 assert(priv.indexOf('id="supporter-pass"') !== -1, 'privacy.html must carry the Supporter Pass section');

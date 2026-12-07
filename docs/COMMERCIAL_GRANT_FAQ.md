@@ -37,7 +37,7 @@ Revenue or income from using, running, or outputs of the Software requires a pai
 - a paid product, API, SaaS, store SKU, marketplace listing, or consulting deliverable that wraps Ra-Thor / Rathor.ai
 - selling copies, hosting for profit, or sublicensing for sale
 - large-scale public multiplayer hosting for revenue or advertising
-- removing or replacing copyright, sash, or PATSAGi / Ra-Thor marks in a public redistribution
+- removing or replacing copyright, sash, or PATSAGi / RATHOR.AI / RATHORAI / Ra-Thor marks in a public redistribution
 - training a competing commercial model on this Work as a primary corpus without a written grant
 - large-scale or revenue-linked deployments of any kind
 
