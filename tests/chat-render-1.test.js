@@ -40,8 +40,8 @@ assert(chat.indexOf('max_tokens: budget.maxTokens') !== -1, 'completions use the
 assert(chat.indexOf('max_tokens: 500') === -1, 'WebLLM no longer hard-codes max_tokens 500');
 assert(chat.indexOf('max_tokens: 900') === -1, 'Local Server no longer hard-codes max_tokens 900');
 // RATHORAI-CLOSE-1: LOCK bumped to 20261207c (was 20261207b); update this assertion when LOCK changes again
-// RATHORAI-MEANING-1: LOCK bumped to 20261207d (was 20261207c); update this assertion when LOCK changes again
-assert(sw.indexOf("var LOCK = '20261207d';") !== -1, 'service worker LOCK is 20261207d (RATHORAI-MEANING-1; was 20261207c)');
+// RATHORAI-HERO-V3-1: LOCK bumped to 20261207e (was 20261207d); update this assertion when LOCK changes again
+assert(sw.indexOf("var LOCK = '20261207e';") !== -1, 'service worker LOCK is 20261207e (RATHORAI-HERO-V3-1; was 20261207d)');
 
 var promptMarker = 'const SYSTEM_PROMPT = `';
 var promptAt = chat.indexOf(promptMarker);

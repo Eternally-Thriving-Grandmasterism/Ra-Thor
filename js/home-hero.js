@@ -6,11 +6,12 @@
 (function () {
   'use strict';
 
-  // HERO-VIDEO-2: Thunder Stand is the live hero. The backup is
-  // rathor-hero-living-thunder.mp4 and .jpg in /assets/art, kept unchanged
-  // for a later revert or for another page.
-  var MP4 = '/assets/art/rathor-hero-thunder-stand.mp4';
-  var POSTER = '/assets/art/rathor-hero-thunder-stand.jpg';
+  // HERO-V3-1: the canon v3 loop is the live hero. The older heroes stay in
+  // /assets/art, kept unchanged for a later revert or for another page:
+  // rathor-hero-thunder-stand.mp4 and .jpg, and
+  // rathor-hero-living-thunder.mp4 and .jpg.
+  var MP4 = '/assets/art/rathorai-hero-v3-loop.mp4';
+  var POSTER = '/assets/art/rathorai-hero-v3-loop-poster.jpg';
 
   function heroVideoAllowed(env) {
     env = env || {};

@@ -1,9 +1,9 @@
 /* sw.js — Ra-Thor vanilla offline worker
- * Workspace 14.15.6 · LOCK 20261207d · i18n pack token 20260924a
+ * Workspace 14.15.6 · LOCK 20261207e · i18n pack token 20260924a
  * Pass-through documents. Fetch handler present for Chrome installability.
  * Contact: info@Rathor.ai
  */
-var LOCK = '20261207d'; /* RATHORAI-MEANING-1: bumped 2026-12-07 — refresh offline copies of index.html and the 23 packs for the new meaning line (was 20261207c) */
+var LOCK = '20261207e'; /* RATHORAI-HERO-V3-1: bumped 2026-12-07 — refresh the offline copy of index.html for the canon v3 hero (was 20261207d) */
 var CACHE = 'rathor-core-' + LOCK;
 var PRECACHE = [
   '/', '/index.html', '/chat.html', '/contact.html', '/privacy.html', '/licence.html',
