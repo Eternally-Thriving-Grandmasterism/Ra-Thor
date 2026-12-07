@@ -216,9 +216,9 @@ export async function requestMagicLink(req, env, h) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${env.RESEND_API_KEY}` },
         body: JSON.stringify({
-          from: 'Ra-Thor <info@rathor.ai>',
+          from: 'RATHORAI <info@rathor.ai>',
           to: [email],
-          subject: 'Sign in to Ra-Thor',
+          subject: 'Sign in to Rathor.ai',
           text: `Click this link to sign in (expires in 15 minutes):\n\n${link}\n\nIf you did not request this, ignore this email.`,
         }),
       });
@@ -251,8 +251,8 @@ function isFormUrlEncoded(req) {
 export function confirmPageHtml(token) {
   const safe = escapeHtmlAttr(token);
   // csrf field value is the constant 1; the exact-Origin check does the real protection.
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Sign in to Ra-Thor</title></head><body>
-<p>Confirm sign-in to Ra-Thor.</p>
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Sign in to Rathor.ai</title></head><body>
+<p>Confirm sign-in to Rathor.ai.</p>
 <form method="POST" action="/v1/auth/verify">
 <input type="hidden" name="token" value="${safe}">
 <input type="hidden" name="csrf" value="1">
@@ -262,7 +262,7 @@ export function confirmPageHtml(token) {
 }
 
 export function verifyFailPageHtml() {
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Sign in to Ra-Thor</title></head><body>
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Sign in to Rathor.ai</title></head><body>
 <p>${VERIFY_FAIL_MESSAGE}</p>
 </body></html>`;
 }
