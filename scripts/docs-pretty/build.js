@@ -25,7 +25,8 @@ var SITE = 'https://rathor.ai/';
  * otherwise it reads "View raw markdown" and opens the raw .md on rathor.ai.
  * WHITEPAPER-V43-1: v4.3 is the current paper. docs/WHITEPAPER_v4.2.html stays at its URL as a dated record
  * and is no longer regenerated here. RATHORAI-SWEEP-1 (2026-12-07) edited it by hand: a name-update banner,
- * the current owner line, the title suffix, the cover alt and the More-documents titles. Body prose unchanged. */
+ * the current owner line, the title suffix, the cover alt and the More-documents titles; RATHORAI-OG-1 swapped its
+ * share-image URL. Body prose unchanged. */
 var DOCS = [
   { md: 'docs/WHITEPAPER_v4.3.md', html: 'docs/WHITEPAPER_v4.3.html', source: 'github' },
   { md: 'docs/FAQ.md', html: 'docs/FAQ.html' },
@@ -326,9 +327,9 @@ function page(doc, r) {
     '  <meta property="og:url" content="' + esc(url) + '">',
     '  <meta property="og:title" content="' + esc(title) + ' — Rathor.ai">',
     '  <meta property="og:description" content="' + esc(desc) + '">',
-    '  <meta property="og:image" content="https://rathor.ai/icons/ra-thor-og-1200x630.png">',
+    '  <meta property="og:image" content="https://rathor.ai/icons/rathorai-og-1200x630.png">',
     '  <meta name="twitter:card" content="summary_large_image">',
-    '  <meta name="twitter:image" content="https://rathor.ai/icons/ra-thor-og-1200x630.png">',
+    '  <meta name="twitter:image" content="https://rathor.ai/icons/rathorai-og-1200x630.png">',
     '  <link rel="canonical" href="' + esc(url) + '">',
     '  <link rel="alternate" type="text/markdown" href="' + esc(raw) + '">',
     '  <link rel="manifest" href="/manifest.json">',
