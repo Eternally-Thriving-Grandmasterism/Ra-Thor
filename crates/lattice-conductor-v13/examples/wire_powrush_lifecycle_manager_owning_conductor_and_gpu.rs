@@ -3,8 +3,7 @@
 /// Copyright (c) 2016–2026 Sherif Samy Botros / Autonomicity Games Inc.
 ///
 /// This file is part of the Ra-Thor monorepo.
-/// Licensed under AG-SML v1.2 — free for all mercy-aligned, sovereign,
-/// abundance-multiplying, zero-harm use. See LICENSE or COMMERCIAL-LICENSE.md.
+/// Licensed under AG-SML v1.2 (see LICENSE)
 
 //! # Powrush Lifecycle Manager — Owning Conductor + Real GPU Pipeline Together
 //!

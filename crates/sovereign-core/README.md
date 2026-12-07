@@ -19,4 +19,4 @@ See `sovereign_core.rs` for the complete implementation.
 
 Integrates all prior systems (PR #54–#61) + Self-Evolution Looping Systems Codex.
 
-**AG-SML v1.2** — Free for personal, educational, research, and daily use. Commercial requires license.
+**AG-SML v1.2** (see LICENSE).
