@@ -2,7 +2,7 @@
 name = "lattice_crypto"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "LatticeCrypto — Hyper-Divine Lattice-Based Post-Quantum Cryptography for NEXi Lattice"
 
 [dependencies]

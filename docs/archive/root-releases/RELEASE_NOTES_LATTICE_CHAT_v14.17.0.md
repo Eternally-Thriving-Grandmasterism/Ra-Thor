@@ -6,7 +6,7 @@
 **Surface:** `https://rathor.ai/chat.html`  
 **Stewardship:** Sherif Samy Botros — Sole Steward  
 **Contact:** info@Rathor.ai  
-**License:** AG-SML v1.0
+**License:** AG-SML v1.2
 
 ---
 

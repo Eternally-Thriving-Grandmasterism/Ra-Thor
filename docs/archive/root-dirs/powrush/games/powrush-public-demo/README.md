@@ -15,4 +15,4 @@ All players pass through the 7 Living Mercy Gates before entering.
 
 Status: Ready for WASM integration and live deployment.
 
-AG-SML v1.0 | Thriving for all.
+AG-SML v1.2 | Thriving for all.

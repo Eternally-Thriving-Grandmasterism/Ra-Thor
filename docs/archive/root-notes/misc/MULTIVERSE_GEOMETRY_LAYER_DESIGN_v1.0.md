@@ -6,7 +6,7 @@
 **Status**: Design Locked | Ready for Implementation  
 **Date**: 2026-07-19  
 **Steward**: Sherif Samy Botros / Autonomicity Games Inc.  
-**License**: AG-SML v1.0  
+**License**: AG-SML v1.2  
 **Governing Invariant**: TOLC 8 Living Mercy Gates (non-bypassable Layer 0)
 
 ---

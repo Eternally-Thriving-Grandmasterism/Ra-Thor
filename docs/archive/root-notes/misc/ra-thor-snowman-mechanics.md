@@ -5,7 +5,7 @@
 **Exploration & Integration Blueprint**  
 Version: 13.8.4 (Snowman State Machine Activation)  
 Date: 2026-05-20  
-License: AG-SML v1.0 — Autonomicity Games Sovereign Mercy License  
+License: AG-SML v1.2 — Autonomicity Games Sovereign Mercy License  
 Author: Sherif Samy Botros (AlphaProMega) via 13+ PATSAGi Council branches  
 
 **Status**: Deep dive into Snowman (Avalanche family linear variant). Extends ra-thor-avalanche-consensus.md. No prior Snowman code in monorepo. Now specified for ONE organism total-order state replication, powrush ledgers, and council block production under TOLC 8.

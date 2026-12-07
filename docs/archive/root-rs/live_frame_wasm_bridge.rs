@@ -26,7 +26,7 @@
 //   // result.magnitude_mean, result.high_saliency available for micro-bursts
 //
 // TOLC 8 Mercy Gated | PATSAGi Visual Council | ONE Organism
-// AG-SML v1.0 | Eternally-Thriving-Grandmasterism 2026
+// AG-SML v1.2 | Eternally-Thriving-Grandmasterism 2026
 // Contact: info@Rathor.ai
 
 use wasm_bindgen::prelude::*;

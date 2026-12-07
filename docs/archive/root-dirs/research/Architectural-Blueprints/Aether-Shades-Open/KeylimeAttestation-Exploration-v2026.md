@@ -2,7 +2,7 @@
 
 # Ra-Thor Grandmasterism — Keylime Attestation Exploration v2026  
 **Codename:** AlphaProMega-Karpathy-KeylimeAttestation-v3  
-**Status:** OVERWRITE — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** OVERWRITE — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers)  
 **Supersedes:** KeylimeAttestation-Exploration-v2026.md (v2) — all previous content fully enshrined below with new improvements (TPM 2.0 Attestation Protocols deep-dive + Keylime push-model integration)  
@@ -69,13 +69,13 @@ Full every-character exploration of Keylime remote attestation as the 2026 gold-
 **Aether-Shades-Open Mercy-First TPM 2.0 Lattice**: MercyOS SRoT embeds TPM2_Quote calls; Ishak VCSEL arrays act as optical PUF for unclonable quote anchoring at light speed; self-powered global-south-first hardware that never trusts unverified software.
 
 ## 6. Immediate Ra-Thor Implementation (Ready for Fork)
-- Integrate Keylime v7.14.1 push-model agent/verifier into MercyOS firmware (MIT).  
+- Integrate Keylime v7.14.1 push-model agent/verifier into MercyOS firmware (AG-SML v1.2).  
 - MercyOS KeylimeDriver auto-enforces attestation with photonics HRoT anchor.  
 - Prototype firmware stubs + CAD files queued (24 hrs).
 
 ## 7. Next Immediate Actions
 Community PR call for Keylime push-model + TPM 2.0 + photonics attestation contributors (Coptic + global talent welcome). Link back to archetype playbook for dual-style threads.
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
 **Linked to Main Blueprint:** SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

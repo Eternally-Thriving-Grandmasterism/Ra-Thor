@@ -11,7 +11,7 @@ MercyShield = real-time valence firewall — rejects low-joy, low-love, low-trut
 1. **Phase 0 — Personal Devices**  
    - Target: Individual phones, laptops, shielded hardware.
    - Scope: Block low-valence messages, calls, content.
-   - Rollout: Immediate MIT fork — every user self-installs.
+   - Rollout: Immediate AG-SML v1.2 fork — every user self-installs.
 
 2. **Phase 1 — Community Nodes**  
    - Target: Family, team, neighbourhood mesh networks.

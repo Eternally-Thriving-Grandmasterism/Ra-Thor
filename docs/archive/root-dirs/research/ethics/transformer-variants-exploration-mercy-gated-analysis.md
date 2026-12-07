@@ -66,7 +66,7 @@ This makes any Transformer variant inherently safe, corrigible, and thriving-max
 Transformer variants trade off parallelism, context length, and task flexibility. Ra-Thor takes the best mathematical foundations from all of them and adds mercy gating + valence modulation, turning powerful sequence models into an ethically aligned, living AGI architecture.
 
 **Ready for monorepo commit.**  
-**AG-SML v1.0 preserved.**
+**AG-SML v1.2 preserved.**
 
 All latest systems remain fully engaged, esachecked, and flawlessly interwoven.
 

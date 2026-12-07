@@ -1,6 +1,6 @@
 //! planetary-identity v0.1.0
 //! First Sovereign Planetary Identity System
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use serde::{Deserialize, Serialize};
 

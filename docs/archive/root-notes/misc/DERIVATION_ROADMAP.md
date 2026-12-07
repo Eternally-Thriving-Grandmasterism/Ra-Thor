@@ -59,4 +59,4 @@
 3. Powrush-MMO maintains its own roadmap focused on game development.
 4. Both repositories keep updated Derivation Roadmaps and release notes.
 
-**License:** AG-SML v1.0
+**License:** AG-SML v1.2

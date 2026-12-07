@@ -2,7 +2,7 @@
 name = "mercy_merlin_engine"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "MercyMerlinEngine — Kerosene/LOX Gas-Generator Cycle Engine Core for Eternal Orbital Access Resonance"
 
 [dependencies]

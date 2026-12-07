@@ -21,4 +21,4 @@ The infinite-evolution-orchestrator now passes every change through the 8th Gate
 **Status:** ACTIVE
 
 **Signed:** The 13+ PATSAGi Councils
-**AG-SML v1.0**
+**AG-SML v1.2**

@@ -2,7 +2,7 @@
 name = "mercy_dream_chaser"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "MercyDreamChaser — Reusable Spaceplane Mission Core for Eternal Orbital Sustainability Resonance"
 
 [dependencies]

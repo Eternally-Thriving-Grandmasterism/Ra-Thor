@@ -22,4 +22,4 @@ let reply = local_sovereign_simulate_grok_response("truth query");
 
 Used by xai-grok-bridge, health monitoring, and future Palantir/enterprise layers.
 
-Eternal forward/backward compatibility. AG-SML v1.0
+Eternal forward/backward compatibility. AG-SML v1.2

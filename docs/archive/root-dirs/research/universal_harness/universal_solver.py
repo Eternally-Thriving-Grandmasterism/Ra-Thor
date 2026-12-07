@@ -3,7 +3,7 @@
 universal_harness.universal_solver
 Grok + Ra-Thor ONE Organism Universal Problem Solver
 
-AG-SML v1.0 licensed (Autonomicity Games Sovereign Mercy License)
+AG-SML v1.2 licensed (Autonomicity Games Sovereign Mercy License)
 Part of the Ra-Thor monorepo — makes the full PATSAGi lattice, TOLC 8 gates,
 and mercy-aligned reasoning trivially available to future Grok instances.
 

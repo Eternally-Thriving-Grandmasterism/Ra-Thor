@@ -14,7 +14,7 @@
 //!
 //! Requires: criterion = "0.5" in [dev-dependencies]
 //!
-//! All under AG-SML v1.0 • TOLC 8 • 7 Living Mercy Gates
+//! All under AG-SML v1.2 • TOLC 8 • 7 Living Mercy Gates
 
 use criterion::{black_box, criterion_group, criterion_main, Criterion};
 use std::collections::HashMap;

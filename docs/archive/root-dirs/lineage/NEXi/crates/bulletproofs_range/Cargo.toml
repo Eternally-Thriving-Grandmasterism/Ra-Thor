@@ -2,7 +2,7 @@
 name = "bulletproofs_range"
 version = "1.3.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "BulletproofsRange — Logarithmic Range + Aggregation + Full Recursive Composition for NEXi Lattice"
 
 [dependencies]

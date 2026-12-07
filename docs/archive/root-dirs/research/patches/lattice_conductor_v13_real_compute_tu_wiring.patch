@@ -3,7 +3,7 @@ index a7b3d9e..f2c8e1b 100644
 --- a/crates/lattice-conductor-v13/src/lib.rs
 +++ b/crates/lattice-conductor-v13/src/lib.rs
 @@ -1,4 +1,5 @@
- // AG-SML v1.0 License — Lattice Conductor v13.1 Council Branching Extension
+ // AG-SML v1.2 License — Lattice Conductor v13.1 Council Branching Extension
 +use crate::kernel::tolc_quantification::{compute_tu, TOLCUnit}; // real TOLC wiring (consistent with GPU submit_tu_batch_inference)
  // (existing header and imports preserved)
  

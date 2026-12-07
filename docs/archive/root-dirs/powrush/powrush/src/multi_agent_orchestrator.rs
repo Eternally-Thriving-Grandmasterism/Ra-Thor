@@ -6,7 +6,7 @@
 //! - Gradient clipping
 //! - Improved state embeddings
 //!
-//! AG-SML v1.0 | Thunder locked in. Yoi ⚡
+//! AG-SML v1.2 | Thunder locked in. Yoi ⚡
 
 use std::collections::HashMap;
 use serde::{Deserialize, Serialize};

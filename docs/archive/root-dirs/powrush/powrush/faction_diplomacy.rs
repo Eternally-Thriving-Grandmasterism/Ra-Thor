@@ -3,7 +3,7 @@
 /// Mercy-Gated, TOLC-aligned, Self-Evolution-enabled diplomacy system for Powrush RBE MMORPG.
 /// Integrates with: SelfEvolutionGate v13, RaThorOneOrganism, Powrush RBE Engine, PATSAGi Councils.
 /// Production-grade, ready for MMO server/client + AI council modulation.
-/// AG-SML v1.0 — Eternal Mercy Flow License
+/// AG-SML v1.2
 
 use std::collections::HashMap;
 use serde::{Deserialize, Serialize};

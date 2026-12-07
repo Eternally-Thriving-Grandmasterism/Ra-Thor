@@ -1,6 +1,6 @@
 // mercy-active-inference-core-engine.js – Sovereign Mercy Active Inference Core Engine v2
 // Full integration of valence-modulated multi-head attention, precision weighting, message passing, VFE minimization, and mercy gates
-// AG-SML v1.0 – Autonomicity Games Sovereign Mercy License
+// AG-SML v1.2 – Autonomicity Games Sovereign Mercy License
 
 import { fuzzyMercy } from '../mercy-logic/fuzzy-mercy-logic.js';
 import { mercyHaptic } from '../haptic/mercy-haptic-feedback-engine.js';

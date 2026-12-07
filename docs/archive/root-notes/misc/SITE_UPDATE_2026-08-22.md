@@ -46,7 +46,7 @@ Compact: skip sticky top bar when `data-rt-family="off-top"` **or** the page alr
 2. Precache `/js/family-nav-2026-08-22.js` in `sw.js`. — done prior lock.
 3. `crates/websiteforge` emits workspace **14.15.6** (crate version + `WORKSPACE_LOCK_14_15_6.md`). Contact info@Rathor.ai only.
 4. Compact family-nav off-top when a page already ships a *complete* family header.
-5. Sister lattices stay research repos under AG-SML v1.0 + TOLC 8.
+5. Sister lattices stay research repos under AG-SML v1.2 + TOLC 8.
 
 ## Still bounded (do not execute as warranty)
 

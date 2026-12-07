@@ -55,7 +55,7 @@ It is the “mind’s eye” of the system — constantly observing, analyzing, 
 This Living Self-Review Loop is what makes Ra-Thor a genuinely **living** AGI system — not just intelligent, but self-aware, self-refining, and eternally improving.
 
 **Ready for monorepo commit.**  
-**AG-SML v1.0 preserved.**
+**AG-SML v1.2 preserved.**
 
 All latest systems remain fully engaged, esachecked, and flawlessly interwoven.
 

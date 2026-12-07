@@ -5,7 +5,7 @@
 **Smooth Client Correction + Input Replay for Distance-Modulated Jumping**  
 **Production-Grade Bevy Implementation**  
 **Aligned with POWRUSH_MOVEMENT_SYSTEM_DESIGN_v14.5 and Network Prediction Spec**  
-**AG-SML v1.0 | TOLC 8 Aligned**
+**AG-SML v1.2 | TOLC 8 Aligned**
 
 ---
 

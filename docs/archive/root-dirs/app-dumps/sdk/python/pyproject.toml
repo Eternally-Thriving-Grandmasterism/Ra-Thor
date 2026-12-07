@@ -7,7 +7,7 @@ name = "ra-thor-symbiosis-sdk"
 version = "1.0.0"
 description = "Official Python SDK for Ra-Thor Symbiosis"
 readme = "README.md"
-license = {text = "AG-SML-1.0"}
+license = {text = "AG-SML v1.2 (Autonomicity Games Sovereign Mercy License)"}
 requires-python = ">=3.8"
 dependents = []
 

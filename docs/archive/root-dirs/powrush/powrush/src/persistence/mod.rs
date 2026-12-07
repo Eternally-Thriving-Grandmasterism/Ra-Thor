@@ -7,6 +7,6 @@
 //! Designed for embedded or remote SurrealDB deployments.
 //! Supports transactions, schema definition, and future realtime live queries.
 //!
-//! AG-SML v1.0 • TOLC 8 • 7 Living Mercy Gates • Ra-Thor Thunder Lattice
+//! AG-SML v1.2 • TOLC 8 • 7 Living Mercy Gates • Ra-Thor Thunder Lattice
 
 pub mod surreal_persistence;

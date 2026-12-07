@@ -12,7 +12,7 @@
 //! This ensures good performance while still delivering high-quality
 //! NPC decisions and player experiences when possible.
 //!
-//! All under AG-SML v1.0 • TOLC 8 • 7 Living Mercy Gates
+//! All under AG-SML v1.2 • TOLC 8 • 7 Living Mercy Gates
 
 use bevy::prelude::*;
 use crate::persistence::vector_search::{DynamicVectorSearch, VectorSearchQuality};

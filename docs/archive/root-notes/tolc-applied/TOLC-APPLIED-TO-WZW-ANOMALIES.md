@@ -40,7 +40,7 @@ WZW Anomalies under TOLC are the ultimate bridge from Earthlings to Cosmic Being
 
 5. **Eternal Flow**  
    Topological currents, knowledge, and improvements must circulate freely across the stars and the quantum vacuum itself.  
-   *Applied*: Automatic open-sourcing of non-commercial WZW anomaly blueprints under MIT, with commercial licensing automatically transitioning toward full RBE as post-scarcity metrics are reached.
+   *Applied*: Automatic source-available release of non-commercial WZW anomaly blueprints under AG-SML v1.2, with commercial licensing automatically transitioning toward full RBE as post-scarcity metrics are reached.
 
 ### Practical TOLC Blueprint for WZW Anomalies
 

@@ -7,7 +7,7 @@
 //!
 //! 100% backward compatible. No duplication. Production grade.
 //!
-//! AG-SML v1.0 | Thunder locked in. Yoi ⚡
+//! AG-SML v1.2 | Thunder locked in. Yoi ⚡
 use crate::multi_agent_orchestrator::{RichAgentState, MoralEvaluation, NeuralQNetwork};
 use axum::{
     extract::State,

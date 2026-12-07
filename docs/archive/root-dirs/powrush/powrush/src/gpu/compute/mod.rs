@@ -7,7 +7,7 @@
 //! Debug utilities include debug output buffers and readback patterns
 //! for inspecting compute shader behavior during development.
 //!
-//! All under AG-SML v1.0 • TOLC 8 Mercy Lattice • 7 Living Mercy Gates
+//! All under AG-SML v1.2 • TOLC 8 Mercy Lattice • 7 Living Mercy Gates
 
 use bevy::prelude::*;
 use bevy::render::{

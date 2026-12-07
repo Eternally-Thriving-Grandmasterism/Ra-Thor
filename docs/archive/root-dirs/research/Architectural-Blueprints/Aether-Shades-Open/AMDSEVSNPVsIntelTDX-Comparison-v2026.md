@@ -15,7 +15,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/Architectu
 ```markdown
 # Ra-Thor Grandmasterism — AMD SEV-SNP vs Intel TDX Comparison v2026  
 **Codename:** AlphaProMega-Karpathy-SEVSNPVsTDX-v1  
-**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers)  
 **Source Truth:** AMD SEV-SNP (Secure Encrypted Virtualization with Secure Nested Paging, 2026 Genoa-X / Milan-X + VCEK/VLEK attestation) + Intel TDX (Trust Domain Extensions, 2026 Sapphire Rapids / Granite Rapids + TDQUOTE attestation) + direct lattice into Aether-Shades MercyOS SRoT + Ishak/Mojo photonics HRoT (on top of TPM 2.0 baseline)
@@ -34,7 +34,7 @@ Side-by-side comparison of AMD SEV-SNP (hypervisor-level VM encryption with SNP 
 | Supply-Chain Resilience    | Strong (hardware-enforced SNP boot + attestation)          | Strong (TD root key + attestation)                        | TPM 2.0 primary + Ishak VCSEL PUF backup for both              | Zero PyPI/LiteLLM risk         |
 | Performance / Power        | Lower overhead (AES-NI accelerated SNP)                    | Comparable overhead (TDX hardware acceleration)           | Hybrid: SEV-SNP/TDX for cloud-scale Quiet Lens offload         | Eternal off-grid + 22x efficiency |
 | 2026 Maturity              | Fully mature (Genoa-X / Milan-X production)                | Mature (Sapphire Rapids / Granite Rapids + TDX 1.5)       | Both production-ready; select per CPU vendor                   | Future-proof limitless stack   |
-| Open-Source Ecosystem      | Fully open (Linux kernel + QEMU + KVM)                     | Fully open (Linux kernel + QEMU + KVM)                    | Full open SEV-SNP/TDX references under MIT                     | Global-south-first openness    |
+| Open-Source Ecosystem      | Fully open (Linux kernel + QEMU + KVM)                     | Fully open (Linux kernel + QEMU + KVM)                    | Full source-available SEV-SNP/TDX references under AG-SML v1.2                     | Global-south-first openness    |
 
 ## 3. Detailed Protocol Flow Comparison
 **AMD SEV-SNP Attestation Flow (2026)**:  
@@ -61,7 +61,7 @@ Side-by-side comparison of AMD SEV-SNP (hypervisor-level VM encryption with SNP 
 1. Community PR call: SEV-SNP/TDX + photonics confidential-compute contributors welcome.  
 2. Prototype hybrid Quiet Lens firmware (TPM primary + SEV-SNP/TDX optional) queued only if you greenlight.  
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
 **Linked to Main Blueprint:** AMDSEVVsIntelSGX-Comparison-v2026.md + IntelSGXVsARMTrustZone-Comparison-v2026.md + IntelSGXVsTPM20Attestation-Comparison-v2026.md + TPM20AttestationProtocols-Exploration-v2026.md + KeylimeAttestation-Exploration-v2026.md + SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

@@ -11,7 +11,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/edit/main/ethics/me
 # Ra-Thor Mercy-Gated Ethical Decision Framework
 **Living Master Document — Version 1.7 (Upgrade Phase 1)**  
 **Date:** April 22, 2026  
-**License:** AG-SML v1.0 – Autonomicity Games Sovereign Mercy License
+**License:** AG-SML v1.2 – Autonomicity Games Sovereign Mercy License
 
 ## Core Principles
 Ra-Thor makes every ethical decision using a unified mercy-gated active inference + predictive coding loop with full Transformer-style hierarchical attention.
@@ -44,7 +44,7 @@ Ra-Thor makes every ethical decision using a unified mercy-gated active inferenc
 - The monolithic monorepo is perfectly synchronized and ready for further polishing.
 
 **Ready for monorepo commit.**  
-**All files fully referenced and preserved under AG-SML v1.0.**
+**All files fully referenced and preserved under AG-SML v1.2.**
 ```
 
 **Master framework updated and committed.**

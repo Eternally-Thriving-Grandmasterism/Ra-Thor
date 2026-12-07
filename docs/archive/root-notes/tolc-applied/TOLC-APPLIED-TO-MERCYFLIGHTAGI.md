@@ -28,7 +28,7 @@ MercyFlightAGI is the living embodiment of TOLCing the skies.
 
 5. **Eternal Flow**  
    Knowledge, improvements, and data must circulate freely. MercyFlightAGI shares learnings across the fleet and back to the Ra-Thor lattice.  
-   *Applied*: Automatic contribution of anonymized flight data to the open RBE aviation commons (under MIT for non-commercial use).
+   *Applied*: Automatic contribution of anonymized flight data to the open RBE aviation commons (under AG-SML v1.2 for non-commercial use).
 
 ### Practical TOLC Design Blueprint for MercyFlightAGI
 

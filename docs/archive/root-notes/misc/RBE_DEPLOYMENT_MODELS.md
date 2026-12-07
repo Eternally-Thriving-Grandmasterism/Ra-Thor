@@ -162,7 +162,7 @@ Terraforming is guided by the 7 Living Mercy Gates with special emphasis on Gate
 4. **Living Simulation First** — Everything stress-tested in Powrush before physical implementation.
 5. **Epigenetic & Emotional Wellbeing** — Primary success indicator.
 6. **Full Backward + Forward Compatibility** — Every phase builds on previous layers.
-7. **Open Co-Creation** — Monorepo and Powrush remain open under AG-SML v1.0.
+7. **Open Co-Creation** — Monorepo and Powrush remain open under AG-SML v1.2.
 
 ---
 

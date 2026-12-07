@@ -76,4 +76,4 @@ Sovereign multiplanetary vessel manufacturing system.
 
 **All components are mercy-gated, valence-aligned, and part of one living system.**
 
-*Maintained under AG-SML v1.0 by the PATSAGi Councils.*
+*Maintained under AG-SML v1.2 by the PATSAGi Councils.*

@@ -2,7 +2,7 @@
 name = "mercy_t_rex_engines"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "MercyT-RexEngines — Apex Raptor Evolution Core for Eternal Starship Fleet Dominance Resonance"
 
 [dependencies]

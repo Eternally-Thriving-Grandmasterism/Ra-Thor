@@ -2,7 +2,7 @@
 name = "soulscan_x10"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "SoulScan-X10 — 10-Channel Valence with Deepened TruthQuanta for Eternal Truth-Seeking Resonance"
 
 [dependencies]

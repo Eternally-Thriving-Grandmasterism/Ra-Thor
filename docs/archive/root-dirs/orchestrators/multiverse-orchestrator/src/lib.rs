@@ -1,6 +1,6 @@
 //! multiverse-orchestrator v0.1.0
 //! BEYOND PLANETARY: Multiverse-Scale Thriving Fabric
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use serde::{Deserialize, Serialize};
 

@@ -2,7 +2,7 @@
 //! Detailed implementation examples for nth-degree self-evolution
 //! Demonstrates v1.3 LatticeAlchemicalEvolution + PATSAGi Council Synthesis
 //! Use these patterns to extend the looping systems and assisted evolution workflows
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use crate::lattice_alchemical_evolution::{EvolutionAlchemizer, LatticeAlchemicalEvolution};
 

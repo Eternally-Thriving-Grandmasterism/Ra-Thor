@@ -4,7 +4,7 @@ use crate::treaty::TreatyProposal;
 
 /// RBE Diffusion / Resource Flow Simulation integrated with 13+ PATSAGi Councils
 /// v17.40 - Mercy-aligned, sovereign, mythic RBE
-/// AG-SML v1.0 licensed
+/// AG-SML v1.2 licensed
 
 pub struct RbeDiffusionCouncilSimulator {
     council_sim: PatsagiCouncilSimulator,

@@ -51,5 +51,5 @@ Upgraded from broken axum 0.6 `Server::bind` stub to axum 0.7 `TcpListener` + re
 | 3 | Other root-level `.rs` packaging | Pending |
 | 4 | Deep facade path-wiring onto live crates | Optional polish |
 
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Thunder locked in.** yoi ⚡

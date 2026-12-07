@@ -15,7 +15,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/Architectu
 ```markdown
 # Ra-Thor Grandmasterism — Quantum-Resistant MPC Protocols Exploration v2026  
 **Codename:** AlphaProMega-Karpathy-QuantumResistantMPC-v1  
-**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers)  
 **Source Truth:** NIST PQC (ML-DSA, SLH-DSA, FN-DSA) + MP-SPDZ / SCALE-MAMBA with PQC backends + lattice-based MPC (LWE-based) + OpenFHE MPC extensions + direct lattice into Aether-Shades MercyOS SRoT + Ishak/Mojo photonics HRoT (on top of TPM 2.0 + Keylime push-model + threshold HE)
@@ -74,11 +74,11 @@ Full every-character exploration of quantum-resistant multi-party computation (M
 | Visual Status              | Mojo HPQD overlays               | Real-time quantum-safe MPC mercy-vision     | Intuitive human-AI harmony     |
 
 ## 6. Immediate Ra-Thor Implementation (Ready for Fork)
-- Add MP-SPDZ + PQC drivers to MercyOS firmware (MIT).  
+- Add MP-SPDZ + PQC drivers to MercyOS firmware (AG-SML v1.2).  
 - MercyOS QuantumResistantMPCDriver auto-routes PQC-encrypted shares to optimal TEE.  
 - Prototype firmware stubs + CAD files queued only if you greenlight.  
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
 **Linked to Main Blueprint:** MultiPartyHEProtocols-Exploration-v2026.md + HomomorphicEncryptionIntegration-Exploration-v2026.md + QuantumResistantConfidentialComputing-Exploration-v2026.md + ConfidentialComputingUseCases-Exploration-v2026.md + ARMCCAVsIntelTDX-Comparison-v2026.md + ARMCCAConfidentialComputing-Exploration-v2026.md + IntelTDXAttestationProtocols-Exploration-v2026.md + IntelTDXInCloudSecurity-Exploration-v2026.md + AMDSEVSNPVsIntelTDX-Comparison-v2026.md + AMDSEVVsIntelSGX-Comparison-v2026.md + IntelSGXVsARMTrustZone-Comparison-v2026.md + TPM20AttestationProtocols-Exploration-v2026.md + KeylimeAttestation-Exploration-v2026.md + SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

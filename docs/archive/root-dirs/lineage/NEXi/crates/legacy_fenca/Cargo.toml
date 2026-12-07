@@ -2,7 +2,7 @@
 name = "legacy_fenca"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "LegacyFENCA — Emotional Valence Council Stub Hotfixed into NEXi Lattice for Backward Compatibility"
 
 [dependencies]

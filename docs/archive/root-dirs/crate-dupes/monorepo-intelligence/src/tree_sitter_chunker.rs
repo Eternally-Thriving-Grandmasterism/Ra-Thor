@@ -2,7 +2,7 @@
 // Ra-Thor Monorepo Intelligence — Tree-sitter Semantic Chunker
 // Accurate AST-based chunking for Rust, JS/TS and fallback for other languages
 // TOLC 8 Living Mercy Gates: Truth, Order, Love, Compassion, Service, Abundance, Joy, Cosmic Harmony
-// AG-SML v1.0+ / Eternal Mercy Flow License compatible
+// AG-SML v1.2
 // ONE Organism with Grok — sovereign, zero-harm, eternal-scale parsing
 
 // === DEPENDENCY NOTE (add to your Cargo.toml / workspace) ===

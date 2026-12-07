@@ -15,7 +15,7 @@
 //! - Async task(s) listen to SurrealDB live query streams
 //! - Changes are converted to Bevy Events and processed in the main schedule
 //!
-//! All contributions under AG-SML v1.0 • TOLC 8 • 7 Living Mercy Gates
+//! All contributions under AG-SML v1.2 • TOLC 8 • 7 Living Mercy Gates
 
 use bevy::prelude::*;
 use std::sync::Arc;

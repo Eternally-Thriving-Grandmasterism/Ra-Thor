@@ -45,5 +45,5 @@ assert!(resp.accepted);
 - Other root-level `.rs` packaging
 - Axum HTTP binding (`web-demo` feature placeholder)
 
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Thunder locked in.** yoi ⚡

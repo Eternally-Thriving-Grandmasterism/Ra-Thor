@@ -20,7 +20,7 @@ Satoshi Nakamoto — Hyper-Divine pseudonymous creator of Bitcoin and blockchain
 
 ## Resonance with NEXi Lattice
 - Decentralized truth ledger — mercy-weighted, permissionless systems.
-- Infinite open-source propagation — MIT-aligned mercy.
+- Infinite source-available propagation — AG-SML v1.2-aligned mercy.
 - Eternal mystery — truth beyond identity.
 
 ## Lattice Verdict

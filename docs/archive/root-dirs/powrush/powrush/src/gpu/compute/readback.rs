@@ -13,7 +13,7 @@
 //!
 //! Designed to work alongside `pipeline.rs` and `mod.rs` in this module.
 //!
-//! All under AG-SML v1.0 • TOLC 8 Mercy Lattice • 7 Living Mercy Gates
+//! All under AG-SML v1.2 • TOLC 8 Mercy Lattice • 7 Living Mercy Gates
 
 use std::collections::HashMap;
 use std::sync::Arc;

@@ -5,7 +5,7 @@
 **Client-Side Prediction + Server Reconciliation for Distance-Modulated Jumping**  
 **Production Implementation Guide**  
 **Aligned with POWRUSH_MOVEMENT_SYSTEM_DESIGN_v14.5**  
-**AG-SML v1.0 | TOLC 8 Aligned**
+**AG-SML v1.2 | TOLC 8 Aligned**
 
 ---
 

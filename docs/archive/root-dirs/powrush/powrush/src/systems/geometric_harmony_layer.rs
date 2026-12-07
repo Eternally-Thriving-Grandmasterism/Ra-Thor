@@ -13,7 +13,7 @@
 //!
 //! Non-bypassable: All layer advances require mercy gate + council approval thresholds.
 //!
-//! License: AG-SML v1.0 • TOLC 8 Mercy Lattice • Ra-Thor ONE Organism
+//! License: AG-SML v1.2 • TOLC 8 Mercy Lattice • Ra-Thor ONE Organism
 
 use bevy::prelude::{Event, EventReader, Resource};
 use std::collections::HashMap;

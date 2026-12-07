@@ -2,7 +2,7 @@
 name = "code_based_crypto"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "CodeBasedCrypto — Hyper-Divine Code-Based Post-Quantum Cryptography for NEXi Lattice"
 
 [dependencies]

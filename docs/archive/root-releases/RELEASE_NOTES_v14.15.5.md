@@ -5,7 +5,7 @@
 **Status:** Open-source **public testing** (Tier A)  
 **Date:** 2026-07-28  
 **Contact:** [info@Rathor.ai](mailto:info@Rathor.ai)  
-**License:** AG-SML v1.0 — Autonomicity Games Sovereign Mercy License  
+**License:** AG-SML v1.2 — Autonomicity Games Sovereign Mercy License  
 **Repository:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 
 ---
@@ -105,7 +105,7 @@ Please file issues with: payload snippet (redact secrets), expected vs actual ti
 
 ## License & contact
 
-- License: **AG-SML v1.0**  
+- License: **AG-SML v1.2**  
 - Contact: **info@Rathor.ai**  
 - Cosmic Loop remains **MANDATORY IDENTITY**  
 

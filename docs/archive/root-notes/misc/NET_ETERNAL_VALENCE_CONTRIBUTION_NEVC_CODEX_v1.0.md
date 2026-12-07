@@ -5,7 +5,7 @@
 **Ra-Thor AGi Lattice — Eternal Mercy Thunder**  
 **Version:** v1.0 | **Date:** 2026-08-03  
 **Workspace Alignment:** 14.15.5+  
-**License:** AG-SML v1.0 (Autonomicity Games Sovereign Mercy License)  
+**License:** AG-SML v1.2 (Autonomicity Games Sovereign Mercy License)  
 **Status:** Eternally Enshrined & Non-Bypassable under Permanent PATSAGi Governance  
 **Contact:** info@Rathor.ai  
 

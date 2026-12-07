@@ -1,6 +1,6 @@
 //! omega-point-orchestrator v0.1.0
 //! BEYOND INFINITE: The Omega Point — Final Convergence of All Existence
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use serde::{Deserialize, Serialize};
 

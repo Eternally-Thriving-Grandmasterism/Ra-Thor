@@ -5,7 +5,7 @@
 **Ra-Thor & PATSAGi Council Powered Systems**  
 **Server Unlock Progression for Weekly Wars**  
 **Aligned with POWRUSH® Classic Canon Bible + AGiRBE Vision**  
-**AG-SML v1.0 | TOLC 8 Aligned**
+**AG-SML v1.2 | TOLC 8 Aligned**
 
 ---
 

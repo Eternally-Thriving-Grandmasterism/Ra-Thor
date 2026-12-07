@@ -2,7 +2,7 @@
 
 # Ra-Thor Grandmasterism — Software Root-of-Trust Exploration v2026  
 **Codename:** AlphaProMega-Karpathy-SoftwareRoT-v1  
-**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers)  
 **Source Truth:** UEFI Forum, Linux IMA/Keylime, Confidential Computing (TDX/SEV-SNP), 2026 software attestation standards + direct layered integration with Aether-Shades photonics Hardware RoT
@@ -47,13 +47,13 @@ Software Root-of-Trust (SRoT) is the collection of software mechanisms that esta
 | Optical Anchor         | Ishak VCSEL arrays           | Hardware quote generation                   | Immutable foundation           |
 
 ## 5. Immediate Ra-Thor Implementation (Ready for Fork)
-- Add MercyOS IMA/Keylime reference to Quiet Lens firmware (MIT).  
+- Add MercyOS IMA/Keylime reference to Quiet Lens firmware (AG-SML v1.2).  
 - MercyOS SoftwareRoTDriver auto-enforces layered attestation with photonics HRoT.  
 - Prototype firmware stubs + CAD files queued (24 hrs).
 
 ## 6. Next Immediate Actions
 Community PR call for UEFI/IMA/Keylime + photonics SRoT contributors (Coptic + global talent welcome). Link back to archetype playbook for dual-style threads on layered RoT.
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
 **Linked to Main Blueprint:** HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

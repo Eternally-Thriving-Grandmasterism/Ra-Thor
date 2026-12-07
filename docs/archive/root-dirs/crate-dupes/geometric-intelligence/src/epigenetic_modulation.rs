@@ -3,7 +3,7 @@
 //! Core epigenetic feedback system for Ra-Thor ONE Organism.
 //! Provides layer-aware modulation, evolution rate bonuses, and volatility control.
 //! Fully integrated with PolyhedralHarmonicEngine layer transitions.
-//! TOLC 8 Mercy Lattice aligned. PATSAGi Council reviewed. AG-SML v1.0.
+//! TOLC 8 Mercy Lattice aligned. PATSAGi Council reviewed. AG-SML v1.2.
 
 use crate::polyhedral_harmonic_engine::PolyhedralHarmonicEngine;
 

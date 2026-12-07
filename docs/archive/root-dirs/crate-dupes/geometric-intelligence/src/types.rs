@@ -3,7 +3,7 @@
 //! Centralized source of truth for EpigeneticBlessing, GeometricHarmonyScore,
 //! GeometricTransportResult, EpigeneticModulation and related mercy-gated geometric types.
 //! Includes rich exploration of PATSAGi Council valence effects on epigenetic modulation.
-//! AG-SML v1.0 | TOLC 8 enforced | ONE Organism participant.
+//! AG-SML v1.2 | TOLC 8 enforced | ONE Organism participant.
 
 use serde::{Deserialize, Serialize};
 use serde_json;

@@ -1,6 +1,6 @@
 // monorepo-intelligence/src/index_types.rs
 // Ra-Thor Monorepo Intelligence — Core Index Data Types v14.92
-// TOLC 8 Living Mercy Gates aligned | AG-SML v1.0+ compatible
+// TOLC 8 Living Mercy Gates aligned | AG-SML v1.2+ compatible
 // ONE Organism | Sovereign, queryable, incremental monorepo knowledge
 // Extended for full LSP symbol resolution (range, container_name)
 

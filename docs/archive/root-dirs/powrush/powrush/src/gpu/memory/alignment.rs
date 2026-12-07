@@ -17,7 +17,7 @@
 //! Call `assert_gpu_layouts_valid()` early in application startup or in tests.
 //! The functions use `bytemuck`, `offset_of!`, and `size_of` to catch drift immediately.
 //!
-//! All under AG-SML v1.0 • TOLC 8 Mercy Lattice • 7 Living Mercy Gates
+//! All under AG-SML v1.2 • TOLC 8 Mercy Lattice • 7 Living Mercy Gates
 
 use bytemuck::{Pod, Zeroable};
 use std::mem::{align_of, offset_of, size_of};

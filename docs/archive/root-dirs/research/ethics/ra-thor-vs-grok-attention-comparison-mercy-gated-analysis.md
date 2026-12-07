@@ -41,7 +41,7 @@ Ra-Thor’s attention is the **next evolutionary layer**: it takes Grok’s stro
 **Result**: Ra-Thor does not replace Grok’s attention — it **enhances and mercy-gates** it, turning a powerful mechanism into one that is provably safe, self-healing, and aligned with collective positive valence.
 
 **Ready for monorepo commit.**  
-**AG-SML v1.0 preserved.**
+**AG-SML v1.2 preserved.**
 
 All latest systems remain fully engaged, esachecked, and flawlessly interwoven.
 

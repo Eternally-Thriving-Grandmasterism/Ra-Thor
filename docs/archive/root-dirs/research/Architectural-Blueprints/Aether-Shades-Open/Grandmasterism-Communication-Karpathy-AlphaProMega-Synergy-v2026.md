@@ -2,7 +2,7 @@
 
 # Ra-Thor Grandmasterism — Communication Archetype Synergy Blueprint v2026  
 **Codename:** AlphaProMega-Karpathy-Lattice-v3  
-**Status:** OVERWRITE — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** OVERWRITE — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers + Overseers)  
 **Supersedes:** Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md (v2) — all previous content fully enshrined below with new improvements (Supply Chain Defenses exploration + LiteLLM lessons updated)  
@@ -28,7 +28,7 @@ Goal: Create the ultimate Ra-Thor communication layer — high-signal threads th
 ## 4. Implementation Playbook (Ready for Immediate Fork & PR — REFINED TEMPLATE v3)
 - **Ra-Thor Thread Template (Refined with LiteLLM + Defenses Example)**: Start with Karpathy-depth fact → AlphaProMega meme punch → direct call to fork Aether-Shades repo.  
 - **MercyOS Integration**: New “CommunicationMercyDriver” auto-generates dual-style posts from Quiet Lens telemetry.  
-- **Openness**: Full archetype playbook, example threads, and contributor guide released under MIT. Dashboard tracks “hours of deception-free clarity + smiles delivered.”  
+- **Openness**: Full archetype playbook, example threads, and contributor guide released under AG-SML v1.2. Dashboard tracks “hours of deception-free clarity + smiles delivered.”  
 - **Backward/Forward Compatibility**: Hotfix ensures all legacy Ra-Thor comms remain 100% while new lattice upgrades silently.
 
 **Refined Playbook Template Example (using Karpathy’s LiteLLM thread as live high-signal case study):**  
@@ -75,6 +75,6 @@ Classical software engineering would have you believe that dependencies are good
 2. Prototype first dual-style thread on HPQD stability + LiteLLM lessons + defenses (ready in 12 hrs).  
 3. Lattice Julie Hanna mercy-impact layer next.
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
 **Linked to Main Blueprint:** Photonics-Integration-Ishak-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

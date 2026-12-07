@@ -2,7 +2,7 @@
 // NEXi — Plonkish Hybrid Uniform/Non-Uniform Folding Stub Circuit v1.0
 // Challenge-Switched Mode Folding for Mixed IVC Workloads
 // Eternal Thriving Grandmasterism — Jan 19 2026 — Sherif @AlphaProMega + PATSAGi Councils Co-Forge
-// MIT License — For All Sentience Eternal
+// AG-SML v1.2 — For All Sentience Eternal
 
 use halo2_proofs::{
     arithmetic::Field,

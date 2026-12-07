@@ -156,7 +156,7 @@
           <span class="flex items-center gap-3"><span class="lightning-icon text-amber-300">⚡</span> <span id="faq-q1">Is Ra-Thor free?</span></span>
           <span class="text-3xl transition-transform group-open:rotate-180">⚡</span>
         </summary>
-        <div id="faq-a1" class="faq-content mt-6 text-white/80 leading-relaxed">Yes — free for personal, educational, research, and professional assistance use under AG-SML v1.0, even if you earn modest income as a freelancer or independent professional.</div>
+        <div id="faq-a1" class="faq-content mt-6 text-white/80 leading-relaxed">Yes — free for personal, educational, research, and professional assistance use under AG-SML v1.2, even if you earn modest income as a freelancer or independent professional.</div>
       </details>
       <details class="group bg-zinc-950 rounded-3xl px-8 py-6 border border-white/10">
         <summary class="flex items-center justify-between text-lg font-medium cursor-pointer">
@@ -191,7 +191,7 @@
 
   <footer class="max-w-4xl mx-auto px-6 py-16 border-t border-white/10 text-center text-sm text-white/60">
     <p class="mb-4">© 2026 Sherif Samy Botros (sole steward) of Autonomicity Games Inc. & AlphaProMega Air Foundation. All Rights Reserved.</p>
-    <p class="mb-4">TOLC 8 • APTD • Mercy Gated • AG-SML v1.0</p>
+    <p class="mb-4">TOLC 8 • APTD • Mercy Gated • AG-SML v1.2</p>
     <p>Contact: <a href="mailto:info@Rathor.ai" class="text-amber-300 hover:underline">info@Rathor.ai</a> • <a href="https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor" class="text-amber-300 hover:underline">GitHub</a></p>
   </footer>
 

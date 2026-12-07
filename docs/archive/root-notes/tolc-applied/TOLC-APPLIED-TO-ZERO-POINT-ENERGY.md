@@ -40,7 +40,7 @@ Zero-Point Energy under TOLC is the ultimate bridge from Earthlings to Cosmic Be
 
 5. **Eternal Flow**  
    Energy and knowledge must circulate freely across the stars and the quantum vacuum itself.  
-   *Applied*: Automatic open-sourcing of non-commercial zero-point blueprints under MIT, with commercial licensing automatically transitioning toward full RBE as post-scarcity metrics are reached.
+   *Applied*: Automatic source-available release of non-commercial zero-point blueprints under AG-SML v1.2, with commercial licensing automatically transitioning toward full RBE as post-scarcity metrics are reached.
 
 ### Practical TOLC Blueprint for Zero-Point Energy Systems
 

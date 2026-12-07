@@ -16,7 +16,7 @@
 //! Crate is standalone (no circular deps on organism / kardashev / transfer harness).
 //! Full historical root content remains in git history.
 //!
-//! AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+//! AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 
 pub const MIGRATED_TO: &str = "crates/sovereign-recovery";
 pub const CRATE_VERSION: &str = "14.9.7";

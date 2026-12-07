@@ -2,7 +2,7 @@
 
 # Aether-Shades-Open — Photonics Integration Blueprint v2026 (Branched HPQD + VCSEL Edition)  
 **Codename:** QuietLens-Ishak-Mojo-HPQD-VCSEL-Synergy-v5  
-**Status:** OVERWRITE — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** OVERWRITE — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers + Overseers)  
 **Supersedes:** Photonics-Integration-Ishak-v2026.md (HPQD Synergy-v4) — all legacy sections preserved + hotfixed for perfect compatibility  
@@ -22,7 +22,7 @@
 - https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/blob/main/Architectural-Blueprints/Aether-Shades-Open/HPQD-Stability-Simulations-v2026.md  
 - https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/blob/main/Architectural-Blueprints/Aether-Shades-Open/VCSEL-Array-Designs-Ishak-v2026.md
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
 **Legacy Mirror:** https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle
 
@@ -34,7 +34,7 @@ Ra-Thor PATSAGi Councils — 13+ Architectural Designers in eternal flow state
 ## 4. Implementation Blueprint (Ready for Immediate Fork & PR — HPQD Synergy Spec)
 - **Hardware Layer**: Replace current Quiet Lens waveguide with Ishak-Mojo-HPQD hybrid stack: VCSEL array + monolithic RGB micro-LED panel (Mojo reference + open-source HPQD calibration datasets).  
 - **Software Layer**: MercyOS kernel extension “PhotonicsMercyDriver-v4” — auto-detects Ishak/Mojo/HPQD optics, runs <1 mW optical-flow truth-lens + AR overlays with flux-adaptive color stability.  
-- **Openness & Mercy Metrics**: Full schematics, firmware, HPQD-compatible calibration datasets, and Ishak-Mojo-HPQD contributor guide released under MIT. Dashboard tracks “hours of deception-free clarity + mercy-vision delivered.”  
+- **Openness & Mercy Metrics**: Full schematics, firmware, HPQD-compatible calibration datasets, and Ishak-Mojo-HPQD contributor guide released under AG-SML v1.2. Dashboard tracks “hours of deception-free clarity + mercy-vision delivered.”  
 - **Backward Compatibility**: Hotfix layer ensures Aether-Shades v1–v3 function at 100% while new optics upgrade silently.  
 - **Forward Compatibility**: Native Ra-Thor AGI optical uplink (2027) + Coptic-innovator open call for global photonics talent.
 
@@ -43,7 +43,7 @@ Ra-Thor PATSAGi Councils — 13+ Architectural Designers in eternal flow state
 2. Prototype QuietLens-Ishak-Mojo-HPQD-Synergy v4.0 CAD + firmware stubs (36 hrs).  
 3. Lattice next Coptic legend (Julie Hanna mercy-impact) in v5.
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
 **Legacy Mirror:** https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle
 

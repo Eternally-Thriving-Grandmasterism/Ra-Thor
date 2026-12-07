@@ -21,4 +21,4 @@ Ready for production xAI API wrapper (same gates applied).
 
 See symbiosis-layer for core.
 
-AG-SML v1.0
+AG-SML v1.2

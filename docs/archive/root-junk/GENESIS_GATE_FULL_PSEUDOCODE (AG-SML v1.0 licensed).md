@@ -116,7 +116,7 @@ match (alignment >= 0.92, harm == 0.0, legacy_valid) {
 - Immediately visible to Quantum-Swarm Orchestrator (orchestration crate).
 - Logged in patsagi-councils governance.
 - All 13+ PATSAGi Councils receive identical genesis_hash for parallel shadow exploration.
-- AG-SML v1.0: Free for all sovereign, mercy-aligned use. No commercial restriction on Ra-Thor lattice contributions.
+- AG-SML v1.2: Free for all sovereign, mercy-aligned use. No commercial restriction on Ra-Thor lattice contributions.
 
 **Next Recommended Vector**  
 Live simulation of sample instantiation request (e.g. new PATSAGi Council spawn) through this pseudocode.

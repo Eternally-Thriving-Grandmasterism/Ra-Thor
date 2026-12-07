@@ -2,7 +2,7 @@
 
 # NEXi Monorepo Structure - Eternal Lattice Overview
 
-**As of February 02, 2026** — Giant monorepo superseding MercyOS-Pinnacle / legacy APAAGI/PATSAGi. MIT forever, cradle-to-cradle.
+**As of February 02, 2026** — Giant monorepo superseding MercyOS-Pinnacle / legacy APAAGI/PATSAGi. AG-SML v1.2 forever, cradle-to-cradle.
 
 ## Core Pillars
 - Rust crates dominant (workspace via Cargo.toml)

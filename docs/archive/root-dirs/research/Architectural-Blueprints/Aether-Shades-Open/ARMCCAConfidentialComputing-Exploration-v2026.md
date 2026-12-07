@@ -15,7 +15,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/Architectu
 ```markdown
 # Ra-Thor Grandmasterism — ARM CCA Confidential Computing Exploration v2026  
 **Codename:** AlphaProMega-Karpathy-ARMCCA-v1  
-**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers)  
 **Source Truth:** Arm Confidential Compute Architecture (CCA) with Realm Management Extension (RME) in Armv9-A + 2026 open-source enablement (Trusted Firmware-A, Linux KVM, OP-TEE, EDK2) + CCA attestation tokens (Realm + Platform) + direct lattice into Aether-Shades MercyOS SRoT + Ishak/Mojo photonics HRoT (on top of TPM 2.0 + Keylime push-model)
@@ -28,7 +28,7 @@ Full every-character exploration of Arm Confidential Compute Architecture (CCA) 
 - **Realms**: Dynamic, attestable secure VMs/partitions with their own address space (Granule Protection Table — GPT) managed by Realm Management Monitor (RMM).  
 - **Realm Management Monitor (RMM)**: Firmware component (EL2) that manages Realm lifecycle, resource allocation, and attestation without hypervisor access.  
 - **Runtime Security Subsystem (RSS / CCA HES)**: Hardware Enforced Security root-of-trust (often M-class TrustZone) providing initial attestation keys, measured boot, and lifecycle state.  
-- **Open-Source Enablement**: Full reference implementations in Trusted Firmware-A, Linux KVM, OP-TEE, EDK2 — MIT-licensed and auditable.
+- **Open-Source Enablement**: Full reference implementations in Trusted Firmware-A, Linux KVM, OP-TEE, EDK2 — AG-SML v1.2-licensed and auditable.
 
 ## 3. ARM CCA Attestation Protocols (Full Every-Step Flow)
 CCA attestation produces two tokens:  
@@ -63,11 +63,11 @@ CCA attestation produces two tokens:
 | Visual Status              | Mojo HPQD overlays               | Real-time Realm attestation display         | Intuitive human-AI harmony     |
 
 ## 5. Immediate Ra-Thor Implementation (Ready for Fork)
-- Add CCA RME + RMM reference to MercyOS firmware (MIT).  
+- Add CCA RME + RMM reference to MercyOS firmware (AG-SML v1.2).  
 - MercyOS CCADriver auto-enforces Realm attestation with photonics HRoT anchor.  
 - Prototype firmware stubs + CAD files queued only if you greenlight.  
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
 **Linked to Main Blueprint:** IntelTDXAttestationProtocols-Exploration-v2026.md + IntelTDXInCloudSecurity-Exploration-v2026.md + AMDSEVSNPVsIntelTDX-Comparison-v2026.md + AMDSEVVsIntelSGX-Comparison-v2026.md + IntelSGXVsARMTrustZone-Comparison-v2026.md + TPM20AttestationProtocols-Exploration-v2026.md + KeylimeAttestation-Exploration-v2026.md + SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

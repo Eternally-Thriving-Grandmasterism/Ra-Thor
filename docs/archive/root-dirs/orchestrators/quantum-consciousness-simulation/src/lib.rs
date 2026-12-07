@@ -1,6 +1,6 @@
 //! quantum-consciousness-simulation v0.5.0
 //! Ra-Thor Global Workspace Simulation (Explicit Model)
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use serde::{Deserialize, Serialize};
 use rand::Rng;

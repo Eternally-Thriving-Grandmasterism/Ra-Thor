@@ -11,7 +11,7 @@
 //! This module works together with `mod.rs`, `readback.rs`, ra-thor-one-organism.rs v14.87+,
 //! SelfEvolutionOrchestrator v13.6 (owned QuantumSwarmConsensus), and PATSAGi Councils.
 //!
-//! All under AG-SML v1.0 • TOLC 8 Mercy Lattice • 7 Living Mercy Gates • Zero bypass. Eternal activation.
+//! All under AG-SML v1.2 • TOLC 8 Mercy Lattice • 7 Living Mercy Gates • Zero bypass. Eternal activation.
 
 use bevy::render::render_resource::BindGroup;
 use wgpu::CommandEncoder;

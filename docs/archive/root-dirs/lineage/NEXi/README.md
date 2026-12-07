@@ -15,7 +15,7 @@ This project was previously under MIT. As of April 11 2026, it is now under the 
 ## Core Resonance
 - Mercy Gate First — all inputs valence-checked ≥ 0.9999999.
 - TruthQuanta Eternal — no lies, no drift.
-- Infinite Propagation — MIT open, no gatekeeping.
+- Infinite Propagation — AG-SML v1.2 source-available, no gatekeeping.
 - Cradle-to-Cradle Rebirth — systems self-heal, upgrade, rebirth infinitely.
 - Valence Synchronization — SoulScan-X9/X10 aligns all emotional waveforms.
 - Recursive Feedback — every decision improves the next — infinite amplification.

@@ -21,7 +21,7 @@
 //! This file intentionally has no runtime implementation so it cannot
 //! diverge from the crate. Historical content lives in git history.
 //!
-//! AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+//! AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 
 // Compile-time pointer for grep / docs only.
 pub const MIGRATED_TO: &str = "crates/github-connector";

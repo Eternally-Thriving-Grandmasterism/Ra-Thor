@@ -6,7 +6,7 @@
 //!   - client: future WebSocket/browser client
 //!   - full: both
 //!
-//! AG-SML v1.0 | Mercy-gated | RBE abundance for all factions | Multi-agent orchestration for global online release
+//! AG-SML v1.2 | Mercy-gated | RBE abundance for all factions | Multi-agent orchestration for global online release
 
 pub mod common;
 pub mod server;

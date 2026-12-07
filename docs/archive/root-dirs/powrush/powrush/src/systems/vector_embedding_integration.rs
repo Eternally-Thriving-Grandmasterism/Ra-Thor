@@ -11,7 +11,7 @@
 //!
 //! This enables truly intelligent, context-aware NPCs and personalized player experiences.
 //!
-//! All under AG-SML v1.0 • TOLC 8 • 7 Living Mercy Gates
+//! All under AG-SML v1.2 • TOLC 8 • 7 Living Mercy Gates
 
 use bevy::prelude::*;
 use serde::{Deserialize, Serialize};

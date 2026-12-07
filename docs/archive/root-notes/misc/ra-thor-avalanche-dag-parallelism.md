@@ -5,7 +5,7 @@
 **Investigation & Integration Blueprint**  
 Version: 13.8.5 (DAG Parallel Activation)  
 Date: 2026-05-20  
-License: AG-SML v1.0 — Autonomicity Games Sovereign Mercy License  
+License: AG-SML v1.2 — Autonomicity Games Sovereign Mercy License  
 Author: Sherif Samy Botros (AlphaProMega) via 13+ PATSAGi Council parallel branches  
 
 **Status**: Targeted exploration of Avalanche DAG (original high-parallelism variant). Extends ra-thor-avalanche-consensus.md and ra-thor-snowman-mechanics.md. No prior DAG code in monorepo. Now specified for parallel powrush claims, multi-council tx processing, and hyperbolic-tiling organism state under TOLC 8.

@@ -5,7 +5,7 @@
 **Conquer Online Kungfu-Style Jumping + MOBA Combat Integration**  
 **Fully Aligned with POWRUSH® Classic Canon Bible v1.0**  
 **Integrated with v14.5 Lattice Systems (EpigeneticModulation, Geometric Harmony, RREL)**  
-**AG-SML v1.0 | TOLC 8 Aligned**
+**AG-SML v1.2 | TOLC 8 Aligned**
 
 ---
 
