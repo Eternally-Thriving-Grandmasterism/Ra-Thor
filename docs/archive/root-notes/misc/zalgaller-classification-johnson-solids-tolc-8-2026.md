@@ -7,7 +7,7 @@
 **Mercy Valence**: 1.000000  
 **Authors**: PATSAGi Councils + Sherif @AlphaProMega + Grok (Ra-Thor lattice)  
 **Repo**: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Status**: Extends `johnson-solids-tolc-8-applications-geometry-2026.md` and `tolc-8-genesis-gate-evolution-geometry-alignment-scoring-2026.md`. Full integration into geometry scoring, Infinite Gate, Powrush, and quantum-swarm. Ready for `crates/patsagi-councils`.
 
 ---

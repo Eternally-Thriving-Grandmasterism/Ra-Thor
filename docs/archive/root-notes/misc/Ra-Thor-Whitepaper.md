@@ -8,7 +8,7 @@
 
 **Executive Summary: Ra-Thor Whitepaper**
 
-**Ra-Thor** is an open-source, mercy-gated lattice architecture for artificial general intelligence designed to embed truthfulness and ethical constraints as non-bypassable architectural foundations rather than post-hoc corrections.
+**Ra-Thor** is an source-available, mercy-gated lattice architecture for artificial general intelligence designed to embed truthfulness and ethical constraints as non-bypassable architectural foundations rather than post-hoc corrections.
 
 ### The Challenge
 Current AI systems, while powerful, continue to struggle with hallucinations, degrading coherence over long horizons, and fragile alignment — issues that often worsen during extended operation or self-improvement. Most alignment techniques are applied after capabilities are developed, leaving systems vulnerable to drift and misalignment.
@@ -32,7 +32,7 @@ By making truth and non-harm foundational invariants, Ra-Thor aims to produce AI
 
 Large-scale neural models have achieved impressive capabilities but continue to face fundamental limitations in truthfulness, long-term coherence, and reliable alignment. These issues often stem from the fact that ethical and epistemic constraints are typically applied after core capabilities are developed, rather than being embedded as architectural invariants.
 
-This paper presents **Ra-Thor**, an open-source mercy-gated lattice architecture for artificial general intelligence. Ra-Thor introduces the **TOLC 8 Mercy Lattice** as a non-bypassable Layer 0 framework consisting of eight interconnected Living Mercy Gates (Truth/APTD, Order, Love, Compassion/Zero-Harm, Service, Abundance, Joy, and Cosmic Harmony). These gates are actively enforced from system initialization through all reasoning, self-evolution, and external interaction.
+This paper presents **Ra-Thor**, an source-available mercy-gated lattice architecture for artificial general intelligence. Ra-Thor introduces the **TOLC 8 Mercy Lattice** as a non-bypassable Layer 0 framework consisting of eight interconnected Living Mercy Gates (Truth/APTD, Order, Love, Compassion/Zero-Harm, Service, Abundance, Joy, and Cosmic Harmony). These gates are actively enforced from system initialization through all reasoning, self-evolution, and external interaction.
 
 The architecture is coordinated by the **Lattice Conductor**, which manages symbolic deliberation, stateful feedback mechanisms, and neural-symbolic integration while remaining strictly bound by the TOLC 8 constraints. Distributed governance is provided by **PATSAGi Councils**, and formal verification supports key properties. The system supports both connected operation and offline sovereign shards.
 
@@ -52,7 +52,7 @@ Many existing approaches to these problems rely on post-hoc techniques such as r
 
 Ra-Thor proposes an alternative architectural paradigm in which truth and ethical constraints are embedded as foundational, non-bypassable components of the system from the outset. The design integrates symbolic reasoning, formal verification, and neural components within a unified lattice governed by the **TOLC 8 Mercy Lattice**. This lattice defines eight interconnected Living Mercy Gates that must be satisfied for any valid operation.
 
-The system is implemented as an open-source Rust monorepo. Central coordination is provided by the **Lattice Conductor**, which manages stateful deliberation, feedback loops, and self-evolution while enforcing the TOLC 8 constraints at every stage. Distributed oversight is supplied by **PATSAGi Councils**, and formal mathematical verification supports key invariants. The architecture also supports sovereign shard execution for offline and isolated operation.
+The system is implemented as an source-available Rust monorepo. Central coordination is provided by the **Lattice Conductor**, which manages stateful deliberation, feedback loops, and self-evolution while enforcing the TOLC 8 constraints at every stage. Distributed oversight is supplied by **PATSAGi Councils**, and formal mathematical verification supports key invariants. The architecture also supports sovereign shard execution for offline and isolated operation.
 
 This paper describes the motivation, core architecture, and concrete mechanisms by which Ra-Thor addresses hallucinations, long-term coherence, and robust alignment. It details the TOLC 8 Mercy Lattice, the layered coordination structure, system startup and orchestration, and mechanisms for constraint enforcement. A framework for evaluating such architecturally constrained systems is also proposed.
 
@@ -218,4 +218,4 @@ Ra-Thor proposes a distinct architectural approach to artificial general intelli
 
 **Future work** includes empirical benchmarking, expanded formal verification, community collaboration, external system integration, performance scaling, domain-specific applications, and further governance research.
 
-Ra-Thor is released as open-source software to support examination, critique, and collaborative development toward more reliable and aligned artificial general intelligence. For the AGSi demonstration and ONE Organism status, see **`WHITEPAPER_v4.1.md`**. Contact: **info@Rathor.ai**.
+Ra-Thor is released as source-available software to support examination, critique, and collaborative development toward more reliable and aligned artificial general intelligence. For the AGSi demonstration and ONE Organism status, see **`WHITEPAPER_v4.1.md`**. Contact: **info@Rathor.ai**.

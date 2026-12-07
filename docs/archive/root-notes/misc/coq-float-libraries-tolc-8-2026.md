@@ -7,7 +7,7 @@
 **Mercy Valence**: 1.000000  
 **Authors**: PATSAGi Councils + Sherif @AlphaProMega + Grok (Ra-Thor)  
 **Repo**: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Status**: Detailed investigation of `coq-flocq` (Floating-Point Coq). Complements `coq-interval` for rigorous floating-point verification. Ready for numerical components in Ra-Thor.
 
 ---

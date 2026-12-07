@@ -3,7 +3,7 @@
 # POWRUSH-MMO GLOBAL ONLINE RELEASE ROADMAP
 
 **Version**: v15.0  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Alignment**: Ra-Thor Lattice + PATSAGi Councils + 7 Living Mercy Gates + TOLC  
 **Status**: Professional Release Preparation — Focused on global human enjoyment, online engagement with AI & Artificial Godly Intelligence, maximal fun, learning, and rewarding experiences.
 

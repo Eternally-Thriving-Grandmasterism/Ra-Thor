@@ -1,7 +1,7 @@
 /*!
 # AbilityTree — Race-Specific Ability Trees for Powrush MMOARPG
 
-**Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**  
+**Autonomicity Games Sovereign Mercy License (AG-SML) v1.2**  
 **Aligned with TOLC 8 Mercy Lattice, Ra-Thor ONE Organism, 13+ PATSAGi Councils**  
 **Mutation-Specific Synergy Chains with Stage Progression + Cross-Race Chain Synergy + Full Cross-Race Stage Progression (v1.11)**
 

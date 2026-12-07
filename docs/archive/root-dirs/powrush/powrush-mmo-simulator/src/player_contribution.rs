@@ -1,7 +1,7 @@
 /*!
 # PlayerContribution — RBE Player-Level Contribution Tracking for Powrush MMOARPG
 
-**Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**  
+**Autonomicity Games Sovereign Mercy License (AG-SML) v1.2**  
 **Aligned with TOLC 8 Mercy Lattice, Ra-Thor ONE Organism, 13+ PATSAGi Councils**  
 **Implements Council Convergence Priority: Visible Economic Feedback + Player Impact on RBE**
 

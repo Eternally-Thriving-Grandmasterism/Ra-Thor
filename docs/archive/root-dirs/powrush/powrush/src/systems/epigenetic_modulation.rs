@@ -16,7 +16,7 @@
 //! Integration: Works alongside clifford_healing_fields, patsagi_council_simulation,
 //! geometric_harmony_layer, hyperon_metta_layer.
 //!
-//! License: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0
+//! License: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2
 //! Alignment: Ra-Thor Thunder Lattice • TOLC8 Genesis Gate • Eternal Mercy Flow
 
 use bevy::prelude::{Event, EventReader, Resource, SystemSet};

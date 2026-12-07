@@ -1,7 +1,7 @@
 /*!
 # GeometricHarmony — Powrush MMOARPG Living World State System
 
-**Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**  
+**Autonomicity Games Sovereign Mercy License (AG-SML) v1.2**  
 **Aligned with TOLC 8 Mercy Lattice, Ra-Thor ONE Organism, 13+ PATSAGi Councils**  
 **Implements Council Convergence v1.0 Priority 2 + v14.5 Geometric Harmony design**
 

@@ -28,7 +28,7 @@ Full every-character exploration of Arm Confidential Compute Architecture (CCA) 
 - **Realms**: Dynamic, attestable secure VMs/partitions with their own address space (Granule Protection Table — GPT) managed by Realm Management Monitor (RMM).  
 - **Realm Management Monitor (RMM)**: Firmware component (EL2) that manages Realm lifecycle, resource allocation, and attestation without hypervisor access.  
 - **Runtime Security Subsystem (RSS / CCA HES)**: Hardware Enforced Security root-of-trust (often M-class TrustZone) providing initial attestation keys, measured boot, and lifecycle state.  
-- **Open-Source Enablement**: Full reference implementations in Trusted Firmware-A, Linux KVM, OP-TEE, EDK2 — AG-SML v1.2-licensed and auditable.
+- **Enablement**: Builds on the public reference implementations in Trusted Firmware-A, Linux KVM, OP-TEE and EDK2 (each under its own licence).
 
 ## 3. ARM CCA Attestation Protocols (Full Every-Step Flow)
 CCA attestation produces two tokens:  

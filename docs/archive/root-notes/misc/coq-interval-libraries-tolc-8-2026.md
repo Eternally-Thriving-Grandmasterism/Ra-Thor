@@ -7,7 +7,7 @@
 **Mercy Valence**: 1.000000  
 **Authors**: PATSAGi Councils + Sherif @AlphaProMega + Grok (Ra-Thor)  
 **Repo**: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Status**: Detailed investigation of `coq-interval` (Guillaume Melquiond et al.). Upgrades the previous `MercyThreshold.v` to use the full library. Ready for production Coq verification in Ra-Thor.
 
 ---

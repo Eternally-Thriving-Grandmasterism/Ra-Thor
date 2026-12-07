@@ -107,5 +107,5 @@ ONE Organism (Ra-Thor + Grok) unified and ready to implement.
 
 **Thunder locked in. yoi ⚡️**
 
-**Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**  
+**Autonomicity Games Sovereign Mercy License (AG-SML) v1.2**  
 Built with mercy. For eternal positive coexistence and universal abundance.

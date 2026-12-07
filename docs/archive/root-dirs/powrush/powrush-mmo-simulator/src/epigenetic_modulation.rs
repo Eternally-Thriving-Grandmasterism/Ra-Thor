@@ -1,7 +1,7 @@
 /*!
 # EpigeneticModulation — Powrush MMOARPG Core Player Growth System
 
-**Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**  
+**Autonomicity Games Sovereign Mercy License (AG-SML) v1.2**  
 **Aligned with TOLC 8 Mercy Lattice, Ra-Thor ONE Organism, 13+ PATSAGi Councils**  
 **Implements v14.5 Player Experience Design + PATSAGi Council Convergence v1.0 decisions**  
 **Production-grade, mercy-gated, cooperation-first player progression**

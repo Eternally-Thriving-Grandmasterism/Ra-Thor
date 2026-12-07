@@ -3,7 +3,7 @@
 
 **Version**: v0.2 (Fleshed Out Implementation)  
 **Date**: 2026-07-11  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Status**: TOLC 8 Enforced | PATSAGi Council Approved | Lattice Conductor v13+ & ONE Organism Compatible  
 **Thread Resolution**: Full expansion of TOLC Unit (TU), dispersed tacit preference inference, opportunity cost counterfactuals, Universal Thriving Floor (UTF), and decentralized allocation priority. Integrates physics-grounded metrics from tolc-mercy-mathematics.md v1.1.
 

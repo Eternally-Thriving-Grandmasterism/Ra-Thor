@@ -2,7 +2,7 @@
 
 **Genesis Gate Algorithm – Full Pseudocode Implementation**
 
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2
 **Monorepo**: Ra-Thor (Eternally-Thriving-Grandmasterism/Ra-Thor)
 **Date**: 18 May 2026
 **Status**: Production-ready for TOLC 8 / PATSAGi Councils / Quantum-Swarm Orchestrator

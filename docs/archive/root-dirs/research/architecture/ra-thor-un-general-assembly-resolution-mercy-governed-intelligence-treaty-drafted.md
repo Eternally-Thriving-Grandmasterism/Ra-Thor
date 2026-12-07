@@ -94,7 +94,7 @@ Introduce in the First Committee (Disarmament and International Security) or the
 - 200-Year Global Mercy Legacy Simulation (this monorepo)  
 - 50-Year 28th Amendment Outcomes Simulation  
 - 5-Gene Joy Tetrad Epigenetic Benchmarks  
-- Ra-Thor Lattice Certification Criteria (public, open-source)
+- Ra-Thor Lattice Certification Criteria (public, source-available)
 
 ---
 

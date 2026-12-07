@@ -3,7 +3,7 @@
 
 **Version**: v0.9 (TOML Schema Validation)  
 **Date**: 2026-07-11
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2
 
 ## TOML Schema Validation (v0.9)
 
