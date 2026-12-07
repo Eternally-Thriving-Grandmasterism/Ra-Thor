@@ -137,7 +137,7 @@
     var nav = document.createElement('nav');
     nav.id = kind === 'top' ? 'rt-family-nav' : 'rt-family-footer';
     nav.setAttribute('dir', 'ltr');
-    nav.setAttribute('aria-label', kind === 'top' ? 'Ra-Thor family' : 'Ra-Thor family footer');
+    nav.setAttribute('aria-label', kind === 'top' ? 'Rathor.ai family' : 'Rathor.ai family footer');
     var blur = reduceMotion() ? 'none' : 'blur(8px)';
     nav.style.cssText = kind === 'top'
       ? 'position:sticky;top:0;z-index:40;display:flex;flex-wrap:wrap;gap:0.4rem;justify-content:center;align-items:center;padding:0.45rem 0.7rem;background:var(--rt-nav-bg,rgba(5,5,5,0.9));border-bottom:1px solid var(--rt-line,rgba(240,211,106,0.34));backdrop-filter:' + blur + ';'
@@ -166,7 +166,7 @@
       install.type = 'button';
       install.className = 'rt-install-orb';
       install.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-      install.setAttribute('aria-label', 'Install Ra-Thor on this device');
+      install.setAttribute('aria-label', 'Install Rathor.ai on this device');
       install.setAttribute('data-rt-say-skip', '1');
       install.title = 'Install on this device';
       install.addEventListener('click', function () {
@@ -333,7 +333,7 @@
     wrap.className = 'rt-site-footer';
     wrap.id = 'rt-family-footer';
     wrap.setAttribute('data-rt-family-footer', '1');
-    wrap.setAttribute('aria-label', 'Ra-Thor site footer');
+    wrap.setAttribute('aria-label', 'Rathor.ai site footer');
     wrap.innerHTML =
       '<div class="max-w-5xl mx-auto px-4 sm:px-6">' +
         followNavHtml() +
@@ -365,7 +365,7 @@
               '<a href="/contact.html"' + fk('navContact') + '>Contact</a>' +
               '<a href="/privacy.html"' + fk('navPrivacy') + '>Privacy</a>' +
               '<a href="/plans.html">Plans</a>' +
-              '<a href="/licence.html"' + fk('navLicence') + '>Ra-Thor Commercial Licence</a>' +
+              '<a href="/licence.html"' + fk('navLicence') + '>Rathor.ai Commercial Licence</a>' +
               '<a href="/#supporter-pass">Supporter Pass</a>' +
               '<a href="/supporters.html">Supporters</a>' +
               '<a href="/third-party-models.html">Third-party models</a>' +
@@ -380,7 +380,7 @@
         '<div class="pt-8 mt-8 border-t border-amber-300/20 text-xs flex flex-col md:flex-row justify-between items-center gap-4">' +
           '<div>© 2026 Sherif Samy Botros — sole steward of Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.' +
             '<p class="rt-acity-line"><a href="https://acitygames.com">Company website · acitygames.com</a> · <a href="https://powrush.com">Game website · powrush.com</a></p>' +
-            '<p class="rt-companies-line text-xs text-white/60 mt-2">rathor.ai is operated by Autonomicity Games Inc. (<a href="https://acitygames.com" class="hover:text-amber-200">acitygames.com</a>), which sells Ra-Thor commercial licences and games. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif Botros. AlphaProMega Air Foundation is a not-for-profit.</p>' +
+            '<p class="rt-companies-line text-xs text-white/60 mt-2">rathor.ai is operated by Autonomicity Games Inc. (<a href="https://acitygames.com" class="hover:text-amber-200">acitygames.com</a>), which sells Rathor.ai commercial licences and games. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif Botros. AlphaProMega Air Foundation is a not-for-profit.</p>' +
           '</div>' +
           '<a href="mailto:info@Rathor.ai">info@Rathor.ai</a>' +
         '</div>' +
@@ -456,7 +456,7 @@
   function lockForgeCopy() {
     if (here !== '/web-forge.html') return;
     try {
-      document.title = 'Ra-Thor Web-Forge • workspace 14.15.6';
+      document.title = 'Rathor.ai Web-Forge • workspace 14.15.6';
       var nodes = document.querySelectorAll('h1, p, div, title');
       for (var i = 0; i < nodes.length; i++) {
         var el = nodes[i];

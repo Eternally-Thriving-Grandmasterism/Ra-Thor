@@ -1,5 +1,7 @@
 # Autonomicity Games Sovereign Mercy License (AG-SML) v1.2
 
+> **Outdated copy (2026-12-07).** The governing licence text is [LICENSE](../LICENSE) at the repository root. This file is kept for reference only and may differ from it. Where they differ, LICENSE controls.
+
 **Effective:** on the date this version is merged to main in the official Ra-Thor repository
 **Prior stamp (v1.1):** 2026-08-31
 **Copyright (c) 2016–2026 Sherif Samy Botros / Autonomicity Games Inc.**
@@ -80,8 +82,8 @@ Autonomicity Games Inc., written and signed (email to info@Rathor.ai):
 - bundling it into a paid product, store listing, marketplace SKU, or
   closed-source proprietary title;
 - large-scale public multiplayer hosting for revenue or advertising;
-- removing or replacing copyright, sash, or PATSAGi / Ra-Thor marks in a
-  public redistribution;
+- removing or replacing copyright, sash, or PATSAGi / RATHOR.AI / RATHORAI / Ra-Thor
+  marks in a public redistribution;
 - training a competing commercial model on this Work as a primary corpus
   without a written grant;
 - any other revenue-earning use of the Software by an individual or

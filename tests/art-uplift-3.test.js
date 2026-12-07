@@ -73,9 +73,9 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "a99e0876f72a7806411d7ab33f33f9c43ec0e7b8ca8ee32c716f3e58ff821c35",
-  "licence.html": "e768af9dbd6805eba03479e7833b8d50576e2d6f417648e40c18ba027d3683bd",
-  "third-party-models.html": "87afbfb3900a515edf9d5c67efcc97ff86e6e6b5e6ec03d20ca1888eea0966b1",
+  "index.html": "2e38235b3bdd3231f1d1b02502a6bc8887f7139b9f07668cb026302b84a9a452",
+  "licence.html": "8afbd989be646344fc001558f18e78941dda9e3f04ed2b5159d55351dcac7807",
+  "third-party-models.html": "50e3528c50530b45feecc89df0f77ecf3d5340058048ab4ba031d3177ba298b0",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e",
   "js/home-hero.js": "aa99b8e20dc881ed835589c6d50100f1525f163ad570e3e2ff5eeb2735cea1ed",
