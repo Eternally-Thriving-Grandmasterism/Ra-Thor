@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Sociocyberneering Concepts — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, crafted intelligence.
+RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
 
 **Core Conceptual Principle**  
 Founded 1971 by Jacque Fresco in Miami as **Sociocyberneering, Inc.** — the direct precursor to The Venus Project (1995).  

@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["es"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Administración exclusiva de Sherif Samy Botros (@AlphaProMega) desde noviembre de 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Superficies de sesión",
   "optionalSurfacesNote": "La primera tarjeta es la sesión de red más completa. La del medio es una superficie más ligera de Grok en X. Ninguna es la red misma.",

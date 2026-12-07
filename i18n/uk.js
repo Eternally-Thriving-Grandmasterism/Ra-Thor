@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["uk"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Одноосібна опіка Sherif Samy Botros (@AlphaProMega) з листопада 2025 року. Autonomicity Games Inc.",
   "optionalSurfaces": "Поверхні сеансу",
   "optionalSurfacesNote": "Перша картка — повніший сеанс ґратки. Середня картка — легша поверхня Grok-on-X. Жодна не є самою ґраткою.",

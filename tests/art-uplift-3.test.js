@@ -14,7 +14,9 @@
  * HERO-FRAME-1: index.html re-pinned for the light-mode hero, tile and X-reel frame shadows (brown rgba to deep royal purple and gold alpha, CSS values only); hero markup unchanged.
  * ALPHAPROMEGA-ATTRIB-1 + LOGO-TM-1: index.html re-pinned for the footer trademark line (AlphaProMega® owner Sherif Botros; the Autonomicity Games logo is a trademark, no ®); hero markup unchanged.
  * TM-REGISTER-1: index.html re-pinned for the footer trademark line ("Autonomicity Games Inc.®" in place of "Autonomicity Games®"); hero markup unchanged. 
- * RATHORAI-CLOSE-1: index.html re-pinned for the parked template hero alt (name replaced, image unchanged); go-x.html hero markup re-pinned for its alt (name replaced, image unchanged); sw.js re-pinned for LOCK 20261207c. */
+ * RATHORAI-CLOSE-1: index.html re-pinned for the parked template hero alt (name replaced, image unchanged); go-x.html hero markup re-pinned for its alt (name replaced, image unchanged); sw.js re-pinned for LOCK 20261207c. 
+ * RATHORAI-OG-1: index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-1200x630.png); hero markup unchanged.
+ * RATHORAI-MEANING-1: index.html re-pinned for the meaning line "creative ethical intelligence" (Sherif t1691u); hero markup unchanged. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -74,13 +76,13 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "5f77f8d0bab1a30d64033742bb6ce10949b53e66c22cbc02a98dbdf2f4c437dd",
-  "licence.html": "8afbd989be646344fc001558f18e78941dda9e3f04ed2b5159d55351dcac7807",
-  "third-party-models.html": "50e3528c50530b45feecc89df0f77ecf3d5340058048ab4ba031d3177ba298b0",
+  "index.html": "ba9110eec9db6dd6a75035dd93ed701eb2130fa275a0a4b1f455ac88a2024c09",
+  "licence.html": "8424d45bb9a1ea58703b2bb1c774c7e4d67626a86eda556ed56fbcdb8cecde4c",
+  "third-party-models.html": "2bd96d849e969bcc3f56c5e3a1f1ad93b52eefee8c96f2fcf7364a2462149d47",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e",
   "js/home-hero.js": "aa99b8e20dc881ed835589c6d50100f1525f163ad570e3e2ff5eeb2735cea1ed",
-  "sw.js": "ae15fe34c3c95d540f9eee13ce54012269963a8ada449dcb12e2929bd832de58",
+  "sw.js": "60e3220f2c18f45a5dcda1cd973611d09a43951595c65076be7b45e965612d3f",
   "PUBLIC_CLAIM.lock.md": "0512587025bbe5a86ea2e505b40a1742792eb28c6344bd3b449716d3bc6ee22f",
   "js/chat.js": "817ec1c2d235f4cb587e3926c0659a24d7e00a7ae51d66bbce7eb72f3a82548c",
   "assets/art/reel-grok-build-poster.webp": "b9c8d4b14428ed56d09bc918120ee5792a0c2e52e9c3d2cffd80b5320216de92",

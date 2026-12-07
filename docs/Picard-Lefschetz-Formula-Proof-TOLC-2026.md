@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Picard-Lefschetz Formula Proof — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, crafted intelligence.
+RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
 
 **The Picard-Lefschetz Formula**  
 In a Lefschetz pencil with an ordinary double-point singularity, the local monodromy operator \( T \) around the critical value acts on the middle-dimensional homology by  
