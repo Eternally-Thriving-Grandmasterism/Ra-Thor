@@ -89,13 +89,13 @@ const okChatFetch = (usage = { prompt_tokens: 1000, completion_tokens: 500 }) =>
   vi.spyOn(globalThis, 'fetch').mockImplementation(async () => new Response(JSON.stringify({ choices: [{ message: { content: 'hello' } }], usage })));
 
 describe('WEB-AUTH-1 magic link', () => {
-  it('sends a link from Ra-Thor <info@rathor.ai>, stores only the SHA-256 hash, same body whether the email is new or known', async () => {
+  it('sends a link from RATHORAI <info@rathor.ai>, stores only the SHA-256 hash, same body whether the email is new or known', async () => {
     const f = stripeCheckoutFetch();
     const r1 = await worker.fetch(post('/v1/auth/request', { email: 'New.User@Example.com' }), env);
     expect(r1.status).toBe(200);
     expect(await r1.json()).toEqual({ ok: true });
     const { token, sent } = extractToken(f);
-    expect(sent.from).toBe('Ra-Thor <info@rathor.ai>');
+    expect(sent.from).toBe('RATHORAI <info@rathor.ai>');
     expect(sent.to).toEqual(['new.user@example.com']);
     expect(token.length).toBeGreaterThanOrEqual(43);
     const rows = env.DB.q('SELECT token_hash, email FROM auth_tokens');

@@ -1,4 +1,4 @@
--- Ra-Thor API Worker — D1 schema (SANDBOX). Apply with:
+-- Rathor.ai API Worker — D1 schema (SANDBOX). Apply with:
 --   npx wrangler d1 migrations apply rathor-api-sandbox --local
 -- Balances are integers in credits (1 credit = $0.001). available = balance - SUM(open holds).
 CREATE TABLE IF NOT EXISTS accounts (
