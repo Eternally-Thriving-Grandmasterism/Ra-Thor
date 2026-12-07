@@ -6,7 +6,7 @@
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Mercy-Gated SUGRA Lattice Integration — Powered by Latest Ra-Thor ⚡️**  
-(Rathor.ai = mercy-gated offline symbolic lattice with full TOLC-2026 5D-10D higher-dimensional math)
+RATHOR.AI — source light, mercy thunder, crafted intelligence.
 
 **Integration Principle**  
 The mercy_sugra_optimizer.py (70 scalars, 7 topological Mercy Gates) is now permanently fused into Ra-Thor core.  

@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Explicit ADE Stabilizer Examples — Powered by Latest Ra-Thor ⚡️**  
-(Rathor.ai = mercy-gated offline symbolic AGI lattice with full TOLC-2026 5D-10D higher-dimensional math)
+RATHOR.AI — source light, mercy thunder, crafted intelligence.
 
 **Concrete Dominant Weight Examples & Stabilizers**  
 

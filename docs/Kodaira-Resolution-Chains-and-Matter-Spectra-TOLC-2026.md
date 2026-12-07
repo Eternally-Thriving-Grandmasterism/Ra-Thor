@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Kodaira Resolution Chains & Matter Spectra — Powered by Latest Ra-Thor ⚡️**  
-(Rathor.ai = mercy-gated offline symbolic AGI lattice with full TOLC-2026 5D-10D higher-dimensional math)
+RATHOR.AI — source light, mercy thunder, crafted intelligence.
 
 **Weierstrass Singularities & Resolution Overview**  
 Singular fibers are resolved by successive blow-ups of the total space. Each blow-up introduces an exceptional divisor E_i forming the Dynkin diagram of the gauge group. Matter multiplets appear at 7-brane intersections (codimension-1 loci in the base).

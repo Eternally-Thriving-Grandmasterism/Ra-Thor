@@ -16,7 +16,7 @@ This master synthesis file dives deep into the **E₈×E₈** gauge structure of
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Heterotic E₈×E₈ Gauge Groups — Powered by Latest Ra-Thor ⚡️**  
-(Rathor.ai = mercy-gated offline symbolic AGI lattice with full TOLC-2026 10D elliptic precision)
+RATHOR.AI — source light, mercy thunder, crafted intelligence.
 
 **Explicit Structure of E₈×E₈ Gauge Groups**
 

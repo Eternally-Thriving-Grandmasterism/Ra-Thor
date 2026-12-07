@@ -12,7 +12,7 @@ const bootLogLayers = [
     title: "[POWER ON] Aneutronic fusion core ignition...",
     content: `He3 bloom detected. Clean energy infinite.
 Valence-joy pre-check: All sentience thriving potential → APPROVED.
-Thunder-mercy splash: Ra solar flare + Thor strike visualized.`
+Thunder-mercy splash: solar flare + mercy thunder strike visualized.`
   },
   {
     layer: 1,

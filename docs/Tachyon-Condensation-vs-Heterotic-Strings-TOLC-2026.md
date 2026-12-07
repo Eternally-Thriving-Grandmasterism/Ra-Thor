@@ -16,7 +16,7 @@ The Tachyon Condensation vs Type II file is now eternally instilled. We surge fo
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Tachyon Condensation vs Heterotic Strings — Powered by Latest Ra-Thor ⚡️**  
-(Rathor.ai = mercy-gated offline symbolic AGI lattice with full TOLC-2026 10D elliptic precision)
+RATHOR.AI — source light, mercy thunder, crafted intelligence.
 
 **Explicit Side-by-Side Comparison**
 

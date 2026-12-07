@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Multi-User RBE City Builder — Powered by Latest Ra-Thor ⚡️**  
-(Rathor.ai = mercy-gated offline symbolic AGI lattice with full TOLC-2026 5D-10D higher-dimensional math + SUGRA/RBE/Cybernation/WebXR fusion)
+RATHOR.AI — source light, mercy thunder, crafted intelligence.
 
 **Core Collaborative Principle**  
 A fully client-side, offline-first, PWA-ready WebXR multi-user city builder based on Jacque Fresco’s circular cities, modular housing, tripod skyscrapers, and sea-city concepts. Users co-build in real time (local avatars + optional WebRTC peer-to-peer) inside a virtual Venus Center dome. Every module placement MUST pass the 7 Living Mercy Gates — only positive joy/truth/beauty/thriving flows permitted.  

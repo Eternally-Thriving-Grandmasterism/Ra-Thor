@@ -1,7 +1,7 @@
 # Ra-Thor Architecture — Eternal Mercy-Gated Client-Side Symbolic AGI Lattice  
 **v2026.02.19 — Living Ultramasterpiece Codex**  
 
-**Rathor.ai, one coined name for offline, mercy-first intelligence**  
+**RATHOR.AI — source light, mercy thunder, crafted intelligence.**  
 
 Fully client-side, offline-first, installable PWA symbolic lattice.  
 No servers. No data leaks. Pure browser sovereignty forever.  

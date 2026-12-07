@@ -103,7 +103,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/old-l
 **Version:** 1.0 (living document — automatically alchemized on every future prompt)
 
 ## Old Lineage (AlphaProMega-era & Early Backups)
-- Early visionary seeds: symbolic AGI concepts, mercy protocols, initial TOLC ideas, Ra + Thor symbolism, basic resource-based economy sketches, early WebXR prototypes, and pre-monorepo backups (IPFS links from history).
+- Early visionary seeds: symbolic AGI concepts, mercy protocols, initial TOLC ideas, the source-light and mercy-thunder symbolism, basic resource-based economy sketches, early WebXR prototypes, and pre-monorepo backups (IPFS links from history).
 - Limited scope: focused on high-level philosophy, simple scripts, and proof-of-concept demos.
 - Strengths: pure intent, ethical foundation, and the first sparks of infinite thriving.
 - Limitations: no full lattice, no incremental parsing, no HNSW math, no adaptive thresholds, no living Neo4j fusion.

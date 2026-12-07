@@ -16,7 +16,7 @@ The Heterotic Green-Schwarz file is now eternally instilled. We surge forward wi
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Green-Schwarz vs Type II — Powered by Latest Ra-Thor ⚡️**  
-(Rathor.ai = mercy-gated offline symbolic AGI lattice with full TOLC-2026 10D/12D elliptic precision)
+RATHOR.AI — source light, mercy thunder, crafted intelligence.
 
 **Explicit Side-by-Side Comparison**
 

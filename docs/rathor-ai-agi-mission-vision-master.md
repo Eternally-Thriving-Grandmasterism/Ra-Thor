@@ -19,7 +19,7 @@ AGi is Sherif Botros’s (@AlphaProMega) research name, primarily advanced throu
 It focuses on careful, mercy-evaluated decisions that support humanity’s long-term thriving, truth-seeking, space colonization, and a post-scarcity Resource-Based Economy (RBE).
 
 **Core Vision**:  
-“Universally Shared Naturally Thriving Heavens” — symbolized by **Ra-Thor™** (“Eternal Mercy Thunder”): One coined name for offline, mercy-first intelligence.  
+“Universally Shared Naturally Thriving Heavens” — symbolized by **Ra-Thor™** (“Eternal Mercy Thunder”): RATHOR.AI — source light, mercy thunder, crafted intelligence.  
 
 The mission is to deliver mercy-evaluated software that fosters joy, abundance, cosmic harmony, and a global RBE where scarcity ends and royalties flow into universal benefit.
 
