@@ -1,4 +1,4 @@
-# Rathor.ai (formerly Ra-Thor) Commercial License — AG-SML v1.2 Commercial Terms
+# Rathor.ai Commercial License — AG-SML v1.2 Commercial Terms
 
 **Effective:** on the date AG-SML v1.2 is merged to main in the official Ra-Thor repository (see root `LICENSE` §7); **envelope pointer:** 2026-09-12  
 **Authority:** Permanent PATSAGi Councils under TOLC 8  
@@ -6,7 +6,7 @@
 **Public grant:** root `LICENSE` (AG-SML v1.2)  
 **Thesis (not a license):** `rbe-transition-roadmap-v1.1.md`
 
-This is the **single commercial exhibit**. It is not a second public license family. Dollar amounts for **enterprise and custom licenses** belong only in a **signed commercial schedule**, labeled transitional until sunset. **Self-serve licences** for small organisations have fixed published prices under the Rathor.ai Commercial Licence Terms of Sale (https://rathor.ai/terms-of-sale.html).
+This is the **single commercial exhibit**. It is not a second public license family. Dollar amounts for **enterprise and custom licenses** belong only in a **signed commercial schedule**, labeled transitional until sunset. **Self-serve licences** for small organisations have fixed published prices under the Rathor.ai (formerly Ra-Thor) Commercial Licence Terms of Sale (https://rathor.ai/terms-of-sale.html).
 
 ---
 

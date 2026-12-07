@@ -4,7 +4,7 @@
 **Prior stamp (v1.1):** 2026-08-31
 **Copyright (c) 2016–2026 Sherif Samy Botros / Autonomicity Games Inc.**
 
-**Work:** Rathor.ai (formerly Ra-Thor) (workspace 14.15.6 monorepo)
+**Work:** Rathor.ai (workspace 14.15.6 monorepo)
 **Steward:** Autonomicity Games Inc.
 **Canonical contact:** info@Rathor.ai
 
@@ -15,7 +15,7 @@
 - Any revenue or income from using the Software requires a paid commercial licence (see §1A and §2).
 - Transition rules for copies obtained under v1.1 are stated in §7 (council ruling).
 - Clarification (2026-11-14): §1B states that third-party components, models, model code and their outputs are not part of the Work. This clarification does not change the AG-SML v1.2 effective date or the §7 transition dates.
-- Name update (2026-12-07): the Work's name changed from Ra-Thor to Rathor.ai, and §3 lists RATHOR.AI and RATHORAI next to Ra-Thor. No other term changes, and the AG-SML v1.2 effective date and the §7 transition dates stay the same.
+- Name update (2026-12-07): the Work's name changed from Ra-Thor to Rathor.ai. §2 and §3 now list RATHOR.AI and RATHORAI next to Ra-Thor, which stays as the former name. No other term changes, and the AG-SML v1.2 effective date and the §7 transition dates stay the same.
 
 AG-SML is the house license of Autonomicity Games. It is a
 source-available grant for natural persons. Public visibility of this
@@ -97,8 +97,8 @@ code and features remains under §1A and §2.
 
 The following require a **separate paid commercial license** from
 Autonomicity Games Inc., either written and signed (email to info@Rathor.ai)
-or formed electronically: acceptance of the Rathor.ai Commercial Licence Terms
-of Sale at checkout on https://rathor.ai plus receipt of payment, which the
+or formed electronically: acceptance of the Rathor.ai (formerly Ra-Thor)
+Commercial Licence Terms of Sale at checkout on https://rathor.ai plus receipt of payment, which the
 licensor and the licensee agree is a written agreement signed by both for
 this section:
 
@@ -107,8 +107,8 @@ this section:
 - bundling it into a paid product, store listing, marketplace SKU, or
   closed-source proprietary title;
 - large-scale public multiplayer hosting for revenue or advertising;
-- removing or replacing copyright, sash, or PATSAGi / Rathor.ai / Ra-Thor marks in a
-  public redistribution;
+- removing or replacing copyright, sash, or PATSAGi / RATHOR.AI / RATHORAI / Ra-Thor
+  marks in a public redistribution;
 - training a competing commercial model on this Work as a primary corpus
   without a written grant;
 - any other revenue-earning use of the Software by an individual or
