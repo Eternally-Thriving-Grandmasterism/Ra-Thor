@@ -146,8 +146,9 @@ assert(promptAt !== -1, 'SYSTEM_PROMPT must stay a template literal');
 var promptEnd = chat.indexOf('`;', promptAt);
 var prompt = chat.slice(promptAt + promptMarker.length, promptEnd);
 var promptHash = crypto.createHash('sha256').update(prompt).digest('hex');
-assert(promptHash === 'b4fe56c33d663249f58a6a99de1ff0b2c3131218805b9ffa67faee2dcc65b4f0', 'SYSTEM_PROMPT bytes changed: ' + promptHash);
-assert(Buffer.byteLength(prompt, 'utf8') === 791, 'SYSTEM_PROMPT byte length changed');
+// RATHORAI-CHAT-1: prompt re-pinned (first line now names the Rathor.ai employ loop; +2 bytes, 791 -> 793).
+assert(promptHash === '15f7e65e74d5aae8b5238660038445ebd007ecc8d801f982f7ff5c94af4fed2e', 'SYSTEM_PROMPT bytes changed: ' + promptHash);
+assert(Buffer.byteLength(prompt, 'utf8') === 793, 'SYSTEM_PROMPT byte length changed');
 
 assert(chat.indexOf("if (!navigator.gpu) return { supported: false, reason: 'WebGPU not available in this browser' };") !== -1, 'WebGPU gate must stay');
 assert(chat.indexOf('/Android|iPhone|iPad|iPod|Mobile/i.test(ua)') !== -1, 'mobile UA block must stay');
@@ -184,7 +185,7 @@ assert(chat.indexOf("chatStr('chatPathFast')") !== -1, 'path badge stays the fas
 
 assert(html.indexOf('Lattice Chat — offline-first multi-session store on your device. Workspace 14.15.6. Optional Web Crypto passphrase (PBKDF2 + AES-GCM). Capable · Bounded · Corrigible. Zero collection.') !== -1, 'chat meta string must stay');
 assert(html.indexOf('workspace 14.15.6 • TOLC 8 • family bar shared') !== -1, 'chat subtitle must stay');
-assert(html.indexOf('Third-party models under their own licenses. Not made by Ra-Thor. Not reviewed or endorsed by their authors.') !== -1, 'third-party line must be on the page');
+assert(html.indexOf('Third-party models under their own licenses. Not made by Rathor.ai. Not reviewed or endorsed by their authors.') !== -1, 'third-party line must be on the page');
 assert(html.indexOf("The first download of each model comes from Hugging Face and GitHub (raw.githubusercontent.com, which serves the model's code file) and needs the network. After that it runs in this browser.") !== -1, 'download line must name Hugging Face and GitHub');
 assert(chat.indexOf("The first download of each model comes from Hugging Face and GitHub (raw.githubusercontent.com, which serves the model's code file) and needs the network. After that it runs in this browser.") !== -1, 'download fallback must name Hugging Face and GitHub');
 assert(html.indexOf('Any other model: Local Server (Ollama).') !== -1, 'other models must point at Local Server (Ollama)');

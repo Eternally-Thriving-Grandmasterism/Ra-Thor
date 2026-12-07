@@ -81,7 +81,7 @@ var PINS = {
   "js/home-hero.js": "aa99b8e20dc881ed835589c6d50100f1525f163ad570e3e2ff5eeb2735cea1ed",
   "sw.js": "bd9c807f93313b5125de1441b90b51b31b62a45121230af92fac1b5123b9539c",
   "PUBLIC_CLAIM.lock.md": "0512587025bbe5a86ea2e505b40a1742792eb28c6344bd3b449716d3bc6ee22f",
-  "js/chat.js": "969797f657dfb0e0b6e7455d57d9148b8373be717b70a0f318927121d1d577a0",
+  "js/chat.js": "817ec1c2d235f4cb587e3926c0659a24d7e00a7ae51d66bbce7eb72f3a82548c",
   "assets/art/reel-grok-build-poster.webp": "b9c8d4b14428ed56d09bc918120ee5792a0c2e52e9c3d2cffd80b5320216de92",
   "assets/art/reel-grok-build.mp4": "524970b0752e6050c36c6acf7cfd9608c90e745bd6521c35eb3227f0cb89622f",
   "assets/art/reel-grok-employ-poster.webp": "9c36476c826e10d52e35332aa6df068b882f71768b67d35896eb362acec46901",

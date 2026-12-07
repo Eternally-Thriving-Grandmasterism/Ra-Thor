@@ -22,9 +22,10 @@ var promptMarker = 'const SYSTEM_PROMPT = `';
 var promptAt = chat.indexOf(promptMarker);
 var promptEnd = chat.indexOf('`;', promptAt);
 var prompt = chat.slice(promptAt + promptMarker.length, promptEnd);
+// RATHORAI-CHAT-1: re-pinned after the first line became 'You are sitting under the Rathor.ai employ loop' (was 'the Ra-Thor employ loop'); nothing else in the prompt changed.
 var promptHash = crypto.createHash('sha256').update(prompt).digest('hex');
 assert(
-  promptHash === 'b4fe56c33d663249f58a6a99de1ff0b2c3131218805b9ffa67faee2dcc65b4f0',
+  promptHash === '15f7e65e74d5aae8b5238660038445ebd007ecc8d801f982f7ff5c94af4fed2e',
   'SYSTEM_PROMPT hash changed: ' + promptHash
 );
 

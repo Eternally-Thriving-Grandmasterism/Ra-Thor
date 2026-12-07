@@ -42,7 +42,7 @@ def load_constitution() -> str:
         if path.is_file():
             return path.read_text(encoding="utf-8").strip()
     return (
-        "You are sitting under the Ra-Thor employ loop (workspace 14.15.6). "
+        "You are sitting under the Rathor.ai employ loop (workspace 14.15.6). "
         "Outputs are drafts. inspect \u2260 METR. Contact info@Rathor.ai."
     )
 

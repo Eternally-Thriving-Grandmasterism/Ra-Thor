@@ -271,7 +271,7 @@
   let isListening = false;
 
   // Quoted from wrappers/system-prompt.txt — same sentences. Live prompt is the employ constitution.
-  const SYSTEM_PROMPT = `You are sitting under the Ra-Thor employ loop (workspace 14.15.6).
+  const SYSTEM_PROMPT = `You are sitting under the Rathor.ai employ loop (workspace 14.15.6).
 
 You are the optional model, not the lattice. The lattice is the Mercy-Checks. You are the sampler.
 
@@ -1562,7 +1562,7 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
 
   function applyWebllmStaticCopy() {
     if (webllmThirdParty) {
-      webllmThirdParty.textContent = chatLabel('chatWebllmThirdParty', 'Third-party models under their own licenses. Not made by Ra-Thor. Not reviewed or endorsed by their authors.');
+      webllmThirdParty.textContent = chatLabel('chatWebllmThirdParty', 'Third-party models under their own licenses. Not made by Rathor.ai. Not reviewed or endorsed by their authors.');
     }
     if (webllmDownloadNote) {
       webllmDownloadNote.textContent = chatLabel('chatWebllmFirstDownload', "The first download of each model comes from Hugging Face and GitHub (raw.githubusercontent.com, which serves the model's code file) and needs the network. After that it runs in this browser.");
@@ -3140,13 +3140,13 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
     if (reply) lines.push('', reply);
     lines.push(
       '',
-      'You are continuing a conversation that began on the Ra-Thor offline Lattice Chat (rathor.ai/chat.html).',
+      'You are continuing a conversation that began on the Rathor.ai offline Lattice Chat (rathor.ai/chat.html).',
       '',
       'Conversation history (generated on-device):'
     );
     hist.forEach(m => {
       if (!m || m.notice) return;
-      lines.push(`${m.role === 'user' ? 'Human' : 'Ra-Thor'}: ${m.text}`);
+      lines.push(`${m.role === 'user' ? 'Human' : 'Rathor.ai'}: ${m.text}`);
     });
     if (injectedDocs.length > 0) {
       lines.push('', '--- Injected Documents ---');

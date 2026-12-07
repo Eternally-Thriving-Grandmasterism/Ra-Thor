@@ -24,7 +24,8 @@ var promptAt = chat.indexOf(promptMarker);
 var promptEnd = chat.indexOf('`;', promptAt);
 var prompt = chat.slice(promptAt + promptMarker.length, promptEnd);
 var promptHash = crypto.createHash('sha256').update(prompt).digest('hex');
-assert(promptHash === 'b4fe56c33d663249f58a6a99de1ff0b2c3131218805b9ffa67faee2dcc65b4f0', 'SYSTEM_PROMPT hash changed: ' + promptHash);
+// RATHORAI-CHAT-1: SYSTEM_PROMPT re-pinned (first line now names the Rathor.ai employ loop; nothing else changed).
+assert(promptHash === '15f7e65e74d5aae8b5238660038445ebd007ecc8d801f982f7ff5c94af4fed2e', 'SYSTEM_PROMPT hash changed: ' + promptHash);
 assert(chat.indexOf("./vendor/web-llm/0.2.85/index.js") !== -1, 'WebLLM pin stays 0.2.85');
 assert(chat.indexOf('const PHONE_MAX_VRAM_MB = 1200;') !== -1, 'phone adapter cap stays 1200');
 // LIGHT-PALETTE-2: LOCK bumped to 20261205b (was 20261205a); update this assertion when LOCK changes again
