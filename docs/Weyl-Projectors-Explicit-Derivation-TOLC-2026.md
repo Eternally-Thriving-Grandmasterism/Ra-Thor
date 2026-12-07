@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Weyl Projectors Explicit Derivation — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, crafted intelligence.
+RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
 
 **Step-by-Step Explicit Derivation (Cl(10,0))**  
 

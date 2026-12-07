@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Modular Forms Applications — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, crafted intelligence.
+RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
 
 **Definition Recap**  
 A modular form of weight k for SL(2,ℤ) is a holomorphic function f(τ) on the upper half-plane satisfying  

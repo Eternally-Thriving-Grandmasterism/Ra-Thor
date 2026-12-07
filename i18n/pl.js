@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["pl"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Jednoosobowa opieka Sherif Samy Botros (@AlphaProMega) od listopada 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Powierzchnie sesji",
   "optionalSurfacesNote": "Pierwsza karta to pełniejsza sesja siatki. Środkowa karta to lżejsza powierzchnia Grok-on-X. Żadna nie jest samą siatką.",

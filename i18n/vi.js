@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["vi"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Sự giám hộ duy nhất của Sherif Samy Botros (@AlphaProMega) kể từ tháng 11 năm 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Bề mặt phiên",
   "optionalSurfacesNote": "Thẻ đầu tiên là phiên lưới đầy đủ hơn. Thẻ giữa là một bề mặt Grok-on-X nhẹ hơn. Không thẻ nào là chính lưới.",

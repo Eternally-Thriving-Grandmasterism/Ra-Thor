@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["nl"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Uitsluitend rentmeesterschap van Sherif Samy Botros (@AlphaProMega) sinds november 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Sessie-oppervlakken",
   "optionalSurfacesNote": "De eerste kaart is de meest complete latticesessie. Die in het midden is een lichter Grok-op-X-oppervlak. Geen van beide is het lattice zelf.",

@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Multi-User RBE City Builder + Cybernation Automation — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, crafted intelligence.
+RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
 
 **Core Automation Principle**  
 The previous multi-user WebXR builder now gains full cybernation automation: one-click “Run Cybernation Cycle” instantly auto-generates, optimizes, and distributes Fresco modules using the living cybernation_engine.py + rbe_abundance_optimizer.py. Every automated placement passes the 7 Living Mercy Gates — abundance enforced, harm zero.  

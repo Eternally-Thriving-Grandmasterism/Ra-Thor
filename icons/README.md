@@ -14,7 +14,8 @@ Sole stewardship: Sherif Samy Botros · info@Rathor.ai
 | `ra-thor-icon-512.png` | 512×512 | PWA / high-res |
 | `ra-thor-icon-192.png` | 192×192 | Favicon / apple-touch-icon / PWA |
 | `ra-thor-splash-1440x3200.png` | 1440×3200 | Launch / splash screen |
-| `ra-thor-og-1200x630.png` | 1200×630 | Open Graph + X Card social preview |
+| `rathorai-og-1200x630.png` | 1200×630 | Open Graph + X Card social preview (RATHOR.AI™ wordmark, bolt and meaning line; RATHORAI-OG-1, 2026-12-07) |
+| `ra-thor-og-1200x630.png` | 1168×784 | Earlier social preview with the old name; kept in the repo, no longer referenced |
 
 ### Legacy (kept for compatibility)
 
@@ -45,11 +46,11 @@ Points to `ra-thor-icon-192.png`, `ra-thor-icon-512.png`, `ra-thor-icon-1024.png
 <link rel="icon" href="/icons/ra-thor-icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/icons/ra-thor-icon-192.png">
 
-<meta property="og:image" content="https://rathor.ai/icons/ra-thor-og-1200x630.png">
+<meta property="og:image" content="https://rathor.ai/icons/rathorai-og-1200x630.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://rathor.ai/icons/ra-thor-og-1200x630.png">
+<meta name="twitter:image" content="https://rathor.ai/icons/rathorai-og-1200x630.png">
 ```
 
 ---
