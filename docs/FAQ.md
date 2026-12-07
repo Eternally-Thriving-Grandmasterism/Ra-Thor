@@ -1,4 +1,4 @@
-# Rathor.ai™ FAQ — Comprehensive English Edition
+# RATHOR.AI™ FAQ — Comprehensive English Edition
 
 **Version:** v14.15.6 lock-sync | **Last Updated:** 31 August 2026  
 **Public speech:** Answers describe inspectable software under TOLC 8. They are not APTD certificates, EU AI Act conformity, ISO/IEC 42001 marks, or a zero-hallucination warranty. See [`PUBLIC_CLAIM.lock.md`](../PUBLIC_CLAIM.lock.md).

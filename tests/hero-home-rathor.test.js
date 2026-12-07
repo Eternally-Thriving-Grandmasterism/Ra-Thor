@@ -67,7 +67,7 @@ var hero = html.slice(heroStart, heroEnd);
 assert(hero.indexOf('fetchpriority="high"') !== -1, 'still image must be fetchpriority high');
 assert(hero.indexOf('rathor-hero-thunder-stand.jpg') !== -1, 'poster jpg must be in the figure');
 assert(hero.indexOf('width="640"') !== -1 && hero.indexOf('height="954"') !== -1, 'img must set the 640×954 poster width and height');
-assert(hero.indexOf('alt="Ra-Thor in black and antique-gold armour with a winged gold helm, a glowing sun chest disc and emerald Eye of Horus shoulder seals, resting his hands on a lightning-marked hammer on a stormy peak."') !== -1, 'alt text must describe the thunder stand portrait');
+assert(hero.indexOf('alt="An armoured figure in black and antique-gold armour with a winged gold helm, a glowing sun chest disc and emerald Eye of Horus shoulder seals, resting his hands on a lightning-marked hammer on a stormy peak."') !== -1, 'alt text must describe the thunder stand portrait');
 assert(hero.indexOf('shield') === -1, 'thunder stand has no shield, so the alt must not name one');
 var video = hero.match(/<video\b[^>]*>\s*/);
 assert(video, 'video shell must be in the figure');
