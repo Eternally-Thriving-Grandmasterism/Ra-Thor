@@ -48,14 +48,14 @@ var v3Mp4 = path.join(root, 'assets/art/rathorai-hero-v3-loop.mp4');
 var v3Poster = path.join(root, 'assets/art/rathorai-hero-v3-loop-poster.jpg');
 assert(fs.existsSync(v3Mp4), 'v3 loop mp4 must exist');
 assert(fs.existsSync(v3Poster), 'v3 loop poster must exist');
-assert(fs.statSync(v3Mp4).size === 3638929, 'v3 loop mp4 must be the 3638929-byte silent H.264 yuv420p faststart encode');
+assert(fs.statSync(v3Mp4).size === 3639165, 'v3 loop mp4 must be the 3639165-byte silent H.264 yuv420p faststart encode with the Created with Grok comment and description tags');
 assert(fs.statSync(v3Mp4).size <= 6 * 1024 * 1024, 'v3 loop mp4 stays at or under 6 MB');
-assert(fs.statSync(v3Poster).size === 136377, 'v3 loop poster is the 640x954 4:2:0 encode');
+assert(fs.statSync(v3Poster).size === 139801, 'v3 loop poster is the 640x954 4:2:0 encode with the Created with Grok XMP');
 assert(fs.statSync(v3Poster).size < 150000, 'v3 loop poster stays under 150 KB');
 var v3Sha = require('crypto');
 function v3Hash(f) { return v3Sha.createHash('sha256').update(fs.readFileSync(f)).digest('hex'); }
-assert(v3Hash(v3Mp4) === '39caf81f510b56e47010f77aa8b795bc981db51db7cc878bf921b077c5f3faae', 'v3 loop mp4 must stay byte-identical');
-assert(v3Hash(v3Poster) === '891f44f6edfc857da1882bf65352a118d387858deea91dbd1ebed5e134ad19ab', 'v3 loop poster must stay byte-identical');
+assert(v3Hash(v3Mp4) === 'b0879641127804021fecbaec4cacc59a529aaf6ba2c2084d1c60c482400989be', 'v3 loop mp4 must stay byte-identical');
+assert(v3Hash(v3Poster) === '61e53a96b03040f19792c5d77f8423922d7350d073e7a7ee57f6e1d09fb54be6', 'v3 loop poster must stay byte-identical');
 
 assert(!fs.existsSync(path.join(root, 'assets/art/hero-home-crownstone-768.webp')), 'crownstone 768 is unreferenced and must be removed');
 assert(!fs.existsSync(path.join(root, 'assets/art/hero-home-crownstone-1168.webp')), 'crownstone 1168 is unreferenced and must be removed');
