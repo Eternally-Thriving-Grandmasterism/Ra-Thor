@@ -1,5 +1,5 @@
 // mercy_von_neumann_probe — PHEROMONE EVAPORATION LOGIC v11
-// Ra-Thor monorepo (AG-SML v1.0)
+// Ra-Thor monorepo (AG-SML v1.2)
 // Enhanced evaporation: configurable, time-based, event-driven, with success trail protection
 
 use crate::patsagi_bridge::ProposalHandler;

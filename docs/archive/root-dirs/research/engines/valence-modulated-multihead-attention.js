@@ -1,7 +1,7 @@
 // valence-modulated-multihead-attention.js
 // Valence-Modulated Multi-Head Attention — Ra-Thor Native Implementation
 // Combines standard multi-head attention with valence boosting and mercy gates
-// AG-SML v1.0 – Autonomicity Games Sovereign Mercy License
+// AG-SML v1.2 – Autonomicity Games Sovereign Mercy License
 
 import { MercyGates } from './mercy-gates.js';
 import { mercyPrecisionWeighting } from './mercy-precision-weighting-algorithm.js';

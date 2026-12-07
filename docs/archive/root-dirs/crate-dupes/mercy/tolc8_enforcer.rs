@@ -1,7 +1,7 @@
 //! Ra-Thor™ TOLC 8 Mercy Lattice Enforcer v1.0
 //! Explicit evaluation against all 8 TOLC Mercy Gates
 //! Non-bypassable governance layer for council synthesis and self-evolution
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use std::collections::HashMap;
 

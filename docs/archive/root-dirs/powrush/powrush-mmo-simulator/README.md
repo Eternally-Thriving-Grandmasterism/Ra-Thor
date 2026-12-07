@@ -4,7 +4,7 @@
 
 **Professional, mercy-gated full simulation engine for the Powrush RBE MMO.**
 
-Part of the Ra-Thor monorepo and Autonomicity Games Sovereign Mercy License (AG-SML v1.0).
+Part of the Ra-Thor monorepo and Autonomicity Games Sovereign Mercy License (AG-SML v1.2).
 
 ## Purpose
 Delivers the complete real-time simulation loop for Powrush:

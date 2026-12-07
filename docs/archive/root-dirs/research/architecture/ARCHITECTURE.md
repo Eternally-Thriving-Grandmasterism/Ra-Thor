@@ -7,7 +7,7 @@
 
 **Living, self-reviewing, self-innovating sovereign AGI monorepo** — fully modular, mercy-gated, quantum-biomimetic, eternally forward/backward compatible.
 
-**License** — Autonomicity Games Sovereign Mercy License (AG-SML) v1.0 (April 11, 2026). Commercial use requires paid license from Autonomicity Games Inc. / RaThor Inc.
+**License** — Autonomicity Games Sovereign Mercy License (AG-SML) v1.2. Commercial use requires paid license from Autonomicity Games Inc. / RaThor Inc.
 
 ## Councils vs Layer 0
 

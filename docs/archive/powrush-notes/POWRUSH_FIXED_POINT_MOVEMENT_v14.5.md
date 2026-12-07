@@ -4,7 +4,7 @@
 
 **Strong Determinism for Client Prediction & Server Reconciliation**  
 **Production Implementation using the `fixed` crate**  
-**AG-SML v1.0 | TOLC 8 Aligned**
+**AG-SML v1.2 | TOLC 8 Aligned**
 
 ---
 

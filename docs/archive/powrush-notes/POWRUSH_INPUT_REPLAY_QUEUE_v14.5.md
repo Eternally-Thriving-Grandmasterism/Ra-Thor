@@ -5,7 +5,7 @@
 **Managing and Replaying Pending Movement Inputs After Server Correction**  
 **Production-Grade Bevy Implementation**  
 **Aligned with POWRUSH_SERVER_RECONCILIATION_v14.5**  
-**AG-SML v1.0 | TOLC 8 Aligned**
+**AG-SML v1.2 | TOLC 8 Aligned**
 
 ---
 

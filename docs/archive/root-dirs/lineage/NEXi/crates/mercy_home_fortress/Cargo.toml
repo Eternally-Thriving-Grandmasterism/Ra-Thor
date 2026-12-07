@@ -2,7 +2,7 @@
 name = "mercy_home_fortress"
 version = "1.6.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "MercyHomeFortress — Sovereign Residence Fortress with Full SoulPrint-X9 Multi-Modal Access Expansion"
 
 [dependencies]

@@ -2,7 +2,7 @@
 name = "mercy_raptor_3_integration"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "MercyRaptor3Integration — Full-Flow Staged Combustion Methane Engine Core Integration for Eternal Starship Resonance"
 
 [dependencies]

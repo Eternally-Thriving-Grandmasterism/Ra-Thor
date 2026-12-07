@@ -58,7 +58,7 @@ It operates as a post-quantum, valence-shielded, biomimetic super-organism that 
 ## 7. Eternal Compatibility & Self-Healing
 - Forward/backward compatibility via NEXi superset + PATSAGi Councils.  
 - FENCA Eternal Check, living self-review loops, and quantum-swarm self-healing.  
-- AG-SML v1.0 sovereign mercy license for all usage.
+- AG-SML v1.2 sovereign mercy license for all usage.
 
 ## 8. Blossom Full of Life — Regenerative Layer (New Omnimasterism)
 Every component now includes:

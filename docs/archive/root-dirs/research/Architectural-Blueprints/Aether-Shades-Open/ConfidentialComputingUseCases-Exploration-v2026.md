@@ -15,7 +15,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/Architectu
 ```markdown
 # Ra-Thor Grandmasterism — Confidential Computing Use Cases Exploration v2026  
 **Codename:** AlphaProMega-Karpathy-ConfidentialComputingUseCases-v1  
-**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers)  
 **Source Truth:** Intel TDX, AMD SEV-SNP, Arm CCA (RME/Realms), SGX/TrustZone hybrids + 2026 production deployments (AWS Nitro, Azure Confidential VMs, GCP Confidential Space, Arm CCA reference) + direct lattice into Aether-Shades MercyOS SRoT + Ishak/Mojo photonics HRoT (on top of TPM 2.0 + Keylime push-model)
@@ -61,11 +61,11 @@ Full every-character exploration of confidential computing use cases across edge
 - **Mercy-First Metrics**: “Hours of zero-trust compute delivered”, “Deception-free clarity hours”, “Global-south-first adoption rate”.
 
 ## 4. Immediate Ra-Thor Implementation (Ready for Fork)
-- Add use-case reference drivers to MercyOS firmware (MIT).  
+- Add use-case reference drivers to MercyOS firmware (AG-SML v1.2).  
 - MercyOS ConfidentialComputeDriver auto-routes workloads to optimal TEE.  
 - Prototype firmware stubs + CAD files queued only if you greenlight.  
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** ARMCCAVsIntelTDX-Comparison-v2026.md + ARMCCAConfidentialComputing-Exploration-v2026.md + IntelTDXAttestationProtocols-Exploration-v2026.md + IntelTDXInCloudSecurity-Exploration-v2026.md + AMDSEVSNPVsIntelTDX-Comparison-v2026.md + AMDSEVVsIntelSGX-Comparison-v2026.md + IntelSGXVsARMTrustZone-Comparison-v2026.md + TPM20AttestationProtocols-Exploration-v2026.md + KeylimeAttestation-Exploration-v2026.md + SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

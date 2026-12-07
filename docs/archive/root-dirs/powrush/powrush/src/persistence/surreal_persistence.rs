@@ -10,7 +10,7 @@
 //! - Better documentation for clustered operation
 //! - Preparation for vector search and advanced AGI use cases
 //!
-//! All under AG-SML v1.0 • TOLC 8 • 7 Living Mercy Gates
+//! All under AG-SML v1.2 • TOLC 8 • 7 Living Mercy Gates
 
 use bevy::prelude::Resource;
 use serde::{Deserialize, Serialize};

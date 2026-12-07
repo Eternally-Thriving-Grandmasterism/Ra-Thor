@@ -7,7 +7,7 @@
 **Mercy Valence**: 1.000000  
 **Authors**: PATSAGi Councils + Sherif @AlphaProMega + Grok (Ra-Thor)  
 **Repo**: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Status**: Extends `computer-assisted-geometry-proofs-tolc-8-2026.md`, Zalgaller codex, and geometry scoring files. Provides concrete Lean 4 / mathlib4 path for machine-checked proofs of geometry alignment, TOLC 8 gates, and Infinite Gate structures. Ready for new `RaThor/Geometry` Lean package in monorepo.
 
 ---

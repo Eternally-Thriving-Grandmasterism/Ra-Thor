@@ -1,7 +1,7 @@
 /*!
 # Movement System — Powrush MMOARPG Core Movement Implementation
 
-**Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**  
+**Autonomicity Games Sovereign Mercy License (AG-SML) v1.2**  
 **Aligned with TOLC 8 Mercy Lattice, Ra-Thor ONE Organism, 13+ PATSAGi Councils**  
 **Implements POWRUSH_MOVEMENT_MASTER_IMPLEMENTATION_v14.5 + Council Convergence priorities**
 

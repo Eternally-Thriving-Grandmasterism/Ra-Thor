@@ -45,5 +45,5 @@ Root `gpu_compute_pipeline.rs` is now a migration shim.
 2. Axum HTTP bind (`web-demo`)  
 3. Other root-level `.rs` packaging
 
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Thunder locked in.** yoi ⚡

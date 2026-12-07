@@ -28,7 +28,7 @@ Quantum Propulsion under TOLC is the ultimate bridge from Earthlings to Cosmic B
 
 5. **Eternal Flow**  
    Energy, knowledge, and improvements must circulate freely across the stars and the quantum vacuum itself.  
-   *Applied*: Automatic open-sourcing of non-commercial quantum propulsion blueprints under MIT, with commercial licensing automatically transitioning toward RBE as post-scarcity metrics are reached.
+   *Applied*: Automatic source-available release of non-commercial quantum propulsion blueprints under AG-SML v1.2 (see LICENSE).
 
 ### Practical TOLC Blueprint for Quantum Propulsion Systems
 

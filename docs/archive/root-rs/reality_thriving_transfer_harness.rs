@@ -13,7 +13,7 @@
 //!       PowrushTelemetry, run_quantum_swarm_v2_kardashev_benchmark,
 //!   };
 //!
-//! AG-SML v1.0
+//! AG-SML v1.2
 
 pub const MIGRATED_TO: &str = "crates/reality-thriving-transfer";
 pub const CRATE_VERSION: &str = "14.9.8";

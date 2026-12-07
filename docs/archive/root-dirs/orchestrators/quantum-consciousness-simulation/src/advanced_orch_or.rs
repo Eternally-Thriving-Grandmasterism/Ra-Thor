@@ -1,6 +1,6 @@
 //! advanced_orch_or.rs
 //! Biologically Faithful Orch-OR Simulation
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use serde::{Deserialize, Serialize};
 

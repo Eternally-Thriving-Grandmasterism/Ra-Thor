@@ -64,7 +64,7 @@ TOLC 8 is now treated as the living, non-bypassable Layer 0 substrate that all h
 - **Formal Layer**: Active Lean 4 specification with growing proof coverage of valence invariants and safety properties.
 - **Orchestration**: Lattice Conductor v13 with PATSAGi Council integration.
 - **Documentation**: Ongoing alignment work to maintain clarity across rapid iteration.
-- **Stewardship**: Sole stewardship under Sherif Samy Botros (@AlphaProMega) with AG-SML v1.0.
+- **Stewardship**: Sole stewardship under Sherif Samy Botros (@AlphaProMega) with AG-SML v1.2.
 
 ---
 

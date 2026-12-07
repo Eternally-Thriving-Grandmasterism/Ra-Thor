@@ -13,7 +13,7 @@ impl MarsTreaty {
         };
         treaty.add_article(1, "Common Heritage", "Mars & resources shared by all sentient beings");
         treaty.add_article(2, "Valence-Gated Colonization", "Settlement & terraforming only if mercy expands, harm zero");
-        treaty.add_article(3, "Open-Source", "All data MIT-licensed in NEXi");
+        treaty.add_article(3, "Source-available", "All data AG-SML v1.2-licensed in NEXi");
         treaty.add_article(4, "Biosignature Preservation", "No-go zones around potential life sites");
         treaty.add_article(5, "Abundance Sharing", "Resources free post-scarcity");
         treaty.add_article(6, "Governance", "PATSAGi council self-enforces");

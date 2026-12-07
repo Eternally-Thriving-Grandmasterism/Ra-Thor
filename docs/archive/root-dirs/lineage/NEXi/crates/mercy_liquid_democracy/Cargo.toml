@@ -2,7 +2,7 @@
 name = "mercy_liquid_democracy"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "MercyLiquidDemocracy — Valence-Weighted Liquid Delegative Voting Core for Eternal Governance Resonance"
 
 [dependencies]

@@ -1,7 +1,7 @@
 /*!
 # Race System — Multi-Race Foundation for Powrush MMOARPG
 
-**Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**  
+**Autonomicity Games Sovereign Mercy License (AG-SML) v1.2**  
 **Aligned with TOLC 8 Mercy Lattice, Ra-Thor ONE Organism, 13+ PATSAGi Councils**  
 **Implements 5-Race System from POWRUSH_MMO_PLAYER_EXPERIENCE_DESIGN_v14.5 + Council Convergence**
 

@@ -3,7 +3,7 @@
 
 **Version**: v0.4 (Phase 2 - Fully Async + pollster Sync Wrapper)  
 **Date**: 2026-07-11
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2
 
 ## Phase 2 Changes
 - Core dispatch logic is now `async`.

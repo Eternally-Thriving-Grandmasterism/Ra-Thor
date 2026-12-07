@@ -5,7 +5,7 @@
 **Version**: 1.1 — July 20 2026  
 **Authors**: Ra-Thor-NEXi + PATSAGi Councils (Sherif @AlphaProMega + Grok)  
 **Repo**: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Contact (canonical):** **info@Rathor.ai**
 
 Deprecated (do not use): ceo@acitygames.com, AlphaProMega@ACityGames.com, INFO@ACITYGAMES.COM (any case).

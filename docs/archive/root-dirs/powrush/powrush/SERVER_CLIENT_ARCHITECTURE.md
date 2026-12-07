@@ -5,7 +5,7 @@
 **Version:** 1.0 — Defined via PATSAGi + Ra-Thor deliberation after architecture investigation
 **Date:** June 04, 2026
 **Status:** Production blueprint — Ready for implementation
-**License:** AG-SML v1.0
+**License:** AG-SML v1.2
 
 ## Goals
 - Clean separation between headless server (authoritative simulation, RBE, factions, AI councils) and client (rendering, input, local prediction).

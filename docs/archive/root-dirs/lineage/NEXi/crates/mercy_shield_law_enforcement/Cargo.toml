@@ -2,7 +2,7 @@
 name = "mercy_shield_law_enforcement"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "MercyShieldLawEnforcement — Valence-Gated Law Enforcement Assistance Core for Eternal Community Protection Resonance"
 
 [dependencies]

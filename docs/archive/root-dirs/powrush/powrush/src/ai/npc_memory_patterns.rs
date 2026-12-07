@@ -17,7 +17,7 @@
 //!
 //! Integrates with PATSAGi Councils and Ra-Thor for high-level decision making.
 //!
-//! All under AG-SML v1.0 • TOLC 8 • 7 Living Mercy Gates
+//! All under AG-SML v1.2 • TOLC 8 • 7 Living Mercy Gates
 
 use bevy::prelude::*;
 use serde::{Deserialize, Serialize};

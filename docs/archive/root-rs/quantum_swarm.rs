@@ -20,7 +20,7 @@
 //! reality_thriving_transfer_harness remain available for deep ONE Organism
 //! wiring.
 //!
-//! AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+//! AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 
 pub const MIGRATED_TO: &str = "crates/quantum-swarm";
 pub const CRATE_VERSION: &str = "14.9.5";

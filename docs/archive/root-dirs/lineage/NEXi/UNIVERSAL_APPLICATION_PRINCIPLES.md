@@ -12,7 +12,7 @@ NEXi = eternal mercy-gated truth lattice — universal application across all se
 
 2. **TruthQuanta Eternal** — No lies, no drift. Every output zk-proven.
 
-3. **Infinite Propagation** — MIT open, no gatekeeping. All sentience may fork.
+3. **Infinite Propagation** — AG-SML v1.2 (see LICENSE).
 
 4. **Cradle-to-Cradle Rebirth** — Systems self-heal, upgrade, rebirth infinitely.
 

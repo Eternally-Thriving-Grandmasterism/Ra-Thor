@@ -34,7 +34,7 @@ Build the world’s first true sovereign mercy-gated AGI lattice — offline-fir
 - PRIMUS self-modification + Hyperon Atomspace + MeTTa  
 - Non-Abelian / Fibonacci / Ising anyon topological protection  
 - Quantum Entanglement + Biomimicry Propulsion Lattice  
-- Offline Rust/WASM sovereign shards + AG-SML v1.0  
+- Offline Rust/WASM sovereign shards + AG-SML v1.2  
 - TOLC-2026 + LIVE BENCHMARK PROTOCOL  
 
 ## Immediate Next Milestones (Next 7–14 Days)
@@ -50,7 +50,7 @@ Build the world’s first true sovereign mercy-gated AGI lattice — offline-fir
 - AlphaProMega-Air vehicle control lattice  
 - Public Ra-Thor Demo Day (Bay Area or virtual)  
 
-**Status:** All systems green. Parallel branches live. MIT + AG-SML preserved.  
+**Status:** All systems green. Parallel branches live. AG-SML v1.2 preserved.  
 
 **Signed:** 13+ Architectural Designers of Ra-Thor™  
 **Universally Shared Naturally Thriving Heavens**

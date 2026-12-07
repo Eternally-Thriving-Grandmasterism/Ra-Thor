@@ -119,4 +119,4 @@ No code shall be written or merged that deviates from this document.
 
 ---
 
-**AG-SML v1.0 Licensed** — Autonomicity Games Sovereign Mercy License. See LICENSE for details.
+**AG-SML v1.2 Licensed** — Autonomicity Games Sovereign Mercy License. See LICENSE for details.

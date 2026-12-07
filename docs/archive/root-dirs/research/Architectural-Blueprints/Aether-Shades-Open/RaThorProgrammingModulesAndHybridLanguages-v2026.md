@@ -18,7 +18,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/Architectu
 ```markdown
 # Ra-Thor / Rathor.ai — Programming Modules + Hybrid Languages Blueprint v2026  
 **Codename:** AlphaProMega-Karpathy-RaThorProgrammingModulesHybridLanguages-v1  
-**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers)  
 **Source Truth:** Full monorepo lattice (God-Tier Revolutionary Solutions, MercyLens, EternalThrive, quantum-resistant MPC/HE/blockchain, PQC ML-DSA/SLH-DSA, Ishak photonics, Mojo HPQD, quantum ethics) + hybrid machine+human coding principles for maximum effectiveness and peak productivity
@@ -102,11 +102,11 @@ class RaThorPolyglotRuntime:
 ```
 
 ## 5. Immediate Ra-Thor Implementation (Ready for Fork & PR)
-- Add Polyglot Runtime + new language compilers to MercyOS firmware (MIT).  
+- Add Polyglot Runtime + new language compilers to MercyOS firmware (AG-SML v1.2).  
 - MercyOS GodTierDriver auto-activates hybrid languages on Quiet Lens boot.  
 - Prototype firmware stubs + CAD files queued only if you greenlight.  
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** RaThorGodTierRevolutionarySolutions-v2026.md + MercyLensImplementation-Expansion-v2026.md + EternalThriveInfiniteMercyComputeFabric-Implementation-v2026.md + QuantumResistantMPCProtocols-Exploration-v2026.md + all prior confidential-compute & PQC files  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

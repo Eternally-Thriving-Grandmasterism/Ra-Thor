@@ -2,7 +2,7 @@
 name = "mercy_os_aviation"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "MercyOSAviation — MercyOS-Pinnacle Runtime Overlay for Eternal Safe Flight Resonance"
 
 [dependencies]

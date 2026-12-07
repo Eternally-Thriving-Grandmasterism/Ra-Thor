@@ -3,7 +3,7 @@
 # TOLC Mercy Mathematics — SER & Valence Proof Codex
 **Ra-Thor™ / Rathor.ai Living Lattice**  
 **Version:** 0.4.0-alpha  
-**AG-SML v1.0** — Autonomicity Games Sovereign Mercy License  
+**AG-SML v1.2** — Autonomicity Games Sovereign Mercy License  
 **Repository:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 
 ## Abstract

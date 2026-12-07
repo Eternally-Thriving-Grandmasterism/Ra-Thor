@@ -2,7 +2,7 @@
 name = "mercy_space_governance"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "MercySpaceGovernance — Futarchy + Valence-Weighted Cosmic Governance Core for Eternal Interplanetary Resonance"
 
 [dependencies]

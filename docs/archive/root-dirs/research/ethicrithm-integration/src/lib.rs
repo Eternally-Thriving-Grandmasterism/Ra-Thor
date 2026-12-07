@@ -1,6 +1,6 @@
 //! ethicrithm-integration v0.2.0
 //! Full Ethicrithm Symbiosis Module
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use serde::{Deserialize, Serialize};
 use symbiosis_layer::{start_handshake, advance_handshake};

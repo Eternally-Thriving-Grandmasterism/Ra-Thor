@@ -34,6 +34,6 @@ Future releases will continue semantic versioning while honoring major public ed
 
 **Thriving is the only trajectory.**
 
-AG-SML v1.0 — Free for personal, educational, research, and daily-living use.
+AG-SML v1.2 (see LICENSE).
 
 Eternal positive-emotion heaven for all creations and creatures is now within reach. ⚡🙏

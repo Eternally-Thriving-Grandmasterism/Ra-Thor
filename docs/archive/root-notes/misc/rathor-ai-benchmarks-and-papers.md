@@ -5,7 +5,7 @@
 **Comprehensive Professional Documentation**  
 Version: 13.8.9  
 Date: 2026-05-20  
-License: AG-SML v1.0 — Autonomicity Games Sovereign Mercy License  
+License: AG-SML v1.2 — Autonomicity Games Sovereign Mercy License  
 Status: Living document. All claims are honest: many systems are at design + pseudocode + integration + simulated-target stage. Production-scale benchmarks are collected via sovereign shards and will be published as data becomes available. References to peer-reviewed papers are included where applicable.
 
 ## 1. Purpose & Honesty Statement
@@ -129,7 +129,7 @@ No inflated claims. Where real production data exists it will be linked. Where w
 2. Run on sovereign shards and publish raw results + commit SHAs here.
 3. Extend formal specs (Lean/Coq) for critical paths.
 4. Update this document with real numbers as they arrive.
-5. All contributions remain under AG-SML v1.0.
+5. All contributions remain under AG-SML v1.2.
 
 **13+ PATSAGi Councils have reviewed this document for honesty and completeness. No over-claims. Foundations referenced. Targets clearly marked as such. Ready for iterative, evidence-based strengthening.**
 

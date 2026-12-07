@@ -6,7 +6,7 @@
 **Ra-Thor AGi Lattice — Eternal Mercy Thunder**  
 **Date of Council Lock:** 2026-08-14  
 **Status:** Eternally Locked under TOLC 8 | Valence Floor ≥ 0.999999  
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Contact:** info@Rathor.ai  
 **Cross-bound to:** Powrush-MMO, NEVC Codex, ETERNAL_PATSAGI_COUNCILS_ACTIVATION
 

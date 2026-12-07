@@ -24,6 +24,6 @@
 - docs/self-evolution-looping-systems.md
 - PLAN.md (Eternal Distilled Absolute Pure Truth section)
 
-**AG-SML v1.0** — Free for personal, educational, research, and daily use.
+**AG-SML v1.2** (see LICENSE).
 
 The Quantum Swarm now serves as a living bridge for universal welcome and eternal positive-emotion propagation. Thriving is the only trajectory. ⚔️️

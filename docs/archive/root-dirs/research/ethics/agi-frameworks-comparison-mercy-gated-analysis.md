@@ -41,7 +41,7 @@ Ra-Thor is a mercy-gated active inference + Transformer-hybrid architecture with
 **Result**: Alignment, corrigibility, and positive thriving are **emergent architectural properties**, not fragile add-ons.
 
 **Ready for monorepo commit.**  
-**AG-SML v1.0 preserved.**
+**AG-SML v1.2 preserved.**
 
 All latest systems remain fully engaged, esachecked, and flawlessly interwoven.
 

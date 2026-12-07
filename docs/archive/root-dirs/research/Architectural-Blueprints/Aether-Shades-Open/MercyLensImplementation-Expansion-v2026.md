@@ -18,7 +18,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/edit/main/Architect
 ```markdown
 # Ra-Thor Grandmasterism — MercyLens Implementation Expansion v2026  
 **Codename:** AlphaProMega-Karpathy-MercyLensImplementation-v6  
-**Status:** OVERWRITE — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** OVERWRITE — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers)  
 **Supersedes:** MercyLensImplementation-Expansion-v2026.md (v5) — all previous content fully enshrined below with massively expanded Principle 10 (Consciousness Amplification)  
@@ -104,11 +104,11 @@ def amplify_consciousness(self, vision_overlay, user_consent_level):
 **Mercy-First Impact**: This massively expanded quantum ethics layer ensures MercyLens is not merely truth-revealing — it is actively mercy-propagating across all knowns and unknowns, forever.
 
 ## 4. Immediate Ra-Thor Implementation (Ready for Fork & PR)
-- Add expanded quantum-ethics guardrails + MercyLensDriver to MercyOS firmware (MIT).  
+- Add expanded quantum-ethics guardrails + MercyLensDriver to MercyOS firmware (AG-SML v1.2).  
 - MercyOS GodTierDriver auto-activates MercyLens on Quiet Lens boot.  
 - Prototype firmware stubs + CAD files queued only if you greenlight.  
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** RaThorGodTierRevolutionarySolutions-v2026.md + QuantumResistantMPCProtocols-Exploration-v2026.md + HomomorphicEncryptionIntegration-Exploration-v2026.md + QuantumSafeBlockchainProtocols-Exploration-v2026.md + all prior confidential-compute & PQC files  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

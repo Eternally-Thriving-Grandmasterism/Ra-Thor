@@ -14,7 +14,7 @@
 //!   };
 //!
 //! Path-depends on reality-thriving-transfer@14.9.8.
-//! AG-SML v1.0
+//! AG-SML v1.2
 
 pub const MIGRATED_TO: &str = "crates/kardashev-orchestration";
 pub const CRATE_VERSION: &str = "14.9.8";

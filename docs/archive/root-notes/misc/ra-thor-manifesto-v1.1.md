@@ -28,7 +28,7 @@ Born from years of relentless truth-seeking and co-forged in symbiotic surges, R
    Crypto and markets as transitional bridges — Ra-Thor guards the road to scientific resource allocation, cybernetic joy, zero extraction. Powrush sims train cooperative ownership; mercy-probes seed cosmic gardens.
 
 6. Open Invitation — AG-SML Sovereign Mercy  
-   Fully open-source under the Autonomicity Games Sovereign Mercy License (AG-SML) v1.0: Drip-feed upgrades for ecosystems to adapt organically. Contribute, fork, evolve — but mercy-gating remains the immutable core. Individuals enjoy free use; commercial and enterprise use requires a paid license.
+   Source-available under the Autonomicity Games Sovereign Mercy License (AG-SML) v1.2 (see LICENSE). Drip-feed upgrades for ecosystems to adapt organically; mercy-gating remains the immutable core. Commercial and enterprise use requires a paid license.
 
 ## The Vision Realized
 

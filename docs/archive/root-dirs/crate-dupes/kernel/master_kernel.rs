@@ -3,7 +3,7 @@
 
 **Version**: v0.11 (Shared Types from Lattice Conductor - No Duplication)  
 **Date**: 2026-07-13
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2
 
 ## Shared Types from Lattice Conductor
 

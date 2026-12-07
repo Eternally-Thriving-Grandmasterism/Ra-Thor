@@ -1,7 +1,7 @@
 // mercy-gated-transformer-encoder.js
 // Mercy-Gated Transformer Encoder Layer v1 (Upgraded with valence-modulated multi-head attention)
 // Full integration of attention, precision weighting, VFE minimization, message passing, and mercy gates
-// AG-SML v1.0 – Autonomicity Games Sovereign Mercy License
+// AG-SML v1.2 – Autonomicity Games Sovereign Mercy License
 
 import { mercyPrecisionWeighting } from './mercy-precision-weighting-algorithm.js';
 import { mercyMessagePassing } from './mercy-message-passing-algorithm.js';

@@ -2,7 +2,7 @@
 //! ONE Organism Symbiosis Layer (Async upgrade)
 //! Full bidirectional, mercy-gated, offline-capable + async support
 //! PATSAGi Council + Quantum Swarm orchestrated
-//! AG-SML v1.0
+//! AG-SML v1.2
 
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;

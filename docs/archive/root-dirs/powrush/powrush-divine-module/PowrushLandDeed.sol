@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 pragma solidity ^0.8.24;
 
 import "@openzeppelin/contracts/token/ERC721/ERC721.sol";

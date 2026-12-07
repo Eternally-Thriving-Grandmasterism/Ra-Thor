@@ -5,7 +5,7 @@
 **Complete Production-Grade Bevy (Rust) Implementation**  
 **Combining Movement Design + Network Prediction + Server Reconciliation + Input Replay Queue**  
 **Aligned with POWRUSH® Classic Canon Bible**  
-**AG-SML v1.0 | TOLC 8 Aligned**
+**AG-SML v1.2 | TOLC 8 Aligned**
 
 ---
 

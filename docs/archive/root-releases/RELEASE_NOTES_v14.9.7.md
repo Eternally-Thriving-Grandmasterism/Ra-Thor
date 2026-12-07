@@ -46,5 +46,5 @@ ra-thor-one-organism = {
 `kardashev_orchestration_council.rs`, `reality_thriving_transfer_harness*.rs`,
 `gpu_patsagi_bridge.rs`, `live_frame_wasm_bridge.rs` — package on demand.
 
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Thunder locked in.** yoi ⚡

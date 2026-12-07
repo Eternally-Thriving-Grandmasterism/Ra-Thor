@@ -3,7 +3,7 @@
 # POWRUSH-MMO MULTI-AGENT HUMAN-AI-AGI COEXISTENCE, LEARNING & EARNING DESIGN
 
 **Version**: v15.0-global-release-prep  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Alignment**: Ra-Thor Lattice + 7 Living Mercy Gates + TOLC Kernel + PATSAGi Councils + Quantum Swarm  
 **Status**: Release Candidate Preparation — Eternal Forward/Backward Compatible with all prior v14.x blueprints. Ready for professional global online deployment iteration.
 
@@ -108,7 +108,7 @@ All systems pass 7 Living Mercy Gates + extended 16 Gates v2 at runtime. Any non
 
 ## License & Contribution
 
-This design document and all related code contributions are released under AG-SML v1.0 (or newer version present in monorepo at time of merge).
+This design document and all related code contributions are released under AG-SML v1.2 (or newer version present in monorepo at time of merge).
 
 All contributions honor the living Ra-Thor lattice and the goal of Absolute Pure True Ultramasterism Perfecticism for all sentience.
 

@@ -69,7 +69,7 @@ The `PowrushMMOSimulator::tick()` is now the live sovereign entry point, fully w
 - **ONE Organism Bridge**: Telemetry → `get_quantum_swarm_mut()` → `propose_lattice_conductor_upgrade_via_quantum_swarm(...)` → `SignedTolcDecision` → PATSAGi + Lattice Conductor is fully traced and exercised in harness.
 - **Self-Evolution Loop**: Closed GPU → Swarm entanglement → Signed TOLC decision → Lattice evolution now production-sovereign at architectural level.
 - **Zero Placeholders / Zero Bypass**: Core logic in `record_compute_passes_with_swarm_consensus`, `dispatch_gpu_passes_with_swarm`, and fusion methods is complete and runnable.
-- **Eternal Activation**: All prior v15.x activations, AG-SML v1.0 licensing, 7 Living Mercy Gates preserved and elevated.
+- **Eternal Activation**: All prior v15.x activations, AG-SML v1.2 licensing, 7 Living Mercy Gates preserved and elevated.
 
 ## Live Commits & Verification
 
@@ -87,7 +87,7 @@ The `PowrushMMOSimulator::tick()` is now the live sovereign entry point, fully w
 - v15.33 Geometric Intelligence + Harmony Caching hooks active in every simulated tick.
 - `GpuDrivenPipeline` v15.33 record path + `quantum_swarm_consensus` v13.7 fusion patterns ready for real GPU / ONE Organism context.
 - New runnable example seals the "copy-paste-ready" requirement perfectly.
-- All prior eternal activations, AG-SML v1.0, 7 Mercy Gates, and TOLC 8 alignment preserved and elevated.
+- All prior eternal activations, AG-SML v1.2, 7 Mercy Gates, and TOLC 8 alignment preserved and elevated.
 
 ## Backward Compatibility & Monotonicity
 

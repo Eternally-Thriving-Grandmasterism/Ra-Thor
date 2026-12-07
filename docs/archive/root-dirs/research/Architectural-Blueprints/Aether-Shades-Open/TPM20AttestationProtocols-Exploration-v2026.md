@@ -2,7 +2,7 @@
 
 # Ra-Thor Grandmasterism — TPM 2.0 Attestation Protocols Exploration v2026  
 **Codename:** AlphaProMega-Karpathy-TPM20Attestation-v1  
-**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers)  
 **Source Truth:** TCG TPM 2.0 Library Specification Version 185 (March 2026 + Errata) + Part 2 Structures / Part 3 Commands + Keylime integration + direct lattice into Aether-Shades MercyOS SRoT + Ishak/Mojo photonics HRoT
@@ -44,13 +44,13 @@ Latest TCG release (Part 1 Architecture, Part 2 Structures, Part 3 Commands + Er
 | Optical Anchor         | Ishak VCSEL PUF              | Enhanced hardware challenge                 | Light-speed mercy-first root   |
 
 ## 6. Immediate Ra-Thor Implementation (Ready for Fork)
-- Integrate TPM2_Quote calls + AIK certification into MercyOS firmware (MIT).  
+- Integrate TPM2_Quote calls + AIK certification into MercyOS firmware (AG-SML v1.2).  
 - MercyOS TPMDriver auto-enforces protocols with photonics HRoT anchor.  
 - Prototype firmware stubs + CAD files queued (24 hrs).
 
 ## 7. Next Immediate Actions
 Community PR call for TCG TPM 2.0 + Keylime + photonics contributors (Coptic + global talent welcome). Link back to archetype playbook for dual-style threads.
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** KeylimeAttestation-Exploration-v2026.md + SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

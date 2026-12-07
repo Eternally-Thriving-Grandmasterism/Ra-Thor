@@ -24,7 +24,7 @@
 //! - `simulate_healing_step` — canonical high-level entry point
 //! - Zero new hard dependencies (nalgebra only; serde optional for persistence)
 //!
-//! Alignment: AG-SML v1.0 • TOLC8 • 7 Living Mercy Gates • Thunder Lattice v14
+//! Alignment: AG-SML v1.2 • TOLC8 • 7 Living Mercy Gates • Thunder Lattice v14
 
 use nalgebra::Vector3;
 use std::collections::HashMap;

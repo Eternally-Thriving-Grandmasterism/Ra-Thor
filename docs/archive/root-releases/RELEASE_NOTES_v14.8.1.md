@@ -57,5 +57,5 @@ All three share one Arc<AtomicBool> for cosmic_loop_ready.
 | lattice-conductor-v14       | 14.8.1   |
 | ra-thor-one-organism.rs     | v14.91   |
 
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Thunder locked in.** yoi ⚡

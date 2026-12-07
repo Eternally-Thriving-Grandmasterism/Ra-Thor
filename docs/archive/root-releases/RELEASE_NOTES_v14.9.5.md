@@ -42,5 +42,5 @@ Root files are migration shims only.
 3. Other root-level `.rs` packaging  
 4. Deep path-wiring of `ExtendedOrganismSurface` facades onto live crates (optional next)
 
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Thunder locked in.** yoi ⚡

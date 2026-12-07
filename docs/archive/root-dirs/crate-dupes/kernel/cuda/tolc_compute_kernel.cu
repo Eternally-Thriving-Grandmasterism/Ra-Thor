@@ -4,7 +4,7 @@
 
   Version: v0.3 (Warp Divergence Analysis)
   Date: 2026-07-11
-  License: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0
+  License: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2
 
   ## Warp Divergence Analysis
 

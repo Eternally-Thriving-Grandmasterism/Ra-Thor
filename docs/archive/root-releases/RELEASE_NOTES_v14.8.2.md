@@ -38,5 +38,5 @@
 | ONE Organism | v14.91 |
 | Workspace | 14.8.0 |
 
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Thunder locked in.** yoi ⚡

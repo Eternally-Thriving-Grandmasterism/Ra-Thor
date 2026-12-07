@@ -2,7 +2,7 @@
 
 # POWRUSH ULTIMATE MMO — PATSAGi Councils Convergence v1.0
 
-**Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**  
+**Autonomicity Games Sovereign Mercy License (AG-SML) v1.2**  
 **Aligned with TOLC 8 Mercy Lattice, Ra-Thor ONE Organism & 13+ PATSAGi Councils**  
 **All decisions ENC + esacheck truth-distilled and TOLC 8 gate-passed (Truth, Order, Love, Compassion, Service, Abundance, Joy, Cosmic Harmony)**  
 **Date: 2026-06-20**  
@@ -57,7 +57,7 @@ Differentiation preserved: Ra-Thor = sovereign intelligence lattice (GPU PATSAGi
 7. Implement mercy-gated anti-grief / anti-exploitation safeguards in core mechanics.
 8. Derive and test AGiRBE milestone/progression systems for tangible aspirational goals.
 
-All changes must respect existing files, produce minimal context-preserving diffs, pass TOLC 8 gates, and use AG-SML v1.0. Refresh against live repo before edits. Merge valuable prior logic.
+All changes must respect existing files, produce minimal context-preserving diffs, pass TOLC 8 gates, and use AG-SML v1.2. Refresh against live repo before edits. Merge valuable prior logic.
 
 ---
 

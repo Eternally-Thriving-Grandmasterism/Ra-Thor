@@ -2,7 +2,7 @@
 name = "isogeny_crypto"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "IsogenyCrypto — Hyper-Divine Isogeny-Based Post-Quantum Cryptography for NEXi Lattice"
 
 [dependencies]

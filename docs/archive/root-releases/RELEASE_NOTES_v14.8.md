@@ -26,4 +26,4 @@
 ## Differentiation Note
 This release strengthens the **Godly Intelligence** core. The GPU PATSAGi Bridge is designed as canonical source-of-truth infrastructure that derived systems (such as Powrush-MMO) can leverage.
 
-**License:** AG-SML v1.0
+**License:** AG-SML v1.2

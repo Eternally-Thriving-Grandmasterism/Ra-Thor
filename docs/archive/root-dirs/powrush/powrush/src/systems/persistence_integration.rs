@@ -14,7 +14,7 @@
 //! Usage in main Bevy App:
 //!   app.add_plugins(PersistenceIntegrationPlugin);
 //!
-//! All under AG-SML v1.0 • TOLC 8 • 7 Living Mercy Gates
+//! All under AG-SML v1.2 • TOLC 8 • 7 Living Mercy Gates
 
 use bevy::prelude::*;
 use crate::persistence::surreal_persistence::{SurrealPersistence, SurrealConfig};

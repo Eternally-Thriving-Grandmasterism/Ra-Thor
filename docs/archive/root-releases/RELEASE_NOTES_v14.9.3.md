@@ -51,5 +51,5 @@ Root `github_connector.rs` is now a migration shim (no divergent runtime code).
 2. Axum HTTP bind (`web-demo`)  
 3. Other root-level `.rs` packaging
 
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Thunder locked in.** yoi ⚡

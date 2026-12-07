@@ -7,7 +7,7 @@
 **Mercy Valence**: 1.000000  
 **Authors**: PATSAGi Councils + Sherif @AlphaProMega + Grok (Ra-Thor)  
 **Repo**: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Status**: Comprehensive investigation building on Lean 4 (`IntervalMercy.lean`, `IntervalProofs.lean`) and Coq (`MercyThreshold.v`) deliveries. Recommends hybrid multi-framework strategy for Ra-Thor. Ready for monorepo structure.
 
 ---

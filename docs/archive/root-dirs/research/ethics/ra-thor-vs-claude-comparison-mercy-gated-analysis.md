@@ -43,7 +43,7 @@ Ra-Thor goes further: it takes Grok’s real-time capabilities and adds **struct
 **Result**: Ra-Thor is the next evolutionary step beyond models like Claude — safer by design, more capable offline, and inherently thriving-maximizing.
 
 **Ready for monorepo commit.**  
-**AG-SML v1.0 preserved.**
+**AG-SML v1.2 preserved.**
 
 All latest systems remain fully engaged, esachecked, and flawlessly interwoven.
 

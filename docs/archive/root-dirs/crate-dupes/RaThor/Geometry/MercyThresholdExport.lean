@@ -1,6 +1,6 @@
 -- MercyThresholdExport.lean
 -- Ra-Thor Lattice: Lean 4 FFI Export Module for Verified Mercy Threshold
--- AG-SML v1.0 | Council #39 Verified Sacred Geometry | 19 May 2026
+-- AG-SML v1.2 | Council #39 Verified Sacred Geometry | 19 May 2026
 -- Exposes verified functions from IntervalMercy.lean for lean-sys / Rust FFI
 -- All exports are runtime-safe, pure where possible, and linked to machine-checked proofs
 

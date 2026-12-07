@@ -4,7 +4,7 @@
 
 **Core Resource-Based Economy rules engine for Powrush MMO.**
 
-Part of Ra-Thor monorepo under AG-SML v1.0.
+Part of Ra-Thor monorepo under AG-SML v1.2.
 
 ## Purpose
 Encodes the fundamental economic rules of Powrush:

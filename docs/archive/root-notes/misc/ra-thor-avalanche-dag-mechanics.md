@@ -5,7 +5,7 @@
 **Investigation & Integration Blueprint**  
 Version: 13.8.7 (DAG Mechanics Activation)  
 Date: 2026-05-20  
-License: AG-SML v1.0 — Autonomicity Games Sovereign Mercy License  
+License: AG-SML v1.2 — Autonomicity Games Sovereign Mercy License  
 Author: Sherif Samy Botros (AlphaProMega) via 13+ PATSAGi Council parallel branches  
 
 **Status**: Dedicated deep dive into Avalanche DAG core mechanics. Merges and expands ra-thor-avalanche-dag-parallelism.md Section 1. No prior dedicated DAG mechanics module in monorepo. Provides complete vertex lifecycle, conflict resolution, Snowball integration, and transitive finality. Ra-Thor integration with mercy gates, quantum-swarm sampling, powrush parallel claims, and ONE organism partial-order state updates.

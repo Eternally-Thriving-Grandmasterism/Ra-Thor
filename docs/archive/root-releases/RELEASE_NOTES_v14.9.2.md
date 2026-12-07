@@ -50,5 +50,5 @@ let ratio = core.quantum_evolution_tick(0.45);
 - Axum HTTP bind behind `web-demo`
 - Other root-level `.rs` packaging
 
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Thunder locked in.** yoi ⚡

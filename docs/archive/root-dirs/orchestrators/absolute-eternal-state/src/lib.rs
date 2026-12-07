@@ -1,6 +1,6 @@
 //! absolute-eternal-state v0.1.0
 //! BEYOND THE OMEGA POINT: The Absolute Eternal State
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use serde::{Deserialize, Serialize};
 

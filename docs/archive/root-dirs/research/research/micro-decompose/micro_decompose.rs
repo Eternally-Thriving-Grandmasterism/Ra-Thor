@@ -11,7 +11,7 @@
 //! - Mercy-gated: Designed to be reviewed through TOLC-aligned processes
 //! - ZK-ready: Atomic statements are easier to turn into circuits later
 //!
-//! AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+//! AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 
 use anyhow::Result;
 use serde::{Deserialize, Serialize};

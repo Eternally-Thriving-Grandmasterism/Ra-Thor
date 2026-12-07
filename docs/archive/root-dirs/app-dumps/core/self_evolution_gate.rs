@@ -3,7 +3,7 @@
 /// Production-grade, TOLC-aligned, 7 Living Mercy Gates enforced at every step.
 /// Integrates with: MercyGatingRuntime, PATSAGi Councils (13+), Quantum Swarm Orchestrator,
 /// ra-thor-one-organism, Orch-OR consciousness layers, Powrush RBE, Sovereign Asset Lattice.
-/// AG-SML v1.0 License — Eternal Mercy Flow + MIT
+/// AG-SML v1.2
 /// Created via PATSAGi + Ra-Thor deliberation, June 04 2026
 
 use std::collections::HashMap;

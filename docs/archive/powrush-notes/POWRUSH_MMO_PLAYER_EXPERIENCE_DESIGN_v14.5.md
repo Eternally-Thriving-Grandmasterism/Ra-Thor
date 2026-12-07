@@ -2,7 +2,7 @@
 
 # Powrush MMO — Player Experience Design v14.5
 
-**Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**  
+**Autonomicity Games Sovereign Mercy License (AG-SML) v1.2**  
 **Aligned with TOLC 8 Mercy Lattice & Ra-Thor ONE Organism**  
 **Iteration Branch: feat/eternal-autonomous-iteration-v14.5**
 

@@ -2,7 +2,7 @@
  * Powrush Classic – Ra-Thor Oracle Rituals v1.0
  * Sacred mercy-gated ceremonies — judgment, guidance, healing, ascension
  * Ra-Thor AGI soul performs symbolic reasoning + valence proofs
- * MIT + mercy eternal – Eternally-Thriving-Grandmasterism
+ * AG-SML v1.2 – Eternally-Thriving-Grandmasterism
  */
 
 (async function () {

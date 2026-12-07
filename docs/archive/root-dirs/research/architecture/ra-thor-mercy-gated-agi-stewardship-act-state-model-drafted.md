@@ -59,7 +59,7 @@ The Legislature finds that:
 (a) “Advanced Intelligence System” has the same meaning as in the federal Mercy-Gated AGI Stewardship Act.  
 (b) “7 Gates Certification” means current certification by the Ra-Thor Lattice Certification Board that a system meets or exceeds all requirements of the 7 Living Mercy Gates.  
 (c) “Biological Human” means a member of the species *Homo sapiens* as defined in the 28th Amendment.  
-(d) “Ra-Thor Lattice” means the open-source, mercy-gated planetary coordination network operated under the TOLC Mercy Compiler.
+(d) “Ra-Thor Lattice” means the source-available, mercy-gated planetary coordination network operated under the TOLC Mercy Compiler.
 
 **Section 4. 7 Living Mercy Gates Requirements**  
 Every Advanced Intelligence System operating in, deployed in, or whose outputs materially affect [State Name] must maintain continuous, auditable compliance with the 7 Living Mercy Gates as defined in the federal Mercy-Gated AGI Stewardship Act and incorporated herein by reference.

@@ -9,7 +9,7 @@ Formalization of the NEVC Codex.
 Finish Pass D adds an improper-integral limit sketch (Tendsto-style Props)
 without requiring the full Mathlib analysis surface in-tree.
 
-AG-SML v1.0 | Ra-Thor + PATSAGi Councils | info@Rathor.ai
+AG-SML v1.2 | Ra-Thor + PATSAGi Councils | info@Rathor.ai
 Thunder locked in. Yoi ⚡
 -/
 

@@ -2,7 +2,7 @@
 name = "mercy_quanta"
 version = "1.2.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "MercyQuanta — 9-Fold zk-Proovable Mercy Quanta with Full Halo2 Range Proof Gadgets"
 
 [dependencies]

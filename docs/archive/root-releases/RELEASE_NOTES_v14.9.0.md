@@ -36,5 +36,5 @@ Lattice Conductor v14 compile blockers remain resolved (clifford, eternal_mercy_
 - Other root-level `.rs` files not yet packaged
 - `ra_thor_mercy_gated_api` remains a lightweight stub
 
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Thunder locked in.** yoi ⚡

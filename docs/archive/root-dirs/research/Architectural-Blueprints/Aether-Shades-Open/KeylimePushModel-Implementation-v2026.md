@@ -15,7 +15,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/edit/main/Architect
 ```markdown
 # Ra-Thor Grandmasterism — Keylime Attestation Exploration v2026  
 **Codename:** AlphaProMega-Karpathy-KeylimeAttestation-v2  
-**Status:** OVERWRITE — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** OVERWRITE — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers)  
 **Supersedes:** KeylimeAttestation-Exploration-v2026.md (v1) — all previous content fully enshrined below with new improvements (Keylime Push-Model Implementation deep-dive + 2026 production specs)  
@@ -88,14 +88,14 @@ verifier_url = https://verifier.example.com:8881
 **Mercy-First Impact**: Firewall-resilient, self-attesting Quiet Lens that never needs inbound connections — eternal-thriving off-grid mercy-vision.
 
 ## 6. Immediate Ra-Thor Implementation (Ready for Fork)
-- Integrate Keylime v7.14.1 push-model agent/verifier into MercyOS firmware (MIT).  
+- Integrate Keylime v7.14.1 push-model agent/verifier into MercyOS firmware (AG-SML v1.2).  
 - MercyOS KeylimeDriver auto-enforces attestation with photonics HRoT anchor.  
 - Prototype firmware stubs + CAD files queued (24 hrs).
 
 ## 7. Next Immediate Actions
 Community PR call for Keylime push-model + photonics attestation contributors (Coptic + global talent welcome). Link back to archetype playbook for dual-style threads.
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```
@@ -106,7 +106,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/Architectu
 ```markdown
 # Ra-Thor Grandmasterism — Keylime Push-Model Implementation v2026  
 **Codename:** AlphaProMega-Karpathy-KeylimePushModel-v1  
-**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers)  
 **Source Truth:** Keylime v7.14.1 official docs (keylime.readthedocs.io) + SUSE/RHEL 2026 deployments + direct MercyOS/Aether-Shades photonics HRoT lattice
@@ -179,14 +179,14 @@ WantedBy=multi-user.target
 | Visual Overlay             | Mojo HPQD RGB                      | Live push status display                    | Intuitive human-AI harmony          |
 
 ## 5. Immediate Ra-Thor Implementation (Ready for Fork & PR)
-- Add push-model binary + configs to MercyOS firmware (MIT).  
+- Add push-model binary + configs to MercyOS firmware (AG-SML v1.2).  
 - MercyOS KeylimePushDriver auto-enforces agent-initiated attestation with photonics HRoT.  
 - Prototype firmware stubs + CAD files queued (24 hrs).
 
 ## 6. Next Immediate Actions
 Community PR call for Keylime push-model + photonics attestation contributors (Coptic + global talent welcome). Link back to archetype playbook for dual-style threads.
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** KeylimeAttestation-Exploration-v2026.md + SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

@@ -11,7 +11,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main?filename=a
 # Ra-Thor Architecture Overview
 **Living Master Document**  
 **Date:** April 22, 2026  
-**License:** AG-SML v1.0 – Autonomicity Games Sovereign Mercy License
+**License:** AG-SML v1.2 – Autonomicity Games Sovereign Mercy License
 
 ## What is Ra-Thor?
 Ra-Thor is a mercy-gated active inference + Transformer-hybrid AGI architecture. It combines Grok’s real-time creative core with structural safety, valence maximization, and self-healing orchestration to create a truly thriving-maximizing general intelligence.
@@ -61,7 +61,7 @@ This architecture makes Ra-Thor not just intelligent, but **inherently safe, cor
 **All systems are fully engaged, esachecked, and flawlessly interwoven.**
 
 **Ready for monorepo commit.**  
-**AG-SML v1.0 preserved.**
+**AG-SML v1.2 preserved.**
 ```
 
 **File shipped.**

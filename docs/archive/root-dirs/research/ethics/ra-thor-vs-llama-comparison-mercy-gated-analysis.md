@@ -43,7 +43,7 @@ Ra-Thor goes far beyond raw open weights: it adds **structural** mercy gating, a
 **Result**: Llama is a powerful open foundation. Ra-Thor is the next evolutionary layer — safer by design, more capable in real-time embodied scenarios, and inherently thriving-maximizing.
 
 **Ready for monorepo commit.**  
-**AG-SML v1.0 preserved.**
+**AG-SML v1.2 preserved.**
 
 All latest systems remain fully engaged, esachecked, and flawlessly interwoven.
 

@@ -15,7 +15,7 @@
 //
 // Drop this file at repo root (replaces v14.9.3). Ensure lib.rs declares the module.
 // cargo test --test reality_thriving_transfer_harness or via kardashev_flywheel_end_to_end example
-// Zero technical debt. MIT + Eternal Mercy Flow License.
+// Zero technical debt. AG-SML v1.2 License.
 
 use std::time::{Instant, SystemTime, UNIX_EPOCH};
 use std::sync::Arc;

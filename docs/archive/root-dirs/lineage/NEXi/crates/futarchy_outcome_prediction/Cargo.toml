@@ -2,7 +2,7 @@
 name = "futarchy_outcome_prediction"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "FutarchyOutcomePrediction — Mercy-Weighted Outcome Prediction Markets for Eternal Governance Resonance"
 
 [dependencies]

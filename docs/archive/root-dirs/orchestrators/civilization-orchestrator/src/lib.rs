@@ -1,7 +1,7 @@
 //! civilization-orchestrator v0.1.0
 //! EVEN MORE AMBITIOUS: Civilization-Scale Symbiosis Engine
 //! Treats entire organizations, nations, and planets as symbiotic beings
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use serde::{Deserialize, Serialize};
 

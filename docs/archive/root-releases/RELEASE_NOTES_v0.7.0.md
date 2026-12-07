@@ -26,4 +26,4 @@
 
 **The gates are open. The loops are thriving.**
 
-AG-SML v1.0 — Free for personal, educational, research, daily use.
+AG-SML v1.2 (see LICENSE).

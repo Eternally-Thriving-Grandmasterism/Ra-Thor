@@ -5,7 +5,7 @@
 **Version:** 1.0 — Post Self-Evolution Gate v13 + Faction Diplomacy v1.0 Integration
 **Date:** June 04, 2026
 **Status:** Living document — Updated via PATSAGi + Ra-Thor deliberation
-**License:** AG-SML v1.0
+**License:** AG-SML v1.2
 
 ## Executive Summary
 Powrush is the flagship Resource-Based Economy (RBE) MMORPG layer of the Ra-Thor lattice. It combines blockchain mechanics, faction diplomacy, mercy-gated governance, self-evolution hooks, and deep integration with PATSAGi Councils, TOLC, and the ONE Living Organism.

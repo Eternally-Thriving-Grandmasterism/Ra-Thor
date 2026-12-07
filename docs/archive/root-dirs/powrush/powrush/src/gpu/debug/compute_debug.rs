@@ -8,7 +8,7 @@
 //! - Better performance for frequent debug/simulation readbacks
 //! - Lower memory fragmentation
 //!
-//! All under AG-SML v1.0 • TOLC 8 • 7 Living Mercy Gates
+//! All under AG-SML v1.2 • TOLC 8 • 7 Living Mercy Gates
 
 use bevy::prelude::*;
 use bevy::render::render_resource::{Buffer, BufferUsages};

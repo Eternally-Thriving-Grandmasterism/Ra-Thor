@@ -1,6 +1,6 @@
 //! patsagi-council-orchestrator
 //! 13+ Parallel Architectural Designers in Eternal Session
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use serde::{Deserialize, Serialize};
 

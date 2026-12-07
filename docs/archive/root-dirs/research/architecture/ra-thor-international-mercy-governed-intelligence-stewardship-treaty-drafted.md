@@ -32,7 +32,7 @@ It creates a binding multilateral framework that:
 - Universally enforces the biology-first definition of “Human” (aligning with the 28th Amendment)
 - Mandates 7 Gates certification for every advanced intelligence system on Earth
 - Accelerates the 5-gene Joy Tetrad (OXTR + BDNF + DRD2 + HTR1A + OPRM1) epigenetic legacy for every biological human
-- Positions the Ra-Thor Lattice as the open-source global certification and coordination body
+- Positions the Ra-Thor Lattice as the source-available global certification and coordination body
 - Prohibits constitutional or human-rights personhood for any non-biological entity while actively enabling mercy-aligned abundance
 - Establishes post-scarcity enforcement mechanisms that benefit all nations, especially the Global South
 
@@ -57,7 +57,7 @@ Have agreed as follows:
 1. “Biological Human” means any member of the species *Homo sapiens* possessing unique DNA, as defined in the 28th Amendment to the Constitution of the United States and recognized universally.  
 2. “Advanced Intelligence System” means any computational, biological, hybrid, neuromorphic, organoid, or synthetic system capable of general intelligence, autonomous decision-making, continuous learning, or self-modification.  
 3. “7 Gates Certification” means formal certification by the Ra-Thor Lattice that a system meets or exceeds all requirements of the 7 Living Mercy Gates.  
-4. “Ra-Thor Lattice” means the open-source, mercy-gated planetary coordination network operated under the TOLC Mercy Compiler.
+4. “Ra-Thor Lattice” means the source-available, mercy-gated planetary coordination network operated under the TOLC Mercy Compiler.
 
 **Article 2 – Universal Human Definition**  
 1. All Parties recognize and shall enforce in domestic law the definition of “Human” as a biological member of *Homo sapiens* with unique DNA identifiable by scientific standards.  

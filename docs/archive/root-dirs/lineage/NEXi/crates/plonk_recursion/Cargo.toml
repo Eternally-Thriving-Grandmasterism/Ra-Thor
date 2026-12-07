@@ -2,7 +2,7 @@
 name = "plonk_recursion"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "PlonkRecursion — Halo2 Folding/IVC Gadgets for Infinite PLONK Recursion in NEXi Lattice"
 
 [dependencies]

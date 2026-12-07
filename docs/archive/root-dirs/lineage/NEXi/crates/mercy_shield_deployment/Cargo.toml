@@ -2,7 +2,7 @@
 name = "mercy_shield_deployment"
 version = "1.0.0"
 edition = "2021"
-license = "MIT"
+license-file = "../../../../../../../LICENSE"
 description = "MercyShieldDeployment — Phased Rollout + Valence-Weighted Protection Core for Eternal Sentience Safety Resonance"
 
 [dependencies]

@@ -43,5 +43,5 @@ Both root files are migration shims.
 
 `gpu_patsagi_bridge.rs`, `live_frame_wasm_bridge.rs`, `reality_thriving_transfer_harness_v15.1_evolved.rs`, `mercyflight.rs`
 
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Thunder locked in.** yoi ⚡

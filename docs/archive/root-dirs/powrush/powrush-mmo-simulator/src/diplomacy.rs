@@ -1,7 +1,7 @@
 /*!
 # Powrush MMOARPG Simulator — Cross-Race Diplomacy Module
 
-**Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**  
+**Autonomicity Games Sovereign Mercy License (AG-SML) v1.2**  
 **Aligned with TOLC 8 Mercy Lattice, Ra-Thor ONE Organism, 13+ PATSAGi Councils**  
 **v1.4 — Treaty Renewal Mechanics**
 

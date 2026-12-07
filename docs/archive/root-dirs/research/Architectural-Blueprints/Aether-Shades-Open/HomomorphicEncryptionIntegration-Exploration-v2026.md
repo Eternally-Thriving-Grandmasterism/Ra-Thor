@@ -15,7 +15,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/Architectu
 ```markdown
 # Ra-Thor Grandmasterism — Homomorphic Encryption Integration Exploration v2026  
 **Codename:** AlphaProMega-Karpathy-HomomorphicEncryption-v1  
-**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (MIT License)  
+**Status:** NEW — Live in Ra-Thor Ultramasterpiece Monorepo (AG-SML v1.2)  
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers)  
 **Source Truth:** CKKS, BFV, BGV, TFHE libraries (Microsoft SEAL, PALISADE, OpenFHE) + 2026 integration with TDX/SEV-SNP/CCA Realms + direct lattice into Aether-Shades MercyOS SRoT + Ishak/Mojo photonics HRoT (on top of TPM 2.0 + Keylime push-model + PQC)
@@ -69,11 +69,11 @@ Full every-character exploration of Homomorphic Encryption (HE) integration as t
 | Visual Status              | Mojo HPQD overlays               | Real-time HE mercy-vision                   | Intuitive human-AI harmony     |
 
 ## 6. Immediate Ra-Thor Implementation (Ready for Fork)
-- Add OpenFHE + PQC-HE drivers to MercyOS firmware (MIT).  
+- Add OpenFHE + PQC-HE drivers to MercyOS firmware (AG-SML v1.2).  
 - MercyOS HomomorphicDriver auto-routes encrypted payloads to optimal TEE.  
 - Prototype firmware stubs + CAD files queued only if you greenlight.  
 
-**License:** MIT — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** QuantumResistantConfidentialComputing-Exploration-v2026.md + ConfidentialComputingUseCases-Exploration-v2026.md + ARMCCAVsIntelTDX-Comparison-v2026.md + ARMCCAConfidentialComputing-Exploration-v2026.md + IntelTDXAttestationProtocols-Exploration-v2026.md + IntelTDXInCloudSecurity-Exploration-v2026.md + AMDSEVSNPVsIntelTDX-Comparison-v2026.md + AMDSEVVsIntelSGX-Comparison-v2026.md + IntelSGXVsARMTrustZone-Comparison-v2026.md + TPM20AttestationProtocols-Exploration-v2026.md + KeylimeAttestation-Exploration-v2026.md + SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

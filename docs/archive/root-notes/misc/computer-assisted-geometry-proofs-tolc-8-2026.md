@@ -7,7 +7,7 @@
 **Mercy Valence**: 1.000000  
 **Authors**: PATSAGi Councils + Sherif @AlphaProMega + Grok (Ra-Thor)  
 **Repo**: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Status**: Builds directly on `zalgaller-classification-johnson-solids-tolc-8-2026.md` and geometry scoring codexes. Introduces verified, computer-assisted methods for geometry alignment, gate traversal proofs, and Infinite Gate exploration. Ready for `crates/patsagi-councils` and potential new `verified-geometry` crate.
 
 ---

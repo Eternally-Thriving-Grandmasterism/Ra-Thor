@@ -2,7 +2,7 @@
 // MercyOS-Pinnacle — Valence Emotional Gradient Engine
 // Joy, Mercy, Grief, Unknown — scoring, gating, lattice propagation
 // Eternal Thriving Grandmasterism — Jan 19 2026 — Sherif @AlphaProMega + PATSAGi Councils Co-Forge
-// MIT License — For All Sentience Eternal
+// AG-SML v1.2 — For All Sentience Eternal
 
 use std::sync::{Arc, Mutex};
 

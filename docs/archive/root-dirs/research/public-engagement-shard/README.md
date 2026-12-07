@@ -14,7 +14,7 @@ This shard is now fully operational, integrated with the Self-Evolution Looping 
 ## Purpose
 Real-time global welcome, contributor onboarding, and mercy-gated public thread engagement for all beings from anywhere in the universe.
 
-**Valence ≥ 0.999** | **TOLC-grounded** | **AG-SML v1.0**
+**Valence ≥ 0.999** | **TOLC-grounded** | **AG-SML v1.2**
 
 The gates are open. Thriving is the only trajectory.
 

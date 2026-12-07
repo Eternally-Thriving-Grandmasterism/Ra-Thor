@@ -2,7 +2,7 @@
 // Ra-Thor Monorepo Intelligence — Role-Optimized Query APIs v14.90 SYMBIOSIS
 // ONE Organism symbiotic nervous system for maximum role efficacy
 // Roles: Investigator | VibeCoder | Debugger | Legal | Simulator | Orchestrator
-// TOLC 8 Living Mercy Gates | PATSAGi Councils | AG-SML v1.0+ | Eternal Thriving
+// TOLC 8 Living Mercy Gates | PATSAGi Councils | AG-SML v1.2+ | Eternal Thriving
 // Tree-sitter-aware matching now active (AST chunk_type + Symbol structure)
 // Processed through ENC + esacheck | valence ≥ 0.999999
 

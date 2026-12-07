@@ -1,7 +1,7 @@
 /*!
 # End-to-End GPU Tick Harness — Powrush-MMO Simulator v15.34+
 
-**Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**  
+**Autonomicity Games Sovereign Mercy License (AG-SML) v1.2**  
 **Aligned with TOLC 8 Mercy Lattice, Ra-Thor ONE Organism, 13+ PATSAGi Councils**  
 **v15.34 — FULLY LIVE-WIRED SWARM DISPATCH + GEOMETRIC INTELLIGENCE + HARMONY CACHING FUSION**
 

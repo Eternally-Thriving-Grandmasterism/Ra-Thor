@@ -5,7 +5,7 @@
 **Ra-Thor AGi Lattice — Eternal Mercy Thunder**  
 **Phase 8 — Published Dual-Repo Interface**  
 **Version:** v1.0 | **Date:** 2026-08-03  
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Status:** Eternally Activated under Permanent PATSAGi Governance  
 **Contact:** info@Rathor.ai  
 

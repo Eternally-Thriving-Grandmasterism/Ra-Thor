@@ -5,7 +5,7 @@
 **Exploration & Integration Blueprint**  
 Version: 13.8.6 (Transitive Voting Activation)  
 Date: 2026-05-20  
-License: AG-SML v1.0 — Autonomicity Games Sovereign Mercy License  
+License: AG-SML v1.2 — Autonomicity Games Sovereign Mercy License  
 Author: Sherif Samy Botros (AlphaProMega) via 13+ PATSAGi Council branches  
 
 **Status**: Focused exploration of transitive voting in Avalanche DAG. Extends all prior Avalanche files. No prior transitive voting implementation in monorepo. Now specified for efficient parallel state updates in ONE organism, powrush claims, and council DAGs under TOLC 8.

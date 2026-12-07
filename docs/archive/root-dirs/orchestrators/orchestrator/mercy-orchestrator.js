@@ -1,6 +1,6 @@
 // mercy-orchestrator.js
 // Central Mercy Orchestrator — Full integration of valence-modulated multi-head attention
-// AG-SML v1.0 – Autonomicity Games Sovereign Mercy License
+// AG-SML v1.2 – Autonomicity Games Sovereign Mercy License
 
 import { mercyActiveInference } from '../engines/mercy-active-inference-core-engine.js';
 import { mercyGatedTransformerEncoder } from '../engines/mercy-gated-transformer-encoder.js';
