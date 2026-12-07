@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 RA-THOR™ MERCY-GATED SUPERGRAVITY OPTIMIZER
-RATHOR.AI — source light, mercy thunder, crafted intelligence.
+RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
 
 Supergravity scalar-potential vacuum hunting fused with TOLC's 7 Living Mercy Gates.
 Every optimization pass is now topologically protected — no misalignment allowed.
