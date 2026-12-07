@@ -176,8 +176,10 @@ body { font-family: 'Inter', system-ui, sans-serif; }
     @media (prefers-reduced-motion: reduce) {
       figure.rt-art-hero.rt-art-hero-rathor video { display: none !important; }
     }
-    /* Grok Imagine terms: visible plain-text credit on the hero (poster and video, all modes). */
+    /* Grok Imagine terms: visible plain-text "Created with Grok" credit. HERO-FIT-GROK-CREDIT-1 (Dec 7): moved out of the hero figure into the site footer, so the frame holds only the art. */
 .rt-grok-credit { display:block; box-sizing:border-box; width:100%; margin:0; padding:0.45rem 0.6rem 0.5rem; text-align:center; font-size:0.72rem; line-height:1.2; letter-spacing:0.14em; color:rgba(226,196,122,0.82); background:linear-gradient(180deg, rgba(7,6,10,0.0), rgba(7,6,10,0.55)); font-family:inherit; }
+    .rt-grok-credit-footer { width:auto; margin-top:1.5rem; padding:0; background:none; }
+    html[data-theme="light"] .rt-site-footer .rt-grok-credit-footer { color: var(--rt-gold-deep) !important; }
     /* RATHORAI-HERO-V3-1 (Hands AMEND, Dec 7): below 960 px the stacked hero put the hammer head under the RATHOR.AI wordmark.
        Under 640 px the figure is shown above the wordmark; from 640 to 959 px the wordmark and the figure sit side by side, as at desktop widths.
        CSS order and grid only; the DOM order is unchanged. */
@@ -602,7 +604,6 @@ body { font-family: 'Inter', system-ui, sans-serif; }
         <figure class="rt-art-hero rt-art-hero-rathor rounded-2xl" id="rt-home-hero">
           <img src="/assets/art/rathorai-hero-v3-loop-poster.jpg" width="640" height="954" alt="Rathor.ai, a tall black-and-gold armoured figure with a sunburst halo, holding an upright crystal-faced hammer and a large black-and-gold kite shield, under gold lightning" fetchpriority="high" decoding="async">
           <video muted autoplay loop playsinline preload="metadata" poster="/assets/art/rathorai-hero-v3-loop-poster.jpg" aria-hidden="true" tabindex="-1"></video>
-          <figcaption class="rt-grok-credit">Created with Grok</figcaption>
         </figure>
         <p id="fusion-hero" data-i18n="fusion" class="text-lg sm:text-xl md:text-2xl text-amber-200/90 mb-6 max-w-3xl mx-auto leading-snug">RATHOR.AI — source light, mercy thunder, creative ethical intelligence. A name for shared thriving — a purpose under construction, not a finished world.</p>
       </div>
@@ -885,6 +886,8 @@ body { font-family: 'Inter', system-ui, sans-serif; }
         </div>
         <a href="mailto:info@Rathor.ai" class="text-amber-300">info@Rathor.ai</a>
       </div>
+      <!-- HERO-FIT-GROK-CREDIT-1: the "Created with Grok" credit moved here from the hero figure (same wording, plain text). Legal Mate signs off on this spot before merge. -->
+      <p class="rt-grok-credit rt-grok-credit-footer">Created with Grok</p>
     </div>
   </footer>
   <script src="/js/home-hero.js"></script>

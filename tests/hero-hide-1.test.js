@@ -37,13 +37,20 @@ var pins = {
 Object.keys(pins).forEach(function (rel) {
   assert(crypto.createHash('sha256').update(fs.readFileSync(path.join(root, rel))).digest('hex') === pins[rel], rel + ' must stay byte-identical');
 });
-// Grok Imagine terms (Legal Mate, Dec 7): a visible plain-text "Created with Grok" credit sits inside the live hero figure, under the art.
+// Grok Imagine terms (Legal Mate, Dec 7): a visible plain-text "Created with Grok" credit.
+// HERO-FIT-GROK-CREDIT-1 (Sherif, relayed via Mate, Dec 7): the credit moved out of the live hero figure into the site footer,
+// same wording, plain text, not deleted. Legal Mate signs off on the footer spot before merge.
 var figS = live.indexOf('id="rt-home-hero"');
 var figE = live.indexOf('</figure>', figS);
 var fig = live.slice(figS, figE);
-assert(fig.indexOf('<figcaption class="rt-grok-credit">Created with Grok</figcaption>') !== -1, 'hero figure carries the Created with Grok credit');
-assert(fig.indexOf('<figcaption class="rt-grok-credit">Created with Grok</figcaption>') > fig.indexOf('<video'), 'the credit comes after the video, under the art');
+assert(fig.indexOf('Created with Grok') === -1, 'the hero figure no longer carries the Created with Grok credit');
+var footS = live.indexOf('<footer');
+var footE = live.indexOf('</footer>', footS);
+assert(footS !== -1 && footE !== -1, 'the home page has a site footer');
+var foot = live.slice(footS, footE);
+assert(foot.indexOf('<p class="rt-grok-credit rt-grok-credit-footer">Created with Grok</p>') !== -1, 'the site footer carries the Created with Grok credit');
+assert((live.match(/<(?:p|figcaption) class="rt-grok-credit[^"]*">Created with Grok<\/(?:p|figcaption)>/g) || []).length === 1, 'exactly one visible Created with Grok credit element on the home page');
 assert(live.indexOf('.rt-grok-credit {') !== -1, 'the credit has its own style');
-assert(!/<figcaption class="rt-grok-credit">[^<]*<a /.test(fig), 'the credit is plain text, not a link');
+assert(!/<p class="rt-grok-credit[^"]*">[^<]*<a /.test(foot), 'the credit is plain text, not a link');
 
 console.log('hero-hide-1: ok');

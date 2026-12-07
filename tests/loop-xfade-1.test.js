@@ -41,7 +41,7 @@ var heroAt = html.indexOf('id="rt-home-hero"');
 var hero = html.slice(heroAt, html.indexOf('</figure>', heroAt));
 assert(hero.indexOf('data-loop-xfade') === -1, 'landing hero has its crossfade baked into the mp4');
 // RATHORAI-HERO-V3-1: hero markup re-pinned for the canon v3 figure (unparked; new alt and v3 poster).
-assert(sha(hero) === 'eb6941e956baf22c27070c694bde5d2f2a4653f2801120653a9d4d9b4f01d10a', 'hero markup byte-identical');
+assert(sha(hero) === '7b9bbc57ed8079605092080c7ac60fbdc8b003e0426209be773c2a1aa92e9918', 'hero markup byte-identical');
 
 // Hash of each session-card block on main 90fc7a14; the only change allowed is the attribute.
 // RATHORAI-COPY-1: handshake and xsession re-pinned after the card titles and subtitle moved to RATHOR.AI / Rathor.ai (text only; reels, posters, hrefs and JS unchanged).

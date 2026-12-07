@@ -23,8 +23,8 @@ var vendor = read('js/vendor/web-llm/0.2.85/index.js');
 assert(chat.indexOf("./vendor/web-llm/0.2.85/index.js") !== -1, 'WebLLM pin stays 0.2.85');
 assert(chat.indexOf('0.2.86') === -1, 'this card must not bump the WebLLM pin');
 // RATHORAI-CLOSE-1: LOCK bumped to 20261207c (was 20261207b); update this assertion when LOCK changes again
-// RATHORAI-HERO-V3-1: LOCK bumped to 20261207e (was 20261207d); update this assertion when LOCK changes again
-assert(sw.indexOf("var LOCK = '20261207e';") !== -1, 'service worker LOCK is 20261207e (RATHORAI-HERO-V3-1; was 20261207d)');
+// RATHORAI-HERO-V3-1: LOCK bumped to 20261207f (was 20261207d); update this assertion when LOCK changes again
+assert(sw.indexOf("var LOCK = '20261207f';") !== -1, 'service worker LOCK is 20261207f (RATHORAI-HERO-V3-1; was 20261207d)');
 assert(chat.indexOf('DeepSeek') === -1, 'no DeepSeek id is pinned');
 assert(chat.indexOf('<think>') === -1, 'no think-tag model is introduced');
 assert(chat.indexOf('@huggingface/hub') === -1, 'no custom Hugging Face loader');
