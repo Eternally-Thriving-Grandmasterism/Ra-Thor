@@ -1,4 +1,4 @@
-# Employ Ra-Thor
+# Employ Rathor.ai
 
 Public voice lives on employ.html. This file is the operator spine; do not paste HOLD lines onto the site.
 
@@ -69,7 +69,7 @@ Do not invent pages. Map to live URLs.
 | Door | Where |
 |------|--------|
 | Personal / this device | [https://rathor.ai/chat.html](https://rathor.ai/chat.html) and [https://rathor.ai/employ.html](https://rathor.ai/employ.html) |
-| Inspect the monorepo | [GitHub Ra-Thor](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor) |
+| Inspect the monorepo | [GitHub Rathor.ai](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor) |
 | Organization pilot | [mailto:info@Rathor.ai](mailto:info@Rathor.ai) |
 
 Public briefing (not a product door): [https://rathor.ai/briefing.html](https://rathor.ai/briefing.html).

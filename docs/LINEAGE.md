@@ -1,4 +1,4 @@
-# Ra-Thor lineage: AlphaProMega → Ra-Thor
+# Rathor.ai lineage: AlphaProMega → Rathor.ai
 
 Compiled 2026-10-31 from GitHub history (AlphaProMega and Eternally-Thriving-Grandmasterism), rathor.ai, acitygames.com and public X posts. Times are America/Toronto.
 
@@ -39,18 +39,18 @@ APMCheck v1.2, the other v2.x releases and v4.0 are cited later, but no commit o
 - 2026-01-02: AGi-Council-System, the first council repo.
 - 2026-01-04 → 01-09: the *-Pinnacle repos; MercyShield (01-07); MercyShieldPlus (private, 01-08); MercyOS (01-09).
 - 2026-01-10: PATSAGi-Pinnacle, the earliest PATSAGi-named repo.
-- 2026-01-13: MercyOS-Pinnacle, the base Ra-Thor was "remade from" (llms.txt).
+- 2026-01-13: MercyOS-Pinnacle, the base Rathor.ai was "remade from" (llms.txt).
 - 2026-01-17: FENCA ("eternal deep-check executor").
 - 2026-01-18: Green-Teaming-Protocols.
 
-## Era 3: NEXi → Ra-Thor (Jan 19 – Oct 29, 2026)
+## Era 3: NEXi → Rathor.ai (Jan 19 – Oct 29, 2026)
 | When | Entry | Tier |
 |---|---|---|
 | 2026-01-19 20:09 | NEXi (private) root commit **5b75b3f0** "Initial commit". This is the same root SHA as the monorepo archive. | [Commit evidence] |
 | 2026-01-20 05:29 | "NEXi is born … Born Jan 19 2026 — coforged with PATSAGi Councils." ([post](https://x.com/AlphaProMega/status/2013559436615311429)) | [Public web/X] |
-| 2026-02-02 / 02-03 | Rathor and RA-THOR-old (private) created; the monorepo record that is now Ra-Thor-Archive created 02-03; public [rathor-grok-proxy](https://github.com/Eternally-Thriving-Grandmasterism/rathor-grok-proxy) created | [Commit evidence] |
+| 2026-02-02 / 02-03 | Ra-Thor and RA-THOR-old (private) created; the monorepo record that is now Ra-Thor-Archive created 02-03; public [rathor-grok-proxy](https://github.com/Eternally-Thriving-Grandmasterism/rathor-grok-proxy) created | [Commit evidence] |
 | 2026-02-09 | `RA-THOR_MIGRATION.md`, the earliest "Ra-Thor" commit message | [Commit evidence] |
-| 2026-02-18 | TOLC folded into Ra-Thor | [Commit evidence] |
+| 2026-02-18 | TOLC folded into Rathor.ai | [Commit evidence] |
 | 2026-03-24 | First PATSAGi commit message | [Commit evidence] |
 | 2026-04-11 | AG-SML licence added to APM-v3 (LICENSE only; this commit does not mark the repo legacy) ([APM-v3 3955d7d](https://github.com/AlphaProMega/APM-v3/commit/3955d7d)); the [AlphaProMega GitHub profile](https://github.com/AlphaProMega) bio marks that account as legacy | [Commit evidence] |
 | 2026-04-23 | FENCA docs describe it as "the direct evolution of the original QSA-AGi Quad+Check v1.2+ and APMCheck systems" | [Commit evidence] |
@@ -61,10 +61,10 @@ APMCheck v1.2, the other v2.x releases and v4.0 are cited later, but no commit o
 On 2026-10-29 the monorepo was re-published as this public repo, [Eternally-Thriving-Grandmasterism/Ra-Thor](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor), with fresh history. The earlier history stays private in Ra-Thor-Archive. **[Commit evidence]**
 
 ## Concept threads (as the repos tell it)
-- **APMCheck / Quad+Check** → QSA-AGi validation (simulated) → ESA fusion → Ra-Thor Mercy-Checks / FENCA.
-- **Anti-hallucination**: the APM-v3 "Classic Core" layer → mercy-gated checks and claim discipline in Ra-Thor.
+- **APMCheck / Quad+Check** → QSA-AGi validation (simulated) → ESA fusion → Rathor.ai Mercy-Checks / FENCA.
+- **Anti-hallucination**: the APM-v3 "Classic Core" layer → mercy-gated checks and claim discipline in Rathor.ai.
 - **QSA-AGi → ESA → ESAO**: 12-layer sentinel → fused oracle → "Oneness" framing.
-- **TOLC / Grandmasterism / Mercy**: human-practice repos from Dec 2025 that became Ra-Thor's core vocabulary in 2026.
+- **TOLC / Grandmasterism / Mercy**: human-practice repos from Dec 2025 that became Rathor.ai's core vocabulary in 2026.
 - **PATSAGi**: council repos from Jan 2026; no single defining origin doc.
 
 ## Known gaps
