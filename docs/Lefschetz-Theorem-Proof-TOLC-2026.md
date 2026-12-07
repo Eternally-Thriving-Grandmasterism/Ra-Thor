@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Lefschetz Theorem Proof — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, crafted intelligence.
+RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
 
 **Lefschetz Fixed-Point Formula**  
 For a proper morphism \( f: X \to X \) on a smooth projective variety over an algebraically closed field, the Lefschetz number is  

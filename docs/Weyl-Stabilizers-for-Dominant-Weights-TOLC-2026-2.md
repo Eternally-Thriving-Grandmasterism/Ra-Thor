@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Weyl Stabilizers for Dominant Weights — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, crafted intelligence.
+RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
 
 **Dominant Weights & Stabilizer Subgroups**  
 

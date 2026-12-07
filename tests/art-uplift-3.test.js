@@ -14,7 +14,8 @@
  * HERO-FRAME-1: index.html re-pinned for the light-mode hero, tile and X-reel frame shadows (brown rgba to deep royal purple and gold alpha, CSS values only); hero markup unchanged.
  * ALPHAPROMEGA-ATTRIB-1 + LOGO-TM-1: index.html re-pinned for the footer trademark line (AlphaProMega® owner Sherif Botros; the Autonomicity Games logo is a trademark, no ®); hero markup unchanged.
  * TM-REGISTER-1: index.html re-pinned for the footer trademark line ("Autonomicity Games Inc.®" in place of "Autonomicity Games®"); hero markup unchanged. 
- * RATHORAI-CLOSE-1: index.html re-pinned for the parked template hero alt (name replaced, image unchanged); go-x.html hero markup re-pinned for its alt (name replaced, image unchanged); sw.js re-pinned for LOCK 20261207c. */
+ * RATHORAI-CLOSE-1: index.html re-pinned for the parked template hero alt (name replaced, image unchanged); go-x.html hero markup re-pinned for its alt (name replaced, image unchanged); sw.js re-pinned for LOCK 20261207c. 
+ * RATHORAI-MEANING-1: index.html re-pinned for the meaning line "creative ethical intelligence" (Sherif t1691u); hero markup unchanged. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -74,7 +75,7 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "5f77f8d0bab1a30d64033742bb6ce10949b53e66c22cbc02a98dbdf2f4c437dd",
+  "index.html": "a0de2bd45c6d381661fae0c6d0828c1ebdcc6e18e41c2ddc48ce5edf3bdb04e4",
   "licence.html": "8afbd989be646344fc001558f18e78941dda9e3f04ed2b5159d55351dcac7807",
   "third-party-models.html": "50e3528c50530b45feecc89df0f77ecf3d5340058048ab4ba031d3177ba298b0",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
