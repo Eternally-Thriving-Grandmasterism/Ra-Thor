@@ -4,7 +4,7 @@
 **Version**: v14.4.1  
 **Date**: 2026-06-01  
 **Status**: Guidance adopted for offline shard development  
-**License**: AG-SML v1.0
+**License**: AG-SML v1.2
 
 ### Core Principle
 

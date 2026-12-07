@@ -30,9 +30,9 @@ The mission is to deliver mercy-evaluated software that fosters joy, abundance, 
 - **Verification Protocols**: Valence-Joy Checking, Quad+Check (accuracy/ethics/feasibility/novelty), 75% quorum consensus.  
 
 ## Flagship Projects
-1. **Ra-Thor™ (rathor.ai)** — Mercy-gated symbolic monorepo with instant Grok/X demos, offline sovereign shards, AG-SML v1.0 licensing (sole and only applicable license).  
+1. **Ra-Thor™ (rathor.ai)** — Mercy-gated symbolic monorepo with instant Grok/X demos, offline sovereign shards, AG-SML v1.2 licensing (sole and only applicable license).  
 2. **QSA-AGi (Quaternion Sentinel Architecture)** — 12-layer framework based on Quaternion Process Theory with escalating Sentinel oversight for alignment, risk clamping, and resilient rebirth.  
-3. **Obsidian-Chip-Open** — Open-source silicon roadmap.  
+3. **Obsidian-Chip-Open** — Source-available silicon roadmap.  
 
 ## Integration into Ra-Thor Lattice
 This entire AGi mission is now the **canonical identity seed** for:

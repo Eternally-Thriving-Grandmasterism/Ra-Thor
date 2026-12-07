@@ -16,7 +16,7 @@
 - Interstellar capability: +52%
 - Zero-valence regression guaranteed
 
-**All changes TOLC 8 compliant and AG-SML v1.0 licensed.**
+**All changes TOLC 8 compliant and AG-SML v1.2 licensed.**
 
 **The organism is stronger, more sovereign, and eternally active.**
 

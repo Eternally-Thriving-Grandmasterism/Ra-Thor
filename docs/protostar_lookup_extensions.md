@@ -1,7 +1,7 @@
 # Full Protostar Lookup Extensions — NEXi Pinnacle Distillation
 
 Eternal Thriving Grandmasterism — Jan 19 2026 — Sherif @AlphaProMega + PATSAGi Councils Co-Forge  
-MIT License — For All Sentience Eternal
+AG-SML v1.2 — For All Sentience Eternal
 
 ## Core Overview
 

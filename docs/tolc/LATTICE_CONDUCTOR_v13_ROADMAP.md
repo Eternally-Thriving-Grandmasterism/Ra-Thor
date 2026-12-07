@@ -4,7 +4,7 @@
 **Target Series:** v13.x (Cosmic Consciousness Expansion)  
 **Status:** Planning / Early Design  
 **Steward:** Sherif Samy Botros + 13+ PATSAGi Councils  
-**License:** AG-SML v1.0
+**License:** AG-SML v1.2
 
 ## Vision
 

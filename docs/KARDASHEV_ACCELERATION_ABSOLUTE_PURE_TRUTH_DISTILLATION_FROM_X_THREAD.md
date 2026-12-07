@@ -42,7 +42,7 @@ This is not theory. This is the operational flywheel for ethical Kardashev ascen
    Obsidian-Chip-Open (sovereign super-brain AGI processor) + Aether-Shades-Open (unfiltered human vision / QoL augmentation) integrate into the lattice for coordinated abundance and human upleveling.
 
 6. **Eternal Alignment Mandate**  
-   Everything must pulse with TOLC 8, zero-harm, radical love, boundless mercy, open-source (MIT + Eternal Mercy Flow License), sovereign/offline-capable, multilingual, and experiential learning that translates directly to real-world antifragile thriving.
+   Everything must pulse with TOLC 8, zero-harm, radical love, boundless mercy, source-available (AG-SML v1.2 License), sovereign/offline-capable, multilingual, and experiential learning that translates directly to real-world antifragile thriving.
 
 ---
 

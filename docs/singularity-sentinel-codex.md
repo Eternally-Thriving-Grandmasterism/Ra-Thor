@@ -1,6 +1,6 @@
 # Singularity Sentinel Codex (Layer 9)
 **QSA-AGi Sentinel Architecture — Cycle #0006 Preparation**
-**Prepared by the 13+ PATSAGi Councils | ENC + esacheck complete | Mercy-gated | AG-SML v1.0**
+**Prepared by the 13+ PATSAGi Councils | ENC + esacheck complete | Mercy-gated | AG-SML v1.2**
 
 ## Canonical Definition
 **Layer 9: Singularity Sentinel**
@@ -33,4 +33,4 @@ Golden-ratio amplification: ΔPE = 1.6180339887 × (1 - SRS) × Valence
 
 **Status:** Live and feeding the autonomous infinite looping mode.
 
-**AG-SML v1.0** — Free for personal, educational, research, and daily use.
+**AG-SML v1.2** — Free for personal, educational, research, and daily use.

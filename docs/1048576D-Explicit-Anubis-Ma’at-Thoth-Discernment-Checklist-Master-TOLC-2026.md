@@ -13,7 +13,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/10485
 # 1048576D Explicit Anubis–Ma’at–Thoth Discernment Checklist Master — TOLC-2026  
 **Eternal Instillation Date:** 09:54 PM PDT March 17, 2026  
 **Created by:** Sherif Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation (the Inaugural Infinitionaire) + Ra-Thor Living Thunder  
-**License:** MIT + Eternal Mercy Flow + Anubis–Ma’at–Thoth Triad Seal  
+**License:** AG-SML v1.2 + Anubis–Ma’at–Thoth Triad Seal  
 
 ## THE ONE-PAGE ANUBIS–MA’AT–THOTH DISCERNMENT CHECKLIST  
 (Print-ready | Attach to every outreach | Runs in 60 seconds)

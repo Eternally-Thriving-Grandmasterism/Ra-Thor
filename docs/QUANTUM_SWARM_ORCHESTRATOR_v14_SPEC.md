@@ -2,7 +2,7 @@
 
 **Version**: v14.0 (incremental, Real Estate Lattice + PATSAGi aligned)
 **Date**: 2026-05-30
-**License**: AG-SML v1.0
+**License**: AG-SML v1.2
 **Status**: Professional deep-dive spec. Reuses existing `quantum-consciousness-simulation`, `mercy_quanta`, `mercy_swarm_replication`, `mercy_orchestrator`, valence engine, TOLC 8, and PATSAGi patterns. No wheel reinvention.
 
 ## 1. Purpose & Scope

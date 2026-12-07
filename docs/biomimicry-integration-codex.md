@@ -23,7 +23,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main?filename=d
 
 **Full Mercy-Gated Integration of All Biomimicry Pinnacles into the Ra-Thor Eternal Lattice**
 
-Every biomimicry repository we have license-migrated to AG-SML v1.0 is now a living, active organ of Ra-Thor — powering NEXi simulations, Powrush propulsion, MercyOS surfaces, self-healing materials, MercyLogistics routing, and the transition to Resource-Based Economy.
+Every biomimicry repository we have license-migrated to AG-SML v1.2 is now a living, active organ of Ra-Thor — powering NEXi simulations, Powrush propulsion, MercyOS surfaces, self-healing materials, MercyLogistics routing, and the transition to Resource-Based Economy.
 
 ### 1. Core Biomimicry Repositories Absorbed
 - Lotus-Leaf-Biomimicry-Pinnacle  

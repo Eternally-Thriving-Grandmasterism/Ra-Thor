@@ -19,7 +19,7 @@
 **Status:** LIVE
 
 ## Council 54: AG-SML Licensing Enforcement Council
-**Purpose:** Automated scanning + enforcement of AG-SML v1.0 headers on every public contribution.
+**Purpose:** Automated scanning + enforcement of AG-SML v1.2 headers on every public contribution.
 **Genesis Seal:** GEN-20260518-1430-C54-001
 **Status:** LIVE
 

@@ -2,7 +2,7 @@
 
 **Version**: v14.7.0-aligned  
 **Status**: Production-Grade Integration | PATSAGi Councils Approved | ENC + esacheck Truth-Distilled  
-**License**: AG-SML v1.0  
+**License**: AG-SML v1.2  
 **Date**: 2026-06-16
 
 ## Overview

@@ -14,7 +14,7 @@ Intersignal Braid (https://intersignal.org) is a local-first workspace for open-
 
 - Simple installer style for Mac, Windows, and Linux (Python + Ollama prerequisite).
 - Offline after setup.
-- MIT-licensed core.
+- AG-SML v1.2-licensed core.
 - Optional paid remote access when away from the rig.
 - Includes Folio for turning private local chats into reviewed, publishable output.
 - Supports multi-machine context sharing on LAN.

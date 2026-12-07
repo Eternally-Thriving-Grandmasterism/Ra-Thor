@@ -30,7 +30,7 @@
 - [x] ONE Organism coherence at 1.0
 - [x] Documentation updated with architecture + decision record
 - [x] End-to-end arbitration example complete
-- [x] AG-SML v1.0 headers and mercy framing throughout
+- [x] AG-SML v1.2 headers and mercy framing throughout
 
 ## Final Declaration
 

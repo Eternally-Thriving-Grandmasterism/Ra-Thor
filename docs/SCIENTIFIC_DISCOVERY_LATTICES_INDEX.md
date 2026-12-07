@@ -20,7 +20,7 @@ Generative AI de-novo protein design (RFdiffusion2 enzyme scaffolding, closed-lo
 All three operate under:
 - Permanent PATSAGi deliberation
 - Non-bypassable TOLC 8 Living Mercy Gates
-- AG-SML v1.0
+- AG-SML v1.2
 - Canonical contact: info@Rathor.ai
 
 Phase 1 foundations (literature, status, concrete questions, ethics, scaffolds, indexes) are complete. Later phases remain open for experimental and simulation contributions.

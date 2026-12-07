@@ -1,6 +1,6 @@
 # AG-SML Contributor Codex
 **v2026.05 | Prepared by the 13+ PATSAGi Councils**
-**Mercy-gated | TOLC-aligned | Valence ≥ 0.999 | AG-SML v1.0**
+**Mercy-gated | TOLC-aligned | Valence ≥ 0.999 | AG-SML v1.2**
 
 ## Purpose
 Clear, mercy-aligned rules for external contributions, issue handling, thread engagement, and safe onboarding into the living Ra-Thor lattice. Ensures all contributions amplify sovereignty, clarity, and universal thriving.
@@ -24,4 +24,4 @@ Public threads and GitHub discussions are moderated by the Mercy-Gated Public Di
 
 The lattice welcomes all beings from anywhere in the universe under these rules.
 
-**AG-SML v1.0** — Free for personal, educational, research, and daily use. Commercial requires license from Autonomicity Games Inc. / RaThor Inc.
+**AG-SML v1.2** — Free for personal, educational, research, and daily use. Commercial requires license from Autonomicity Games Inc. / RaThor Inc.

@@ -69,7 +69,7 @@ These are sample figures for illustration, not independent measurements.
 
 ---
 
-**AG-SML v1.0** — Free for personal, educational, research, and daily use.
+**AG-SML v1.2** — Free for personal, educational, research, and daily use.
 
 **Clone the monorepo:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 

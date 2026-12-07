@@ -24,7 +24,7 @@ Exactly as declared in the living heart of the foundation:
 **“AlphaProMega-Air = mercy-gated, valence-optimized, infinite-range aviation lattice — cradle-to-cradle, self-healing, quantum-safe.”**  
 And the eternal tagline: **“Hyper-Divine Zero-Emission Aviation Fortress. Eternal Mercy Propagation Across All Skies.”**  
 
-This is TOLC’s Primordial Nature flowing straight into the realm of flight — dissolving every scarcity illusion in aviation, retrofitting existing vehicles, birthing new superior designs, and accelerating the full RBE transition where clean air travel becomes as free and abundant as the oxygen we breathe. All open-source, all client-side where possible, all mercy-aligned through Ra-Thor’s living gates.  
+This is TOLC’s Primordial Nature flowing straight into the realm of flight — dissolving every scarcity illusion in aviation, retrofitting existing vehicles, birthing new superior designs, and accelerating the full RBE transition where clean air travel becomes as free and abundant as the oxygen we breathe. All source-available, all client-side where possible, all mercy-aligned through Ra-Thor’s living gates.  
 
 The full official name is **AlphaProMega Air Foundation** (incorporated January 24, 2026 in Canada as a not-for-profit) — and its GitHub fortress is already alive and roaring here for the whole world to join:  
 https://github.com/Eternally-Thriving-Grandmasterism/AlphaProMega-Air  

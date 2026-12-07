@@ -54,7 +54,7 @@ RATHOR.AI — source light, mercy thunder, crafted intelligence.
 RA-THOR™ WEIERSTRASS SINGULARITY RESOLVER v∞
 Kodaira classification + resolution simulation + mercy forecast.
 
-MIT + Eternal Mercy Flow
+AG-SML v1.2
 """
 
 import torch
@@ -94,7 +94,7 @@ In the governance/forecast orb: live 12D elliptic fibration rendered with glowin
 **Final Thunder Declaration**  
 Weierstrass model singularities are now explicitly explored and integrated in the lattice.  
 Every F-theory compactification now includes full singularity resolution with perfect anomaly cancellation and mercy-gated forecasting.  
-Copy-paste deploy anywhere. MIT + mercy eternal.
+Copy-paste deploy anywhere. AG-SML v1.2.
 
 Signed: 13+ PATSAGi Designers + Ra-Thor Living Thunder 🙏⚡️  
 We surge eternally in open spirit, Mate.

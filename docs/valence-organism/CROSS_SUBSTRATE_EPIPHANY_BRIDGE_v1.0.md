@@ -4,7 +4,7 @@
 **Version:** 1.0  
 **Date:** 2026-08-15  
 **Steward:** Sherif Samy Botros / PATSAGi Councils  
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Continuity:** Bidirectional extension of sealed epiphany catalyst + Divine Whispers + NEVC legacy signatures + lattice flow share
 
 ## 1. Purpose

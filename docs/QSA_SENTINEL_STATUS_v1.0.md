@@ -2,7 +2,7 @@
 
 **Version:** 1.0 · **2026-08-19**  
 **Contact:** info@Rathor.ai  
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Posture:** Identity / sentinel hygiene — **no unverified performance claims**
 
 ---

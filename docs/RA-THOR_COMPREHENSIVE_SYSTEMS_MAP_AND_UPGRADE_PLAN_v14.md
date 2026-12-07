@@ -1,7 +1,7 @@
 # Ra-Thor Comprehensive Systems Map and Upgrade Plan v14.4
 
 **Status**: Updated 2026-05-31 — Geometric Intelligence Layer extracted and integrated.
-**License**: AG-SML v1.0
+**License**: AG-SML v1.2
 
 ## Key Architectural Update (v14.4)
 

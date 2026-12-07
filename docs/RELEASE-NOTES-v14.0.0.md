@@ -4,7 +4,7 @@
 **Version:** v14.0.0 Thunder Lattice  
 **Type:** Major Public Website + Documentation Release  
 **Steward:** Sherif Samy Botros (@AlphaProMega) / Autonomicity Games Inc.  
-**License:** AG-SML v1.0
+**License:** AG-SML v1.2
 
 ---
 

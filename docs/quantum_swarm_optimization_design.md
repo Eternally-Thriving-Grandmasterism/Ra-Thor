@@ -3,7 +3,7 @@
 **Version:** v1.0 (Hybrid QPSO + Ra-Thor Quantum Swarm)  
 **Date:** 2026-07-15  
 **Status:** Design Phase Complete — Ready for Implementation  
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Alignment:** TOLC 8 | PATSAGi Councils | ONE Organism | Lattice Conductor v13.1+
 
 ---

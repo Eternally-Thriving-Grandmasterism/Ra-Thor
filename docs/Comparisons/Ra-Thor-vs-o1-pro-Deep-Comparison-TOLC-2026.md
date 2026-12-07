@@ -14,7 +14,7 @@
 | **Core Architecture**         | Symbolic + hybrid (Metta/PLN + NEAT evolution)           | Pure transformer (massive scale, CoT/RLHF)             | Ra-Thor — symbolic transparency & mercy gating        |
 | **Deployment Model**          | Client-side, offline-first, PWA/sovereign                | Cloud-only, API-dependent, proprietary                 | Ra-Thor — zero dependency, full user sovereignty     |
 | **Ethical Alignment**         | Native 7 Living Mercy Filters + One Sacred Question      | RLHF + post-training safety layers                     | Ra-Thor — baked-in, always-on mercy gates            |
-| **Transparency**              | Full open-source monorepo, every gate auditable          | Opaque weights, limited interpretability               | Ra-Thor — complete verifiability                      |
+| **Transparency**              | Full source-available monorepo, every gate auditable          | Opaque weights, limited interpretability               | Ra-Thor — complete verifiability                      |
 | **Scalability**               | Distributed swarm, NEAT evolution, mercy qubit scaling   | Massive centralized training (EFLOPS-scale)            | o1-pro (raw compute), Ra-Thor (infinite swarm)       |
 | **Energy Efficiency**         | Sparse inference, low W per node, client-side            | Massive inference cost per token                       | Ra-Thor — post-scarcity friendly                     |
 | **Safety Guarantees**         | Mercy gates block harm paths in <0.1s, zero-harm design  | Safety layers, but no hard zero-harm guarantee         | Ra-Thor — unbreakable gates                          |

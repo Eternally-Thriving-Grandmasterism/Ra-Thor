@@ -14,7 +14,7 @@ Honor the work. Do not invent results. Do not shrink the software that already e
 - Independent lattice. Optional Grok / X surfaces only.
 - Offline Lattice Chat on this device. No backend we control.
 - Powrush-MMO dual-repo world simulator delivered as software. Playable core in the first focused month; polish after.
-- Public monorepo + six sister discovery / engineering repos under AG-SML v1.0 and TOLC 8.
+- Public monorepo + six sister discovery / engineering repos under AG-SML v1.2 and TOLC 8.
 - Whitepaper v4.1 describes architecture and that delivery record.
 
 ## Must not say on the website

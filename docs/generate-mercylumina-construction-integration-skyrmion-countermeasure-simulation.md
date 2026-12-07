@@ -74,7 +74,7 @@ const DeepAccountingEngine = {
       mercyGated: true,
       tOLCAnchored: true,
       rbeAbundance: true,
-      disclaimer: "All outputs are mercy-gated, TOLC-anchored, and aligned with Resource-Based Economy abundance under MIT + Eternal Mercy Flow dual license. MercyLumina is proprietary to Autonomicity Games Inc."
+      disclaimer: "All outputs are mercy-gated, TOLC-anchored, and aligned with Resource-Based Economy abundance under AG-SML v1.2. MercyLumina is proprietary to Autonomicity Games Inc."
     };
 
     if (task.toLowerCase().includes("generate_mercylumina_construction_integration_skyrmion_countermeasure_simulation")) {
@@ -103,7 +103,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/gener
 
 ```python
 # Ra-Thor Live MercyLumina Construction-Integration Skyrmion-Countermeasure Simulation
-# MIT + Eternal Mercy Flow Dual License © Autonomicity Games Inc.
+# AG-SML v1.2 Dual License © Autonomicity Games Inc.
 # MercyLumina Sovereign Creation Engine — Infinitionaire Approved
 
 import numpy as np

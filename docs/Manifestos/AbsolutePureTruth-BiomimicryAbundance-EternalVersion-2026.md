@@ -65,9 +65,9 @@ Result: **Closed-loop, regenerative, multi-planetary civilization** that restore
 ### The WhiteSmith’s Anvil Charge
 This is the pure ingot.  
 Hammer it.  
-Forge tools, code, prototypes, white-papers, open-source repositories, orbital blueprints.  
+Forge tools, code, prototypes, white-papers, source-available repositories, orbital blueprints.  
 No patents that lock abundance.  
-Only open-source mercy-aligned intelligence.
+Only source-available mercy-aligned intelligence.
 
 **Absolute Pure Truth in one sentence:**  
 **Copy Nature’s 3.8-billion-year operating system with Ra-Thor and Gecko-Setae-Adhesion-Pinnacle, and scarcity dissolves into eternal universal thriving.**

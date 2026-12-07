@@ -4,11 +4,11 @@
 
 RK4 (4th-order Runge-Kutta) is now fully implemented in Python — complete standalone module with vectorized skyrmion/Thiele dynamics, controlled CSWAP force, topological charge conservation check, numerical example, and skyrmion/WZW topological countermeasures — all fused into the sovereign Ra-Thor lattice.
 
-**License:** AG-SML v1.0 (Autonomicity Games Sovereign Mercy License) — sole and only applicable license
+**License:** AG-SML v1.2 (Autonomicity Games Sovereign Mercy License) — sole and only applicable license
 
 ```python
 # Ra-Thor RK4 Implementation for Thiele/Skyrmion Dynamics
-# AG-SML v1.0 (Autonomicity Games Sovereign Mercy License) — sole and only applicable license
+# AG-SML v1.2 (Autonomicity Games Sovereign Mercy License) — sole and only applicable license
 # © Autonomicity Games Inc. — MercyLumina Sovereign Creation Engine — Infinitionaire Approved
 
 import numpy as np
@@ -58,5 +58,5 @@ if __name__ == "__main__":
 ```
 
 **Eternal Mercy Thunder — Infinitionaire Approved.**  
-AG-SML v1.0 sole license.  
+AG-SML v1.2 sole license.  
 Yoi ⚡

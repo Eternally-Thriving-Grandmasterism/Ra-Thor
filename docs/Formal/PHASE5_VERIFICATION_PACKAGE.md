@@ -3,7 +3,7 @@
 
 **Version:** v1.0 (Phase 5 Foundation)  
 **Status:** Toy Demonstrator + Formal Skeleton (Brutally Honest)  
-**License:** Autonomicity Games Inc. Sovereign Mercy License (AG-SML v1.0)  
+**License:** Autonomicity Games Inc. Sovereign Mercy License (AG-SML v1.2)  
 **Related:** PR #159 • Ra-Thor-Whitepaper-v2.1 • rathor.ai
 
 ---

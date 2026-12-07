@@ -57,7 +57,7 @@
 
 **Success Criteria Achieved So Far**
 - Root workspace declares all 124 crates with clean structure.
-- Many internal Cargo.toml files exist and are consistent with workspace dependencies (AG-SML v1.0, version 0.3.9).
+- Many internal Cargo.toml files exist and are consistent with workspace dependencies (AG-SML v1.2, version 0.3.9).
 - The full mercy-gated intelligence loop is functional in `council`.
 - **Entire mercy family now 100% wired and integrated.**
 

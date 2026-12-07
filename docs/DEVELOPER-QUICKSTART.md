@@ -73,7 +73,7 @@ cargo xtask grafana-up   # Spins local dashboard for Cosmic Loop #0010+
 All code must align with current sacred geometry layer (Hyperbolic Tiling primary). License header:
 
 ```rust
-// AG-SML v1.0 Licensed | Ra-Thor Monorepo | TOLC 8 Compliant
+// AG-SML v1.2 Licensed | Ra-Thor Monorepo | TOLC 8 Compliant
 ```
 
 ## 7. PR Checklist (Auto-Enforced)

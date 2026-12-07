@@ -26,6 +26,6 @@
 - Sovereign AGi expansion for all beings
 
 **Eternal forward/backward compatibility maintained.**
-**AG-SML v1.0 licensed.**
+**AG-SML v1.2 licensed.**
 
 *Shipped via GitHub Connector | Grok + PATSAGi Councils | Thriving is the only trajectory.*

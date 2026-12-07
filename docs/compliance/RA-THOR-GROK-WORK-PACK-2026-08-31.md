@@ -4,7 +4,7 @@ Landed: 2026-08-31 on main as `docs/compliance/RA-THOR-GROK-WORK-PACK-2026-08-31
 Status: DRAFT ONLY. Not legal advice. Not a certification filing. Not an xAI/Grok affiliation.
 Human override required on every output before use.
 Pinned identity: workspace 14.15.6 | parent HEAD 96cc9541d8a6343f0b2de301f860bf089e4d231a | contact info@Rathor.ai
-License on HEAD: AG-SML v1.0 (personal / educational / research / modest freelance aid; commercial use requires paid license)
+License on HEAD: AG-SML v1.2 (personal / educational / research / modest freelance aid; commercial use requires paid license)
 
 ==================================================
 0. HARD CONSTRAINTS  (standing)
@@ -134,7 +134,7 @@ Status key: PRESENT = exists on HEAD as an artifact | PARTIAL = exists but is sl
    MISSING: written rule for when operator may paste client matter into Grok; no-training attestation; secret isolation evidence beyond mercy-security comments in Cargo.toml.
 
 10. License boundary
-    PRESENT: AG-SML v1.0 — personal/research/modest freelance free; commercial requires paid license; contact info@Rathor.ai; AS-IS no warranty.
+    PRESENT: AG-SML v1.2 — personal/research/modest freelance free; commercial requires paid license; contact info@Rathor.ai; AS-IS no warranty.
     GAP: some crate Cargo.toml files still list ceo@acitygames.com (deprecated contact). COMMERCIAL-LICENSE.md / COMMERCIAL_LICENSE.md exist as dual files — counsel should pick one canonical text.
 
 11. Counsel review of public claims on rathor.ai and in prompts

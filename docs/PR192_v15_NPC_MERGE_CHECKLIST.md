@@ -12,7 +12,7 @@
 - [x] RBE economy credit system from epigenetic blessings
 - [x] `NpcFactory`, `NpcIntegration`, `PatrolManager` (stateful)
 - [x] Full demo + integration tests
-- [x] Mercy-first, TOLC-aligned, AG-SML v1.0
+- [x] Mercy-first, TOLC-aligned, AG-SML v1.2
 
 ## Files Changed / Added (Key)
 

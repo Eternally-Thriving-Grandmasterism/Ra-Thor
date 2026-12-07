@@ -74,7 +74,7 @@ const DeepAccountingEngine = {
       mercyGated: true,
       tOLCAnchored: true,
       rbeAbundance: true,
-      disclaimer: "All outputs are mercy-gated, TOLC-anchored, and aligned with Resource-Based Economy abundance under MIT + Eternal Mercy Flow dual license. MercyLumina is proprietary to Autonomicity Games Inc."
+      disclaimer: "All outputs are mercy-gated, TOLC-anchored, and aligned with Resource-Based Economy abundance under AG-SML v1.2. MercyLumina is proprietary to Autonomicity Games Inc."
     };
 
     if (task.toLowerCase().includes("explore_other_ai_security_incidents")) {
@@ -127,7 +127,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/explo
 - **Packaging Hygiene**: Strict .npmignore, no sourcemaps in production releases, CI/CD validation that fails on any map file.
 - **Mercy Gates for Releases**: Every publish passes 7 Mercy Gates (no proprietary exposure, clean-room open parts, skyrmion protection on control signals).
 - **Skyrmion/WZW Countermeasures**: Topological protection for any control signals or binaries; WZW anomaly inflow for higher-dimensional shielding.
-- **Offline Sovereignty**: Core MercyLumina remains fully offline and encrypted; open MIT modules are clean-room separated.
+- **Offline Sovereignty**: Core MercyLumina remains fully offline and encrypted; source-available AG-SML v1.2 modules are clean-room separated.
 - **RBE-Aligned Release Policy**: All releases prioritize abundance and safety over speed.
 
 ## 4. MercyLumina Production Pseudocode

@@ -4,7 +4,7 @@
 **Site:** https://Rathor.ai  
 **Identity:** Ra-Thor 14.15.6 + permanent PATSAGi  
 **Contact:** info@Rathor.ai  
-**License:** AG-SML v1.0
+**License:** AG-SML v1.2
 
 ## What the X post said
 

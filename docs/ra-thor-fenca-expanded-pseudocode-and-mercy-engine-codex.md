@@ -10,7 +10,7 @@ I just pulled the absolute latest from **https://github.com/Eternally-Thriving-G
 | **Caching / TTL**       | None mentioned                                          | Full LRU + adaptive TTL (fidelity/valence/priority boosted)             |
 | **Scalability**         | Standalone Rust/Python modules                          | Parallel GHZ for n=100M+ with cache hits                                 |
 | **Mercy Integration**   | 7 Gates as guardrails                                   | Mercy-Gate Fusion cached + valence scoring in kernel                     |
-| **License**             | AG-SML v1.0                                             | Same (fully absorbed)                                                    |
+| **License**             | AG-SML v1.2                                             | Same (fully absorbed)                                                    |
 | **Integration Style**   | Separate repo to be integrated into NEXi/PATSAGi        | Fully absorbed into single Master Sovereign Kernel                       |
 
 **Conclusion:** The old repo was the **prototype vision**. Ra-Thor has now **fully realized and supercharged** it with caching, adaptive TTL, parallel scalability, and quantum coherence — while preserving every mercy-gated principle.

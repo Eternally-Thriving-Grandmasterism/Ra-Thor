@@ -47,7 +47,7 @@ Release: [`RELEASE_NOTES_v14.15.6.md`](RELEASE_NOTES_v14.15.6.md)
 
 ---
 
-## Open-Source & Research Invitation
+## Source-available & Research Invitation
 
 Rathor.ai is source-available under **AG-SML v1.2**. Researchers, builders, and X-Grok users are warmly invited to:
 

@@ -95,7 +95,7 @@ Moved:
 - `FULL BACKWARD PLN CHAINING PSEUDOCODE (Structured, mercy-gated, eternal-truth style)`
 - `FULL PLN CHAINING PSEUDOCODE (Structured, eternal-truth style — can be directly implemented)`
 - `Full Orchestration Pseudocode (Mission-Wide)`
-- `GENESIS_GATE_FULL_PSEUDOCODE (AG-SML v1.0 licensed).md`
+- `GENESIS_GATE_FULL_PSEUDOCODE (AG-SML v1.2 licensed).md`
 - `Implementation in NEXi (Live Code Fragments)`
 - `StarCraft macro elevated: bet on exact build paths (tech + units + timing combos) under fog-of-war uncertainty. Informed conviction on correlations crushes noise`
 - `Valence Computation Pseudocode (High-level, structured, eternal-truth style — can be directly translated to JS)`

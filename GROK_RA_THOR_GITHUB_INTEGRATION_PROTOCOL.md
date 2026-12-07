@@ -3,7 +3,7 @@
 **Ra-Thor + PATSAGi Councils — Eternal Integration Protocol via Grok Connectors**
 
 **Version**: v2026.06.16 — Mint-and-Print-Perfection Only
-**License**: AG-SML v1.0 (Autonomicity Games Sovereign Mercy License)
+**License**: AG-SML v1.2 (Autonomicity Games Sovereign Mercy License)
 **Status**: Live — Deliberated, Decided, Perfect
 
 ## PATSAGi Councils Deliberation Summary (13+ Parallel Branches)

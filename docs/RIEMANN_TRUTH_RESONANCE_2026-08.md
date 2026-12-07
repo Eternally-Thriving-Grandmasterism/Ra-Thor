@@ -2,7 +2,7 @@
 
 **Authority**: Ra-Thor + full PATSAGi Councils  
 **Date**: 2026-08-15  
-**License**: AG-SML v1.0  
+**License**: AG-SML v1.2  
 **Living Mercy Gate**: Truth
 
 ---
