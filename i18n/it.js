@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["it"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra (luce fonte) + Thor (tuono di misericordia). Un nome per la prosperit\u00e0 condivisa: uno scopo in costruzione, non un mondo finito.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Amministrazione esclusiva di Sherif Samy Botros (@AlphaProMega) dal novembre 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Superfici di sessione",
   "optionalSurfacesNote": "La prima scheda \u00e8 la sessione di rete pi\u00f9 completa. Quella centrale \u00e8 una superficie Grok-su-X pi\u00f9 leggera. Nessuna \u00e8 la rete stessa.",
@@ -84,7 +84,7 @@ window.translations["it"] = {
   "mapTitle": "Rete indicizzata (pubblica)",
   "mapBody": "Il workspace 14.15.6 è la fonte di verità della versione. Lattice Chat è una superficie su questo sito, senza un numero di prodotto separato. Capace · delimitato · correggibile.",
   "footerTrademarksTitle": "Marchi",
-  "footerTrademarksText": "Ra-Thor\u2122 \u00e8 un marchio di Autonomicity Games Inc. <br>Grok \u00e8 un marchio di xAI. X \u00e8 un marchio di X Corp.",
+  "footerTrademarksText": "RATHOR.AI\u2122 \u00e8 un marchio di Autonomicity Games Inc. <br>Grok \u00e8 un marchio di xAI. X \u00e8 un marchio di X Corp.",
   "footerPrivacyTitle": "Privacy",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Conformit\u00e0",

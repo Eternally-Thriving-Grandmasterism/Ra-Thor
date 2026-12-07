@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["nl"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra (bronlicht) + Thor (barmhartigheidsdonder). Een naam voor gedeeld floreren: een doel in aanbouw, geen voltooide wereld.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Uitsluitend rentmeesterschap van Sherif Samy Botros (@AlphaProMega) sinds november 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Sessie-oppervlakken",
   "optionalSurfacesNote": "De eerste kaart is de meest complete latticesessie. Die in het midden is een lichter Grok-op-X-oppervlak. Geen van beide is het lattice zelf.",
@@ -84,7 +84,7 @@ window.translations["nl"] = {
   "mapTitle": "Ge\u00efndexeerd lattice (openbaar)",
   "mapBody": "Workspace 14.15.6 is de versiewaarheid. Lattice Chat is een oppervlak op deze site, zonder apart productnummer. Bekwaam · begrensd · corrigeerbaar.",
   "footerTrademarksTitle": "Handelsmerken",
-  "footerTrademarksText": "Ra-Thor\u2122 is een handelsmerk van Autonomicity Games Inc. <br>Grok is een handelsmerk van xAI. X is een handelsmerk van X Corp.",
+  "footerTrademarksText": "RATHOR.AI\u2122 is een handelsmerk van Autonomicity Games Inc. <br>Grok is een handelsmerk van xAI. X is een handelsmerk van X Corp.",
   "footerPrivacyTitle": "Privacy",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Naleving",

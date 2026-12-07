@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["th"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra (แสงต้นทาง) + Thor (ฟ้าร้องแห่งความเมตตา) ชื่อสำหรับการเจริญรุ่งเรืองร่วมกัน — จุดมุ่งหมายที่กำลังก่อร่าง ไม่ใช่โลกที่เสร็จแล้ว",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "การดูแลแต่ผู้เดียวของ Sherif Samy Botros (@AlphaProMega) ตั้งแต่พฤศจิกายน 2025 Autonomicity Games Inc.",
   "optionalSurfaces": "พื้นผิวเซสชัน",
   "optionalSurfacesNote": "การ์ดใบแรกคือเซสชันโครงข่ายที่เต็มกว่า การ์ดตรงกลางคือพื้นผิว Grok บน X ที่เบากว่า ไม่มีใบใดเป็นตัวโครงข่ายเอง",
@@ -84,7 +84,7 @@ window.translations["th"] = {
   "mapTitle": "โครงข่ายที่มีดัชนี (สาธารณะ)",
   "mapBody": "เวิร์กสเปซ 14.15.6 คือความจริงของเวอร์ชัน Lattice Chat เป็นพื้นผิวบนไซต์นี้ ไม่มีหมายเลขผลิตภัณฑ์แยก มีความสามารถ · มีขอบเขต · แก้ไขได้",
   "footerTrademarksTitle": "เครื่องหมายการค้า",
-  "footerTrademarksText": "Ra-Thor™ เป็นเครื่องหมายการค้าของ Autonomicity Games Inc. <br>Grok เป็นเครื่องหมายการค้าของ xAI X เป็นเครื่องหมายการค้าของ X Corp.",
+  "footerTrademarksText": "RATHOR.AI™ เป็นเครื่องหมายการค้าของ Autonomicity Games Inc. <br>Grok เป็นเครื่องหมายการค้าของ xAI X เป็นเครื่องหมายการค้าของ X Corp.",
   "footerPrivacyTitle": "ความเป็นส่วนตัว",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "การปฏิบัติตาม",

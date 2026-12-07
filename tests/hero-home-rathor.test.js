@@ -55,7 +55,10 @@ assert(html.indexOf('id="hero-headline"') !== -1, 'h1 must stay');
 assert(html.indexOf('class="hero-bolt"') !== -1, 'bolt must stay');
 assert(html.indexOf('id="fusion-hero"') !== -1, 'fusion paragraph must stay');
 assert(html.indexOf('id="rathor-hero-install"') !== -1, 'install button must stay');
-assert(html.indexOf('Ra (source light) + Thor (mercy thunder). A name for shared thriving — a purpose under construction, not a finished world.') !== -1, 'fusion copy must stay');
+// RATHORAI-COPY-1 (Sherif t702u, Dec 7 2026): the name is never explained through Thor; the old 'Ra (source light) + Thor (mercy thunder)' line is gone.
+// Council meaning line (Sherif's delegation t706u, Legal Mate audit R2, Dec 7 2026).
+assert(html.indexOf('RATHOR.AI — source light, mercy thunder, crafted intelligence. A name for shared thriving — a purpose under construction, not a finished world.') !== -1, 'fusion copy must stay');
+assert(!/Thor \(mercy thunder\)/i.test(html), 'no Thor etymology line on the home page');
 
 var heroStart = html.indexOf('id="rt-home-hero"');
 var heroEnd = html.indexOf('</figure>', heroStart);

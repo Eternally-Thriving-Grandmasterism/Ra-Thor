@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["he"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra (אור המקור) + Thor (רעם הרחמים). שם לשגשוג משותף — מטרה בבנייה, לא עולם גמור.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "נאמנות בלעדית של Sherif Samy Botros (@AlphaProMega) מאז נובמבר 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "משטחי מפגש",
   "optionalSurfacesNote": "הכרטיס הראשון הוא מפגש הסריג המלא יותר. הכרטיס האמצעי הוא משטח Grok-על-X קל יותר. אף אחד מהם אינו הסריג עצמו.",
@@ -84,7 +84,7 @@ window.translations["he"] = {
   "mapTitle": "סריג מאונדקס (ציבורי)",
   "mapBody": "Workspace 14.15.6 הוא אמת הגרסה. Lattice Chat הוא משטח באתר זה, בלי מספר מוצר נפרד. מסוגל · תחום · בר-תיקון.",
   "footerTrademarksTitle": "סימני מסחר",
-  "footerTrademarksText": "Ra-Thor™ הוא סימן מסחר של Autonomicity Games Inc. <br>Grok הוא סימן מסחר של xAI. X הוא סימן מסחר של X Corp.",
+  "footerTrademarksText": "RATHOR.AI™ הוא סימן מסחר של Autonomicity Games Inc. <br>Grok הוא סימן מסחר של xAI. X הוא סימן מסחר של X Corp.",
   "footerPrivacyTitle": "פרטיות",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "ציות",

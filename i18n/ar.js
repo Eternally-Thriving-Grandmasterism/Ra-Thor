@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["ar"] = {
-  "headline": "را-ثور™",
-  "fusion": "رع (نور المصدر) + ثور (رعد الرحمة). اسم لازدهار مشترك: غاية قيد البناء، وليست عالماً مكتملاً.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "الولاية الحصرية لشريف سامي بطرس (@AlphaProMega) منذ تشرين الثاني/نوفمبر 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "أسطح الجلسة",
   "optionalSurfacesNote": "البطاقة الأولى هي جلسة الشبكة الأكثر اكتمالاً. الوسطى سطح Grok-على-X أخف. لا واحدة منهما هي الشبكة نفسها.",
@@ -86,7 +86,7 @@ window.translations["ar"] = {
   "mapTitle": "الشبكة المفهرسة (عامة)",
   "mapBody": "مساحة العمل 14.15.6 مصدر حقيقة الإصدار. Lattice Chat سطح على هذا الموقع بلا رقم منتج منفصل. قادر · محدود · قابل للتصحيح.",
   "footerTrademarksTitle": "العلامات",
-  "footerTrademarksText": "را-ثور™ علامة تجارية لشركة Autonomicity Games Inc. <br>Grok علامة لـ xAI. X علامة لـ X Corp.",
+  "footerTrademarksText": "RATHOR.AI™ علامة تجارية لشركة Autonomicity Games Inc. <br>Grok علامة لـ xAI. X علامة لـ X Corp.",
   "footerPrivacyTitle": "الخصوصية",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "الامتثال",

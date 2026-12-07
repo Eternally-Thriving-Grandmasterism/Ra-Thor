@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["ko"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra(근원의 빛) + Thor(자비의 천둥). 함께 번영하기 위한 이름 — 짓는 중인 목적이지, 완성된 세계가 아닙니다.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "2025년 11월부터 Sherif Samy Botros(@AlphaProMega)의 단독 관장. Autonomicity Games Inc.",
   "optionalSurfaces": "세션 표면",
   "optionalSurfacesNote": "첫 카드는 더 온전한 격자 세션입니다. 가운데 카드는 더 가벼운 Grok-on-X 표면입니다. 어느 쪽도 격자 그 자체가 아닙니다.",
@@ -84,7 +84,7 @@ window.translations["ko"] = {
   "mapTitle": "색인된 격자(공개)",
   "mapBody": "워크스페이스 14.15.6이 버전 진실입니다. Lattice Chat은 이 사이트의 표면이며, 별도의 제품 번호는 없습니다. 능력 있음 · 경계 있음 · 교정 가능.",
   "footerTrademarksTitle": "상표",
-  "footerTrademarksText": "Ra-Thor™는 Autonomicity Games Inc.의 상표입니다. <br>Grok은 xAI의 상표입니다. X는 X Corp.의 상표입니다.",
+  "footerTrademarksText": "RATHOR.AI™는 Autonomicity Games Inc.의 상표입니다. <br>Grok은 xAI의 상표입니다. X는 X Corp.의 상표입니다.",
   "footerPrivacyTitle": "프라이버시",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "규정 준수",

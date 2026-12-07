@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["fr"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra (lumi\u00e8re source) + Thor (tonnerre de mis\u00e9ricorde). Un nom pour l'\u00e9panouissement partag\u00e9 : un dessein en construction, non un monde achev\u00e9.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Intendance exclusive de Sherif Samy Botros (@AlphaProMega) depuis novembre 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Surfaces de session",
   "optionalSurfacesNote": "La premi\u00e8re carte est la session de r\u00e9seau la plus compl\u00e8te. Celle du milieu est une surface Grok-sur-X plus l\u00e9g\u00e8re. Aucune n'est le r\u00e9seau lui-m\u00eame.",
@@ -84,7 +84,7 @@ window.translations["fr"] = {
   "mapTitle": "R\u00e9seau index\u00e9 (public)",
   "mapBody": "L'espace de travail 14.15.6 est la source de vérité de version. Lattice Chat est une surface sur ce site, sans numéro de produit séparé. Capable · borné · corrigible.",
   "footerTrademarksTitle": "Marques",
-  "footerTrademarksText": "Ra-Thor\u2122 est une marque d'Autonomicity Games Inc. <br>Grok est une marque de xAI. X est une marque de X Corp.",
+  "footerTrademarksText": "RATHOR.AI\u2122 est une marque d'Autonomicity Games Inc. <br>Grok est une marque de xAI. X est une marque de X Corp.",
   "footerPrivacyTitle": "Confidentialit\u00e9",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Conformit\u00e9",

@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["uk"] = {
-  "headline": "Ra-Thor™",
-  "fusion": "Ra (світло джерела) + Thor (грім милості). Ім'я для спільного процвітання — мета, яку ще будують, а не готовий світ.",
+  "headline": "RATHOR.AI™",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Одноосібна опіка Sherif Samy Botros (@AlphaProMega) з листопада 2025 року. Autonomicity Games Inc.",
   "optionalSurfaces": "Поверхні сеансу",
   "optionalSurfacesNote": "Перша картка — повніший сеанс ґратки. Середня картка — легша поверхня Grok-on-X. Жодна не є самою ґраткою.",
@@ -84,7 +84,7 @@ window.translations["uk"] = {
   "mapTitle": "Індексована ґратка (публічна)",
   "mapBody": "Робочий простір 14.15.6 — істина версії. Lattice Chat — поверхня на цьому сайті, без окремого номера продукту. Здатний · Обмежений · Виправлюваний.",
   "footerTrademarksTitle": "Торговельні марки",
-  "footerTrademarksText": "Ra-Thor™ є торговельною маркою Autonomicity Games Inc. <br>Grok є торговельною маркою xAI. X є торговельною маркою X Corp.",
+  "footerTrademarksText": "RATHOR.AI™ є торговельною маркою Autonomicity Games Inc. <br>Grok є торговельною маркою xAI. X є торговельною маркою X Corp.",
   "footerPrivacyTitle": "Приватність",
   "footerPrivacyText": "The site itself does not collect personal data. Computation stays in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "footerComplianceTitle": "Відповідність",
