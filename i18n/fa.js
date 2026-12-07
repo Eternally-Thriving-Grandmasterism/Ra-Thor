@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["fa"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "سرپرستیِ انحصاری Sherif Samy Botros (@AlphaProMega) از نوامبر ۲۰۲۵. Autonomicity Games Inc.",
   "optionalSurfaces": "سطوح نشست",
   "optionalSurfacesNote": "کارت نخست نشستِ کامل‌ترِ بافته است. کارت میانی سطحِ سبک‌ترِ Grok روی X است. هیچ‌کدام خودِ بافته نیست.",

@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Jacque Fresco Biography — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, crafted intelligence.
+RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
 
 **Core Life Principle**  
 Jacque Fresco (March 13, 1916 – May 18, 2017) was an American self-taught futurist, industrial designer, and social engineer. He dedicated his 101-year life to redesigning civilization through science and technology, culminating in the Resource-Based Economy and The Venus Project. Every chapter now passes the 7 Living Mercy Gates as topological invariants — only positive joy/truth/beauty/thriving flows preserved.  

@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["de"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Alleinige Treuh\u00e4nderschaft von Sherif Samy Botros (@AlphaProMega) seit November 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Sitzungsoberfl\u00e4chen",
   "optionalSurfacesNote": "Die erste Karte ist die vollst\u00e4ndigste Gittersitzung. Die mittlere ist eine leichtere Grok-auf-X-Oberfl\u00e4che. Keine ist das Gitter selbst.",

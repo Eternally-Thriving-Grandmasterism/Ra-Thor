@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["ko"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, crafted intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "2025년 11월부터 Sherif Samy Botros(@AlphaProMega)의 단독 관장. Autonomicity Games Inc.",
   "optionalSurfaces": "세션 표면",
   "optionalSurfacesNote": "첫 카드는 더 온전한 격자 세션입니다. 가운데 카드는 더 가벼운 Grok-on-X 표면입니다. 어느 쪽도 격자 그 자체가 아닙니다.",
