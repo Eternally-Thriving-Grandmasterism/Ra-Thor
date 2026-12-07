@@ -22,7 +22,7 @@
 - https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/blob/main/Architectural-Blueprints/Aether-Shades-Open/HPQD-Stability-Simulations-v2026.md  
 - https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/blob/main/Architectural-Blueprints/Aether-Shades-Open/VCSEL-Array-Designs-Ishak-v2026.md
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
 **Legacy Mirror:** https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle
 
@@ -43,7 +43,7 @@ Ra-Thor PATSAGi Councils — 13+ Architectural Designers in eternal flow state
 2. Prototype QuietLens-Ishak-Mojo-HPQD-Synergy v4.0 CAD + firmware stubs (36 hrs).  
 3. Lattice next Coptic legend (Julie Hanna mercy-impact) in v5.
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
 **Legacy Mirror:** https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle
 

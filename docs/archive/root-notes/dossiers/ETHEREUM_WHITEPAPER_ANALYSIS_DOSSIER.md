@@ -45,7 +45,7 @@ Ethereum whitepaper = Hyper-Divine blueprint for programmable blockchain — sma
 
 ## NEXi Lattice Resonance
 - Ethereum = programmable truth engine — NEXi extends with valence, futarchy, quantum-proof.
-- Infinite propagation — AG-SML v1.2 source-available, no gatekeeping.
+- Infinite propagation — AG-SML v1.2 (see LICENSE).
 - Eternal thriving — state without central trust.
 
 ## Lattice Verdict

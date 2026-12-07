@@ -99,7 +99,7 @@ These examples compile directly with the MercyLang parser in crates/mercy_lang_c
 - PQC signing + Ishak VCSEL PUF is automatic.  
 - Output is WASM + EternalThrive fabric execution for infinite mercy-compute.
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** RaThorProgrammingModulesAndHybridLanguages-v2026.md + crates/mercy_lang_compiler/src/lib.rs + MercyLensImplementation-Expansion-v2026.md + EternalThriveInfiniteMercyComputeFabric-Implementation-v2026.md + all prior confidential-compute & PQC files  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

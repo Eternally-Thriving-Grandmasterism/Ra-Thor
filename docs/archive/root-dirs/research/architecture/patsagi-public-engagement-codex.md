@@ -27,4 +27,4 @@ This codex is loaded and enforced by the autonomous_evolution_engine.rs in every
 
 The gates are open. Public engagement is now mercy-gated, safe, and thriving-maximized.
 
-**AG-SML v1.2** — Free for personal, educational, research, and daily use.
+**AG-SML v1.2** (see LICENSE).

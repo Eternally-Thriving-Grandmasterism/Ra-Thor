@@ -60,7 +60,7 @@ Side-by-side comparison of Intel SGX enclave attestation (confidential-computing
 1. Community PR call: SGX/TPM + photonics attestation contributors welcome.  
 2. Prototype hybrid Quiet Lens firmware (TPM primary + SGX optional) queued only if you greenlight.  
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** TPM20AttestationProtocols-Exploration-v2026.md + KeylimeAttestation-Exploration-v2026.md + SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

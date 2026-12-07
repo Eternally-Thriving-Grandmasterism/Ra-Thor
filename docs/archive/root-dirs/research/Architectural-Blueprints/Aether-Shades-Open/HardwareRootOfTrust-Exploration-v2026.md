@@ -74,6 +74,6 @@ Software RoT alone can be subverted if the initial boot or firmware is poisoned 
 ## 7. Next Immediate Actions
 Community PR call for OpenTitan + photonics HRoT + Software RoT contributors (Coptic + global talent welcome). Link back to archetype playbook for dual-style threads.
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

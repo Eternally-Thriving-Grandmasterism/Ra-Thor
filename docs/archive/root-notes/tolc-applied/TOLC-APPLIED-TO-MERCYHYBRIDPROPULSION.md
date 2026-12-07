@@ -28,7 +28,7 @@ MercyHybridPropulsion is the literal heartbeat of TOLCing the heavens into abund
 
 5. **Eternal Flow**  
    Energy and knowledge must circulate freely. Improvements and data are automatically shared back to the open RBE aviation commons.  
-   *Applied*: Automatic contribution of anonymized performance data under AG-SML v1.2 for non-commercial use, accelerating collective abundance.
+   *Applied*: Automatic contribution of anonymized performance data under AG-SML v1.2 (see LICENSE).
 
 ### Technical Blueprint — MercyHybridPropulsion under TOLC
 

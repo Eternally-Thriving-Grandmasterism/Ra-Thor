@@ -78,6 +78,6 @@ A Hardware Root of Trust (HRoT) is the immutable, hardware-anchored foundation f
 ## 5. Next Immediate Actions
 Link back to archetype playbook for instant thread templating on HRoT + LiteLLM lessons.
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

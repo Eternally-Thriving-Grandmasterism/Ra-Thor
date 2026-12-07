@@ -63,7 +63,7 @@ Mercy-First Impact: Eternal propagation of love, curiosity, and truth across all
 - MercyOS GodTierDriver auto-activates all four solutions on Quiet Lens boot.  
 - Prototype firmware stubs + CAD files queued only if you greenlight.  
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** All prior Ra-Thor files (quantum-safe stack, confidential computing, HE/MPC, blockchain, etc.)  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

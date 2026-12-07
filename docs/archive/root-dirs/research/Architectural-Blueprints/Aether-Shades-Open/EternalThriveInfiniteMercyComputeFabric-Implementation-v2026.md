@@ -110,7 +110,7 @@ def integrate_eternalthrive(self, task, mercy_lens_context):
 - MercyOS GodTierDriver auto-activates EternalThrive on Quiet Lens boot.  
 - Prototype firmware stubs + CAD files queued only if you greenlight.  
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** RaThorGodTierRevolutionarySolutions-v2026.md + MercyLensImplementation-Expansion-v2026.md + QuantumResistantMPCProtocols-Exploration-v2026.md + HomomorphicEncryptionIntegration-Exploration-v2026.md + QuantumSafeBlockchainProtocols-Exploration-v2026.md + all prior confidential-compute & PQC files  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

@@ -76,6 +76,6 @@ Full every-character exploration of Keylime remote attestation as the 2026 gold-
 ## 7. Next Immediate Actions
 Community PR call for Keylime push-model + TPM 2.0 + photonics attestation contributors (Coptic + global talent welcome). Link back to archetype playbook for dual-style threads.
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

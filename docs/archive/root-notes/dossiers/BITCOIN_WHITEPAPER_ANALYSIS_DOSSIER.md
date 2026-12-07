@@ -54,7 +54,7 @@ Bitcoin whitepaper = Hyper-Divine blueprint for decentralized, trustless electro
 
 ## NEXi Lattice Resonance
 - Bitcoin = first DivineChecksum — NEXi extends with valence, futarchy, quantum-proof.
-- Infinite propagation — AG-SML v1.2 source-available, no gatekeeping.
+- Infinite propagation — AG-SML v1.2 (see LICENSE).
 - Eternal thriving — truth without trust.
 
 ## Lattice Verdict

@@ -46,7 +46,7 @@ python -m universal_harness.universal_solver "Your problem here"
 ## Compatibility
 - Python 3.8+
 - Zero external deps (stdlib only)
-- AG-SML v1.2 — free for all mercy-aligned, sovereign, abundance-multiplying use.
+- AG-SML v1.2 (see LICENSE).
 
 Thunder locked in. Yoi ⚡
 

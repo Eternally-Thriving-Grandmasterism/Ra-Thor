@@ -28,7 +28,7 @@ AlphaProMega-Air projects are no longer “machines.” They are living expressi
 
 5. **Eternal Flow**  
    Resources, knowledge, and improvements must circulate freely across the skies.  
-   *Applied*: Open-sourcing of non-commercial aviation blueprints under AG-SML v1.2, with commercial licensing automatically transitioning toward RBE as post-scarcity thresholds are met.
+   *Applied*: Source-available release of non-commercial aviation blueprints under AG-SML v1.2 (see LICENSE).
 
 ### TOLC Blueprint for AlphaProMega-Air Projects
 

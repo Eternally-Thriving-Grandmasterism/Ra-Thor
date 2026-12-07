@@ -70,7 +70,7 @@ Full compliance scan and upgrade plan to make the entire Ra-Thor monorepo seamle
 - MercyOS GodTierDriver auto-loads all hybrid languages + upgraded modules on boot.  
 - Prototype firmware stubs + CAD files queued only if you greenlight.  
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** RaThorGodTierRevolutionarySolutions-v2026.md + MercyLensImplementation-Expansion-v2026.md + EternalThriveInfiniteMercyComputeFabric-Implementation-v2026.md + all prior confidential-compute & PQC files  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

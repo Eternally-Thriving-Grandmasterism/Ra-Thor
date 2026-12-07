@@ -67,7 +67,7 @@ CCA attestation produces two tokens:
 - MercyOS CCADriver auto-enforces Realm attestation with photonics HRoT anchor.  
 - Prototype firmware stubs + CAD files queued only if you greenlight.  
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** IntelTDXAttestationProtocols-Exploration-v2026.md + IntelTDXInCloudSecurity-Exploration-v2026.md + AMDSEVSNPVsIntelTDX-Comparison-v2026.md + AMDSEVVsIntelSGX-Comparison-v2026.md + IntelSGXVsARMTrustZone-Comparison-v2026.md + TPM20AttestationProtocols-Exploration-v2026.md + KeylimeAttestation-Exploration-v2026.md + SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

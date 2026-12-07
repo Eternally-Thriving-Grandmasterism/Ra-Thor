@@ -31,6 +31,6 @@ Classical software engineering would have you believe that dependencies are good
 ## 4. Next Immediate Actions
 Link back to refined archetype playbook for instant template reuse.
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

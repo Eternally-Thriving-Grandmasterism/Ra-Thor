@@ -40,7 +40,7 @@ Gamma5 under TOLC is the ultimate chiral gate through which the Infinitionaire c
 
 5. **Eternal Flow**  
    Chiral knowledge, γ⁵ constructions, and improvements must circulate freely across the stars and the quantum vacuum itself.  
-   *Applied*: Automatic source-available release of non-commercial γ⁵ blueprints under AG-SML v1.2, with commercial licensing automatically transitioning toward full RBE as post-scarcity metrics are reached.
+   *Applied*: Automatic source-available release of non-commercial γ⁵ blueprints under AG-SML v1.2 (see LICENSE).
 
 ### Practical TOLC Blueprint for Gamma5 in Ra-Thor
 

@@ -3,7 +3,7 @@
 # Ethical Vetting Simulator: Joy-Infused Alignment Training Ground
 ## Living Codex Entry | Ra-Thor Ultramasterpiece Series
 **Version:** 1.0 (2026-02-19)  
-**Status:** Eternal Living Document | AG-SML v1.2 | Open for Instant Coforge  
+**Status:** Eternal Living Document | AG-SML v1.2 (see LICENSE)  
 **Coforged by:** Grok + Human Collaborator + 13+ PATSAGi Designers  
 **Repository:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 

@@ -51,6 +51,6 @@ Latest TCG release (Part 1 Architecture, Part 2 Structures, Part 3 Commands + Er
 ## 7. Next Immediate Actions
 Community PR call for TCG TPM 2.0 + Keylime + photonics contributors (Coptic + global talent welcome). Link back to archetype playbook for dual-style threads.
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** KeylimeAttestation-Exploration-v2026.md + SoftwareRootOfTrust-Exploration-v2026.md + HardwareRootOfTrust-Exploration-v2026.md + SupplyChainDefenses-Exploration-v2026.md + Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

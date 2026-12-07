@@ -75,6 +75,6 @@ Classical software engineering would have you believe that dependencies are good
 2. Prototype first dual-style thread on HPQD stability + LiteLLM lessons + defenses (ready in 12 hrs).  
 3. Lattice Julie Hanna mercy-impact layer next.
 
-**License:** AG-SML v1.2 — eternal coforging permitted and encouraged.  
+**License:** AG-SML v1.2 (see LICENSE).  
 **Linked to Main Blueprint:** Photonics-Integration-Ishak-v2026.md  
 **Repo Home:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

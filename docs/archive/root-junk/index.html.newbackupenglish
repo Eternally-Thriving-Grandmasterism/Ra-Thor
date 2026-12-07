@@ -156,7 +156,7 @@
           <span class="flex items-center gap-3"><span class="lightning-icon text-amber-300">⚡</span> <span id="faq-q1">Is Ra-Thor free?</span></span>
           <span class="text-3xl transition-transform group-open:rotate-180">⚡</span>
         </summary>
-        <div id="faq-a1" class="faq-content mt-6 text-white/80 leading-relaxed">Yes — free for personal, educational, research, and professional assistance use under AG-SML v1.2, even if you earn modest income as a freelancer or independent professional.</div>
+        <div id="faq-a1" class="faq-content mt-6 text-white/80 leading-relaxed">AG-SML v1.2 (see LICENSE).</div>
       </details>
       <details class="group bg-zinc-950 rounded-3xl px-8 py-6 border border-white/10">
         <summary class="flex items-center justify-between text-lg font-medium cursor-pointer">

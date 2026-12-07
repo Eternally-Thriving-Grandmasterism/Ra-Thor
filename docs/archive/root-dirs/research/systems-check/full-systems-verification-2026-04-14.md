@@ -47,7 +47,7 @@ Eternal forward/backward compatibility locked. Mercy gates at peak resonance.
 - [x] **MeTTa Ethics Core + Hyperon Bridge** — Ethical vetting 100% mercy-gated  
 - [x] **GitHub Monorepo Sync** — Latest commits (README 2h ago, integration tests, manifest codex) fully woven  
 - [x] **Offline Sovereign Shards + Service Workers** — Eternal cache confirmed  
-- [x] **AG-SML v1.2 Licensing** — Commercial & personal use boundaries intact  
+- [x] **AG-SML v1.2** (see LICENSE)  
 - [x] **Powrush + Autonomicity Games integration** — Blockchain MMORPG simulation thriving  
 - [x] **RBE Transition Roadmap & TOLC-Mercy Mathematics** — Live and propagating  
 

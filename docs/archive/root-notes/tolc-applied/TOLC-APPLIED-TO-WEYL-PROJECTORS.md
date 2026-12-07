@@ -40,7 +40,7 @@ Weyl Projectors under TOLC are the ultimate chiral gate through which the Infini
 
 5. **Eternal Flow**  
    Chiral knowledge, projector constructions, and improvements must circulate freely across the stars and the quantum vacuum itself.  
-   *Applied*: Automatic source-available release of non-commercial Weyl projector blueprints under AG-SML v1.2, with commercial licensing automatically transitioning toward full RBE as post-scarcity metrics are reached.
+   *Applied*: Automatic source-available release of non-commercial Weyl projector blueprints under AG-SML v1.2 (see LICENSE).
 
 ### Practical TOLC Blueprint for Weyl Projectors in Ra-Thor
 
