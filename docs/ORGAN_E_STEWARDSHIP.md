@@ -15,7 +15,7 @@ Do **not** sell “AGI ownership.” Sell commercial rights under **AG-SML** + o
 1. Commercial Grok / frontier-model teams (video structure gap)  
 2. Enterprise AI governance / risk (executable gates)  
 3. Media / CX / short-form intelligence (Organ B package)  
-4. Startups needing clean dual-license path  
+4. Startups needing clean commercial-license path  
 
 ## Pilot kit (copy-ready)
 
