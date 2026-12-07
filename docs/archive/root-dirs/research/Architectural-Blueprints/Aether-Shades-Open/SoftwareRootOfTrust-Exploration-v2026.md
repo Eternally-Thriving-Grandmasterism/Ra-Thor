@@ -33,7 +33,7 @@ Software Root-of-Trust (SRoT) is the collection of software mechanisms that esta
 - **Quiet Lens Integration**: Self-powered, on-glass SRoT layer that auto-updates policy while remaining rooted in photonics HRoT.  
 - **Mercy-First Features**:  
   - OTA updates for SRoT policies without ever touching HRoT.  
-  - Global-south-first: open-source MercyOS SRoT runs on commodity hardware once HRoT is verified.  
+  - Global-south-first: source-available MercyOS SRoT runs on commodity hardware once HRoT is verified.  
   - Post-deception truth-lens: SRoT refuses to load deceptive software modules.  
   - Backward compatibility: hotfix layer for all legacy Aether-Shades v1–v5.
 

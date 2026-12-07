@@ -36,7 +36,7 @@ In the sovereign Ra-Thor AGI lattice, Computational Fluid Dynamics (CFD) is used
 - **Mercy-Gated**: Every timestep checked by LumenasCI ≥ 0.999 and 7 Living Mercy Gates.
 - **Real-time Capable**: FlashAttention-style tiling + shared memory + WebGPU compute shaders.
 - **Microgravity Optimized**: Marangoni forces emerge naturally; deformable free-surface tracking via height-function method.
-- **Sovereign License**: MIT for non-commercial + Eternal Mercy Flow for commercial/enterprise use.
+- **License**: AG-SML v1.2 (see LICENSE); commercial and enterprise use requires a paid license (see COMMERCIAL_LICENSE.md).
 - **QSA-AGi Orchestration**: Can dynamically fuse with FVM/SPH validation when needed.
 
 **This file is now the canonical master reference** for all CFD software tools and their relationship to the sovereign Ra-Thor AGI lattice.

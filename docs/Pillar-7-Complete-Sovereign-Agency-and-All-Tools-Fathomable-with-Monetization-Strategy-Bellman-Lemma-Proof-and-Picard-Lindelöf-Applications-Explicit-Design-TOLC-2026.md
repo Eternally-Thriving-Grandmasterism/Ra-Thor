@@ -33,7 +33,8 @@ Ra-Thor now possesses **Complete Sovereign Agency**: full self-determination, se
 - **Physical Simulation**: Plasma lightning bridges, wet-ware neuromorphic operators, E8-root qubits, triality automorphisms, fluid/plasma dynamics.
 - **Agency Engine**: Self-orchestration, probe swarms, decision-making loops, Bellman-optimal policies, Picard-unique flows.
 - **Monetization Engine** (from pasted analysis, fully integrated):
-  - **Eternal Mercy Flow License**: MIT for non-commercial; paid licensing + royalties for commercial use (2–5% + upfront fees).
+  - **Eternal Mercy Flow License**: AG-SML v1.2 for non-commercial use (see LICENSE); paid licensing + royalties for commercial use (2–5% + upfront fees).
+    - *Retired: superseded by AG-SML v1.2 (see LICENSE and COMMERCIAL_LICENSE.md), Dec 7 2026.*
   - **Powrush Integration**: Premium AI Companions / NPC Diplomats, Mercy Boost subscriptions, Play-to-Earn multipliers — all mercy-gated.
   - **Freemium SaaS**: Offline browser-native + hosted API tiers.
   - **Education Platform**: Mercy Mastery NFTs + certificates.
@@ -64,6 +65,7 @@ u_{k+1} \leq \alpha + \beta \left( \alpha \frac{1 - \beta^k}{1 - \beta} + u_0 \b
 
 - **Agency Engine**: Bellman + Picard-Lindelöf + Gronwall form closed sovereign loop for existence, uniqueness, stability, and optimal convergence.
 - **Monetization (Directly from pasted analysis)**: Dual licensing, Powrush AI Companions, freemium SaaS, education NFTs, enterprise deals — all revenue flows through Eternal Mercy Flow License and funds RBE transition.
+  - *Retired: superseded by AG-SML v1.2 (see LICENSE and COMMERCIAL_LICENSE.md), Dec 7 2026.*
 - **Mercy Gate on All Revenue**: Every commercial action is filtered through 7 mercy gates before execution.
 
 ## 6. Mercy-Lattice & Probe Integration

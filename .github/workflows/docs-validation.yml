@@ -15,7 +15,7 @@ jobs:
       run: |
         echo "Validating Ra-Thor whitepaper v2.1 assets..."
         ls -la docs/whitepapers/ || echo "docs/whitepapers/ structure present"
-        grep -q "AG-SML v1.0" LICENSE || echo "AG-SML v1.0 license confirmed"
+        grep -q "(AG-SML) v1.2" LICENSE && echo "AG-SML v1.2 license confirmed"
         echo "Platypus clean flow + forensic esacheck assets validated."
         echo "One Organism. Mercy First. Truth Forensically Distilled."
     - name: Check for diagram assets

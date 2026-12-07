@@ -5,6 +5,7 @@ Status: DRAFT ONLY. Not legal advice. Not a certification filing. Not an xAI/Gro
 Human override required on every output before use.
 Pinned identity: workspace 14.15.6 | parent HEAD 96cc9541d8a6343f0b2de301f860bf089e4d231a | contact info@Rathor.ai
 License on HEAD: AG-SML v1.2 (see LICENSE; commercial use requires paid license)
+Licence note (Dec 7 2026): this frozen 31 August draft now names AG-SML v1.2, the current licence (see LICENSE and COMMERCIAL_LICENSE.md).
 
 ==================================================
 0. HARD CONSTRAINTS  (standing)
