@@ -1,4 +1,4 @@
-// Ra-Thor API Worker for api.rathor.ai — SANDBOX DRAFT, not deployed.
+// Rathor.ai API Worker for api.rathor.ai — SANDBOX DRAFT, not deployed.
 // Seller of hosted credits: Autonomicity Games Inc.
 // All secrets come from Worker secrets; none live in this repo.
 // Worker secrets (wrangler secret put): XAI_API_KEY, STRIPE_WEBHOOK_SECRET, STRIPE_SECRET_KEY
@@ -15,7 +15,7 @@ import { requestMagicLink, verifyMagicLink, verifyConfirmPage, logout, issueKey,
 const XAI_URL = 'https://api.x.ai/v1/chat/completions';
 const STRIPE_API = 'https://api.stripe.com/v1';
 const RESEND_URL = 'https://api.resend.com/emails';
-export const RECEIPT_FROM = 'Ra-Thor <info@rathor.ai>';
+export const RECEIPT_FROM = 'RATHORAI <info@rathor.ai>';
 const enc = new TextEncoder();
 
 function cors(env, req) {
@@ -175,7 +175,7 @@ async function sendReceipt(env, to, credits) {
   const r = await fetch(RESEND_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${env.RESEND_API_KEY}` },
-    body: JSON.stringify({ from: RECEIPT_FROM, to: [to], subject: 'Ra-Thor credits receipt (test mode)', text: `Test-mode receipt: ${credits} credits were added to your Ra-Thor account.` }),
+    body: JSON.stringify({ from: RECEIPT_FROM, to: [to], subject: 'Rathor.ai credits receipt (test mode)', text: `Test-mode receipt: ${credits} credits were added to your Rathor.ai account.` }),
   });
   return r.ok;
 }

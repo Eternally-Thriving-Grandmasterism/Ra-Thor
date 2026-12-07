@@ -77,7 +77,7 @@ describe('webhook (D1, idempotent)', () => {
     const j = await (await worker.fetch(await signed(evt()), env)).json();
     expect(j.balance).toBe(11000);
     const resend = f.mock.calls.find((c) => String(c[0]).includes('resend'));
-    expect(JSON.parse(resend[1].body).from).toBe('Ra-Thor <info@rathor.ai>');
+    expect(JSON.parse(resend[1].body).from).toBe('RATHORAI <info@rathor.ai>');
     const again = await (await worker.fetch(await signed(evt()), env)).json();
     expect(again.duplicate).toBe(true);
     expect(bal()).toBe(11000);
