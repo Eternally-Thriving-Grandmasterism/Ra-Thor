@@ -90,7 +90,7 @@ Capable · Bounded · Corrigible — aligned with Architecture of Collective Pow
 
 ## Collaboration Offer
 
-**License:** Autonomicity Games Sovereign Mercy License (AG-SML) — free for personal / educational / research / daily-living use; commercial licensing required.
+**License:** Autonomicity Games Sovereign Mercy License (AG-SML) v1.2 (see LICENSE); commercial use requires a paid license.
 
 **Contact:** info@Rathor.ai  
 **Monorepo:** Eternally-Thriving-Grandmasterism/Ra-Thor  

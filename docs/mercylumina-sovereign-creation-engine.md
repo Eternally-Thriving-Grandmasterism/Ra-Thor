@@ -100,7 +100,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/mercy
 
 **Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
 **Owner:** Autonomicity Games Inc. (proprietary core)  
-**License:** AG-SML v1.2 (see LICENSE; commercial use requires white-hat licensing)  
+**License:** AG-SML v1.2 (see LICENSE; commercial use requires a paid license)  
 **Version:** 1.0 (living document — 100% original architecture)
 
 ## Core Philosophy

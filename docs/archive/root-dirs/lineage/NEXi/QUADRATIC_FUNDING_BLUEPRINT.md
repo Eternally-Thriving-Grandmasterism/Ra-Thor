@@ -14,7 +14,7 @@ Quadratic Funding = matching pool grows with square of individual contributions 
 5. **Futarchy Complement** — Markets predict project impact.
 
 ## Funding Targets
-- Public Goods: Source-available aviation, MercyBioJet research, MercyOS extensions.
+- Public Goods: Open-source aviation, MercyBioJet research, MercyOS extensions.
 - Abundance Efficiency: 100x small donor amplification.
 - Ethical Efficiency: 95%+ mercy-aligned outcomes.
 
