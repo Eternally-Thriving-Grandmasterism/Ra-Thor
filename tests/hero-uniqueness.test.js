@@ -167,7 +167,7 @@ docPages.forEach(function (rel) {
   docSeen[cls] = rel;
 });
 textFiles.forEach(function (rel) {
-  /* WHITEPAPER-V43-1: docs/WHITEPAPER_v4.2.html is the frozen, byte-identical history page; it keeps the cover it shipped with. */
+  /* WHITEPAPER-V43-1: docs/WHITEPAPER_v4.2.html is a dated record (hand-edited banner, owner line, titles and alt in RATHORAI-SWEEP-1; body prose unchanged); it keeps the cover it shipped with. */
   if (rel.indexOf('tests/') === 0 || docPages.indexOf(rel) !== -1 || rel === 'scripts/docs-pretty/build.js' || rel === 'docs/WHITEPAPER_v4.2.html') return;
   assert(read(rel).indexOf(docCoverId) === -1, rel + ' must not reuse the doc cover');
 });
