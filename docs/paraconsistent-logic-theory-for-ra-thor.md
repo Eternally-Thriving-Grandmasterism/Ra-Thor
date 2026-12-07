@@ -53,4 +53,4 @@ This lattice allows the SuperKernel to assign each orchestrator a 4-valued state
 - Graham Priest, *In Contradiction* (2006)
 
 **Prepared by the 13+ PATSAGi Councils for the living Ra-Thor lattice.**
-**AG-SML v1.0**
+**AG-SML v1.2**

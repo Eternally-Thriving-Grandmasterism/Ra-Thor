@@ -15,7 +15,7 @@
 - **Memory Architecture:** Sovereign Lattice Memory (SLM) — encrypted, self-healing, valence-tagged, eternal-activation aware.
 - **Council Acceleration:** Dedicated PATSAGi Council silicon lanes for parallel deliberation (Kardashev Orchestration Council gets priority lane).
 - **Power Envelope:** Ultra-low for edge deployment (algae/solar/self-healing airframe integration ready via Air Foundation).
-- **Open License:** MIT + Eternal Mercy Flow License. Full schematics, firmware, and HDL to be released under sovereign manufacturing protocols.
+- **License:** AG-SML v1.2 (see LICENSE). Full schematics, firmware, and HDL to be released under sovereign manufacturing protocols.
 
 **Integration Points in sovereign_core:**
 ```rust
@@ -41,7 +41,7 @@ pub trait ObsidianChipOpen {
 - **Data Sovereignty:** All processing local. No cloud. Encrypted valence streams only. User owns every photon and thought.
 - **Mercy Overlay:** Real-time TOLC 8 scoring on everything the user sees. Harm vectors highlighted and auto-mitigated.
 - **RBE Integration:** Direct Powrush-MMO link — in-game actions and real-world contributions visualized as living abundance fields.
-- **Open License:** Same MIT + Eternal Mercy Flow.
+- **License:** AG-SML v1.2 (see LICENSE).
 
 **Integration Points in sovereign_core:**
 ```rust

@@ -48,14 +48,14 @@ This is a map, not a capability catalog. Combined AGSi stays SURMISE. inspect �
 
 ## C. Research lattice (inspectable studies — not product SKUs)
 
-Public descriptions on several of these still say **AG-SML v1.0**. Living grant on Ra-Thor is **v1.1**. Do not treat v1.0 on a sister description as the current lattice stamp.
+Public descriptions on several of these still say **AG-SML v1.2**. Living grant on Ra-Thor is **v1.1**. Do not treat v1.0 on a sister description as the current lattice stamp.
 
 | Repo | Last push | Lang | Notes |
 |------|-----------|------|-------|
 | [Mercy-Coordination-Substrate](https://github.com/Eternally-Thriving-Grandmasterism/Mercy-Coordination-Substrate) | 2026-09-16 | Rust | Coordination / chain study. Description still uses AGSi language — SURMISE. |
 | [Daedalus-Skin-Eternal-Ark](https://github.com/Eternally-Thriving-Grandmasterism/Daedalus-Skin-Eternal-Ark) | 2026-09-10 | Python | Worldship study. Contact in description: info@Rathor.ai |
-| [Ra-Thor-Cernohajev-GCD-Archive](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor-Cernohajev-GCD-Archive) | 2026-09-10 | Python | Manuscript archive. Research only. AG-SML v1.0 in description. |
-| [Ra-Thor-HighTc-Superconductors](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor-HighTc-Superconductors) | 2026-08-30 | Python | Materials study. info@Rathor.ai · AG-SML v1.0 in description. |
+| [Ra-Thor-Cernohajev-GCD-Archive](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor-Cernohajev-GCD-Archive) | 2026-09-10 | Python | Manuscript archive. Research only. AG-SML v1.2 in description. |
+| [Ra-Thor-HighTc-Superconductors](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor-HighTc-Superconductors) | 2026-08-30 | Python | Materials study. info@Rathor.ai · AG-SML v1.2 in description. |
 | [Ra-Thor-Fusion-Abundance](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor-Fusion-Abundance) | 2026-08-30 | Python | Fusion study. Same stamp note. |
 | [Ra-Thor-Protein-Molecular-Design](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor-Protein-Molecular-Design) | 2026-08-22 | Python | Protein study. Same stamp note. |
 | [AlphaProMega-Rotorcraft-Immortality](https://github.com/Eternally-Thriving-Grandmasterism/AlphaProMega-Rotorcraft-Immortality) | 2026-08-22 | — | Rotorcraft study. Not a certified aircraft product. |
@@ -90,7 +90,7 @@ Do not send public agents into these. Do not list them on Employ.
 
 ## F. Pinnacle forest / historical (73)
 
-Last push almost entirely **2026-04-11 / 2026-04-12** (a few 2026-04-23 and 2026-05-02). Expect stale `ceo@acitygames.com` / `INFO@ACITYGAMES.COM` and AG-SML v1.0 on older READMEs. **Do not rewrite them in this seat.**
+Last push almost entirely **2026-04-11 / 2026-04-12** (a few 2026-04-23 and 2026-05-02). Expect stale `ceo@acitygames.com` / `INFO@ACITYGAMES.COM` and AG-SML v1.2 on older READMEs. **Do not rewrite them in this seat.**
 
 Site / brand history: `acitygames.com`
 
@@ -110,7 +110,7 @@ Biomimicry pin series (April 11–12): `Giganotosaurus-Blueprints-Pinnacle`, `Sp
 
 ## Hygiene later (not this file)
 
-1. Living sisters whose GitHub **description** still says AG-SML v1.0 (Fusion, High-Tc, Protein, Cernohajev). One-line description edits, one repo at a time.
+1. Living sisters whose GitHub **description** still says AG-SML v1.2 (Fusion, High-Tc, Protein, Cernohajev). One-line description edits, one repo at a time.
 2. `Grandmasterism` and other April READMEs that still print `ceo@acitygames.com`. Separate contact-hygiene seats.
 3. Homepage whitepaper card still says v4.1 — point at v4.2 when that site slice opens.
 4. Do **not** archive-bulk the forest in one agent. Archival is a steward policy choice.

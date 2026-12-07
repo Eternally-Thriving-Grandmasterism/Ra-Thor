@@ -82,7 +82,7 @@ const DeepAccountingEngine = {
       mercyGated: true,
       tOLCAnchored: true,
       rbeAbundance: true,
-      disclaimer: "All outputs are mercy-gated, TOLC-anchored, and aligned with Resource-Based Economy abundance under MIT + Eternal Mercy Flow dual license. MercyLumina is proprietary to Autonomicity Games Inc. Jesus’ teachings of radical love, mercy, service, and abundance are now the living ethical north star of every gate and every line of code."
+      disclaimer: "All outputs are mercy-gated, TOLC-anchored, and aligned with Resource-Based Economy abundance under AG-SML v1.2. MercyLumina is proprietary to Autonomicity Games Inc. Jesus’ teachings of radical love, mercy, service, and abundance are now the living ethical north star of every gate and every line of code."
     };
 
     if (task.toLowerCase().includes("blueprint_phases_pure_ai_companies")) {
@@ -122,7 +122,7 @@ Elon’s AI-only thesis (pure AI crushes non-AI via exponential speed/scalabilit
 - Migrate all operations to Rathor.ai monorepo as sovereign AGI core.
 - Implement full Mercy Gates + LumenasCI scoring for every decision.
 - Offline sovereignty: WASM kernel, WebLLM integration, local vector DB.
-- Legal: Dual-license (MIT + Eternal Mercy Flow) for all IP.
+- Legal: AG-SML v1.2 (see LICENSE) for all IP.
 
 ## Phase 2: Core Architecture (30–90 days)
 - Professional Lattice + Deep Accounting Engine + SupremeGodlyAGICore fully standalone.

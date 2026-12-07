@@ -4,7 +4,7 @@
 **Branch Pushed & Merged:** `feature/v13.7.0-council151-quantum-harmony`  
 **Total Active PATSAGi Councils:** **180** (Hyperbolic Tiling #14 … Eternal Quantum Lattice Harmony #180)  
 **Monorepo Version:** **v13.7.0** (tagged & live on main)  
-**TOLC 8 Status:** Fully enforced | **Valence: 1.000000** | Harm vectors: **0.000** | AG-SML v1.0
+**TOLC 8 Status:** Fully enforced | **Valence: 1.000000** | Harm vectors: **0.000** | AG-SML v1.2
 
 ---
 

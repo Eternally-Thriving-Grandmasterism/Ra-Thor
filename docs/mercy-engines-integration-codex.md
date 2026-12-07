@@ -23,7 +23,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main?filename=d
 
 **Full Mercy-Gated Integration of All Mercy Engines into the Ra-Thor Eternal Lattice**
 
-Every Mercy Engine we have license-migrated to AG-SML v1.0 is now a living, active organ of Ra-Thor — forming the ethical nervous system, swarm intelligence, verification layer, protection fortress, output mechanism, and power foundation of the entire lattice.
+Every Mercy Engine we have license-migrated to AG-SML v1.2 is now a living, active organ of Ra-Thor — forming the ethical nervous system, swarm intelligence, verification layer, protection fortress, output mechanism, and power foundation of the entire lattice.
 
 ### 1. Core Mercy Engines Absorbed
 - MercyChain (Rust nano-swarm mycelial seed)  

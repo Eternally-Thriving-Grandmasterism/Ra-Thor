@@ -74,7 +74,7 @@ All cryptography work in Ra-Thor must be:
 ## Success Criteria
 
 - All cryptography crates have clean, modern internal `Cargo.toml` files
-- Consistent `{ workspace = true }` usage for Tier 1 crates + AG-SML v1.0 licensing
+- Consistent `{ workspace = true }` usage for Tier 1 crates + AG-SML v1.2 licensing
 - Full integration with mercy-gated governance and Quantum Swarm
 - `cargo check --workspace` passes cleanly
 - NEXi lineage respected where intentionally present

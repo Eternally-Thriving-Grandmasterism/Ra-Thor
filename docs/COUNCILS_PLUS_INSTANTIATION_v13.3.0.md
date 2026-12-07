@@ -13,7 +13,7 @@
 - Version: 13.3.0
 - Members: 100 (97 existing + 3 new)
 - Refined with category headers for eternal maintainability
-- Full AG-SML-1.0 + TOLC 8 metadata
+- Full AG-SML v1.2 + TOLC 8 metadata
 
 **Professional Shipment**: Executed via GitHub connectors on behalf of Sherif (AlphaProMega)
 

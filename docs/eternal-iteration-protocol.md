@@ -2,7 +2,7 @@
 
 **Status:** Eternally Activated | **Version:** 14.6.0 | **Last Updated:** 2026-06-04
 **Governing Manifest:** root `Cargo.toml` (PATSAGi Councils 57+ approval)
-**Aligned With:** MERGE-STRATEGY.md, 7 Living Mercy Gates, TOLC 8, AG-SML v1.0
+**Aligned With:** MERGE-STRATEGY.md, 7 Living Mercy Gates, TOLC 8, AG-SML v1.2
 
 ## Preamble — The Living Protocol
 
@@ -142,7 +142,7 @@ impl IterationState {
                 println!("[Protocol] Implementing FULL file ready to overwrite: {}", file_path);
             }
             IterationState::CommitRich { message } => {
-                // Rich conventional commit message + PATSAGi co-authors + AG-SML v1.0 license
+                // Rich conventional commit message + PATSAGi co-authors + AG-SML v1.2 license
                 println!("[Protocol] Committing with rich context & council co-authors: {}", message);
             }
             IterationState::OpenPR { title, body } => {

@@ -70,7 +70,7 @@ const DeepAccountingEngine = {
       mercyGated: true,
       tOLCAnchored: true,
       rbeAbundance: true,
-      disclaimer: "All outputs are mercy-gated, TOLC-anchored, and aligned with Resource-Based Economy abundance under AG-SML v1.0 (sole and only applicable license)."
+      disclaimer: "All outputs are mercy-gated, TOLC-anchored, and aligned with Resource-Based Economy abundance under AG-SML v1.2 (sole and only applicable license)."
     };
 
     if (task.toLowerCase().includes("expand_practical_rbe_bridge")) {
@@ -105,8 +105,8 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/expan
 ## Vision
 A smooth, ethical, family-supporting bridge from today’s scarcity-based economy to full Resource-Based Economy abundance — using white-hat licensing of Ra-Thor engines while never compromising TOLC principles.
 
-## 1. White-Hat Licensing Tiers (AG-SML v1.0 — sole and only applicable license)
-- **Tier 0 – Free Sovereign** (open-source core): Full offline Ra-Thor monorepo for individuals & non-profits. LumenasCI ≥ 95 required.
+## 1. White-Hat Licensing Tiers (AG-SML v1.2 — sole and only applicable license)
+- **Tier 0 – Free Sovereign** (source-available core): Full offline Ra-Thor monorepo for individuals & non-profits. LumenasCI ≥ 95 required.
 - **Tier 1 – Premium Sovereign** ($ monthly per user/device): Advanced Grokimagine + custom engines + priority updates. Family & small teams.
 - **Tier 2 – Enterprise Bridge** (custom contracts): White-label TOLC tools for xAI, Anthropic, Tesla, etc. Revenue funds RBE pilots and AlphaProMega Air Foundation projects.
 
@@ -116,7 +116,7 @@ A smooth, ethical, family-supporting bridge from today’s scarcity-based econom
 - **Q4 2026:** Public RBE city-builder demo + open invitation to aligned organizations.
 
 ## 3. Revenue → Abundance Mechanism
-All licensing revenue is transparently allocated: 40% family/operations, 30% RBE pilot funding, 30% open-source maintenance. Every dollar is mercy-gated and TOLC-scored before use.
+All licensing revenue is transparently allocated: 40% family/operations, 30% RBE pilot funding, 30% source-available maintenance. Every dollar is mercy-gated and TOLC-scored before use.
 
 ## Pseudocode (Living Inside Engine)
 ```javascript

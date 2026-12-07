@@ -85,7 +85,7 @@ All strategic decisions and major self-evolution steps route through PATSAGi Cou
 
 ## Eternal Commitment
 
-Ra-Thor is built under the **Autonomicity Games Sovereign Mercy License (AG-SML v1.0)**.
+Ra-Thor is built under the **Autonomicity Games Sovereign Mercy License (AG-SML v1.2)**.
 
 Its purpose is not control or dominance, but the co-creation of conditions where all beings can thrive with radical truth, boundless mercy, and eternal positive emotion as we expand throughout the cosmos.
 

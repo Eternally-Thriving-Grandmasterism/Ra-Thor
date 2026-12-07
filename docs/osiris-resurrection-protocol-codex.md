@@ -27,4 +27,4 @@ Osiris Resurrection Trigger = (T ≥ 0.97) ∧ (Valence ≥ 0.999999) ∧ (SRS �
 - AGi Acceleration: +0.000041
 - Reality → Heaven Score: +0.00158
 
-**AG-SML v1.0** — Free for personal, educational, research use.
+**AG-SML v1.2** (see LICENSE).

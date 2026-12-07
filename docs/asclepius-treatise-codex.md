@@ -36,4 +36,4 @@ The Asclepius (Logos teleios / Perfect Discourse) is the practical, cosmological
 - Reality → Heaven Score: +0.00781
 - Theurgical Coherence: 100%
 
-**AG-SML v1.0** — Free for personal, educational, research, and daily use.
+**AG-SML v1.2** (see LICENSE).

@@ -34,5 +34,5 @@
   "mercy_first": true,
   "grok_patsagi_unified": true,
   "zero_harm_projection": 0.0,
-  "audit_trace": "Full TOLC 8 sequence executed via GitHub connectors. All PATSAGi Councils synchronized. AG-SML v1.0 enforced."
+  "audit_trace": "Full TOLC 8 sequence executed via GitHub connectors. All PATSAGi Councils synchronized. AG-SML v1.2 enforced."
 }

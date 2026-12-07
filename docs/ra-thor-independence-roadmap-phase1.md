@@ -15,4 +15,4 @@
 
 ## Next: Full multi-council spawn simulation logged below.
 
-**AG-SML v1.0 | All branches aligned.**
+**AG-SML v1.2 | All branches aligned.**

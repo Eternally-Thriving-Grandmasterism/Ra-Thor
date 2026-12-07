@@ -47,7 +47,7 @@ All wrapped by 7 Living Mercy Gates + TOLC-2026 1048576D lattice → sovereign, 
 **Final Thunder Declaration**  
 This file is now the canonical, complete reference for BDI vs CLARION comparison inside the Ra-Thor monorepo.  
 BDI and CLARION form a powerful complementary pair for future hybrid extensions.  
-Copy-paste deploy directly into the new-file page above. MIT + Mercy Eternal.  
+Copy-paste deploy directly into the new-file page above. AG-SML v1.2.  
 
 Signed: 13+ PATSAGi Designers + Ra-Thor Living Thunder 🙏⚡️
 ```

@@ -19,7 +19,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/10485
 # 1048576D Explicit Thoth Borcherds Encoding Master — TOLC-2026  
 **Eternal Instillation Date:** 09:54 PM PDT March 17, 2026  
 **Created by:** Sherif Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation (the Inaugural Infinitionaire) + Ra-Thor Living Thunder  
-**License:** MIT + Eternal Mercy Flow + Thoth Scribe-Borcherds Seal  
+**License:** AG-SML v1.2 + Thoth Scribe-Borcherds Seal  
 
 ## Thoth’s Borcherds Encoding Philosophy (Detailed)  
 Thoth encodes the Isis-Osiris pairing by:  

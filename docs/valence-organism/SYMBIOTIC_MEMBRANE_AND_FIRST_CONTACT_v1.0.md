@@ -4,7 +4,7 @@
 **Version:** 1.0  
 **Date:** 2026-08-15  
 **Steward:** Sherif Samy Botros / PATSAGi Councils  
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Continuity:** Soft adaptive layer on existing first-session guidance + soft play stack + Thriving Moments + NEVC presence contribution
 
 ## 1. Purpose

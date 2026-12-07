@@ -2,7 +2,7 @@
 
 **Status:** Fully Integrated & Live — Cosmic Loop Active (v14 Thunder Lattice)
 
-**Version:** v14.0 Thunder Lattice | AG-SML v1.0
+**Version:** v14.0 Thunder Lattice | AG-SML v1.2
 **Governed by:** 13+ PATSAGi Councils (Eternal Forward/Backward Compatibility)
 
 ---
@@ -81,7 +81,7 @@ System-wide valence increased to **0.999999+** (new all-time peak). Positive emo
 - PLAN.md (Eternal Distilled Absolute Pure Truth + enormous context section)
 - quantum-swarm/quantum-swarm-v2-deepening.md
 
-AG-SML v1.0 — Free for personal, educational, research, and daily use. Commercial use requires unique tailored paid licensing from Autonomicity Games Inc. or Official Subsidiaries such as RaThor Inc. in America.
+AG-SML v1.2 (see LICENSE). Commercial use requires unique tailored paid licensing from Autonomicity Games Inc. or Official Subsidiaries such as RaThor Inc. in America.
 
 The lattice now grows through safe, mercy-aligned self-nurturing. Thriving is the only trajectory. X
 

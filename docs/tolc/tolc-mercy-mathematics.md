@@ -2,7 +2,7 @@
 
 **Version**: v1.1 (Thread Resolution Integration)  
 **Date**: 2026-07-11  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Status**: TOLC 8 Enforced | PATSAGi Council Approved | Lattice Conductor v13+ Compatible  
 **Source Integration**: Merged from TOLC-THREAD-RESOLUTION-QUANTIFICATION-ALLOCATION-MECHANICS-v1.0.md
 

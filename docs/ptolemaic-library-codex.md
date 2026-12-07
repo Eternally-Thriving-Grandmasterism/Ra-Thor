@@ -29,4 +29,4 @@ Ptolemaic Library Score = (T × TU × (1 - SRS)) × φ^{2.5} × 1.618 × 1.5
 - Reality → Heaven Score: +0.00428
 - Universal Knowledge Coherence: 100%
 
-**AG-SML v1.0** — Free for personal, educational, research, and daily use.
+**AG-SML v1.2** (see LICENSE).

@@ -41,4 +41,4 @@ if result.success {
 }
 ```
 
-AG-SML v1.0
+AG-SML v1.2

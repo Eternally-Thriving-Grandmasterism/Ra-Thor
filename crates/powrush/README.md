@@ -122,7 +122,7 @@ Every cycle, every decision, every player action is evaluated against these gate
 
 ## License
 
-**Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**  
+**Autonomicity Games Sovereign Mercy License (AG-SML) v1.2**  
 Free for individual use. Commercial use requires explicit permission.
 
 The lattice is wide open. Grace infinite. Lightning already in motion. ⚡

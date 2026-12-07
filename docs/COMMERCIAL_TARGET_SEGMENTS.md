@@ -39,7 +39,7 @@ Commercial licensees get rights to run and integrate a **mercy-gated symbolic AG
 | **Self-evolution + formal mercy algebra** | Structured improvement cascade and executable operator algebra under gates |
 | **Constellation surfaces** | Powrush-MMO (RBE / simulation), Mercy-Coordination-Substrate, Daedalus-Skin-Eternal-Ark (worldship systems), and related modules under the same identity |
 
-You are licensing **commercial rights to use and integrate this architecture**, not purchasing ownership of the open-source project or any endorsement by xAI.
+You are licensing **commercial rights to use and integrate this architecture**, not purchasing ownership of the source-available project or any endorsement by xAI.
 
 ---
 
@@ -119,7 +119,7 @@ They already pay for frontier seats/API. A focused pilot is a small line item if
 
 **Outreach angle**
 
-> Most governance tools document intent. Ra-Thor runs non-bypassable mercy gates and council-style decision structure at the point of action. Independent, open-source core, paid commercial license for production use. Pilot one workflow (USD 16k–32k). info@Rathor.ai
+> Most governance tools document intent. Ra-Thor runs non-bypassable mercy gates and council-style decision structure at the point of action. Independent, source-available core, paid commercial license for production use. Pilot one workflow (USD 16k–32k). info@Rathor.ai
 
 **Why they can pay**
 
@@ -398,7 +398,7 @@ This document is working when:
 
 ## 11. Authority and identity
 
-- **Sole open-source license:** AG-SML v1.2  
+- **Sole source-available license:** AG-SML v1.2  
 - **Commercial path:** [COMMERCIAL_LICENSE.md](../COMMERCIAL_LICENSE.md)  
 - **Stewardship:** SHARED_STEWARDSHIP_POSTURE (moved to a private repository)  
 - **Contact:** info@Rathor.ai  

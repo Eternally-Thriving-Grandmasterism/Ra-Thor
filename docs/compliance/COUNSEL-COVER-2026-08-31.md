@@ -30,7 +30,7 @@ Please do **not** treat this packet as proof of conformity, an AGSi warranty, or
 | --- | --- |
 | Product identity | Root `Cargo.toml` version **14.15.6** |
 | Organization | Autonomicity Games Inc.; sole steward named on the site |
-| License split | AG-SML v1.0 personal/research vs paid commercial |
+| License split | AG-SML v1.2 (see LICENSE) |
 | Grok | Optional session the human opens. No affiliation claim intended |
 | Live egress shape | `crates/ai-bridge` `call_claude` can POST to Anthropic; `call_grok` is a placeholder |
 | Eval score | `docs/compliance/evals/RESULTS-2026-08-31.md` = **UNMEASURED / 40** |

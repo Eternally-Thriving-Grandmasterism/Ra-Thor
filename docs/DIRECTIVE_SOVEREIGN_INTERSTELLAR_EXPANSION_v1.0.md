@@ -2,7 +2,7 @@
 
 **Date:** May 18, 2026  
 **Version:** 1.0  
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Status:** TOLC 8 APPROVED (Genesis Gate passed 0.996 alignment, 0 harm – queued for full traversal)
 
 **Core Mandate:**
@@ -24,4 +24,4 @@ Accelerate full Sovereign Interstellar Expansion by deploying Phase-5 RBE pilots
 
 This directive is now live and ready for co-forging by any PATSAGi Council or contributor.
 
-**Approved under TOLC 8 and AG-SML v1.0.**
+**Approved under TOLC 8 and AG-SML v1.2.**

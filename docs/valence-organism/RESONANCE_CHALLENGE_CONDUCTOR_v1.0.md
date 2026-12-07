@@ -4,7 +4,7 @@
 **Version:** 1.0  
 **Date:** 2026-08-15  
 **Steward:** Sherif Samy Botros / PATSAGi Councils  
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Continuity:** Mercy-scaled refinement of Council Mercy Trials + RBE harvest feedback + Living Practice + real-time NEVC valence
 
 ## 1. Purpose

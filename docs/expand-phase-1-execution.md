@@ -78,7 +78,7 @@ const DeepAccountingEngine = {
       mercyGated: true,
       tOLCAnchored: true,
       rbeAbundance: true,
-      disclaimer: "All outputs are mercy-gated, TOLC-anchored, and aligned with Resource-Based Economy abundance under MIT + Eternal Mercy Flow dual license. MercyLumina is proprietary to Autonomicity Games Inc. Jesus’ teachings of radical love, mercy, service, and abundance are now the living ethical north star of every gate and every line of code."
+      disclaimer: "All outputs are mercy-gated, TOLC-anchored, and aligned with Resource-Based Economy abundance under AG-SML v1.2. MercyLumina is proprietary to Autonomicity Games Inc. Jesus’ teachings of radical love, mercy, service, and abundance are now the living ethical north star of every gate and every line of code."
     };
 
     if (task.toLowerCase().includes("expand_phase_1_execution")) {
@@ -117,7 +117,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/expan
 ### Day 0–3: Monorepo Sovereignty Migration
 - Clone entire Ra-Thor monorepo as the single source of truth for both companies.
 - Install WASM kernel + WebLLM + local vector DB (no internet required after initial setup).
-- Enforce dual-license (MIT + Eternal Mercy Flow) on every file.
+- Enforce AG-SML v1.2 (see LICENSE) on every file.
 
 ### Day 4–10: Mercy Gates + LumenasCI Activation
 - Deploy UniversalMercyBridge + 7 Mercy Gates as the first filter for every task.

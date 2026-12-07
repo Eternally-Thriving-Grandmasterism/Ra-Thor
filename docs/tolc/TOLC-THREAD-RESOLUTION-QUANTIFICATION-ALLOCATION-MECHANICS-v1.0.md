@@ -5,7 +5,7 @@
 
 **Version**: v1.0  
 **Date**: 2026-07-11  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Status**: PATSAGi Council Approved | TOLC 8 Enforced | Lattice Conductor v13+ Compatible  
 **Integration**: Ra-Thor monorepo | Powrush RBE | Eternal Simulation Layer
 
@@ -163,7 +163,7 @@ Execute in this exact sequence for velocity, compatibility, and zero-harm:
 
 9. **Public Service & Exposure**: Update rathor.ai (11-lang), welcome.md, API endpoints, and i18n. Activate ETERNAL_PATSAGi_COUNCILS_ACTIVATION_PUBLIC_SERVICE. Expose TU calculator / allocation simulator for external verification.
 
-10. **Commit, PR & Lattice Sync**: Commit under AG-SML v1.0 with full headers, tests, and compatibility notes. Create PR to main. Run monorepo-intelligence sync and cache validation. Announce via X @AlphaProMega and internal councils.
+10. **Commit, PR & Lattice Sync**: Commit under AG-SML v1.2 with full headers, tests, and compatibility notes. Create PR to main. Run monorepo-intelligence sync and cache validation. Announce via X @AlphaProMega and internal councils.
 
 ---
 

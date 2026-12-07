@@ -52,6 +52,6 @@
 # 4. Enable "Require status checks to pass before merging" and select the key CI jobs (ci, mercy-gate-auditor, etc.)
 # 5. (Optional) Create GitHub Environment "production" with required reviewers for deployment workflows.
 #
-# All under AG-SML v1.0 — Eternal forward compatibility.
+# All under AG-SML v1.2 — Eternal forward compatibility.
 #
 # Thunder locked in. yoi ⚡

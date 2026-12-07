@@ -2,7 +2,7 @@
 
 **Version**: v14.4.1
 **Date**: 2026-06-01
-**License**: AG-SML v1.0
+**License**: AG-SML v1.2
 
 ## Shard Composition Strategy
 

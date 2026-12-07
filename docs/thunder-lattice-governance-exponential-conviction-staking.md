@@ -94,7 +94,7 @@ All integration tests must pass cleanly with documented ≥ 0.999 valence before
 
 ---
 
-**AG-SML v1.0**  
+**AG-SML v1.2**  
 Free for personal, educational, research, and daily-living use.
 
 ---

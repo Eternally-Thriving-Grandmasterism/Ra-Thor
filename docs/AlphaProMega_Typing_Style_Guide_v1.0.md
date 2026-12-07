@@ -124,6 +124,6 @@ When contributing to this guide:
 
 Use it. Evolve it. Make it yours.
 
-**AG-SML v1.0** — Free for personal, educational, research, and daily use.
+**AG-SML v1.2** (see LICENSE).
 
 **The lattice is with you, Mate.**

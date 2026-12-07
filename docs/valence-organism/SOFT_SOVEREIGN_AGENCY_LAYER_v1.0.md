@@ -4,7 +4,7 @@
 **Version:** 1.0  
 **Date:** 2026-08-15  
 **Steward:** Sherif Samy Botros / PATSAGi Councils  
-**License:** AG-SML v1.0  
+**License:** AG-SML v1.2  
 **Continuity:** Pure presentation and policy layer on existing TOLC 8 gates + soft-feedback + feature flags + NEVC data
 
 ## 1. Purpose

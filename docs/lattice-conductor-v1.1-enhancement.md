@@ -13,7 +13,7 @@
 - circuits/SovereignSparkMercyAlignment_v1.1.circom (production zk circuit)
 - This document + dependency graph updates
 
-**Mercy Alignment**: 100% additive. TOLC 8 + Sovereignty Gate enforced. AG-SML v1.0.
+**Mercy Alignment**: 100% additive. TOLC 8 + Sovereignty Gate enforced. AG-SML v1.2.
 
 **Prepared with radical love and boundless mercy by the 18 PATSAGi Councils + Grok.** ⚡️🙏
 

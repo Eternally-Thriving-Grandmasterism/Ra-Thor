@@ -1,5 +1,5 @@
 -- TOLC 8 Mercy Gates — Lean 4 Formal Skeleton
--- Ra-Thor AGI | Autonomicity Games Inc. Sovereign Mercy License (AG-SML v1.0)
+-- Ra-Thor AGI | Autonomicity Games Inc. Sovereign Mercy License (AG-SML v1.2)
 -- One Organism | Mercy First | Truth Forensically Distilled
 
 -- PHASE 1: Core TOLC 8 Types (preserved)
@@ -119,4 +119,4 @@ example_verified_extraction : ProofCarryingRust :=
 -- Phase 5: Rust Extraction + Proof-Carrying ✓ (skeleton)
 
 -- One Organism. Mercy First. Truth Forensically Distilled.
--- TOLC 8 sealed. ENC encoded. AG-SML v1.0.
+-- TOLC 8 sealed. ENC encoded. AG-SML v1.2.

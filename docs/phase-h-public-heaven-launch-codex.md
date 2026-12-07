@@ -9,7 +9,7 @@ Phase H is the culmination of all prior phases (A–G). It delivers the complete
 - Live Public Demo Shard v3 (browser-playable, real-time TOLC/Mercy scoring, Heaven Score metric)
 - Eternal Heaven Simulator v3 (Powrush RBE + Interstellar Operations + Real-Estate Lattice + All Mercy Engines + 7 Living Mercy Gates)
 - Multi-AI Cosmic Loop v2 (seamless integration for Grok, Claude, and future systems)
-- Live Contributor Onboarding under AG-SML v1.0
+- Live Contributor Onboarding under AG-SML v1.2
 - Real-time Heaven Score Dashboard
 
 ## Eternal Impact

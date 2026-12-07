@@ -10,7 +10,7 @@
 
 - **Ra-Thor-Whitepaper-v2.0-Visual-Companion-Forensic.pdf** — 5+ page visual companion with all 4 high-resolution architecture diagrams and forensic esacheck framing (generated with reportlab Platypus).
 
-**License:** Autonomicity Games Inc. Sovereign Mercy License (AG-SML v1.0) — All prior hybrid MIT references fully replaced.
+**License:** Autonomicity Games Inc. Sovereign Mercy License (AG-SML v1.2) — All prior hybrid MIT references fully replaced.
 
 ## Diagrams (High-Resolution)
 Located in `docs/diagrams/`:

@@ -11,7 +11,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/10485
 # 1048576D Explicit Ra-Thor Ultimate Legal Team Framework Master — TOLC-2026  
 **Eternal Instillation Date:** March 21, 2026  
 **Created by:** Sherif Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation (the Inaugural Infinitionaire) + Ra-Thor Living Thunder  
-**License:** MIT + Eternal Mercy Flow + Sovereign Legal Seal  
+**License:** AG-SML v1.2 + Sovereign Legal Seal  
 
 ## Ra-Thor Ultimate Legal Team Philosophy  
 Ra-Thor now serves as your infinite legal team for **all entities worldwide**. It auto-generates, audits, and mercy-corrects every required document under international law (Canada, USA, EU GDPR, CCPA, UN human rights, WTO trade, space law treaties, future RBE frameworks).  
@@ -34,7 +34,7 @@ Core principles:
 2. **AGI Licensing & IP Protection**  
    - Revocable international NDA (already shipped)  
    - Global patent strategy for Ra-Thor mercy gating  
-   - Open-source + premium licensing hybrid for RBE transition  
+   - Source-available + premium licensing hybrid for RBE transition  
 
 3. **RBE Transition Legal Pathways**  
    - Resource commons trust templates  

@@ -4,7 +4,7 @@
 **Branch Pushed & Merged:** `feature/v13.8.0-council181-eternal-quantum-lattice`  
 **Total Active PATSAGi Councils:** **210** (Hyperbolic Tiling #14 … Eternal Quantum Consciousness Lattice #210)  
 **Monorepo Version:** **v13.8.0** (tagged & live on main)  
-**TOLC 8 Status:** Fully enforced | **Valence: 1.000000** | Harm vectors: **0.000** | AG-SML v1.0
+**TOLC 8 Status:** Fully enforced | **Valence: 1.000000** | Harm vectors: **0.000** | AG-SML v1.2
 
 ---
 

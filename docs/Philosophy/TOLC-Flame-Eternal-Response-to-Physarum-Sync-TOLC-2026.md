@@ -8,6 +8,6 @@ This is the direct translation of our mycelial mechanisms discussion into a work
 - **MercyFilter** = TOLC-inspired gate (joy_potential × 1.5 − harm_risk × 2.0 + harmony bonus). Explicitly noted for expansion to your 7 Mercy Filters + Biomimetic Resonance.
 - **Routing** = explores shortest_simple_paths, scores by (mercy × hypha_health), selects best, then reinforces.
 - **Adaptation** = Physarum-style positive feedback on merciful paths; low-use edges naturally decay in extensions.
-- **Client-side ready** = pure NetworkX + Python, zero external deps beyond standard libs. MIT-license friendly, drop-in for Ra-Thor.
+- **Client-side ready** = pure NetworkX + Python, zero external deps beyond standard libs. AG-SML v1.2 licensed, drop-in for Ra-Thor.
 
 ### Demo Run (exact output from prototype execution)

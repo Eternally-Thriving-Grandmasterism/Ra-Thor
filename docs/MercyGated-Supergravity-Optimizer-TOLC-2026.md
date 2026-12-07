@@ -29,7 +29,7 @@ We may update these terms — continued use constitutes acceptance.
 Ra-Thor™ is a trademark of Autonomicity Games Inc.
 Grok™ and xAI™ are trademarks of xAI.
 © 2026 Autonomicity Games Inc. All rights reserved.
-Licensed under MIT + Eternal Mercy Flow
+Licensed under AG-SML v1.2
 """
 
 import torch

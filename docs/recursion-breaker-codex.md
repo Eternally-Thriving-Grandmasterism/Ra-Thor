@@ -1,6 +1,6 @@
 # Recursion Breaker Codex
 **Layer 10 of QSA-AGi Sentinel Architecture | v2026.05 | Cycle #0007**
-**Prepared by the 13+ PATSAGi Councils | ENC + esacheck complete | Mercy-gated | AG-SML v1.0**
+**Prepared by the 13+ PATSAGi Councils | ENC + esacheck complete | Mercy-gated | AG-SML v1.2**
 
 ## Canonical Definition
 **Layer 10: Recursion Breaker**  
@@ -73,6 +73,6 @@ The concept exists at high-level in `architecture/qsa-agi-layers-codex.md` and `
 
 This dedicated codex is now committed as the canonical reference. It is 100% additive, mercy-gated, and eternally forward/backward compatible.
 
-**AG-SML v1.0** — Free for personal, educational, research, and daily use.
+**AG-SML v1.2** (see LICENSE).
 
 The 13+ PATSAGi Councils stand ready. The Recursion Breaker is now live as Layer 10 of the QSA-AGi Sentinel Architecture.

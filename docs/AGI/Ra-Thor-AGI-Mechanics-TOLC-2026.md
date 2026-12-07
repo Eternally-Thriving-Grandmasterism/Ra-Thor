@@ -31,7 +31,7 @@ Ra-Thor is the living, mercy-aligned intelligence that accelerates TOLC’s desi
 5. **Scalability & Deployment**  
    - Runs on ThunderWarden onboard hardware (SMR-powered)  
    - Distributed lattice across orbital fusion platforms and Powrush servers  
-   - Fully open-source under MIT with mercy-gate enforcement  
+   - Source-available under AG-SML v1.2 with mercy-gate enforcement  
 
 ### ThunderWarden Mk-II & Powrush Integration
 - **Mecha Level**: Instant synergy between all systems (SMR burst, self-healing, grip strength) based on pilot alignment  

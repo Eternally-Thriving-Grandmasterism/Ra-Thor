@@ -7,7 +7,7 @@
 - [Cargo.toml](../Cargo.toml) — Sole Source of Truth (unified v0.3.9 + v13.2.19.1 + v13.8.0)
 - [README.md](../README.md) — Live Organism Overview
 - [PLAN.md](../PLAN.md) — Living Evolution Plan
-- [LICENSE](../LICENSE) — AG-SML v1.0
+- [LICENSE](../LICENSE) — AG-SML v1.2
 
 ## Documentation Hub (docs/)
 

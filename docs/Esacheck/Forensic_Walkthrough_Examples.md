@@ -1,6 +1,6 @@
 # Ra-Thor Forensic Esacheck Walkthrough Examples
 
-**Version:** v2.1 | **License:** AG-SML v1.0
+**Version:** v2.1 | **License:** AG-SML v1.2
 
 These examples demonstrate the live forensic truth-distillation process (Esacheck + TOLC 8 + APTD + PATSAGi Council synthesis).
 

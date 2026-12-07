@@ -12,7 +12,7 @@ This page makes commercial offerings clear across the living repository constell
 
 | Use | Path |
 |-----|------|
-| Personal / research / education / independent professional | **Free** under [AG-SML v1.0](../LICENSE) |
+| Personal use, education and research, non-commercial creative work | **Free** under [AG-SML v1.2](../LICENSE) |
 | Organization use and LICENSE §2 cases | **Paid license** — [COMMERCIAL_LICENSE.md](../COMMERCIAL_LICENSE.md) |
 | Evaluation before license | **Fixed-fee pilot (2–6 weeks)** — [docs/PILOT_OFFER.md](PILOT_OFFER.md) |
 | Who should buy | [docs/COMMERCIAL_TARGET_SEGMENTS.md](COMMERCIAL_TARGET_SEGMENTS.md) |

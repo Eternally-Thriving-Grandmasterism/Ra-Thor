@@ -18,6 +18,6 @@ We follow responsible disclosure and aim to respond within 48 hours.
 ## Supply Chain Security
 - Dependabot is enabled
 - CodeQL analysis runs on every push
-- All crates follow AG-SML v1.0 licensing
+- All crates follow AG-SML v1.2 licensing
 
 **Mercy is the fundamental invariant of security.**
