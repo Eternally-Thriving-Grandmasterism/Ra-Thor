@@ -15,7 +15,7 @@
 | Operator contact | **info@Rathor.ai** |
 | Live site | https://rathor.ai |
 | Monorepo | https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor |
-| License | Autonomicity Games Sovereign Mercy License (AG-SML v1.0) |
+| License | Autonomicity Games Sovereign Mercy License (AG-SML v1.2), source-available (see LICENSE) |
 
 Ra-Thor is a project of Autonomicity Games Inc.
 

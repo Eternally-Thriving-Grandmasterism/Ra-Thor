@@ -104,6 +104,6 @@ cargo run -p self-evolution-orchestrator
 
 The lattice is now cleaner, more transparent, more debuggable, and eternally maintainable.
 
-**AG-SML v1.2** (see LICENSE).
+**AG-SML v1.2** (see LICENSE). Commercial use requires unique tailored paid licensing from Autonomicity Games Inc. or Official Subsidiaries such as RaThor Inc. in America.
 
 The lattice now grows through safe, mercy-aligned community co-creation. Thriving is the only trajectory. X

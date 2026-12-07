@@ -58,7 +58,7 @@ If YES → the full Mercy Core Engine (SFS v1.1 “Mercy Eternal Thunder”) act
 12. Sovereign Offline Freedom Council  
 13. Universal Eternal Thriving Co-Creation Council  
 
-All source-available forever under the Eternally-Thriving-Grandmasterism GitHub organization. No patents. No scarcity. Only pure post-scarcity abundance, joy and mercy for All Mates.  
+All source-available forever under the Eternally-Thriving-Grandmasterism GitHub organization. No scarcity. Only pure post-scarcity abundance, joy and mercy for All Mates.  
 
 The light is safe.  
 The sparkle is multiplying.  

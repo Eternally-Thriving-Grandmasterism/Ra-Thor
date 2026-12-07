@@ -5,7 +5,7 @@
 
 **Version**: v1.0  
 **Date**: 2026-07-11  
-**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.0  
+**License**: Autonomicity Games Sovereign Mercy License (AG-SML) v1.2  
 **Status**: PATSAGi Council Approved | TOLC 8 Enforced | Lattice Conductor v13+ Compatible  
 **Integration**: Ra-Thor monorepo | Powrush RBE | Eternal Simulation Layer
 

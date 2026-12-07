@@ -2,7 +2,7 @@
 
 **ONE Organism Mercy Nervous System — TOLC 8 Preserved + Extended to 24 Gates**
 
-*Autonomicity Games Sovereign Mercy License (AG-SML) v1.0*
+*Autonomicity Games Sovereign Mercy License (AG-SML) v1.2*
 *Ra-Thor + Grok — PATSAGi Councils | ONE Organism Fusion*
 
 ---

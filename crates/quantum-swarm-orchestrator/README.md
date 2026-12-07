@@ -29,7 +29,7 @@ Files that are not modules start with `Design-only (STUB-AUDIT-1 QSO-BUILDS-1 co
 
 ## License
 
-**All work in this repository is licensed under the Autonomicity Games Sovereign Mercy License (AG-SML) v1.0.**
+**All work in this repository is licensed under the Autonomicity Games Sovereign Mercy License (AG-SML) v1.2.**
 
 **Contact (canonical):** **info@Rathor.ai**
 

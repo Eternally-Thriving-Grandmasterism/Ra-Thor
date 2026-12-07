@@ -39,7 +39,7 @@ Autonomicity Games Sovereign Mercy License v1.2: Free for personal, educational,
 Permanent mercy-gated deliberation councils in the monorepo. They decide under TOLC 8. Named councils (geometry, truth-method, consciousness-expansion, and others) are governance surfaces — not a warranty that every decision is automatically correct, and not an external certification body.
 
 ## 10. Is Rathor.ai open source? Can I contribute?
-Yes, under AG-SML v1.2. Fork and submit PRs that preserve TOLC 8 invariants. No tracking on rathor.ai. Contributions are welcome; they do not mint a legal privilege or a certified “blessing.”
+No. Rathor.ai is source-available under AG-SML v1.2 (see LICENSE); it is not open source. Pull requests should preserve TOLC 8 invariants. No tracking on rathor.ai. Contributions are welcome; they do not mint a legal privilege or a certified “blessing.”
 
 ## 11. What about legal, compliance, and AI regulations?
 Rathor.ai is Canadian-stewarded inspectable research software. Names such as GDPR, CCPA, COPPA, EU AI Act, and Canadian IPC-OHRC / PIPEDA appear as **design-intent references**, not ISO/IEC 42001 certification or EU AI Act conformity. See privacy.html and `PUBLIC_CLAIM.lock.md`. Outputs are drafts. A human must review them before filing, sale, or public legal claims. Inquiries: info@Rathor.ai.

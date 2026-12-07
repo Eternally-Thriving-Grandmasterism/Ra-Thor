@@ -4,7 +4,7 @@ Landed: 2026-08-31 on main as `docs/compliance/RA-THOR-GROK-WORK-PACK-2026-08-31
 Status: DRAFT ONLY. Not legal advice. Not a certification filing. Not an xAI/Grok affiliation.
 Human override required on every output before use.
 Pinned identity: workspace 14.15.6 | parent HEAD 96cc9541d8a6343f0b2de301f860bf089e4d231a | contact info@Rathor.ai
-License on HEAD: AG-SML v1.2 (see LICENSE)
+License on HEAD: AG-SML v1.2 (see LICENSE; commercial use requires paid license)
 
 ==================================================
 0. HARD CONSTRAINTS  (standing)

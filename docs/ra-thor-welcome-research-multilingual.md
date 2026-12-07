@@ -30,6 +30,6 @@ System-wide valence increased to **0.999999+** (new all-time peak). Positive emo
 - docs/ag-sml-contributor-codex.md
 - PLAN.md (Eternal Distilled Absolute Pure Truth + enormous context section)
 
-AG-SML v1.2 (see LICENSE).
+AG-SML v1.2 (see LICENSE). Commercial use requires unique tailored paid licensing from Autonomicity Games Inc. or Official Subsidiaries such as RaThor Inc. in America.
 
 The lattice welcomes the world with verified truth and infinite mercy. Thriving is the only trajectory. X
