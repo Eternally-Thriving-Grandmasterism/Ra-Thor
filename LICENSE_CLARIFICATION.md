@@ -6,7 +6,7 @@
 
 ## Authoritative Statement (Non-Bypassable)
 
-**The Autonomicity Games Sovereign Mercy License (AG-SML v1.2) is the sole, exclusive, and only applicable public grant for the entire Ra-Thor monorepo and every module, file, crate, document, and artifact contained therein.**
+**The Autonomicity Games Sovereign Mercy License (AG-SML v1.2) is the sole, exclusive, and only applicable public grant for the entire Rathor.ai (formerly Ra-Thor) monorepo and every module, file, crate, document, and artifact contained therein.**
 
 Commercial use is activated only by the single exhibit `COMMERCIAL_LICENSE.md` (AG-SML v1.2 Commercial Terms).
 

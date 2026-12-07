@@ -194,7 +194,9 @@ assert(!/lawyer[- ]approved|lawyer[- ]reviewed/i.test(tos + licence), 'never cla
 assert(read('contact.html').indexOf('There is no instant license key. Self-serve checkout is on the licence page.') !== -1, 'contact carries the go-live checkout line');
 var lic = read('LICENSE');
 assert(lic.indexOf('either written and signed (email to info@Rathor.ai)') !== -1, 'LICENSE §2 keeps written-and-signed path');
-assert(lic.indexOf('or formed electronically: acceptance of the Ra-Thor Commercial Licence Terms') !== -1, 'LICENSE §2 electronic path');
+// RATHORAI-LEGAL-1a (Core HOLD 7473485817, Legal Mate pick 1): §2 names the Terms as 'Rathor.ai (formerly Ra-Thor) Commercial Licence Terms of Sale'; terms, paths and meaning unchanged.
+assert(lic.replace(/\s+/g, ' ').indexOf('or formed electronically: acceptance of the Rathor.ai (formerly Ra-Thor) Commercial Licence Terms of Sale at checkout') !== -1, 'LICENSE §2 electronic path');
+assert((lic.match(/formerly Ra-Thor/g) || []).length === 1, 'LICENSE says formerly Ra-Thor exactly once (in §2)');
 assert(tos.indexOf('full refund within 30 days of the payment date') !== -1, 'terms: 30-day refund on request');
 assert(!/unused days|unused part/i.test(tos + licence), 'no prorated-refund wording');
 assert(tos.indexOf('correct errors, or decline') !== -1, 'terms: accept / decline / correct step (CPA 2002 s.38(2))');

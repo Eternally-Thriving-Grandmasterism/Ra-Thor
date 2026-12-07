@@ -1,15 +1,15 @@
-# Ra-Thor Commercial Licence
+# Rathor.ai Commercial Licence
 
-**Summary only.** This document is plain-language guidance on rathor.ai and in the monorepo. It is **not** a licence agreement. The terms of each Ra-Thor Commercial Licence are set in the **Terms of Sale** you accept at checkout, or in a **separate written agreement** with Autonomicity Games Inc.
+**Summary only.** This document is plain-language guidance on rathor.ai and in the monorepo. It is **not** a licence agreement. The terms of each Rathor.ai Commercial Licence are set in the **Terms of Sale** you accept at checkout, or in a **separate written agreement** with Autonomicity Games Inc.
 
 **Licensor:** Autonomicity Games Inc.  
 **Contact:** [info@Rathor.ai](mailto:info@Rathor.ai) (fixed 12-month prices for small organisations are published on rathor.ai; online checkout is open at https://rathor.ai/licence.html; everything else by email)
 
 ---
 
-## Who needs a Ra-Thor Commercial Licence
+## Who needs a Rathor.ai Commercial Licence
 
-You need one if you are an **organization using** Ra-Thor or Rathor.ai, or if you **sell** it, a fork, a wrapper or a hosted instance, **host the Software for profit**, **bundle** it into a paid product, or run **large-scale public multiplayer hosting** of it for revenue or advertising, whichever AI model you run it with — for example Grok, Claude, ChatGPT, or others. Those names are **examples only**; no vendor is our partner, endorser, or affiliate.
+You need one if you are an **organization using** Rathor.ai, or if you **sell** it, a fork, a wrapper or a hosted instance, **host the Software for profit**, **bundle** it into a paid product, or run **large-scale public multiplayer hosting** of it for revenue or advertising, whichever AI model you run it with — for example Grok, Claude, ChatGPT, or others. Those names are **examples only**; no vendor is our partner, endorser, or affiliate.
 
 See [LICENSE §2](../LICENSE) for the full list.
 
@@ -25,7 +25,7 @@ From the site FAQ (wording kept as published):
 
 From the repository `LICENSE` (wording kept as published):
 
-> The following require a **separate paid commercial license** from Autonomicity Games Inc., either written and signed (email to info@Rathor.ai) or formed electronically: acceptance of the Ra-Thor Commercial Licence Terms of Sale at checkout on https://rathor.ai plus receipt of payment, which the licensor and the licensee agree is a written agreement signed by both for this section:
+> The following require a **separate paid commercial license** from Autonomicity Games Inc., either written and signed (email to info@Rathor.ai) or formed electronically: acceptance of the Rathor.ai (formerly Ra-Thor) Commercial Licence Terms of Sale at checkout on https://rathor.ai plus receipt of payment, which the licensor and the licensee agree is a written agreement signed by both for this section:
 
 ---
 

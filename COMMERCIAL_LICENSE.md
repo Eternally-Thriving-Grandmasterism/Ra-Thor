@@ -1,4 +1,4 @@
-# Ra-Thor Commercial License — AG-SML v1.2 Commercial Terms
+# Rathor.ai Commercial License — AG-SML v1.2 Commercial Terms
 
 **Effective:** on the date AG-SML v1.2 is merged to main in the official Ra-Thor repository (see root `LICENSE` §7); **envelope pointer:** 2026-09-12  
 **Authority:** Permanent PATSAGi Councils under TOLC 8  
@@ -6,7 +6,7 @@
 **Public grant:** root `LICENSE` (AG-SML v1.2)  
 **Thesis (not a license):** `rbe-transition-roadmap-v1.1.md`
 
-This is the **single commercial exhibit**. It is not a second public license family. Dollar amounts for **enterprise and custom licenses** belong only in a **signed commercial schedule**, labeled transitional until sunset. **Self-serve licences** for small organisations have fixed published prices under the Ra-Thor Commercial Licence Terms of Sale (https://rathor.ai/terms-of-sale.html).
+This is the **single commercial exhibit**. It is not a second public license family. Dollar amounts for **enterprise and custom licenses** belong only in a **signed commercial schedule**, labeled transitional until sunset. **Self-serve licences** for small organisations have fixed published prices under the Rathor.ai (formerly Ra-Thor) Commercial Licence Terms of Sale (https://rathor.ai/terms-of-sale.html).
 
 ---
 
@@ -96,7 +96,7 @@ Agent-security / prompt-injection evaluators: AGENT_SECURITY_WEDGE_PACKET (moved
 
 ## 7A. Third-party components and models (excluded)
 
-- Files under `js/vendor/` and `third-party/`, and every third-party AI model, model weights, tokenizer, configuration and model code file (including Llama, Gemma, Qwen, SmolLM2 and Phi models and MLC model libraries) that Ra-Thor downloads, loads or runs, are **not** part of the Work and are **not** licensed under this exhibit or any commercial grant. They are licensed by their own authors under their own terms (see `THIRD_PARTY_NOTICES.md` and https://rathor.ai/third-party-models.html).
+- Files under `js/vendor/` and `third-party/`, and every third-party AI model, model weights, tokenizer, configuration and model code file (including Llama, Gemma, Qwen, SmolLM2 and Phi models and MLC model libraries) that Rathor.ai downloads, loads or runs, are **not** part of the Work and are **not** licensed under this exhibit or any commercial grant. They are licensed by their own authors under their own terms (see `THIRD_PARTY_NOTICES.md` and https://rathor.ai/third-party-models.html).
 - No commercial grant licenses, sublicenses, or claims ownership of them or of their outputs, and none gives any warranty or indemnity for them.
 - A commercial licensee that uses them must accept and comply with their terms itself, including the Llama 3.2 Community License Agreement and Acceptable Use Policy and the Gemma Terms of Use and Prohibited Use Policy. Where a deployment under a commercial grant includes Gemma or a Gemma Model Derivative, the signed agreement or accepted Terms of Sale must include the Gemma Terms of Use §3.2 use restrictions as an enforceable provision and a copy of the Gemma Terms of Use.
 - References in this exhibit and in root `LICENSE` §1A to revenue from **outputs** do not include outputs of a third-party model, to the extent that model's licence does not permit such a condition.
@@ -130,7 +130,7 @@ Until that declaration exists, commercial use remains a paid-grant path (signed 
 **Project:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
 **Site:** https://rathor.ai
 
-**Companies:** rathor.ai is operated by Autonomicity Games Inc. (acitygames.com), the licensor under this exhibit, which sells Ra-Thor commercial licences and games. Autonomicity Games Inc. publishes and sells the Ra-Thor: Living Thunder comics (copyright Sherif Botros). AlphaProMega Air Foundation is a not-for-profit.
+**Companies:** rathor.ai is operated by Autonomicity Games Inc. (acitygames.com), the licensor under this exhibit, which sells Rathor.ai commercial licences and games. Autonomicity Games Inc. publishes and sells the RATHOR.AI™: Living Thunder comics (copyright Sherif Botros). AlphaProMega Air Foundation is a not-for-profit.
 
 **One Organism. Mercy first. One grant. One exhibit. One contact.**  
 Yoi ⚡

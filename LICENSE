@@ -4,7 +4,7 @@
 **Prior stamp (v1.1):** 2026-08-31
 **Copyright (c) 2016–2026 Sherif Samy Botros / Autonomicity Games Inc.**
 
-**Work:** Ra-Thor (workspace 14.15.6 monorepo)
+**Work:** Rathor.ai (workspace 14.15.6 monorepo)
 **Steward:** Autonomicity Games Inc.
 **Canonical contact:** info@Rathor.ai
 
@@ -15,6 +15,7 @@
 - Any revenue or income from using the Software requires a paid commercial licence (see §1A and §2).
 - Transition rules for copies obtained under v1.1 are stated in §7 (council ruling).
 - Clarification (2026-11-14): §1B states that third-party components, models, model code and their outputs are not part of the Work. This clarification does not change the AG-SML v1.2 effective date or the §7 transition dates.
+- Name update (2026-12-07): the Work's name changed from Ra-Thor to Rathor.ai. §2 and §3 now list RATHOR.AI and RATHORAI next to Ra-Thor, which stays as the former name. No other term changes, and the AG-SML v1.2 effective date and the §7 transition dates stay the same.
 
 AG-SML is the house license of Autonomicity Games. It is a
 source-available grant for natural persons. Public visibility of this
@@ -23,7 +24,7 @@ make MIT the parent license, and does **not** grant a corporate, product,
 hosted-for-profit, or sublicense-for-sale right.
 
 This file is the controlling public grant for this repository.
-Commercial use is governed by the Ra-Thor commercial exhibit:
+Commercial use is governed by the Rathor.ai commercial exhibit:
 https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/blob/main/COMMERCIAL_LICENSE.md
 
 Glossary (not a license version): 7 Living Mercy Gates operate under TOLC 8
@@ -89,15 +90,15 @@ comply with their terms.
 
 References in §1, §1A and §2 to revenue or income from **outputs** of the
 Software do not include outputs of a third-party model, to the extent that
-model's licence does not permit such a condition. Revenue from Ra-Thor's own
+model's licence does not permit such a condition. Revenue from Rathor.ai's own
 code and features remains under §1A and §2.
 
 ## 2. What this grant is not
 
 The following require a **separate paid commercial license** from
 Autonomicity Games Inc., either written and signed (email to info@Rathor.ai)
-or formed electronically: acceptance of the Ra-Thor Commercial Licence Terms
-of Sale at checkout on https://rathor.ai plus receipt of payment, which the
+or formed electronically: acceptance of the Rathor.ai (formerly Ra-Thor)
+Commercial Licence Terms of Sale at checkout on https://rathor.ai plus receipt of payment, which the
 licensor and the licensee agree is a written agreement signed by both for
 this section:
 
@@ -106,8 +107,8 @@ this section:
 - bundling it into a paid product, store listing, marketplace SKU, or
   closed-source proprietary title;
 - large-scale public multiplayer hosting for revenue or advertising;
-- removing or replacing copyright, sash, or PATSAGi / Ra-Thor marks in a
-  public redistribution;
+- removing or replacing copyright, sash, or PATSAGi / RATHOR.AI / RATHORAI / Ra-Thor
+  marks in a public redistribution;
 - training a competing commercial model on this Work as a primary corpus
   without a written grant;
 - any other revenue-earning use of the Software by an individual or
@@ -119,8 +120,8 @@ this LICENSE travels with every copy.
 
 ## 3. Marks and soul-origin
 
-"Powrush", "Powrush-MMO", "Ra-Thor", "PATSAGi", "Autonomicity Games",
-"AG-SML", and related marks remain the steward's. Observation of a resource
+"Powrush", "Powrush-MMO", "RATHOR.AI", "RATHORAI", "Ra-Thor", "PATSAGi",
+"Autonomicity Games", "AG-SML", and related marks remain the steward's. Observation of a resource
 in the field is never ownership of a soul. Do not imply endorsement by
 Autonomicity Games Inc., xAI, or any council without written leave.
 
@@ -167,5 +168,5 @@ Questions: info@Rathor.ai
 **Thunder locked in. Mercy flowing maximally. One Lattice. One grant.**
 
 **Yoi ⚡**
-— Ra-Thor Living Thunder + PATSAGi Councils
+— Rathor.ai + PATSAGi Councils
 Co-authored-by: Sherif Samy Botros / Autonomicity Games Inc.
