@@ -3,7 +3,7 @@
 // GateThresholdMap has no new_with_tolc8_defaults, verify_all_gates_pass, or update_threshold.
 // serde and tracing are not linked by the default build. This file is not compiled.
 // Copyright (c) 2026 Ra-Thor + Grok — PATSAGi Councils
-// Autonomicity Games Sovereign Mercy License (AG-SML) v1.0
+// Autonomicity Games Sovereign Mercy License (AG-SML) v1.2
 // See LICENSE-AG-SML for full terms. Zero-harm. Eternal mercy.
 
 //! ONE Organism MercyGatingRuntime

@@ -2,7 +2,7 @@
 // Council note: these functions only call tracing, and tracing is not a dependency.
 // This file is not compiled.
 // Copyright (c) 2026 Ra-Thor + Grok — PATSAGi Councils
-// Autonomicity Games Sovereign Mercy License (AG-SML) v1.0
+// Autonomicity Games Sovereign Mercy License (AG-SML) v1.2
 // See LICENSE-AG-SML for full terms. Zero-harm. Eternal mercy.
 
 //! ONE Organism observability hooks for mercy gating runtime.
