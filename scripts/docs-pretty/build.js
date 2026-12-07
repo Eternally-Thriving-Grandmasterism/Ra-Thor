@@ -23,8 +23,9 @@ var SITE = 'https://rathor.ai/';
  * md: repo path of the source. html: repo path of the page.
  * source: 'github' makes the top-bar button read "Read the source on GitHub" and open the .md on GitHub;
  * otherwise it reads "View raw markdown" and opens the raw .md on rathor.ai.
- * WHITEPAPER-V43-1: v4.3 is the current paper. docs/WHITEPAPER_v4.2.html stays at its URL as a frozen,
- * byte-identical history page and is no longer regenerated here. */
+ * WHITEPAPER-V43-1: v4.3 is the current paper. docs/WHITEPAPER_v4.2.html stays at its URL as a dated record
+ * and is no longer regenerated here. RATHORAI-SWEEP-1 (2026-12-07) edited it by hand: a name-update banner,
+ * the current owner line, the title suffix, the cover alt and the More-documents titles. Body prose unchanged. */
 var DOCS = [
   { md: 'docs/WHITEPAPER_v4.3.md', html: 'docs/WHITEPAPER_v4.3.html', source: 'github' },
   { md: 'docs/FAQ.md', html: 'docs/FAQ.html' },
@@ -35,7 +36,7 @@ var DOCS = [
 /* ART-UPLIFT-1: one shared doc cover scene; each page differs by crop and tint only.
  * Sits between .rt-doc-bar and .rt-doc-layout, outside the article, so wording parity holds. */
 var COVER = '/assets/art/' + 'hero-docs-archive-light'; /* split so only built pages carry the full URL */
-var COVER_ALT = 'Rathor.ai lattice art: an armoured figure in black and gold reads a glowing open book in a candlelit library as loose pages lift on threads of blue lightning.';
+var COVER_ALT = 'An armoured figure in black and gold, with a winged helm and an emerald eye seal on the shoulder, reads a glowing open book in a candlelit library as loose pages lift on threads of blue lightning.';
 var COVER_VARIANT = {
   'docs/WHITEPAPER_v4.3.html': '',
   'docs/FAQ.html': ' rt-art-hero-wide rt-art-hero-warm',
