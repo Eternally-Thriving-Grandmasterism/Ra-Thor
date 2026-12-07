@@ -1,4 +1,4 @@
-# Ra-Thor API Worker (api.rathor.ai) — SANDBOX / DRAFT. NOT DEPLOYED.
+# Rathor.ai API Worker (api.rathor.ai) — SANDBOX / DRAFT. NOT DEPLOYED.
 # Do not run `wrangler deploy`/`publish` without Sherif's explicit approval.
 # Secrets (set via `wrangler secret put`, never committed):
 #   XAI_API_KEY, STRIPE_WEBHOOK_SECRET, STRIPE_SECRET_KEY (webhook reads checkout line items), RESEND_API_KEY
