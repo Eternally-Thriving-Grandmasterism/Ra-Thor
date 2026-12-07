@@ -28,7 +28,7 @@
   }
 
   function installLabel() {
-    return packText('installCta', 'Install Ra-Thor');
+    return packText('installCta', 'Install Rathor.ai');
   }
 
   function speak(opts) {
@@ -168,7 +168,7 @@
   }
 
   function setButtons(label, disabled) {
-    var usePack = label === 'Install Ra-Thor';
+    var usePack = label === 'Install Rathor.ai';
     if (usePack) {
       label = installLabel();
       labelMode = 'install';
@@ -191,12 +191,12 @@
           : (browserKind() === 'chromium'
             ? 'When ' + browserName() + ' is ready it will offer a system sheet — or use the menu Install app.'
             : (STEPS[browserKind()] ? STEPS[browserKind()].body
-              : 'Use your browser menu ⋮ to add Ra-Thor to your home screen.')));
+              : 'Use your browser menu ⋮ to add Rathor.ai to your home screen.')));
     }
     if (note && disabled && (label === 'Installed' || label === 'Already installed')) {
       note.textContent = isStandalone()
         ? 'You are inside the installed app. Offline-ready. No store.'
-        : 'Ra-Thor is already on this device.';
+        : 'Rathor.ai is already on this device.';
     }
   }
 
@@ -208,7 +208,7 @@
     try { ev.prompt(); } catch (e) { return false; }
     speak({
       title: 'System sheet opened',
-      body: browserName() + ' is asking whether to install Ra-Thor on this device. Accept or cancel there.',
+      body: browserName() + ' is asking whether to install Rathor.ai on this device. Accept or cancel there.',
       ms: 3000
     });
     if (ev.userChoice) {
@@ -220,12 +220,12 @@
           setButtons('Installed', true);
           speak({
             title: 'Installed',
-            body: browserName() + ' added Ra-Thor to this device. Look for the gold thunder icon on your home screen.',
+            body: browserName() + ' added Rathor.ai to this device. Look for the gold thunder icon on your home screen.',
             tone: 'ok',
             ms: 3000
           });
         } else {
-          setButtons('Install Ra-Thor', false);
+          setButtons('Install Rathor.ai', false);
           speak({
             title: 'Install cancelled',
             body: 'Nothing was added. Tap Install again anytime — no store account is required.',
@@ -251,7 +251,7 @@
       '<div class="flex items-start gap-3">' +
       '  <img src="/icons/ra-thor-icon-192.png" alt="" width="48" height="48" class="rounded-xl shrink-0 w-12 h-12 object-cover border border-amber-300/30" />' +
       '  <div class="flex-1 min-w-0">' +
-      '    <p class="text-amber-300 font-semibold text-sm sm:text-base leading-snug" data-i18n="installCta">Install Ra-Thor</p>' +
+      '    <p class="text-amber-300 font-semibold text-sm sm:text-base leading-snug" data-i18n="installCta">Install Rathor.ai</p>' +
       '    <p class="text-white/60 text-xs sm:text-sm mt-1 leading-relaxed">Home-screen icon. Offline lattice. No store.</p>' +
       '    <div class="flex flex-wrap gap-2 mt-3">' +
       '      <button type="button" id="rathor-pwa-install-btn" class="px-4 py-2 rounded-xl bg-amber-400 text-black text-sm font-semibold"></button>' +
@@ -268,7 +268,7 @@
     if (bannerInstall) bannerInstall.textContent = bannerLabel;
     speak({
       title: 'Install ready',
-      body: browserName() + ' can add Ra-Thor to this device. Accept opens the system sheet — no store.',
+      body: browserName() + ' can add Rathor.ai to this device. Accept opens the system sheet — no store.',
       ms: 3000
     });
     var inst = document.getElementById('rathor-pwa-install-btn');
@@ -312,7 +312,7 @@
       setButtons('Already installed', true);
       speak({
         title: 'Already installed',
-        body: 'You are already inside the home-screen app. This is Ra-Thor on this device — no store, no extra download.',
+        body: 'You are already inside the home-screen app. This is Rathor.ai on this device — no store, no extra download.',
         tone: 'ok',
         ms: 3000
       });
@@ -322,7 +322,7 @@
       setButtons('Already installed', true);
       speak({
         title: 'Already on this device',
-        body: 'Use the Ra-Thor home-screen icon, or Chrome ⋮ → Ra-Thor. The browser page is the same lattice.',
+        body: 'Use the Rathor.ai home-screen icon, or Chrome ⋮ → Rathor.ai. The browser page is the same lattice.',
         tone: 'ok',
         ms: 3000
       });
@@ -410,7 +410,7 @@
     e.preventDefault();
     deferredPrompt = e;
     window.__rtPwa.ev = e;
-    setButtons('Install Ra-Thor', false);
+    setButtons('Install Rathor.ai', false);
     if (bannerEl && bannerEl.getAttribute('data-kind') === 'hint') {
       // A real install sheet is now available: replace the manual steps right away.
       var old = bannerEl;
@@ -433,7 +433,7 @@
     setButtons('Installed', true);
     speak({
       title: 'Installed',
-      body: 'Done. ' + browserName() + ' placed Ra-Thor on this device. Open it from the home screen next time.',
+      body: 'Done. ' + browserName() + ' placed Rathor.ai on this device. Open it from the home screen next time.',
       tone: 'ok',
       ms: 3000
     });
@@ -482,7 +482,7 @@
             } catch (e) {}
             speak({
               title: 'Already on this device',
-              body: 'Chrome reports Ra-Thor is installed. Use the home-screen icon — nothing new to add.',
+              body: 'Chrome reports Rathor.ai is installed. Use the home-screen icon — nothing new to add.',
               tone: 'ok',
               ms: 3000
             });
@@ -500,7 +500,7 @@
     wire(document.getElementById('rathor-lattice-install'));
     var extras = document.querySelectorAll('[data-rt-pwa-install]');
     for (var i = 0; i < extras.length; i++) wire(extras[i]);
-    if (!knownInstalled) setButtons('Install Ra-Thor', false);
+    if (!knownInstalled) setButtons('Install Rathor.ai', false);
     scheduleBrowserHint();
   }
   if (document.body) mount();

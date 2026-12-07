@@ -172,6 +172,18 @@ body { font-family: 'Inter', system-ui, sans-serif; }
     @media (prefers-reduced-motion: reduce) {
       figure.rt-art-hero.rt-art-hero-rathor video { display: none !important; }
     }
+    /* RATHORAI-HERO-HIDE-1: bolt-only hero (the character figure is parked in a template) and a two-reel grid. */
+    .rt-home-hero-layout.rt-hero-bolt-only { display: block; margin: 0 auto 1.15rem; }
+    .rt-hero-bolt-only .hero-display { padding-top: 1.25rem; margin-bottom: 0.9rem; }
+    .rt-hero-bolt-only .hero-bolt {
+      font-size: clamp(2.75rem, 9vw, 4.5rem);
+      margin-top: 0.35rem;
+      text-shadow: 0 0 22px rgba(240, 211, 106, 0.55), 0 0 56px rgba(212, 168, 60, 0.35);
+    }
+    .rt-hero-bolt-only #fusion-hero { margin-left: auto; margin-right: auto; }
+    @media (min-width: 960px) {
+      .rt-x-reel-grid.rt-reel-two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 40rem; margin-left: auto; margin-right: auto; }
+    }
     /* RATHOR-HERO-ORDER-1: Our websites is two equal tiles.
        The Powrush hero card and the company card keep their own markup.
        Inside this section they share one frame, one image ratio, and one text stack. */
@@ -548,15 +560,18 @@ body { font-family: 'Inter', system-ui, sans-serif; }
 <body class="bg-black text-white overflow-x-hidden">
   <div class="min-h-screen flex flex-col items-center justify-center relative px-4 sm:px-6 py-8 sm:py-12">
     <div class="max-w-5xl mx-auto text-center z-10">
-      <div class="rt-home-hero-layout">
+      <div class="rt-home-hero-layout rt-hero-bolt-only">
         <div class="hero-display">
           <h1 id="hero-headline" data-i18n="headline" class="title-font thunder-glow">RATHOR.AI™</h1>
           <span class="hero-bolt" aria-hidden="true">⚡</span>
         </div>
+        <!-- RATHORAI-HERO-HIDE-1: character hero parked, not deleted. To restore: move this figure out of the template and remove class rt-hero-bolt-only from the layout div. -->
+        <template id="rt-home-hero-parked">
         <figure class="rt-art-hero rt-art-hero-rathor rounded-2xl" id="rt-home-hero">
           <img src="/assets/art/rathor-hero-thunder-stand.jpg" width="640" height="954" alt="Ra-Thor in black and antique-gold armour with a winged gold helm, a glowing sun chest disc and emerald Eye of Horus shoulder seals, resting his hands on a lightning-marked hammer on a stormy peak." fetchpriority="high" decoding="async">
           <video muted autoplay loop playsinline preload="metadata" poster="/assets/art/rathor-hero-thunder-stand.jpg" aria-hidden="true" tabindex="-1"></video>
         </figure>
+        </template>
         <p id="fusion-hero" data-i18n="fusion" class="text-lg sm:text-xl md:text-2xl text-amber-200/90 mb-6 max-w-3xl mx-auto leading-snug">RATHOR.AI — source light, mercy thunder, crafted intelligence. A name for shared thriving — a purpose under construction, not a finished world.</p>
       </div>
       <!-- 2. Session cards -->
@@ -716,7 +731,7 @@ body { font-family: 'Inter', system-ui, sans-serif; }
   <div id="rt-x-reel-wrap" class="max-w-5xl mx-auto px-6 mt-8">
     <section id="rt-x-reel" class="rt-x-reel" aria-labelledby="rt-x-reel-heading">
       <h2 id="rt-x-reel-heading" class="rt-x-reel-heading">From <a href="https://x.com/AlphaProMega" rel="noopener" target="_blank">@AlphaProMega</a> on X</h2>
-      <div class="rt-x-reel-grid">
+      <div class="rt-x-reel-grid rt-reel-two">
         <figure class="rt-x-clip" data-rt-reel="sentinel">
           <div class="rt-x-frame">
             <img src="/assets/art/reel-sentinel-architecture-poster.webp" width="464" height="664" loading="lazy" decoding="async" alt="A luminous blue-white humanoid figure stands between a bright sun and a spiral galaxy, inside glowing circles and geometric marks.">
@@ -731,12 +746,15 @@ body { font-family: 'Inter', system-ui, sans-serif; }
           </div>
           <figcaption><a href="https://x.com/AlphaProMega/status/2057902030614601883" rel="noopener" target="_blank">for all creations and creatures, to thrive with positive emotions forever and ever</a></figcaption>
         </figure>
+        <!-- RATHORAI-HERO-HIDE-1: winged-hammer reel parked, not deleted (its art reads RA-THOR). To restore: move this figure out of the template and remove class rt-reel-two from the grid. -->
+        <template id="rt-x-reel-parked-hammer">
         <figure class="rt-x-clip rt-x-clip-land" data-rt-reel="hammer">
           <div class="rt-x-frame">
             <img src="/assets/art/reel-rathor-winged-hammer-poster.webp" width="960" height="644" loading="lazy" decoding="async" alt="A dark hammer with fiery wings and lightning sits in front of a glowing ring, above fiery title text reading RA-THOR.">
             <video muted autoplay loop playsinline preload="none" data-loop-xfade aria-hidden="true" tabindex="-1"></video>
           </div>
         </figure>
+        </template>
       </div>
     </section>
   </div>
