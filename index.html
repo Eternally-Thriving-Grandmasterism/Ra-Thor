@@ -77,13 +77,23 @@ body { font-family: 'Inter', system-ui, sans-serif; }
     @media (prefers-reduced-motion: reduce) {
       .golden-star, .card-hover, .lightning-icon, details[open] .lightning-icon { animation: none !important; transition: none !important; }
     }
-    /* HERO-VIDEO-2: Thunder Stand poster is 640×954 and the clip is 784×1168, both about 2:3. Other pages keep landscape heroes. */
+    /* HERO-FIT-GROK-CREDIT-1 (Dec 7, Mate: "Have the still, then animate video when loaded"):
+       the hero is a stage. The still (640x954 poster) shows first at every width, whole and uncropped
+       (object-fit: contain, centred). The v3 loop is attached by js/home-hero.js and fades in over the
+       still only once it can play through; on error, a slow load or reduced motion the still stays.
+       When the stage is wider than the 784:1168 art, the sides show a soft blurred copy of the same
+       poster under a deep royal purple and gold wash, so there are no letterbox bars. Media files unchanged. */
     figure.rt-art-hero.rt-art-hero-rathor {
       position: relative;
-      /* HERO-SIZE-1: was a 72vw, 16.5rem cap (264px) that left wide empty margins. Now 90vw, capped by 78vh so it never outgrows the screen. */
-      width: min(90vw, 24rem);
-      width: min(90vw, calc(min(78vh, 44rem) * 784 / 1168));
+      box-sizing: border-box;
+      display: block;
+      width: 100%;
       max-width: 100%;
+      aspect-ratio: 784 / 1168;
+      height: auto;
+      max-height: calc(100vh - 300px);
+      max-height: calc(100svh - 300px);
+      min-height: 15rem;
       margin: 0.35rem auto 1.15rem;
       border-radius: 1.15rem;
       border: 1px solid var(--rt-line);
@@ -93,84 +103,115 @@ body { font-family: 'Inter', system-ui, sans-serif; }
         0 0 34px rgba(212, 168, 60, 0.32),
         0 18px 40px -18px rgba(0, 0, 0, 0.62);
       overflow: hidden;
+      isolation: isolate;
+      container-type: size;
+      container-name: rthero;
       line-height: 0;
     }
+    figure.rt-art-hero.rt-art-hero-rathor::before {
+      content: "";
+      position: absolute;
+      inset: -8%;
+      z-index: 0;
+      background: url('/assets/art/rathorai-hero-v3-loop-poster.jpg') center / cover no-repeat;
+      filter: blur(22px) saturate(1.25) brightness(0.9);
+      transform: scale(1.1);
+      pointer-events: none;
+    }
+    figure.rt-art-hero.rt-art-hero-rathor::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background:
+        radial-gradient(ellipse 60% 70% at center, rgba(240, 211, 106, 0.10), rgba(240, 211, 106, 0) 70%),
+        linear-gradient(90deg, rgba(30, 15, 58, 0.62), rgba(30, 15, 58, 0.18) 30%, rgba(30, 15, 58, 0.18) 70%, rgba(30, 15, 58, 0.62));
+      pointer-events: none;
+    }
     html[data-theme="light"] figure.rt-art-hero.rt-art-hero-rathor {
-      background: #140f0c;
+      background: #0d0718;
       box-shadow:
         0 0 0 1px rgba(59, 26, 107, 0.45),
         0 0 28px rgba(201, 162, 39, 0.28),
         0 16px 32px -16px rgba(30, 15, 58, 0.38);
     }
     figure.rt-art-hero.rt-art-hero-rathor picture,
-    figure.rt-art-hero.rt-art-hero-rathor img {
+    figure.rt-art-hero.rt-art-hero-rathor img,
+    figure.rt-art-hero.rt-art-hero-rathor video[data-rt-live="1"] {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      z-index: 1;
       display: block;
-      width: 100%;
+      height: 100%;
+      width: auto;
       max-width: 100%;
-      height: auto;
       max-height: none;
       aspect-ratio: 784 / 1168;
+      transform: translateX(-50%);
       object-fit: contain;
       object-position: center center;
-      background: #07060a;
+      background: transparent;
+    }
+    /* Only when the stage is wider than the art: feather the outer 2% of the art's left and right edges (lightning only; the hammer head starts at 2.8% of the width) into the blurred backdrop. */
+    @container rthero (min-aspect-ratio: 820 / 1168) {
+      figure.rt-art-hero.rt-art-hero-rathor img,
+      figure.rt-art-hero.rt-art-hero-rathor video[data-rt-live="1"] {
+        -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 2%, #000 98%, transparent 100%);
+        mask-image: linear-gradient(90deg, transparent 0, #000 2%, #000 98%, transparent 100%);
+      }
     }
     figure.rt-art-hero.rt-art-hero-rathor video {
       display: none;
       pointer-events: none;
-      background: #07060a;
+      background: transparent;
     }
     figure.rt-art-hero.rt-art-hero-rathor video[data-rt-live="1"] {
-      display: block;
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: auto;
-      width: 100%;
-      height: auto;
-      aspect-ratio: 784 / 1168;
-      max-height: none;
-      object-fit: contain;
-      object-position: center center;
+      z-index: 2;
+      opacity: 0;
+      transition: opacity 0.9s ease;
     }
-    @media (min-width: 641px) {
-      figure.rt-art-hero.rt-art-hero-rathor {
-        /* Same width as before. The 2:3 frame now fills the full min(68vh, 40rem) height. */
-        /* HERO-SIZE-1: taller cap (78vh, 52rem) so the frame fills the tablet and zoomed-phone width. */
-        width: min(100%, calc(min(78vh, 52rem) * 640 / 954));
-      }
+    figure.rt-art-hero.rt-art-hero-rathor video[data-rt-live="1"][data-rt-ready="1"] { opacity: 1; }
+    /* Phones, and portrait tablets under 960 px: the stage is the full content width, figure above the RATHOR.AI wordmark
+       (CSS order only, DOM unchanged). Its height leaves about 300 px for the nav and language bar above and the wordmark
+       below, so the wordmark is on screen on load. */
+    @media (max-width: 639.98px), (max-width: 959.98px) and (orientation: portrait) {
+      .rt-home-hero-layout { display: flex; flex-direction: column; }
+      .rt-home-hero-layout > .hero-display { order: 2; }
+      .rt-home-hero-layout > #rt-home-hero { order: 1; margin-top: 0; }
+      .rt-home-hero-layout > #fusion-hero { order: 3; }
     }
-    @media (min-width: 960px) {
+    /* Landscape screens from 640 px, and everything from 960 px: the wordmark and fusion line on the left, the stage on the
+       right (the hammer never sits under the wordmark). */
+    @media (min-width: 640px) and (orientation: landscape), (min-width: 960px) {
       .rt-home-hero-layout {
         display: grid;
-        /* Older portrait width, and at most 40% of this row, so the title keeps its column. */
-        grid-template-columns: minmax(0, 1fr) minmax(0, min(44%, calc(min(78vh, 46rem) * 640 / 954)));
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
         align-items: center;
-        column-gap: 2.25rem;
+        column-gap: 1.5rem;
         row-gap: 0.85rem;
         margin: 0 auto 1.15rem;
       }
-      .rt-home-hero-layout .hero-display {
-        grid-column: 1;
-        grid-row: 1;
-        align-self: end;
-        margin-bottom: 0;
-      }
-      .rt-home-hero-layout figure.rt-art-hero.rt-art-hero-rathor {
+      .rt-home-hero-layout > .hero-display { grid-column: 1; grid-row: 1; align-self: end; margin-bottom: 0; }
+      .rt-home-hero-layout > #fusion-hero { grid-column: 1; grid-row: 2; align-self: start; margin-bottom: 0; }
+      .rt-home-hero-layout > #rt-home-hero {
         grid-column: 2;
         grid-row: 1 / span 3;
         align-self: center;
-        justify-self: end;
-        width: 100%;
-        max-width: 100%;
-        min-width: 0;
+        justify-self: stretch;
         margin: 0;
+        max-height: min(calc(100vh - 180px), 60rem);
+        max-height: min(calc(100svh - 180px), 60rem);
       }
-      .rt-home-hero-layout #fusion-hero {
-        grid-column: 1;
-        grid-row: 2;
-        align-self: start;
-        margin-bottom: 0;
+    }
+    /* 1280 px and up: the hero row may run wider than the 64rem page column, so the stage can grow on large screens. */
+    @media (min-width: 1280px) {
+      .rt-home-hero-layout {
+        width: min(calc(100vw - 4rem), 84rem);
+        margin-left: calc((100% - min(calc(100vw - 4rem), 84rem)) / 2);
+        margin-right: calc((100% - min(calc(100vw - 4rem), 84rem)) / 2);
+        column-gap: 2.5rem;
       }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -180,41 +221,6 @@ body { font-family: 'Inter', system-ui, sans-serif; }
 .rt-grok-credit { display:block; box-sizing:border-box; width:100%; margin:0; padding:0.45rem 0.6rem 0.5rem; text-align:center; font-size:0.72rem; line-height:1.2; letter-spacing:0.14em; color:rgba(226,196,122,0.82); background:linear-gradient(180deg, rgba(7,6,10,0.0), rgba(7,6,10,0.55)); font-family:inherit; }
     .rt-grok-credit-footer { width:auto; margin-top:1.5rem; padding:0; background:none; }
     html[data-theme="light"] .rt-site-footer .rt-grok-credit-footer { color: var(--rt-gold-deep) !important; }
-    /* RATHORAI-HERO-V3-1 (Hands AMEND, Dec 7): below 960 px the stacked hero put the hammer head under the RATHOR.AI wordmark.
-       Under 640 px the figure is shown above the wordmark; from 640 to 959 px the wordmark and the figure sit side by side, as at desktop widths.
-       CSS order and grid only; the DOM order is unchanged. */
-    @media (max-width: 639.98px) {
-      .rt-home-hero-layout { display: flex; flex-direction: column; }
-      .rt-home-hero-layout > .hero-display { order: 2; }
-      .rt-home-hero-layout > #rt-home-hero { order: 1; margin-top: 0; }
-      .rt-home-hero-layout > #fusion-hero { order: 3; }
-      /* Hands (Dec 7): cap the art at about 55vh, and lower on short phones (the nav and language bar above take about 220px), so the RATHOR.AI wordmark is on screen on load.
-         Width follows the 784:1168 art, so the art stays whole and uncropped.
-         Legal Mate (Dec 7): the credit stays inside the bordered frame as its own strip along the bottom edge, so the frame line runs between it and the wordmark. */
-      .rt-home-hero-layout > #rt-home-hero {
-        width: min(90vw, calc(min(55vh, 100vh - 330px) * 784 / 1168));
-        width: min(90vw, calc(min(55svh, 100svh - 330px) * 784 / 1168));
-      }
-    }
-    @media (min-width: 640px) and (max-width: 959.98px) {
-      .rt-home-hero-layout {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-        align-items: center;
-        column-gap: 1.25rem;
-        margin: 0 auto 1.15rem;
-      }
-      .rt-home-hero-layout > .hero-display { grid-column: 1; grid-row: 1; align-self: end; margin-bottom: 0; }
-      .rt-home-hero-layout > #fusion-hero { grid-column: 1; grid-row: 2; align-self: start; margin-bottom: 0; }
-      .rt-home-hero-layout > #rt-home-hero {
-        grid-column: 2;
-        grid-row: 1 / span 3;
-        justify-self: end;
-        width: 100%;
-        max-width: 100%;
-        margin: 0;
-      }
-    }
     /* RATHORAI-HERO-HIDE-1: a two-reel grid (the winged-hammer reel stays parked). RATHORAI-HERO-V3-1: the bolt-only hero layout is gone; the canon v3 figure is live. */
     @media (min-width: 960px) {
       .rt-x-reel-grid.rt-reel-two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 40rem; margin-left: auto; margin-right: auto; }
