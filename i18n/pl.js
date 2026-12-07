@@ -433,7 +433,7 @@ window.translations["pl"] = {
   "launchStudyXTitle": "Rathor.ai na X",
   "launchSubtitle": "Czat · Odłamek · Kuźnia · karty badawcze",
   "licenceTitle": "Rathor.ai Commercial Licence",
-  "licenceLead": "Proste podsumowanie użycia organizacyjnego i przypadków komercyjnych z LICENSE §2 przy korzystaniu z Ra-Thor lub Rathor.ai.",
+  "licenceLead": "Proste podsumowanie użycia organizacyjnego i przypadków komercyjnych z LICENSE §2 przy korzystaniu z Rathor.ai.",
   "licenceUpdated": "Ostatnia aktualizacja: 2026-10-17 · Workspace 14.15.6",
   "licenceWhoTitle": "Kto potrzebuje licencji",
   "licenceWhoBody": "Potrzebujesz Rathor.ai Commercial Licence, jeśli jesteś organizacją korzystającą z Rathor.ai, lub jeśli sprzedajesz to, fork, wrapper lub instancję hostowaną, hostujesz Oprogramowanie dla zysku, włączasz to do płatnego produktu lub prowadzisz publiczny hosting wieloosobowy na dużą skalę w celu uzyskania przychodu lub z reklam — na dowolnym modelu AI; np. Grok, Claude, ChatGPT lub innych. To tylko przykłady; żaden dostawca nie jest naszym partnerem, osobą rekomendującą ani podmiotem powiązanym. Użytek osobisty, edukacyjny, badawczy lub twórczy niekomercyjny pozostaje bezpłatny w AG-SML v1.2 bez przychodu.",

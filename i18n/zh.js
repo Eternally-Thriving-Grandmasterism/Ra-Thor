@@ -433,7 +433,7 @@ window.translations["zh"] = {
   "launchStudyXTitle": "X 上的 Rathor.ai",
   "launchSubtitle": "聊天 · 碎片 · 锻炉 · 研究卡片",
   "licenceTitle": "Rathor.ai Commercial Licence",
-  "licenceLead": "使用 Ra-Thor 或 Rathor.ai 时，关于组织使用及 LICENSE §2 所列商业用途的简明摘要。",
+  "licenceLead": "使用 Rathor.ai 时，关于组织使用及 LICENSE §2 所列商业用途的简明摘要。",
   "licenceUpdated": "最后更新：2026-10-17 · Workspace 14.15.6",
   "licenceWhoTitle": "谁需要",
   "licenceWhoBody": "若您是使用 Rathor.ai 的组织，或出售它、其分支、封装或托管实例、为盈利托管该软件、将其捆绑进付费产品，或为收入或广告运营其大规模公开多人托管，则需要 Rathor.ai Commercial Licence — 无论运行何种 AI 模型，例如 Grok、Claude、ChatGPT 等。这些名称仅为示例；任何厂商均非我们的合作伙伴、背书方或关联方。个人、教育、研究或非商业创作用途在无营收时仍可在 AG-SML v1.2 下免费使用。",

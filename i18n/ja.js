@@ -433,7 +433,7 @@ window.translations["ja"] = {
   "launchStudyXTitle": "X 上の Rathor.ai",
   "launchSubtitle": "チャット · シャード · 鍛造 · 研究カード",
   "licenceTitle": "Rathor.ai Commercial Licence",
-  "licenceLead": "Ra-Thor または Rathor.ai の利用における組織利用および LICENSE §2 に列挙される商業利用についてのわかりやすい概要です。",
+  "licenceLead": "Rathor.ai の利用における組織利用および LICENSE §2 に列挙される商業利用についてのわかりやすい概要です。",
   "licenceUpdated": "最終更新: 2026-10-17 · Workspace 14.15.6",
   "licenceWhoTitle": "必要な方",
   "licenceWhoBody": "Rathor.ai を利用する組織である場合、またはそれ・フォーク・ラッパー・ホスト型インスタンスを販売する場合、利益目的でソフトウェアをホスティングする場合、有料製品に同梱する場合、収益や広告のために大規模な公開マルチプレイヤーホスティングを運用する場合は Rathor.ai Commercial Licence が必要です — どの AI モデル（例: Grok、Claude、ChatGPT など）で動かす場合でも。これらの名称は例示のみで、いかなるベンダーも当社のパートナー・推奨者・関連会社ではありません。個人・教育・研究・非商用の創作目的の利用は、収益がない場合 AG-SML v1.2 の下で無料のままです。",

@@ -433,7 +433,7 @@ window.translations["id"] = {
   "launchStudyXTitle": "Rathor.ai di X",
   "launchSubtitle": "Obrolan · Pecahan · Tempa · kartu riset",
   "licenceTitle": "Rathor.ai Commercial Licence",
-  "licenceLead": "Ringkasan sederhana untuk penggunaan organisasi dan pemakaian komersial yang tercantum di LICENSE §2 saat memakai Ra-Thor atau Rathor.ai.",
+  "licenceLead": "Ringkasan sederhana untuk penggunaan organisasi dan pemakaian komersial yang tercantum di LICENSE §2 saat memakai Rathor.ai.",
   "licenceUpdated": "Terakhir diperbarui: 2026-10-17 · Workspace 14.15.6",
   "licenceWhoTitle": "Siapa yang membutuhkan",
   "licenceWhoBody": "Anda membutuhkan Rathor.ai Commercial Licence jika Anda organisasi yang memakai Rathor.ai, atau jika Anda menjualnya, fork, wrapper, atau instansi yang di-host, menghosting Perangkat Lunak untuk profit, memasukkannya ke produk berbayar, atau menjalankan hosting multipemain publik berskala besar untuk pendapatan atau iklan — dengan model AI apa pun yang Anda jalankan; misalnya Grok, Claude, ChatGPT, atau lainnya. Nama-nama itu hanya contoh; tidak ada vendor yang menjadi mitra, pendukung, atau afiliasi kami. Penggunaan untuk pekerjaan pribadi, pendidikan, riset, atau kreatif non-komersial tetap gratis di bawah AG-SML v1.2 tanpa pendapatan.",

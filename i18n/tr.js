@@ -433,7 +433,7 @@ window.translations["tr"] = {
   "launchStudyXTitle": "X üzerinde Rathor.ai",
   "launchSubtitle": "Sohbet · Parça · Ocak · araştırma kartları",
   "licenceTitle": "Rathor.ai Commercial Licence",
-  "licenceLead": "Ra-Thor veya Rathor.ai kullanımında kuruluş kullanımı ve LICENSE §2’de listelenen ticari kullanımlar için sade bir özet.",
+  "licenceLead": "Rathor.ai kullanımında kuruluş kullanımı ve LICENSE §2’de listelenen ticari kullanımlar için sade bir özet.",
   "licenceUpdated": "Son güncelleme: 2026-10-17 · Workspace 14.15.6",
   "licenceWhoTitle": "Kimlerin ihtiyacı var",
   "licenceWhoBody": "Rathor.ai kullanan bir kuruluş olmanız, onu veya bir fork, wrapper veya barındırılan örneği satmanız, Yazılımı kâr için barındırmanız, ücretli bir ürüne dahil etmeniz veya gelir veya reklam için büyük ölçekli herkese açık çok oyunculu barındırma işletmeniz durumunda Rathor.ai Commercial Licence gerekir — hangi yapay zekâ modelini kullanırsanız kullanın; örneğin Grok, Claude, ChatGPT veya diğerleri. Bu adlar yalnızca örnektir; hiçbir satıcı ortak, destekçi veya bağlı kuruluşumuz değildir. Kişisel, eğitim, araştırma veya ticari olmayan yaratıcı iş için kullanım, gelir olmadan AG-SML v1.2 altında ücretsiz kalır.",
