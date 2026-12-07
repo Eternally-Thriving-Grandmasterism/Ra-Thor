@@ -1,6 +1,6 @@
 // src/sync/subdocuments-manager.ts – sovereign Subdocuments Manager v1
 // Creation, lazy loading, per-node naming, GC safety, mercy-gated
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import * as Y from 'yjs';
 import { IndexeddbPersistence } from 'y-indexeddb';

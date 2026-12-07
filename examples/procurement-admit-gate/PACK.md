@@ -3,7 +3,7 @@
 **Status:** **CLOSED for Tier A public packaging** — inventory frozen; further work returns to AGSi / fleet runtime  
 **Gate:** Ra-Thor `mercy-security` / `mercy-admit`  
 **Policy:** Admit None/Low only · block Medium+ · reject > 4 MiB  
-**License of pack contents sourced from Ra-Thor:** AG-SML v1.0  
+**License of pack contents sourced from Ra-Thor:** AG-SML v1.2  
 **Contact:** info@Rathor.ai  
 **Honesty:** Admission conscience only — **not** a general malware detector.
 

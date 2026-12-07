@@ -9,7 +9,7 @@
 //! Theoretical anchors: Perkins & Salomon (low-road / high-road),
 //! identical elements, schema theory, metacognitive scaffolding.
 //!
-//! AG-SML v1.0 | TOLC 8 Living Mercy Gates | Contact: info@Rathor.ai
+//! AG-SML v1.2 | TOLC 8 Living Mercy Gates | Contact: info@Rathor.ai
 
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;

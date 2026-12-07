@@ -3,7 +3,7 @@
 // CryptoSystemAdapter — Blockchain / Crypto organ for the ONE Organism
 // Implements RaThorSystemAdapter (Omnimasterpiece Integration Spec v14)
 //
-// AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+// AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 // PATSAGi Councils: Fractal + Valence-native crypto organ approved.
 //
 // This adapter makes a new blockchain/crypto system a first-class living organ

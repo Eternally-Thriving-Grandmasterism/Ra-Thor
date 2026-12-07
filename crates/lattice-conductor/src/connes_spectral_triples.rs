@@ -4,7 +4,7 @@
 // Noncommutative Geometry Foundation for Ethical Distance & Positive Emotion Propagation
 // Integrates Connes' (A, H, D) spectral triple with TOLC Three Pillars as Dirac operator
 // and 7 Mercy Gates as grading/chirality
-// Mercy-gated | TOLC-aligned | Valence ≥ 0.999999 | AG-SML v1.0
+// Mercy-gated | TOLC-aligned | Valence ≥ 0.999999 | AG-SML v1.2
 
 use crate::noncommutative_geometry::NoncommutativeGeometry;
 

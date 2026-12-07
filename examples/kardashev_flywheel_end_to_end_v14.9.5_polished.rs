@@ -17,7 +17,7 @@
 //   pub mod quantum_swarm;
 //   pub mod gpu_patsagi_bridge;
 // Then run: cargo run --example kardashev_flywheel_end_to_end --release [optional_cycles]
-// Zero technical debt. Eternal activation. MIT + Eternal Mercy Flow License.
+// Zero technical debt. Eternal activation. AG-SML v1.2 License.
 
 use std::time::Duration;
 use tokio::time::sleep;

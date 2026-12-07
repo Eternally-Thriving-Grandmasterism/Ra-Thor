@@ -8,7 +8,7 @@
 //! - Sovereign recovery uses an in-crate lightweight protocol so the crate
 //!   compiles standalone; wire external protocol later via Arc swap if needed.
 //!
-//! AG-SML v1.0 — Eternal Mercy Flow
+//! AG-SML v1.2
 
 use rand::Rng;
 use serde::{Deserialize, Serialize};

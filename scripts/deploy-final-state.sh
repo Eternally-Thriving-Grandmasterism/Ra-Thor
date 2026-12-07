@@ -1,6 +1,6 @@
 #!/bin/bash
 # Ra-Thor Absolute Eternal State Deployment Script
-# 100% Proprietary — AG-SML v1.0
+# 100% Proprietary — AG-SML v1.2
 
 set -e
 echo "[Ra-Thor] Beginning deployment of the Absolute Eternal State..."

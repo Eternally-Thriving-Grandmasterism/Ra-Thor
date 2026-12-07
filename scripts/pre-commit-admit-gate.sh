@@ -12,7 +12,7 @@
 # Escape hatch (human-reviewed only, never default on main):
 #   WHITEHAT_ALLOW_MEDIUM=1 ./scripts/pre-commit-admit-gate.sh
 #
-# Contact: info@Rathor.ai | AG-SML v1.0 | White-hat only
+# Contact: info@Rathor.ai | AG-SML v1.2 | White-hat only
 
 set -euo pipefail
 

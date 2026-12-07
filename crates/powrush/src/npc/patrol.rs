@@ -1,6 +1,6 @@
 //! crates/powrush/src/npc/patrol.rs
 //! Patrol State Machine + Path Following for v15 hybrid NPC AI
-//! Production-grade stateful PatrolManager | Dynamic path + blackboard integration | AG-SML v1.0
+//! Production-grade stateful PatrolManager | Dynamic path + blackboard integration | AG-SML v1.2
 
 use super::blackboard::NpcBlackboard;
 use nalgebra::Vector2;

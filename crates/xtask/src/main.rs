@@ -8,7 +8,7 @@
 // - Structured JSON output for CI consumption
 // - Fast, deterministic, mercy-gated
 //
-// AG-SML v1.0 | Mercy-gated | ONE Organism aligned
+// AG-SML v1.2 | Mercy-gated | ONE Organism aligned
 
 use clap::{Parser, Subcommand};
 use quantum_swarm_orchestrator::types::EpigeneticBlessing;

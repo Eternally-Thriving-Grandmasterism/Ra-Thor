@@ -3,7 +3,7 @@
 //! Path-depends on `reality-thriving-transfer` for scores + GPU telemetry stub.
 //! Phase C: deliberate from Powrush single-session or batch JSON.
 //!
-//! AG-SML v1.0 | TOLC 8 Living Mercy Gates
+//! AG-SML v1.2 | TOLC 8 Living Mercy Gates
 //! Contact: info@Rathor.ai
 
 use reality_thriving_transfer::{

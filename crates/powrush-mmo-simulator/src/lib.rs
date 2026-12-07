@@ -7,7 +7,7 @@
 //! This crate is not the Powrush-MMO game and not the browser client.
 //!
 //! Contact: info@Rathor.ai
-//! AG-SML v1.0 — Autonomicity Games Sovereign Mercy License.
+//! AG-SML v1.2 — Autonomicity Games Sovereign Mercy License.
 
 pub mod gate_logic;
 pub mod mercy_geometry;

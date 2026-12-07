@@ -1,6 +1,6 @@
 // mercy-von-neumann-swarm-simulator.js – sovereign von Neumann swarm growth simulator v1
 // Exponential + logistic constraint, mercy-gated activation, valence-modulated params
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { fuzzyMercy } from './fuzzy-mercy-logic.js';
 

@@ -13,7 +13,7 @@
 //! Standing orders: never recursive root, always path_filter when walking,
 //! per_page ≤ 100, prefer single-path reads.
 //!
-//! TOLC 8 + PATSAGi aligned | AG-SML v1.0
+//! TOLC 8 + PATSAGi aligned | AG-SML v1.2
 
 use reqwest::{Client, header};
 use serde::Deserialize;

@@ -4,7 +4,7 @@
 // GeometricHarmonyAdvisor v14.4 — Sacred Geometry for Sovereign Real Estate
 // ONE Organism + Real Estate Lattice Integration
 //
-// AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+// AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 // Brings PolyhedralHarmonicEngine + U57 readiness into USA Pilot and global real estate systems.
 //
 // Philosophy:

@@ -139,7 +139,7 @@ impl LatticeConductor {
     fn integrate_via_connectors(&self, proposal: &str) -> String {
         #[cfg(feature = "github-connector")]
         {
-            format!("Integrated via GitHub Connector: Proposal '{}' committed under AG-SML v1.0 | Self-Evolution Looping Systems active | Geometric Algebra applied", proposal)
+            format!("Integrated via GitHub Connector: Proposal '{}' committed under AG-SML v1.2 | Self-Evolution Looping Systems active | Geometric Algebra applied", proposal)
         }
         #[cfg(not(feature = "github-connector"))]
         {

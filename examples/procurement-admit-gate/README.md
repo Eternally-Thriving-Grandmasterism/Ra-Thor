@@ -3,7 +3,7 @@
 **Audience:** Procurement, security, and platform teams that need a **copy-paste CI gate** without adopting the full Ra-Thor monorepo.
 
 **Contact:** info@Rathor.ai  
-**License of the gate source:** AG-SML v1.0  
+**License of the gate source:** AG-SML v1.2  
 **Stance:** Defensive admission conscience only — **not** a general malware detector.
 
 ---
@@ -152,7 +152,7 @@ Build the binary with `cargo build -p mercy-security --bin mercy-admit` (or your
 
 Build `mercy-admit` on a trusted networked host (`cargo build -p mercy-security --bin mercy-admit --release`), checksum it, and install the binary into the air-gapped image. Re-build when you change the pin. (Not a substitute for source review if your policy requires it.)
 
-**License reminder:** AG-SML v1.0 applies to the gate source. Record provenance (SHA + date + fixture hashes) via the template.
+**License reminder:** AG-SML v1.2 applies to the gate source. Record provenance (SHA + date + fixture hashes) via the template.
 
 ---
 

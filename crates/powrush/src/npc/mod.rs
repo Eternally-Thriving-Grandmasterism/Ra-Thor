@@ -1,7 +1,7 @@
 //! crates/powrush/src/npc/mod.rs
 //! v15 Hybrid NPC AI System
 //! Blackboard + Consideration + Utility + Spatial + Relationship + Dialogue + Epigenetic
-//! Mercy as first-class architectural principle | ONE Organism aligned | AG-SML v1.0
+//! Mercy as first-class architectural principle | ONE Organism aligned | AG-SML v1.2
 
 // === Core Data Layer ===
 pub mod blackboard;

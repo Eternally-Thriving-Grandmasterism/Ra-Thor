@@ -5,7 +5,7 @@
 //!   --subject RG --adapter item --items docs/archive/root-dirs/research/science/agsi-eval/slice_b/wrap_items.json --log PATH
 //!   --subject G   # NOT_BOUND
 //!
-//! Contact: info@Rathor.ai | AG-SML v1.0
+//! Contact: info@Rathor.ai | AG-SML v1.2
 
 use std::collections::HashMap;
 use std::env;

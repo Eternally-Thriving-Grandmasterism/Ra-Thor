@@ -4,7 +4,7 @@
 //! Same soft (0.55) and strict (0.72) floors as telemetry valence.
 //! Does **not** alter Cosmic Tick state (quiet-hold compliant).
 //!
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 use serde::{Deserialize, Serialize};
 

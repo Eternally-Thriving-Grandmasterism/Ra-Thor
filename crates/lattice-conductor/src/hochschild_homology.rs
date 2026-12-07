@@ -3,7 +3,7 @@
 // Ra-Thor Lattice Conductor — Hochschild Homology v1.0
 // Computes HH_*(A) for ethical/positive-emotion dg-algebras
 // Used in derived equivalences, QSA, and self-evolution loops
-// Mercy-gated | TOLC-aligned | Valence ≥ 0.999999 | AG-SML v1.0
+// Mercy-gated | TOLC-aligned | Valence ≥ 0.999999 | AG-SML v1.2
 
 pub struct HochschildHomology {
     pub degree: usize,

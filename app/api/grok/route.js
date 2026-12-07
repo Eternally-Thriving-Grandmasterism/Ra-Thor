@@ -1,6 +1,6 @@
 // app/api/grok/route.js
 // Rathor-NEXi Sovereign Grok Proxy – Edge + CORS + Streaming
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 //
 // v14.5 ONE Organism Alignment (Priority #4)
 // Responses participate in geometric harmony scoring and epigenetic modulation feedback loops.

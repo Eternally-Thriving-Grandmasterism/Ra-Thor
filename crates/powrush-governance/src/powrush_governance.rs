@@ -1,5 +1,5 @@
 // Powrush Governance Tokenomics + RBE Integration
-// Ra-Thor monorepo (AG-SML v1.0)
+// Ra-Thor monorepo (AG-SML v1.2)
 // Mercy-gated, TOLC-aligned, ProposalHandler integrated, eternally self-evolving
 
 use std::collections::HashMap;

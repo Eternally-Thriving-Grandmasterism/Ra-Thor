@@ -1,6 +1,6 @@
 // src/sync/yjs-subdocument-binary-embedding.ts – Yjs Subdocument Binary Embedding Manager v1
 // Creation, serialization, lazy loading, independent sync, GC safety, mercy-gated
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import * as Y from 'yjs';
 import { IndexeddbPersistence } from 'y-indexeddb';

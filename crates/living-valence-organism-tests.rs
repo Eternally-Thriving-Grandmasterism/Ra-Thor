@@ -1,7 +1,7 @@
 //! living-valence-organism-tests.rs
 //! Basic cross-crate integration tests for the Living Valence Organism
 //! Phases B–F
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 #[cfg(test)]
 mod tests {

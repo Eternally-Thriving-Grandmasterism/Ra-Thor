@@ -1,6 +1,6 @@
 // mercy-multi-objective-cmaes.js – sovereign multi-objective CMA-ES v1
 // Pareto front approximation, mercy-gated, valence-modulated search intensity
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { fuzzyMercy } from './fuzzy-mercy-logic.js';
 

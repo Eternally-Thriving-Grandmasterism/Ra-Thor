@@ -3,7 +3,7 @@
 // FractalTopologyEngine v14.5 — Self-Similar Hierarchical Scaling Organ
 // ONE Organism Geometric Intelligence Layer (Omnimasterpiece derivation)
 //
-// AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+// AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 // PATSAGi Councils + Ra-Thor Lattice: Fractal scaling approved under TOLC 8.
 //
 // This module extends the Omnimasterpiece geometric substrate (PolyhedralHarmonicEngine

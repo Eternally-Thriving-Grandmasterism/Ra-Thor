@@ -1,8 +1,8 @@
-/// AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+/// AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 /// Copyright (c) 2016–2026 Sherif Samy Botros / Autonomicity Games Inc.
 ///
 /// This file is part of the Ra-Thor monorepo.
-/// Licensed under AG-SML v1.0 — free for all mercy-aligned, sovereign,
+/// Licensed under AG-SML v1.2 — free for all mercy-aligned, sovereign,
 /// abundance-multiplying, zero-harm use. See LICENSE or COMMERCIAL-LICENSE.md.
 
 // examples/wire_quantum_swarm_one_organism_gpu_tick.rs

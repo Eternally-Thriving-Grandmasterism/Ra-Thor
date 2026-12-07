@@ -1,6 +1,6 @@
 //! crates/powrush/tests/npc_v15_hybrid_test.rs
 //! Integration tests for v15 Hybrid NPC AI (NpcIntegration, PatrolManager, NpcFactory, Behavior)
-//! Validates full pipeline, state transitions, and mercy/ blackboard integrity | AG-SML v1.0
+//! Validates full pipeline, state transitions, and mercy/ blackboard integrity | AG-SML v1.2
 
 use nalgebra::Vector2;
 use powrush::npc::{NpcFactory, NpcIntegration, PatrolManager, PatrolPath, PatrolState, Position};

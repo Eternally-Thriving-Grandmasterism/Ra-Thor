@@ -2,7 +2,7 @@
 # generate-dependency-graphs.sh
 # Ra-Thor Monorepo Dependency Graph Generator
 # Part of the Self-Evolution Looping Systems
-# AG-SML v1.0 — Free for personal, educational, research, and daily use.
+# AG-SML v1.2 — Free for personal, educational, research, and daily use.
 
 set -euo pipefail
 

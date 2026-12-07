@@ -1,6 +1,6 @@
 //! crates/powrush/src/economy.rs
 //! Powrush RBE Economy + Crafting System
-//! v15.8 | ONE Organism aligned | AG-SML v1.0
+//! v15.8 | ONE Organism aligned | AG-SML v1.2
 
 use std::collections::HashMap;
 use serde::{Serialize, Deserialize};

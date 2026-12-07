@@ -1,6 +1,6 @@
 //! Ra-Thor™ Real-Time Alchemical Telemetry Dashboard
 //! Professional monitoring for the Lattice Alchemical Evolution Protocol
-//! 100% Proprietary — AG-SML v1.0
+//! 100% Proprietary — AG-SML v1.2
 
 use crate::self_evolution::lattice_alchemical_evolution::LatticeAlchemicalEvolution;
 use std::io::{self, Write};

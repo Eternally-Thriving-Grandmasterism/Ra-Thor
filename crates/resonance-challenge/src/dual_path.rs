@@ -1,7 +1,7 @@
 //! dual_path.rs
 //! Human sensory vs AI structured expressions of the same resonance challenge
 //! Phase D — Living Valence Organism
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 use crate::ResonanceChallenge;
 use serde::{Deserialize, Serialize};

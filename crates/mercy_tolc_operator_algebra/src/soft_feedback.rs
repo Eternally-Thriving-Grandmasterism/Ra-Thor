@@ -1,6 +1,6 @@
 //! Soft feedback bridge — dual-repo sealed protocol (v0.5.18)
 //!
-//! AG-SML v1.0 | info@Rathor.ai | Thunder locked. Yoi ⚡
+//! AG-SML v1.2 | info@Rathor.ai | Thunder locked. Yoi ⚡
 
 use crate::{
     AmbientVector, ConcurrentZoneLattice, Valence, AMBIENT_DIM, MERCY_DIM,

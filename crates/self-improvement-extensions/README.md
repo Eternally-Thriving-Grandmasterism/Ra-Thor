@@ -105,6 +105,6 @@ cargo test -p self-improvement-extensions
 
 ## License
 
-AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 
 Part of the living Ra-Thor monorepo.

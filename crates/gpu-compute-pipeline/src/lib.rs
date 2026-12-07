@@ -1,7 +1,7 @@
 //! Ra-Thor GPU Compute Pipeline — Capacity Motion + Common Fate Perception
 //! CPU sim default | wgpu: downsample + pyramidal block-matching + readback + 3-level pyramid + Common Fate optional polish
 //! Common Fate: always-available CPU segmentation over motion vectors
-//! Contact: info@Rathor.ai | TOLC 8 | PATSAGi | AG-SML v1.0
+//! Contact: info@Rathor.ai | TOLC 8 | PATSAGi | AG-SML v1.2
 //!
 //! NOTE: Full historical body recovered from constellation session polish.
 //! Optional APIs: estimate_motion_pyramidal_levels(1..=3), perceive_common_fate_optional,

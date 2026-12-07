@@ -9,7 +9,7 @@
 //!   POST /heal          { "name": "...", "id": 1, "mercy": 0.9 }
 //!   POST /participant   { "name": "...", "id": 2, "coherence": 0.95 }
 //!
-//! AG-SML v1.0 | TOLC 8 | Thunder locked in.
+//! AG-SML v1.2 | TOLC 8 | Thunder locked in.
 
 use axum::{
     extract::State,

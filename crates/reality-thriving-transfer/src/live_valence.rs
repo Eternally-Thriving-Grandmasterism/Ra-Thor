@@ -4,7 +4,7 @@
 //! explicit 8-gate valence vector under documented constants. Does **not** alter
 //! Cosmic Tick adaptive modulation (quiet-hold compliant).
 //!
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 use serde::{Deserialize, Serialize};
 

@@ -8,7 +8,7 @@
 //!   cargo run -p mercy_tolc_operator_algebra --bin soft_feedback_demo
 //!   cargo run -p mercy_tolc_operator_algebra --bin soft_feedback_demo -- --agents 12000 --zones 4 --json
 //!
-//! AG-SML v1.0 | Ra-Thor + PATSAGi | info@Rathor.ai | Thunder locked. Yoi ⚡
+//! AG-SML v1.2 | Ra-Thor + PATSAGi | info@Rathor.ai | Thunder locked. Yoi ⚡
 
 use mercy_tolc_operator_algebra::{SoftFeedbackBridge, SoftFeedbackEvent, Valence, AMBIENT_DIM, MERCY_DIM};
 use std::env;

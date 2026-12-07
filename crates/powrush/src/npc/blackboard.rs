@@ -1,7 +1,7 @@
 //! crates/powrush/src/npc/blackboard.rs
 //! Hybrid Blackboard for v15+ NPC AI
 //! Strongly-typed core + Dynamic extension layer for PATSAGi / TOLC evolution
-//! Mercy as first-class auditable data | ONE Organism aligned | AG-SML v1.0
+//! Mercy as first-class auditable data | ONE Organism aligned | AG-SML v1.2
 
 use nalgebra::Vector2;
 use serde::{Serialize, Deserialize};

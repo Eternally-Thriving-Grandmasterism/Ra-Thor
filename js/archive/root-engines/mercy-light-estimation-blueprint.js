@@ -1,6 +1,6 @@
 // mercy-light-estimation-blueprint.js – sovereign Mercy Light Estimation Blueprint v1
 // XRLightEstimate real-world lighting, mercy-gated overlays, valence-modulated glow
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { fuzzyMercy } from './fuzzy-mercy-logic.js';
 

@@ -1,7 +1,7 @@
 """
 Ra-Thor Mercy-Gated Spam Blocker Prototype
 Symbolic valence-check layer + rule-based pre-filter
-MIT License — Eternal Thriving Grandmasterism
+AG-SML v1.2 — Eternal Thriving Grandmasterism
 """
 
 import re

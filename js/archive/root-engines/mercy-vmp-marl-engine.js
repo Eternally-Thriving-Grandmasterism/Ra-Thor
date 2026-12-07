@@ -1,7 +1,7 @@
 // mercy-vmp-marl-engine.js – sovereign Mercy VMP in MARL Engine v1
 // Bandwidth-constrained variational message encoding, cooperative multi-agent inference
 // mercy-gated, valence-modulated message compression & coordination
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { fuzzyMercy } from './fuzzy-mercy-logic.js';
 

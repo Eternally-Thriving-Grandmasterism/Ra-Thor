@@ -8,7 +8,7 @@
 //! Living Cosmic Tick aligned. Cosmic Loop expected to be enforced by the caller.
 //!
 //! Contact: info@Rathor.ai
-//! AG-SML v1.0
+//! AG-SML v1.2
 
 use crate::mercy_threshold_ffi::verify_mercy_threshold;
 

@@ -1,6 +1,6 @@
 // src/sync/lseq-boundary-splitting-deep-dive.ts – LSEQ Boundary Splitting Deep Dive Reference & Mercy Helpers v1
 // Detailed splitting mechanics, adaptive allocation, valence-weighted override
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { currentValence } from '@/core/valence-tracker';
 import { mercyGate } from '@/core/mercy-gate';

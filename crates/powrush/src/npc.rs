@@ -1,6 +1,6 @@
 //! crates/powrush/src/npc.rs
 //! Powrush NPC System — Hybrid AI + Mercy-Gated Behavior
-//! ONE Organism | TOLC 8 Mercy Gates | AG-SML v1.0
+//! ONE Organism | TOLC 8 Mercy Gates | AG-SML v1.2
 
 /*!
 # NPC Module (Stub / Foundation)

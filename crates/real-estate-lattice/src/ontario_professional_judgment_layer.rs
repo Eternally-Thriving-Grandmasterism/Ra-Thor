@@ -21,7 +21,7 @@
 //! design-only, TOLC 8 checks planned (design-only, unverified), PATSAGi-aligned, ONE Organism participant.
 //! Backward compatible.
 //!
-//! AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+//! AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 //! Status: Design-only stub. Not compiled. Not production-ready.
 //! RECO AI guidance: professional judgment under TRESA remains the registrant's
 //! responsibility. This module encodes structural patterns only, not legal advice.

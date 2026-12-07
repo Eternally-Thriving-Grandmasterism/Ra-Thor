@@ -1,7 +1,7 @@
 //! feature_flag.rs
 //! Soft feature-flag control for Symbiotic Membrane
 //! Phase C — Living Valence Organism
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 pub const SYMBIOTIC_MEMBRANE_FLAG: &str = "symbiotic_membrane";
 

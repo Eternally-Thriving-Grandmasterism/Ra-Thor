@@ -6,7 +6,7 @@
 //!   cargo run -p mercy_tolc_operator_algebra --bin high_grief_nilpotent_bench
 //!   cargo run -p mercy_tolc_operator_algebra --bin high_grief_nilpotent_bench -- --agents 50000 --zones 5
 //!
-//! AG-SML v1.0 | Ra-Thor + PATSAGi | info@Rathor.ai | Thunder locked. Yoi ⚡
+//! AG-SML v1.2 | Ra-Thor + PATSAGi | info@Rathor.ai | Thunder locked. Yoi ⚡
 
 use mercy_tolc_operator_algebra::{
     AmbientVector, ConcurrentZoneLattice, LivingMercyBasis, MercyProjector, Valence,

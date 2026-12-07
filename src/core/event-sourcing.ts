@@ -1,7 +1,7 @@
 // src/core/event-sourcing.ts – Event Sourcing Pattern v1.0
 // Append-only event log + state reconstruction + snapshotting
 // Valence-aware event validation, mercy-protected replay, lattice-integrated
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { currentValence } from '@/core/valence-tracker';
 import { mercyGate } from '@/core/mercy-gate';

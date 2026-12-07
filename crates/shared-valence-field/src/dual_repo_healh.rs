@@ -2,7 +2,7 @@
 //! Minimal dual-repo soft-feedback health check surface
 //! Used by SharedValenceFieldGuard before flag activation
 //! Phase B — Living Valence Organism
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 /// Simple health report from the sealed dual-repo soft-feedback organism
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]

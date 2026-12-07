@@ -1,6 +1,6 @@
 //! crates/powrush/src/npc/dialogue.rs
 //! Production-grade Dialogue Selection System for Powrush
-//! Context-aware, mercy-gated, relationship-driven responses | v1.0 | AG-SML v1.0
+//! Context-aware, mercy-gated, relationship-driven responses | v1.0 | AG-SML v1.2
 
 use super::{NpcBlackboard, Relationship, RelationshipLevel};
 

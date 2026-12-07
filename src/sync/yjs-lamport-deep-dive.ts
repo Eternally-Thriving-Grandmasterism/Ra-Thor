@@ -1,6 +1,6 @@
 // src/sync/yjs-lamport-deep-dive.ts – Yjs Lamport Timestamps Deep Dive Reference & Mercy Helpers v1
 // Detailed causal ordering, client ID tie-breaker, valence-weighted semantic override
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { currentValence } from '@/core/valence-tracker';
 import { mercyGate } from '@/core/mercy-gate';

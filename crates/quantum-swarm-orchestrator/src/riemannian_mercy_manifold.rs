@@ -3,7 +3,7 @@
 // RiemannianMercyManifold v14.5 — Curvature-Aware Geometric Transport Layer
 // ONE Organism Geometric Intelligence Layer
 //
-// AG-SML v1.0 — Autonomicity Games Sovereign Mercy License
+// AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
 // PATSAGi Councils: 2026-08-15 Truth Resonance update
 //
 // Includes professional numerical methods: basic RK4 geodesic stepping,

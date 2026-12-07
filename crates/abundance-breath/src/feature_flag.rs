@@ -1,7 +1,7 @@
 //! feature_flag.rs
 //! Soft feature-flag control for Abundance Breath Loop
 //! Phase E — Living Valence Organism
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 pub const ABUNDANCE_BREATH_FLAG: &str = "abundance_breath";
 

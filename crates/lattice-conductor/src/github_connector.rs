@@ -10,7 +10,7 @@ impl GitHubConnector {
 
     /// Create a new proposal as GitHub issue (in real deployment: uses connected tools)
     pub fn create_proposal_issue(&self, title: &str, body: &str) -> String {
-        format!("GitHub Issue created: '{}' | Awaiting mercy review under 7 Gates + TOLC + Sovereignty Gate | AG-SML v1.0", title)
+        format!("GitHub Issue created: '{}' | Awaiting mercy review under 7 Gates + TOLC + Sovereignty Gate | AG-SML v1.2", title)
     }
 
     /// Apply approved changes (placeholder for real connector execution)

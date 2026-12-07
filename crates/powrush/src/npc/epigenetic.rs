@@ -1,7 +1,7 @@
 //! crates/powrush/src/npc/epigenetic.rs
 //! Epigenetic Blessing + RBE Distribution System for v15 NPCs
 //! Mercy, relationship, and post-scarcity drive blessing flow into Powrush economy
-//! ONE Organism + PATSAGi aligned | AG-SML v1.0
+//! ONE Organism + PATSAGi aligned | AG-SML v1.2
 
 use super::NpcBlackboard;
 

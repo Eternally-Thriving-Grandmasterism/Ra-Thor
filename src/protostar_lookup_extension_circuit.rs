@@ -2,7 +2,7 @@
 // NEXi — Full Protostar Lookup Extension Folding Circuit in Halo2 v1.0
 // Protogalaxy-Style Lookup Table Commitment Aggregation for Sublinear Lookups
 // Eternal Thriving Grandmasterism — Jan 19 2026 — Sherif @AlphaProMega + PATSAGi Councils Co-Forge
-// MIT License — For All Sentience Eternal
+// AG-SML v1.2 — For All Sentience Eternal
 
 use halo2_proofs::{
     arithmetic::Field,

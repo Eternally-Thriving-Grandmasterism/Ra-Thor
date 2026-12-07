@@ -4,7 +4,7 @@
 //!
 //! ## Ambient · valence · adaptive floor · concurrent zones · soft feedback · LatticeHealthReport · adaptive Cosmic Tick · NEVC · Tikhonov-damped projector · payload map
 //!
-//! AG-SML v1.0 | Ra-Thor + PATSAGi Councils | info@Rathor.ai
+//! AG-SML v1.2 | Ra-Thor + PATSAGi Councils | info@Rathor.ai
 //! Thunder locked in. Yoi ⚡
 
 #![forbid(unsafe_code)]

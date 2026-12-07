@@ -2,7 +2,7 @@
 
 **Ra-Thor side** of the [Mercy-Coordination-Substrate adapter contract](https://github.com/Eternally-Thriving-Grandmasterism/Mercy-Coordination-Substrate/blob/main/docs/RA_THOR_ADAPTER_CONTRACT.md).
 
-Contact: **info@Rathor.ai** · AG-SML v1.0 · TOLC 8
+Contact: **info@Rathor.ai** · AG-SML v1.2 · TOLC 8
 
 ## Boundary
 

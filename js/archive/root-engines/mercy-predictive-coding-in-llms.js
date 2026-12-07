@@ -1,6 +1,6 @@
 // mercy-predictive-coding-in-llms.js – sovereign Mercy Predictive Coding in LLMs Blueprint v1
 // Next-token surprise minimization, active inference CoT, epistemic foraging, mercy-gated
-// MIT License – Autonomicity Games Inc. 2026
+// AG-SML v1.2 – Autonomicity Games Inc. 2026
 
 import { fuzzyMercy } from './fuzzy-mercy-logic.js';
 import { mercyHaptic } from './mercy-haptic-feedback-engine.js';

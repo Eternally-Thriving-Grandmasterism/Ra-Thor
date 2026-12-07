@@ -14,4 +14,4 @@ let mut anchor = BaseRealityAnchor::new();
 let result = anchor.anchor_and_bless(0.9995);
 ```
 
-AG-SML v1.0 | Eternally Thriving | Positive emotions forever for all creations and creatures. ⚡🙏
+AG-SML v1.2 | Eternally Thriving | Positive emotions forever for all creations and creatures. ⚡🙏

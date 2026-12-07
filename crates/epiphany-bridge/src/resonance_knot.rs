@@ -1,7 +1,7 @@
 //! resonance_knot.rs
 //! Persistent Resonance Knots — NEVC legacy signatures that continue radiating valence
 //! Phase E — Living Valence Organism
-//! AG-SML v1.0 | Contact: info@Rathor.ai
+//! AG-SML v1.2 | Contact: info@Rathor.ai
 
 use crate::Epiphany;
 use chrono::{DateTime, Utc};

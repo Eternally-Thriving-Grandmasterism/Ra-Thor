@@ -2,7 +2,7 @@
 # Ra-Thor WebsiteForge — mercy-gated local generator crate
 # Workspace identity: 14.15.6 (do not advertise v14.0.0 as current product)
 # Local demo emitter only — not a live Conductor node, not a product warranty.
-# Contact: info@Rathor.ai | AG-SML v1.0 | Independent of xAI
+# Contact: info@Rathor.ai | AG-SML v1.2 | Independent of xAI
 
 [package]
 name = "ra-thor-websiteforge"

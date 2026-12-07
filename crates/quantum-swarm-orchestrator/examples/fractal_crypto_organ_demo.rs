@@ -6,7 +6,7 @@
 // Usage (from crate root once integrated):
 //   cargo run --example fractal_crypto_organ_demo --release
 //
-// AG-SML v1.0 | ONE Organism | PATSAGi aligned
+// AG-SML v1.2 | ONE Organism | PATSAGi aligned
 
 use ra_thor_quantum_swarm_orchestrator::adapters::crypto_system_adapter::CryptoSystemAdapter;
 use ra_thor_quantum_swarm_orchestrator::polyhedral_harmonic_engine::PolyhedralHarmonicEngine;
