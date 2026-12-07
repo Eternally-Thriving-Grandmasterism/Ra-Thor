@@ -42,8 +42,13 @@
       <article class="comics-card" aria-labelledby="issue-1-title">
         <div class="comics-card-frame">
           <div class="comics-card-inner">
-            <figure class="comics-cover">
-              <img src="/assets/comics/rathor-living-thunder-01-cover-800.webp" width="800" height="1238" alt="Cover of Issue 1: a figure in black and gold armour stands on a dark peak under a lightning storm, with a glowing gold Eye of Horus sigil above the helm, a gold Vegvísir on the shield and an Issue #1 seal." decoding="async" fetchpriority="high">
+            <!-- RATHORAI-COMICS-COVER-1: the old cover (assets/comics/rathor-living-thunder-01-cover-800.webp, kept in the repo) shows the earlier name and a raised hammer, so a CSS panel stands in until the new cover is ready. To restore: put the img back in this figure and drop the pending class. -->
+            <figure class="comics-cover comics-cover-pending" role="img" aria-label="Issue 1 in production.">
+              <div class="comics-pending-panel" aria-hidden="true">
+                <span class="comics-pending-bolt">⚡</span>
+                <span class="comics-pending-issue">Issue #1</span>
+                <span class="comics-pending-status">In production</span>
+              </div>
             </figure>
             <div class="comics-body">
               <h2 id="issue-1-title">Issue #1</h2>
