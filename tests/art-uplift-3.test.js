@@ -13,7 +13,8 @@
  * TM-MARKS-1: index.html re-pinned for the footer trademark line (® on registered marks, RATHOR.AI™) and the comics credit in the companies line; licence.html re-pinned for the same comics credit; index.html again for "in Canada"; hero markup unchanged.
  * HERO-FRAME-1: index.html re-pinned for the light-mode hero, tile and X-reel frame shadows (brown rgba to deep royal purple and gold alpha, CSS values only); hero markup unchanged.
  * ALPHAPROMEGA-ATTRIB-1 + LOGO-TM-1: index.html re-pinned for the footer trademark line (AlphaProMega® owner Sherif Botros; the Autonomicity Games logo is a trademark, no ®); hero markup unchanged.
- * TM-REGISTER-1: index.html re-pinned for the footer trademark line ("Autonomicity Games Inc.®" in place of "Autonomicity Games®"); hero markup unchanged. */
+ * TM-REGISTER-1: index.html re-pinned for the footer trademark line ("Autonomicity Games Inc.®" in place of "Autonomicity Games®"); hero markup unchanged. 
+ * RATHORAI-CLOSE-1: index.html re-pinned for the parked template hero alt (name replaced, image unchanged); go-x.html hero markup re-pinned for its alt (name replaced, image unchanged); sw.js re-pinned for LOCK 20261207c. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -73,13 +74,13 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "a157dd5edd0c3b79e6eda944ed8005334a395d11f292f53aa71a926e70d73786",
+  "index.html": "5f77f8d0bab1a30d64033742bb6ce10949b53e66c22cbc02a98dbdf2f4c437dd",
   "licence.html": "8afbd989be646344fc001558f18e78941dda9e3f04ed2b5159d55351dcac7807",
   "third-party-models.html": "50e3528c50530b45feecc89df0f77ecf3d5340058048ab4ba031d3177ba298b0",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e",
   "js/home-hero.js": "aa99b8e20dc881ed835589c6d50100f1525f163ad570e3e2ff5eeb2735cea1ed",
-  "sw.js": "853b15dbaa6e79a61197286ed7780ae61deb0ec4cdfee18b3b78cc63546b209f",
+  "sw.js": "ae15fe34c3c95d540f9eee13ce54012269963a8ada449dcb12e2929bd832de58",
   "PUBLIC_CLAIM.lock.md": "0512587025bbe5a86ea2e505b40a1742792eb28c6344bd3b449716d3bc6ee22f",
   "js/chat.js": "817ec1c2d235f4cb587e3926c0659a24d7e00a7ae51d66bbce7eb72f3a82548c",
   "assets/art/reel-grok-build-poster.webp": "b9c8d4b14428ed56d09bc918120ee5792a0c2e52e9c3d2cffd80b5320216de92",
@@ -123,7 +124,7 @@ Object.keys(PINS).forEach(function (rel) {
 var FIGS = {
   "contact.html": "630d366ab7bf7bec00753381e2f6cbfc55460ff1469c4f4ab7c96ac8f2765ddd",
   "lineage.html": "3ecae99d147f91e49e938d0c8d161e3b573ab02496208e2d24a12fc348aff2d5",
-  "go-x.html": "e86a61bc28f1603cdd5a8c4b6c6af646070232bbe82786128cc5f6708404800b",
+  "go-x.html": "a65dae4a4f4bb970c6a013224c5020bf0936f2a327f32319b35fe411d7413592",
   "constellation-week.html": "60374213ea075381c2097dbcd185ac8d356cdf60192bc5e94d9ce07697ce8631",
   "science-watches.html": "3310ab0fd8f3f023923528433bfc3ee76ee1ef0b5574eabb8edc0a506987a778",
   "micro-moment.html": "877b5683b96318c69c32a9fdf22b7e600c9f60081365249c8750f1685bf55769"

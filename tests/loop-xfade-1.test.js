@@ -40,7 +40,8 @@ assert(html.indexOf('<script src="/js/loop-xfade.js" defer></script>') !== -1, '
 var heroAt = html.indexOf('id="rt-home-hero"');
 var hero = html.slice(heroAt, html.indexOf('</figure>', heroAt));
 assert(hero.indexOf('data-loop-xfade') === -1, 'landing hero has its crossfade baked into the mp4');
-assert(sha(hero) === 'afb477334c4b2e925a95fad8e600ad8d63602ac194bacb6d8d36d8d051845ab3', 'hero markup byte-identical');
+// RATHORAI-CLOSE-1: parked hero re-pinned after its alt replaced the name with 'an armoured figure' (markup and media otherwise unchanged).
+assert(sha(hero) === '1ff73b11c8d1efb257a784162c4eda21152ee4fbfd88d4bb9e3ed1c019ca9086', 'hero markup byte-identical');
 
 // Hash of each session-card block on main 90fc7a14; the only change allowed is the attribute.
 // RATHORAI-COPY-1: handshake and xsession re-pinned after the card titles and subtitle moved to RATHOR.AI / Rathor.ai (text only; reels, posters, hrefs and JS unchanged).
