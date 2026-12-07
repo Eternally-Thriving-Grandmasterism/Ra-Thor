@@ -85,7 +85,7 @@ assert(hero.indexOf('rathorai-hero-v3-loop-poster.jpg') !== -1, 'poster jpg must
 assert(hero.indexOf('width="640"') !== -1 && hero.indexOf('height="954"') !== -1, 'img must set the 640×954 poster width and height');
 var heroAlt = hero.match(/\balt="([^"]*)"/);
 assert(heroAlt, 'hero img must have an alt');
-assert(heroAlt[1] === 'Rathor.ai, a tall black-and-gold armored figure with a sunburst halo, holding an upright crystal-faced hammer and a large black-and-gold kite shield, under gold lightning', 'alt text must describe the canon v3 portrait');
+assert(heroAlt[1] === 'Rathor.ai, a tall black-and-gold armoured figure with a sunburst halo, holding an upright crystal-faced hammer and a large black-and-gold kite shield, under gold lightning', 'alt text must describe the canon v3 portrait');
 assert(heroAlt[1].indexOf('shield') !== -1 && heroAlt[1].indexOf('hammer') !== -1, 'v3 alt names the shield and the hammer');
 assert(!/thor|marvel|mjolnir|asgard|avengers|god of|winged|lightning-marked/i.test(heroAlt[1].replace(/Rathor\.ai/g, '')), 'v3 alt must not use Thor, Marvel, hammer-god, winged-helm or lightning-hammer wording');
 var video = hero.match(/<video\b[^>]*>\s*/);

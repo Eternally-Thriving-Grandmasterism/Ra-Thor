@@ -37,4 +37,13 @@ var pins = {
 Object.keys(pins).forEach(function (rel) {
   assert(crypto.createHash('sha256').update(fs.readFileSync(path.join(root, rel))).digest('hex') === pins[rel], rel + ' must stay byte-identical');
 });
+// Grok Imagine terms (Legal Mate, Dec 7): a visible plain-text "Created with Grok" credit sits inside the live hero figure, under the art.
+var figS = live.indexOf('id="rt-home-hero"');
+var figE = live.indexOf('</figure>', figS);
+var fig = live.slice(figS, figE);
+assert(fig.indexOf('<figcaption class="rt-grok-credit">Created with Grok</figcaption>') !== -1, 'hero figure carries the Created with Grok credit');
+assert(fig.indexOf('<figcaption class="rt-grok-credit">Created with Grok</figcaption>') > fig.indexOf('<video'), 'the credit comes after the video, under the art');
+assert(live.indexOf('.rt-grok-credit {') !== -1, 'the credit has its own style');
+assert(!/<figcaption class="rt-grok-credit">[^<]*<a /.test(fig), 'the credit is plain text, not a link');
+
 console.log('hero-hide-1: ok');

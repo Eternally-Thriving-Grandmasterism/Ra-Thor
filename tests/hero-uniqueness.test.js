@@ -257,7 +257,7 @@ pages.forEach(function (page) {
 });
 var homeAlt = figureImg(homeHtml).match(/\balt="([^"]*)"/)[1];
 // HERO-V3-1: the home alt describes the canon v3 figure (Legal Mate rules on the wording).
-assert(homeAlt.indexOf('black-and-gold armored figure') !== -1, 'home alt names the armour');
+assert(homeAlt.indexOf('black-and-gold armoured figure') !== -1, 'home alt names the armour');
 assert(homeAlt.indexOf('sunburst halo') !== -1, 'home alt names the halo');
 assert(homeAlt.indexOf('crystal-faced hammer') !== -1, 'home alt names the hammer');
 assert(homeAlt.indexOf('kite shield') !== -1, 'home alt names the shield');

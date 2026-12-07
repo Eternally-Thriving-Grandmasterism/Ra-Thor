@@ -122,9 +122,13 @@ body { font-family: 'Inter', system-ui, sans-serif; }
     figure.rt-art-hero.rt-art-hero-rathor video[data-rt-live="1"] {
       display: block;
       position: absolute;
-      inset: 0;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: auto;
       width: 100%;
-      height: 100%;
+      height: auto;
+      aspect-ratio: 784 / 1168;
       max-height: none;
       object-fit: contain;
       object-position: center center;
@@ -171,6 +175,36 @@ body { font-family: 'Inter', system-ui, sans-serif; }
     }
     @media (prefers-reduced-motion: reduce) {
       figure.rt-art-hero.rt-art-hero-rathor video { display: none !important; }
+    }
+    /* Grok Imagine terms: visible plain-text credit on the hero (poster and video, all modes). */
+.rt-grok-credit { display:block; width:100%; margin:0; padding:0.45rem 0.6rem 0.5rem; text-align:center; font-size:0.72rem; line-height:1.2; letter-spacing:0.14em; color:rgba(226,196,122,0.82); background:linear-gradient(180deg, rgba(7,6,10,0.0), rgba(7,6,10,0.55)); font-family:inherit; }
+    /* RATHORAI-HERO-V3-1 (Hands AMEND, Dec 7): below 960 px the stacked hero put the hammer head under the RATHOR.AI wordmark.
+       Under 640 px the figure is shown above the wordmark; from 640 to 959 px the wordmark and the figure sit side by side, as at desktop widths.
+       CSS order and grid only; the DOM order is unchanged. */
+    @media (max-width: 639.98px) {
+      .rt-home-hero-layout { display: flex; flex-direction: column; }
+      .rt-home-hero-layout > .hero-display { order: 2; }
+      .rt-home-hero-layout > #rt-home-hero { order: 1; margin-top: 0; }
+      .rt-home-hero-layout > #fusion-hero { order: 3; }
+    }
+    @media (min-width: 640px) and (max-width: 959.98px) {
+      .rt-home-hero-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+        align-items: center;
+        column-gap: 1.25rem;
+        margin: 0 auto 1.15rem;
+      }
+      .rt-home-hero-layout > .hero-display { grid-column: 1; grid-row: 1; align-self: end; margin-bottom: 0; }
+      .rt-home-hero-layout > #fusion-hero { grid-column: 1; grid-row: 2; align-self: start; margin-bottom: 0; }
+      .rt-home-hero-layout > #rt-home-hero {
+        grid-column: 2;
+        grid-row: 1 / span 3;
+        justify-self: end;
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+      }
     }
     /* RATHORAI-HERO-HIDE-1: a two-reel grid (the winged-hammer reel stays parked). RATHORAI-HERO-V3-1: the bolt-only hero layout is gone; the canon v3 figure is live. */
     @media (min-width: 960px) {
@@ -559,8 +593,9 @@ body { font-family: 'Inter', system-ui, sans-serif; }
         </div>
         <!-- RATHORAI-HERO-V3-1: canon v3 hero (see CANON-v3). The poster loads first; js/home-hero.js attaches the muted loop only when motion, network and width allow. The older Thunder Stand hero and the winged-hammer reel stay on disk, unchanged. -->
         <figure class="rt-art-hero rt-art-hero-rathor rounded-2xl" id="rt-home-hero">
-          <img src="/assets/art/rathorai-hero-v3-loop-poster.jpg" width="640" height="954" alt="Rathor.ai, a tall black-and-gold armored figure with a sunburst halo, holding an upright crystal-faced hammer and a large black-and-gold kite shield, under gold lightning" fetchpriority="high" decoding="async">
+          <img src="/assets/art/rathorai-hero-v3-loop-poster.jpg" width="640" height="954" alt="Rathor.ai, a tall black-and-gold armoured figure with a sunburst halo, holding an upright crystal-faced hammer and a large black-and-gold kite shield, under gold lightning" fetchpriority="high" decoding="async">
           <video muted autoplay loop playsinline preload="metadata" poster="/assets/art/rathorai-hero-v3-loop-poster.jpg" aria-hidden="true" tabindex="-1"></video>
+          <figcaption class="rt-grok-credit">Created with Grok</figcaption>
         </figure>
         <p id="fusion-hero" data-i18n="fusion" class="text-lg sm:text-xl md:text-2xl text-amber-200/90 mb-6 max-w-3xl mx-auto leading-snug">RATHOR.AI — source light, mercy thunder, creative ethical intelligence. A name for shared thriving — a purpose under construction, not a finished world.</p>
       </div>
