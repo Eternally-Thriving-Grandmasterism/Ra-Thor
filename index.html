@@ -77,19 +77,20 @@ body { font-family: 'Inter', system-ui, sans-serif; }
     @media (prefers-reduced-motion: reduce) {
       .golden-star, .card-hover, .lightning-icon, details[open] .lightning-icon { animation: none !important; transition: none !important; }
     }
-    /* HERO-FIT-GROK-CREDIT-1 (Dec 7, Mate: "Have the still, then animate video when loaded"):
-       the hero is a stage. The still (640x954 poster) shows first at every width, whole and uncropped
+    /* HERO-V3-CAPE-1 (Dec 7, Mate: "New website hero" / "This is now Canon"): the stage now shows the cape canon v3 still and loop (768x1152, 2:3).
+       HERO-FIT-GROK-CREDIT-1 (Dec 7, Mate: "Have the still, then animate video when loaded"):
+       the hero is a stage. The still (640x960 poster) shows first at every width, whole and uncropped
        (object-fit: contain, centred). The v3 loop is attached by js/home-hero.js and fades in over the
        still only once it can play through; on error, a slow load or reduced motion the still stays.
-       When the stage is wider than the 784:1168 art, the sides show a soft blurred copy of the same
-       poster under a deep royal purple and gold wash, so there are no letterbox bars. Media files unchanged. */
+       When the stage is wider than the 768:1152 (2:3) art, the sides show a soft blurred copy of the same
+       poster under a deep royal purple and gold wash, so there are no letterbox bars. */
     figure.rt-art-hero.rt-art-hero-rathor {
       position: relative;
       box-sizing: border-box;
       display: block;
       width: 100%;
       max-width: 100%;
-      aspect-ratio: 784 / 1168;
+      aspect-ratio: 768 / 1152;
       height: auto;
       max-height: calc(100vh - 300px);
       max-height: calc(100svh - 300px);
@@ -113,7 +114,7 @@ body { font-family: 'Inter', system-ui, sans-serif; }
       position: absolute;
       inset: -8%;
       z-index: 0;
-      background: url('/assets/art/rathorai-hero-v3-loop-poster.jpg') center / cover no-repeat;
+      background: url('/assets/art/rathorai-hero-cape-loop-poster.jpg') center / cover no-repeat;
       filter: blur(22px) saturate(1.25) brightness(0.9);
       transform: scale(1.1);
       pointer-events: none;
@@ -148,18 +149,18 @@ body { font-family: 'Inter', system-ui, sans-serif; }
       width: auto;
       max-width: 100%;
       max-height: none;
-      aspect-ratio: 784 / 1168;
+      aspect-ratio: 768 / 1152;
       transform: translateX(-50%);
       object-fit: contain;
       object-position: center center;
       background: transparent;
     }
-    /* Only when the stage is wider than the art: feather the outer 2% of the art's left and right edges (lightning only; the hammer head starts at 2.8% of the width) into the blurred backdrop. */
-    @container rthero (min-aspect-ratio: 820 / 1168) {
+    /* Only when the stage is wider than the art: feather the outer 1% of the art's left and right edges (the cape reaches 0.6% from the right edge of the frame and the hammer head starts at 2.7%) into the blurred backdrop. */
+    @container rthero (min-aspect-ratio: 806 / 1152) {
       figure.rt-art-hero.rt-art-hero-rathor img,
       figure.rt-art-hero.rt-art-hero-rathor video[data-rt-live="1"] {
-        -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 2%, #000 98%, transparent 100%);
-        mask-image: linear-gradient(90deg, transparent 0, #000 2%, #000 98%, transparent 100%);
+        -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 1%, #000 99%, transparent 100%);
+        mask-image: linear-gradient(90deg, transparent 0, #000 1%, #000 99%, transparent 100%);
       }
     }
     figure.rt-art-hero.rt-art-hero-rathor video {
@@ -220,6 +221,7 @@ body { font-family: 'Inter', system-ui, sans-serif; }
     /* Grok Imagine terms: visible plain-text "Created with Grok" credit. HERO-FIT-GROK-CREDIT-1 (Dec 7): moved out of the hero figure into the site footer, so the frame holds only the art. */
 .rt-grok-credit { display:block; box-sizing:border-box; width:100%; margin:0; padding:0.45rem 0.6rem 0.5rem; text-align:center; font-size:0.72rem; line-height:1.2; letter-spacing:0.14em; color:rgba(226,196,122,0.82); background:linear-gradient(180deg, rgba(7,6,10,0.0), rgba(7,6,10,0.55)); font-family:inherit; }
     .rt-grok-credit-footer { width:auto; margin-top:1.5rem; padding:0; background:none; }
+    .rt-grok-credit-footer a { color:inherit; text-decoration:underline; text-underline-offset:0.2em; }
     html[data-theme="light"] .rt-site-footer .rt-grok-credit-footer { color: var(--rt-gold-deep) !important; }
     /* RATHORAI-HERO-HIDE-1: a two-reel grid (the winged-hammer reel stays parked). RATHORAI-HERO-V3-1: the bolt-only hero layout is gone; the canon v3 figure is live. */
     @media (min-width: 960px) {
@@ -606,10 +608,10 @@ body { font-family: 'Inter', system-ui, sans-serif; }
           <h1 id="hero-headline" data-i18n="headline" class="title-font thunder-glow">RATHOR.AI™</h1>
           <span class="hero-bolt" aria-hidden="true">⚡</span>
         </div>
-        <!-- RATHORAI-HERO-V3-1: canon v3 hero (see CANON-v3). The poster loads first; js/home-hero.js attaches the muted loop when motion and network allow (width does not matter, so phones on a fast connection get it too). The older Thunder Stand hero and the winged-hammer reel stay on disk, unchanged. -->
+        <!-- RATHORAI-HERO-V3-1: canon v3 hero (see CANON-v3). HERO-V3-CAPE-1: the cape canon still and loop replace the first v3 loop, which stays on disk unchanged. The poster loads first; js/home-hero.js attaches the muted loop when motion and network allow (width does not matter, so phones on a fast connection get it too). The older Thunder Stand hero and the winged-hammer reel stay on disk, unchanged. -->
         <figure class="rt-art-hero rt-art-hero-rathor rounded-2xl" id="rt-home-hero">
-          <img src="/assets/art/rathorai-hero-v3-loop-poster.jpg" width="640" height="954" alt="Rathor.ai, a tall black-and-gold armoured figure with a sunburst halo, holding an upright crystal-faced hammer and a large black-and-gold kite shield, under gold lightning" fetchpriority="high" decoding="async">
-          <video muted autoplay loop playsinline preload="metadata" poster="/assets/art/rathorai-hero-v3-loop-poster.jpg" aria-hidden="true" tabindex="-1"></video>
+          <img src="/assets/art/rathorai-hero-cape-loop-poster.jpg" width="640" height="960" alt="Rathor.ai, a tall black-and-gold armoured figure with a sunburst halo and a black cape with a gold Greek-key border, holding an upright crystal-faced hammer and a large black-and-gold kite shield, under gold lightning" fetchpriority="high" decoding="async">
+          <video muted autoplay loop playsinline preload="metadata" poster="/assets/art/rathorai-hero-cape-loop-poster.jpg" aria-hidden="true" tabindex="-1"></video>
         </figure>
         <p id="fusion-hero" data-i18n="fusion" class="text-lg sm:text-xl md:text-2xl text-amber-200/90 mb-6 max-w-3xl mx-auto leading-snug">RATHOR.AI — source light, mercy thunder, creative ethical intelligence. A name for shared thriving — a purpose under construction, not a finished world.</p>
       </div>
@@ -892,8 +894,8 @@ body { font-family: 'Inter', system-ui, sans-serif; }
         </div>
         <a href="mailto:info@Rathor.ai" class="text-amber-300">info@Rathor.ai</a>
       </div>
-      <!-- HERO-FIT-GROK-CREDIT-1: the Grok credit lives only in the footer, so the hero area stays clear. The wording says what it covers (Legal Mate, Dec 7: the footer spot is fine, a bare "Created with Grok" could read as covering the whole site). Plain text. -->
-      <p class="rt-grok-credit rt-grok-credit-footer">Hero image and video: Created with Grok</p>
+      <!-- HERO-FIT-GROK-CREDIT-1 + HERO-V3-CAPE-1: the Grok credit lives only in the footer, so the hero area stays clear; "Created with Grok" links to the untouched Grok Imagine original, with its C2PA manifest (assets/art/provenance/). The wording says what it covers (Legal Mate, Dec 7: the footer spot is fine, a bare "Created with Grok" could read as covering the whole site). -->
+      <p class="rt-grok-credit rt-grok-credit-footer">Hero image and video: <a href="/assets/art/provenance/rathorai-hero-cape-grok-original.mp4" rel="noopener" type="video/mp4">Created with Grok</a></p>
     </div>
   </footer>
   <script src="/js/home-hero.js"></script>

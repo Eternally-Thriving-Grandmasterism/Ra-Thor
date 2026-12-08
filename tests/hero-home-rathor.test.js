@@ -52,10 +52,39 @@ assert(fs.statSync(v3Mp4).size === 3639165, 'v3 loop mp4 must be the 3639165-byt
 assert(fs.statSync(v3Mp4).size <= 6 * 1024 * 1024, 'v3 loop mp4 stays at or under 6 MB');
 assert(fs.statSync(v3Poster).size === 139801, 'v3 loop poster is the 640x954 4:2:0 encode with the Created with Grok XMP');
 assert(fs.statSync(v3Poster).size < 150000, 'v3 loop poster stays under 150 KB');
+// HERO-V3-CAPE-1: the cape canon loop (Mate, Dec 7: "New website hero" / "This is now Canon") is new files too; the first v3 loop above stays on disk, unreferenced.
+var capeMp4 = path.join(root, 'assets/art/rathorai-hero-cape-loop.mp4');
+var capePoster = path.join(root, 'assets/art/rathorai-hero-cape-loop-poster.jpg');
+assert(fs.existsSync(capeMp4), 'cape loop mp4 must exist');
+assert(fs.existsSync(capePoster), 'cape loop poster must exist');
+assert(fs.statSync(capeMp4).size === 3572443, 'cape loop mp4 must be the 3572443-byte silent 768x1152 H.264 yuv420p faststart forward-then-reverse encode, re-muxed (video not re-encoded) with the original Grok Imagine Signature comment tag and the description "Hero image and video: Created with Grok"');
+assert(fs.statSync(capeMp4).size <= 6 * 1024 * 1024, 'cape loop mp4 stays at or under 6 MB');
+assert(fs.statSync(capePoster).size === 127080, 'cape loop poster is the 640x960 4:2:0 encode of loop frame 0 with the Created with Grok XMP (DigitalSourceType trainedAlgorithmicMedia)');
+assert(fs.statSync(capePoster).size < 150000, 'cape loop poster stays under 150 KB');
 var v3Sha = require('crypto');
 function v3Hash(f) { return v3Sha.createHash('sha256').update(fs.readFileSync(f)).digest('hex'); }
 assert(v3Hash(v3Mp4) === 'b0879641127804021fecbaec4cacc59a529aaf6ba2c2084d1c60c482400989be', 'v3 loop mp4 must stay byte-identical');
 assert(v3Hash(v3Poster) === '61e53a96b03040f19792c5d77f8423922d7350d073e7a7ee57f6e1d09fb54be6', 'v3 loop poster must stay byte-identical');
+assert(v3Hash(capeMp4) === 'c2a63773cfd333482d48a0cd6a97717785e94f79f2b78be0916006b4d3b18d4b', 'cape loop mp4 must stay byte-identical');
+assert(v3Hash(capePoster) === 'a1df4807c2ba313ff3024156d9cfc3b44e43c29b60d3add217935a0404f5bdf8', 'cape loop poster must stay byte-identical');
+// HERO-V3-CAPE-1 provenance (Legal Mate, Dec 7): keep the Grok Imagine Signature tag word for word, say what the media is in the
+// description, keep the untouched original (with its C2PA manifest) as an asset, and mark the poster trainedAlgorithmicMedia.
+// No new C2PA manifest is created here: signing needs Autonomicity's own certificate (Sherif's call).
+var GROK_SIGNATURE = 'Signature: 2C+B8IZ9xK2kDIHtZuejzdcY4s0NsC1c59yv4N6qF+Hj4yiULONEF7Zs3NaRpZSQgyJURjJ0wCweYFLfdNZG7fmYb6dAUjl8x+x/fLObDCA=';
+var capeBytes = fs.readFileSync(capeMp4);
+assert(capeBytes.indexOf(Buffer.from(GROK_SIGNATURE)) !== -1, 'cape loop mp4 keeps the original Grok Imagine Signature tag word for word');
+assert(capeBytes.indexOf(Buffer.from('Hero image and video: Created with Grok')) !== -1, 'cape loop mp4 description says "Hero image and video: Created with Grok"');
+assert(capeBytes.indexOf(Buffer.from('c2pa')) === -1, 'the re-muxed loop carries no C2PA manifest (none is claimed; the original is hosted untouched)');
+var capeOrig = path.join(root, 'assets/art/provenance/rathorai-hero-cape-grok-original.mp4');
+assert(fs.existsSync(capeOrig), 'the untouched Grok original must exist under assets/art/provenance/');
+assert(fs.statSync(capeOrig).size === 10884728, 'the Grok original is the 10884728-byte file Mate attached, untouched');
+assert(fs.statSync(capeOrig).size <= 15 * 1024 * 1024, 'the Grok original stays at or under 15 MB');
+assert(v3Hash(capeOrig) === '4380ef4375ae830db16e0374ec584988e81751c97143b1849950afe4a295b028', 'the Grok original must stay byte-identical (sha256 of the attachment)');
+var origBytes = fs.readFileSync(capeOrig);
+assert(origBytes.indexOf(Buffer.from('c2pa')) !== -1 && origBytes.indexOf(Buffer.from('jumb')) !== -1, 'the Grok original still carries its C2PA (JUMBF) manifest');
+assert(origBytes.indexOf(Buffer.from(GROK_SIGNATURE)) !== -1, 'the Grok original still carries its Signature tag');
+assert(fs.readFileSync(capePoster).toString('latin1').indexOf('<Iptc4xmpExt:DigitalSourceType>http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia</Iptc4xmpExt:DigitalSourceType>') !== -1, 'cape poster XMP DigitalSourceType is trainedAlgorithmicMedia');
+assert(fs.readFileSync(capePoster).toString('latin1').indexOf('<photoshop:Credit>Created with Grok</photoshop:Credit>') !== -1, 'cape poster XMP Credit stays Created with Grok');
 
 assert(!fs.existsSync(path.join(root, 'assets/art/hero-home-crownstone-768.webp')), 'crownstone 768 is unreferenced and must be removed');
 assert(!fs.existsSync(path.join(root, 'assets/art/hero-home-crownstone-1168.webp')), 'crownstone 1168 is unreferenced and must be removed');
@@ -64,7 +93,7 @@ var html = read('index.html');
 assert(html.indexOf('hero-home-crownstone') === -1, 'index must not reference crownstone');
 assert(html.indexOf('hero-home-rathor') === -1, 'index must stop referencing the older hero');
 assert(html.indexOf('rathor-hero-thunder-stand') === -1, 'index.html must not point at the older thunder stand hero');
-assert(html.indexOf('rathorai-hero-v3-loop.mp4') === -1, 'index.html must not embed the mp4 url');
+assert(html.indexOf('rathorai-hero-v3-loop.mp4') === -1 && html.indexOf('rathorai-hero-cape-loop.mp4') === -1, 'index.html must not embed the mp4 url');
 assert(html.indexOf('rathor-hero-living-thunder') === -1, 'index.html must not point at the living thunder backup');
 assert(html.indexOf('/js/home-hero.js') !== -1, 'index must load home-hero.js');
 assert(html.indexOf('id="hero-headline"') !== -1, 'h1 must stay');
@@ -81,11 +110,12 @@ var heroEnd = html.indexOf('</figure>', heroStart);
 assert(heroStart !== -1 && heroEnd > heroStart, 'home hero figure must exist');
 var hero = html.slice(heroStart, heroEnd);
 assert(hero.indexOf('fetchpriority="high"') !== -1, 'still image must be fetchpriority high');
-assert(hero.indexOf('rathorai-hero-v3-loop-poster.jpg') !== -1, 'poster jpg must be in the figure');
-assert(hero.indexOf('width="640"') !== -1 && hero.indexOf('height="954"') !== -1, 'img must set the 640×954 poster width and height');
+assert(hero.indexOf('rathorai-hero-cape-loop-poster.jpg') !== -1, 'cape poster jpg must be in the figure');
+assert(hero.indexOf('rathorai-hero-v3-loop-poster.jpg') === -1, 'the first v3 poster is no longer in the figure');
+assert(hero.indexOf('width="640"') !== -1 && hero.indexOf('height="960"') !== -1, 'img must set the 640×960 poster width and height');
 var heroAlt = hero.match(/\balt="([^"]*)"/);
 assert(heroAlt, 'hero img must have an alt');
-assert(heroAlt[1] === 'Rathor.ai, a tall black-and-gold armoured figure with a sunburst halo, holding an upright crystal-faced hammer and a large black-and-gold kite shield, under gold lightning', 'alt text must describe the canon v3 portrait');
+assert(heroAlt[1] === 'Rathor.ai, a tall black-and-gold armoured figure with a sunburst halo and a black cape with a gold Greek-key border, holding an upright crystal-faced hammer and a large black-and-gold kite shield, under gold lightning', 'alt text must describe the canon v3 portrait');
 assert(heroAlt[1].indexOf('shield') !== -1 && heroAlt[1].indexOf('hammer') !== -1, 'v3 alt names the shield and the hammer');
 assert(!/thor|marvel|mjolnir|asgard|avengers|god of|winged|lightning-marked/i.test(heroAlt[1].replace(/Rathor\.ai/g, '')), 'v3 alt must not use Thor, Marvel, hammer-god, winged-helm or lightning-hammer wording');
 var video = hero.match(/<video\b[^>]*>\s*/);
@@ -95,11 +125,11 @@ assert(video[0].indexOf('autoplay') !== -1, 'video must autoplay');
 assert(video[0].indexOf('loop') !== -1, 'video must loop');
 assert(video[0].indexOf('playsinline') !== -1, 'video must be playsinline');
 assert(video[0].indexOf('preload="metadata"') !== -1, 'video preload must be metadata');
-assert(video[0].indexOf('poster="/assets/art/rathorai-hero-v3-loop-poster.jpg"') !== -1, 'video must use the v3 poster');
+assert(video[0].indexOf('poster="/assets/art/rathorai-hero-cape-loop-poster.jpg"') !== -1, 'video must use the cape poster');
 assert(video[0].indexOf('aria-hidden="true"') !== -1, 'video is a duplicate of the alt and must be aria-hidden');
 assert(video[0].indexOf('controls') === -1, 'video must not show controls');
 assert(hero.indexOf('video/mp4') === -1, 'static figure must not include an mp4 source');
-assert(html.indexOf('aspect-ratio: 784 / 1168') !== -1, 'frame must match the 2:3 portrait');
+assert(html.indexOf('aspect-ratio: 768 / 1152') !== -1, 'frame must match the 2:3 portrait');
 assert(html.indexOf('aspect-ratio: 896 / 1008') === -1, 'old 8:9 frame must be gone');
 assert(html.indexOf('object-fit: contain') !== -1, 'portrait must not stretch');
 
@@ -113,8 +143,8 @@ order.forEach(function (token) {
 
 var js = read('js/home-hero.js');
 assert(js.indexOf('hero-home-rathor') === -1, 'script must stop naming the older hero');
-assert(js.indexOf("var MP4 = '/assets/art/rathorai-hero-v3-loop.mp4';") !== -1, 'script must name the mp4');
-assert(js.indexOf("var POSTER = '/assets/art/rathorai-hero-v3-loop-poster.jpg';") !== -1, 'script must name the poster');
+assert(js.indexOf("var MP4 = '/assets/art/rathorai-hero-cape-loop.mp4';") !== -1, 'script must name the mp4');
+assert(js.indexOf("var POSTER = '/assets/art/rathorai-hero-cape-loop-poster.jpg';") !== -1, 'script must name the poster');
 assert(js.indexOf("'/assets/art/rathor-hero-thunder-stand") === -1, 'script must not load the older thunder stand hero');
 assert(js.indexOf('rathor-hero-living-thunder.mp4 and .jpg') !== -1, 'script must name the living thunder backup in a comment');
 assert(js.indexOf("'/assets/art/rathor-hero-living-thunder") === -1, 'script must not load the backup');
@@ -149,7 +179,7 @@ allow({ reducedMotion: false, narrow: false, saveData: false, effectiveType: '' 
   assert(text.indexOf('hero-home-rathor') === -1, rel + ' must not list the older hero media');
   assert(text.indexOf('rathor-hero-living-thunder') === -1, rel + ' must not list the living thunder media');
   assert(text.indexOf('rathor-hero-thunder-stand') === -1, rel + ' must not list the thunder stand media');
-  assert(text.indexOf('rathorai-hero-v3-loop') === -1, rel + ' must not list the v3 hero media (not precached)');
+  assert(text.indexOf('rathorai-hero-v3-loop') === -1 && text.indexOf('rathorai-hero-cape-loop') === -1, rel + ' must not list the v3 hero media (not precached)');
 });
 
 ['employ.html', 'chat.html', 'privacy.html', 'contact.html', 'Launch-Ra-Thor.html'].forEach(function (rel) {

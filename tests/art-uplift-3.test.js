@@ -17,7 +17,7 @@
  * RATHORAI-CLOSE-1: index.html re-pinned for the parked template hero alt (name replaced, image unchanged); go-x.html hero markup re-pinned for its alt (name replaced, image unchanged); sw.js re-pinned for LOCK 20261207c. 
  * RATHORAI-OG-1: index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-1200x630.png); hero markup unchanged.
  * RATHORAI-MEANING-1: index.html re-pinned for the meaning line "creative ethical intelligence" (Sherif t1691u); hero markup unchanged.
- * HERO-FIT-GROK-CREDIT-1: index.html re-pinned after the "Created with Grok" credit moved from the hero figure to the site footer (media unchanged); sw.js re-pinned for LOCK 20261207f; then index.html, js/home-hero.js and sw.js (LOCK 20261207g) re-pinned for the still-first hero stage (media unchanged); then index.html, js/home-hero.js and sw.js (LOCK 20261207h, main is 20261207e) re-pinned for the footer credit wording "Hero image and video: Created with Grok" and the corrected loop-gate comments (media unchanged). */
+ * HERO-FIT-GROK-CREDIT-1: index.html re-pinned after the "Created with Grok" credit moved from the hero figure to the site footer (media unchanged); sw.js re-pinned for LOCK 20261207f; then index.html, js/home-hero.js and sw.js (LOCK 20261207g) re-pinned for the still-first hero stage (media unchanged); then index.html, js/home-hero.js and sw.js (LOCK 20261207h, main is 20261207e) re-pinned for the footer credit wording "Hero image and video: Created with Grok" and the corrected loop-gate comments (media unchanged); then, on HERO-V3-CAPE-1, index.html and sw.js (LOCK 20261207i) re-pinned for the footer credit link to the untouched Grok original and the cape canon hero. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -77,13 +77,13 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "b50a1f8a76ba29bab2df6c463fd5be3f270025c44995e2efd0d6e6ce158bfee4",
+  "index.html": "4ac33fd5eced91f7c6f754f3b117f724167b3aa511cac9c16ed9355e82693e96",
   "licence.html": "8424d45bb9a1ea58703b2bb1c774c7e4d67626a86eda556ed56fbcdb8cecde4c",
   "third-party-models.html": "2bd96d849e969bcc3f56c5e3a1f1ad93b52eefee8c96f2fcf7364a2462149d47",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e",
-  "js/home-hero.js": "02eedc184956a54e149a0bbd7d5f0f14e3e018d5c06de160c1d17942253f3f55",
-  "sw.js": "e3d6716ca387eebafe39dde06dedaa22adf99acc34f8b4ad9c55b5d18637a476",
+  "js/home-hero.js": "b860508cc9f4cf6005ed6090b523c17177b4bf155228ab26b82e98dac543edf0",
+  "sw.js": "4fdc6ba1cdbd9c6e24e1464f9640e6b011da0d75df5edb156d5eda6848ac7a27",
   "PUBLIC_CLAIM.lock.md": "0512587025bbe5a86ea2e505b40a1742792eb28c6344bd3b449716d3bc6ee22f",
   "js/chat.js": "817ec1c2d235f4cb587e3926c0659a24d7e00a7ae51d66bbce7eb72f3a82548c",
   "assets/art/reel-grok-build-poster.webp": "b9c8d4b14428ed56d09bc918120ee5792a0c2e52e9c3d2cffd80b5320216de92",

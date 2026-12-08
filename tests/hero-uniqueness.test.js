@@ -247,7 +247,7 @@ Object.keys(scenic).forEach(function (page) {
 });
 
 var homeHtml = read('index.html');
-assert(homeHtml.indexOf('/assets/art/rathorai-hero-v3-loop-poster.jpg') !== -1, 'home uses the canon v3 poster');
+assert(homeHtml.indexOf('/assets/art/rathorai-hero-cape-loop-poster.jpg') !== -1, 'home uses the cape canon v3 poster');
 assert(homeHtml.indexOf('rathor-hero-living-thunder') === -1, 'home no longer points at the living thunder backup');
 assert(homeHtml.indexOf('hero-home-rathor') === -1, 'home no longer points at the older portrait');
 pages.forEach(function (page) {

@@ -14,13 +14,13 @@ assert(html.indexOf('max-height: min(calc(100svh - 180px), 60rem);') !== -1, 'si
 assert(html.indexOf('grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);') !== -1, 'side-by-side column rule');
 assert(html.indexOf('@media (max-width: 639.98px), (max-width: 959.98px) and (orientation: portrait) {') !== -1, 'phones and portrait tablets stack, figure first');
 assert(html.indexOf('width: min(calc(100vw - 4rem), 84rem);') !== -1, 'wide screens let the hero row grow past the page column');
-assert(/aspect-ratio: 784 \/ 1168;/.test(html), 'aspect ratio kept');
+assert(/aspect-ratio: 768 \/ 1152;/.test(html), 'aspect ratio kept');
 assert(/object-fit: contain;/.test(html), 'art is never cropped');
 assert(/border-radius: 1\.15rem;/.test(html), 'rounded corners kept');
 assert(/rgba\(240, 211, 106, 0\.38\)/.test(html), 'gold border kept');
-assert(html.indexOf("background: url('/assets/art/rathorai-hero-v3-loop-poster.jpg') center / cover no-repeat;") !== -1, 'side fill is a blurred copy of the same poster');
+assert(html.indexOf("background: url('/assets/art/rathorai-hero-cape-loop-poster.jpg') center / cover no-repeat;") !== -1, 'side fill is a blurred copy of the same poster');
 assert(/filter: blur\(\d+px\)/.test(html), 'side fill is blurred');
-assert(html.indexOf('container-name: rthero;') !== -1 && html.indexOf('@container rthero (min-aspect-ratio: 820 / 1168)') !== -1, 'edge feather only when the stage is wider than the art');
+assert(html.indexOf('container-name: rthero;') !== -1 && html.indexOf('@container rthero (min-aspect-ratio: 806 / 1152)') !== -1, 'edge feather only when the stage is wider than the art');
 assert(html.indexOf('video[data-rt-live="1"][data-rt-ready="1"] { opacity: 1; }') !== -1, 'video fades in only when ready');
 assert(/video\[data-rt-live="1"\] \{\s*z-index: 2;\s*opacity: 0;\s*transition: opacity 0\.9s ease;/.test(html), 'video starts transparent and fades');
 assert(js.indexOf("video.addEventListener('canplaythrough', markReady);") !== -1, 'ready means canplaythrough');
