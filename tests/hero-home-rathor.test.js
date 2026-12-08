@@ -57,16 +57,34 @@ var capeMp4 = path.join(root, 'assets/art/rathorai-hero-cape-loop.mp4');
 var capePoster = path.join(root, 'assets/art/rathorai-hero-cape-loop-poster.jpg');
 assert(fs.existsSync(capeMp4), 'cape loop mp4 must exist');
 assert(fs.existsSync(capePoster), 'cape loop poster must exist');
-assert(fs.statSync(capeMp4).size === 3572581, 'cape loop mp4 must be the 3572581-byte silent 768x1152 H.264 yuv420p faststart forward-then-reverse encode with the Created with Grok Imagine comment and description tags');
+assert(fs.statSync(capeMp4).size === 3572443, 'cape loop mp4 must be the 3572443-byte silent 768x1152 H.264 yuv420p faststart forward-then-reverse encode, re-muxed (video not re-encoded) with the original Grok Imagine Signature comment tag and the description "Hero image and video: Created with Grok"');
 assert(fs.statSync(capeMp4).size <= 6 * 1024 * 1024, 'cape loop mp4 stays at or under 6 MB');
-assert(fs.statSync(capePoster).size === 127093, 'cape loop poster is the 640x960 4:2:0 encode of loop frame 0 with the Created with Grok XMP');
+assert(fs.statSync(capePoster).size === 127080, 'cape loop poster is the 640x960 4:2:0 encode of loop frame 0 with the Created with Grok XMP (DigitalSourceType trainedAlgorithmicMedia)');
 assert(fs.statSync(capePoster).size < 150000, 'cape loop poster stays under 150 KB');
 var v3Sha = require('crypto');
 function v3Hash(f) { return v3Sha.createHash('sha256').update(fs.readFileSync(f)).digest('hex'); }
 assert(v3Hash(v3Mp4) === 'b0879641127804021fecbaec4cacc59a529aaf6ba2c2084d1c60c482400989be', 'v3 loop mp4 must stay byte-identical');
 assert(v3Hash(v3Poster) === '61e53a96b03040f19792c5d77f8423922d7350d073e7a7ee57f6e1d09fb54be6', 'v3 loop poster must stay byte-identical');
-assert(v3Hash(capeMp4) === '717c18f3ddd88135927bf502200ac812de0edac28edbf572d14f799f1aeae75f', 'cape loop mp4 must stay byte-identical');
-assert(v3Hash(capePoster) === '85f21d5adf15d42181f54b4a4d72989625285870ea69c28914bddf171c4a287e', 'cape loop poster must stay byte-identical');
+assert(v3Hash(capeMp4) === 'c2a63773cfd333482d48a0cd6a97717785e94f79f2b78be0916006b4d3b18d4b', 'cape loop mp4 must stay byte-identical');
+assert(v3Hash(capePoster) === 'a1df4807c2ba313ff3024156d9cfc3b44e43c29b60d3add217935a0404f5bdf8', 'cape loop poster must stay byte-identical');
+// HERO-V3-CAPE-1 provenance (Legal Mate, Dec 7): keep the Grok Imagine Signature tag word for word, say what the media is in the
+// description, keep the untouched original (with its C2PA manifest) as an asset, and mark the poster trainedAlgorithmicMedia.
+// No new C2PA manifest is created here: signing needs Autonomicity's own certificate (Sherif's call).
+var GROK_SIGNATURE = 'Signature: 2C+B8IZ9xK2kDIHtZuejzdcY4s0NsC1c59yv4N6qF+Hj4yiULONEF7Zs3NaRpZSQgyJURjJ0wCweYFLfdNZG7fmYb6dAUjl8x+x/fLObDCA=';
+var capeBytes = fs.readFileSync(capeMp4);
+assert(capeBytes.indexOf(Buffer.from(GROK_SIGNATURE)) !== -1, 'cape loop mp4 keeps the original Grok Imagine Signature tag word for word');
+assert(capeBytes.indexOf(Buffer.from('Hero image and video: Created with Grok')) !== -1, 'cape loop mp4 description says "Hero image and video: Created with Grok"');
+assert(capeBytes.indexOf(Buffer.from('c2pa')) === -1, 'the re-muxed loop carries no C2PA manifest (none is claimed; the original is hosted untouched)');
+var capeOrig = path.join(root, 'assets/art/provenance/rathorai-hero-cape-grok-original.mp4');
+assert(fs.existsSync(capeOrig), 'the untouched Grok original must exist under assets/art/provenance/');
+assert(fs.statSync(capeOrig).size === 10884728, 'the Grok original is the 10884728-byte file Mate attached, untouched');
+assert(fs.statSync(capeOrig).size <= 15 * 1024 * 1024, 'the Grok original stays at or under 15 MB');
+assert(v3Hash(capeOrig) === '4380ef4375ae830db16e0374ec584988e81751c97143b1849950afe4a295b028', 'the Grok original must stay byte-identical (sha256 of the attachment)');
+var origBytes = fs.readFileSync(capeOrig);
+assert(origBytes.indexOf(Buffer.from('c2pa')) !== -1 && origBytes.indexOf(Buffer.from('jumb')) !== -1, 'the Grok original still carries its C2PA (JUMBF) manifest');
+assert(origBytes.indexOf(Buffer.from(GROK_SIGNATURE)) !== -1, 'the Grok original still carries its Signature tag');
+assert(fs.readFileSync(capePoster).toString('latin1').indexOf('<Iptc4xmpExt:DigitalSourceType>http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia</Iptc4xmpExt:DigitalSourceType>') !== -1, 'cape poster XMP DigitalSourceType is trainedAlgorithmicMedia');
+assert(fs.readFileSync(capePoster).toString('latin1').indexOf('<photoshop:Credit>Created with Grok</photoshop:Credit>') !== -1, 'cape poster XMP Credit stays Created with Grok');
 
 assert(!fs.existsSync(path.join(root, 'assets/art/hero-home-crownstone-768.webp')), 'crownstone 768 is unreferenced and must be removed');
 assert(!fs.existsSync(path.join(root, 'assets/art/hero-home-crownstone-1168.webp')), 'crownstone 1168 is unreferenced and must be removed');

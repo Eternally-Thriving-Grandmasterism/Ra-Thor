@@ -48,12 +48,17 @@ var footS = live.indexOf('<footer');
 var footE = live.indexOf('</footer>', footS);
 assert(footS !== -1 && footE !== -1, 'the home page has a site footer');
 var foot = live.slice(footS, footE);
-assert(foot.indexOf('<p class="rt-grok-credit rt-grok-credit-footer">Hero image and video: Created with Grok</p>') !== -1, 'the site footer carries the credit "Hero image and video: Created with Grok"');
-assert((live.match(/<(?:p|figcaption) class="rt-grok-credit[^"]*">Hero image and video: Created with Grok<\/(?:p|figcaption)>/g) || []).length === 1, 'exactly one visible Grok credit element on the home page');
+// HERO-V3-CAPE-1 provenance (Legal Mate, Dec 7): on this branch the words "Created with Grok" in the footer credit link to the
+// untouched Grok Imagine original (with its C2PA manifest). The visible wording stays "Hero image and video: Created with Grok".
+var CREDIT_HTML = '<p class="rt-grok-credit rt-grok-credit-footer">Hero image and video: <a href="/assets/art/provenance/rathorai-hero-cape-grok-original.mp4" rel="noopener" type="video/mp4">Created with Grok</a></p>';
+assert(foot.indexOf(CREDIT_HTML) !== -1, 'the site footer carries the credit "Hero image and video: Created with Grok", with "Created with Grok" linking to the untouched Grok original');
+var creditTexts = (live.match(/<(?:p|figcaption) class="rt-grok-credit[^"]*">[\s\S]*?<\/(?:p|figcaption)>/g) || []).map(function (s) { return s.replace(/<[^>]+>/g, ''); });
+assert(creditTexts.length === 1 && creditTexts[0] === 'Hero image and video: Created with Grok', 'exactly one visible Grok credit element on the home page, reading "Hero image and video: Created with Grok"');
 // Mate, Dec 7, 8:16 PM ET: keep the noise in the footer. Nothing new between the hero figure and the line under it.
 var afterFig = live.slice(figE, live.indexOf('id="fusion-hero"', figE));
 assert(afterFig.indexOf('Created with Grok') === -1, 'no Grok credit line below the hero frame');
 assert(live.indexOf('.rt-grok-credit {') !== -1, 'the credit has its own style');
-assert(!/<p class="rt-grok-credit[^"]*">[^<]*<a /.test(foot), 'the credit is plain text, not a link');
+assert((CREDIT_HTML.match(/<a /g) || []).length === 1, 'the footer credit carries exactly one link, the Grok original');
+assert(fs.existsSync(path.join(root, 'assets/art/provenance/rathorai-hero-cape-grok-original.mp4')), 'the untouched Grok original that the footer credit links to exists');
 
 console.log('hero-hide-1: ok');

@@ -1,9 +1,9 @@
 /* sw.js — Ra-Thor vanilla offline worker
- * Workspace 14.15.6 · LOCK 20261207h · i18n pack token 20260924a
+ * Workspace 14.15.6 · LOCK 20261207i · i18n pack token 20260924a
  * Pass-through documents. Fetch handler present for Chrome installability.
  * Contact: info@Rathor.ai
  */
-var LOCK = '20261207h'; /* HERO-V3-CAPE-1: bumped 2026-12-07 — refresh the offline copy of index.html for the cape canon hero (was 20261207g) */
+var LOCK = '20261207i'; /* HERO-V3-CAPE-1: bumped 2026-12-07 — refresh the offline copy of index.html for the cape canon hero and the footer credit link to the Grok original (builds on #45, which is 20261207h; main is 20261207e) */
 var CACHE = 'rathor-core-' + LOCK;
 var PRECACHE = [
   '/', '/index.html', '/chat.html', '/contact.html', '/privacy.html', '/licence.html',
