@@ -1,5 +1,6 @@
-/* Home hero — still image first. Attach the muted mp4 only when motion,
- * network, and width allow. Without this script the picture remains.
+/* Home hero — still image first. Attach the muted mp4 only when motion and
+ * network allow (width does not matter: phones on a fast connection get the
+ * loop too). Without this script the picture remains.
  * window.rtMutedClip is the same gate the home X reel uses.
  * Contact: info@Rathor.ai
  */

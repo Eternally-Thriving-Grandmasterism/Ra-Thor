@@ -607,7 +607,7 @@ body { font-family: 'Inter', system-ui, sans-serif; }
           <h1 id="hero-headline" data-i18n="headline" class="title-font thunder-glow">RATHOR.AI™</h1>
           <span class="hero-bolt" aria-hidden="true">⚡</span>
         </div>
-        <!-- RATHORAI-HERO-V3-1: canon v3 hero (see CANON-v3). HERO-V3-CAPE-1: the cape canon still and loop replace the first v3 loop, which stays on disk unchanged. The poster loads first; js/home-hero.js attaches the muted loop only when motion, network and width allow. The older Thunder Stand hero and the winged-hammer reel stay on disk, unchanged. -->
+        <!-- RATHORAI-HERO-V3-1: canon v3 hero (see CANON-v3). HERO-V3-CAPE-1: the cape canon still and loop replace the first v3 loop, which stays on disk unchanged. The poster loads first; js/home-hero.js attaches the muted loop when motion and network allow (width does not matter, so phones on a fast connection get it too). The older Thunder Stand hero and the winged-hammer reel stay on disk, unchanged. -->
         <figure class="rt-art-hero rt-art-hero-rathor rounded-2xl" id="rt-home-hero">
           <img src="/assets/art/rathorai-hero-cape-loop-poster.jpg" width="640" height="960" alt="Rathor.ai, a tall black-and-gold armoured figure with a sunburst halo and a black cape with a gold Greek-key border, holding an upright crystal-faced hammer and a large black-and-gold kite shield, under gold lightning" fetchpriority="high" decoding="async">
           <video muted autoplay loop playsinline preload="metadata" poster="/assets/art/rathorai-hero-cape-loop-poster.jpg" aria-hidden="true" tabindex="-1"></video>
@@ -893,8 +893,8 @@ body { font-family: 'Inter', system-ui, sans-serif; }
         </div>
         <a href="mailto:info@Rathor.ai" class="text-amber-300">info@Rathor.ai</a>
       </div>
-      <!-- HERO-FIT-GROK-CREDIT-1: the "Created with Grok" credit moved here from the hero figure (same wording, plain text). Legal Mate signs off on this spot before merge. -->
-      <p class="rt-grok-credit rt-grok-credit-footer">Created with Grok</p>
+      <!-- HERO-FIT-GROK-CREDIT-1: the Grok credit lives only in the footer, so the hero area stays clear. The wording says what it covers (Legal Mate, Dec 7: the footer spot is fine, a bare "Created with Grok" could read as covering the whole site). Plain text. -->
+      <p class="rt-grok-credit rt-grok-credit-footer">Hero image and video: Created with Grok</p>
     </div>
   </footer>
   <script src="/js/home-hero.js"></script>

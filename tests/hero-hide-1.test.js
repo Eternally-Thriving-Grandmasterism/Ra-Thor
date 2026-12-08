@@ -48,8 +48,11 @@ var footS = live.indexOf('<footer');
 var footE = live.indexOf('</footer>', footS);
 assert(footS !== -1 && footE !== -1, 'the home page has a site footer');
 var foot = live.slice(footS, footE);
-assert(foot.indexOf('<p class="rt-grok-credit rt-grok-credit-footer">Created with Grok</p>') !== -1, 'the site footer carries the Created with Grok credit');
-assert((live.match(/<(?:p|figcaption) class="rt-grok-credit[^"]*">Created with Grok<\/(?:p|figcaption)>/g) || []).length === 1, 'exactly one visible Created with Grok credit element on the home page');
+assert(foot.indexOf('<p class="rt-grok-credit rt-grok-credit-footer">Hero image and video: Created with Grok</p>') !== -1, 'the site footer carries the credit "Hero image and video: Created with Grok"');
+assert((live.match(/<(?:p|figcaption) class="rt-grok-credit[^"]*">Hero image and video: Created with Grok<\/(?:p|figcaption)>/g) || []).length === 1, 'exactly one visible Grok credit element on the home page');
+// Mate, Dec 7, 8:16 PM ET: keep the noise in the footer. Nothing new between the hero figure and the line under it.
+var afterFig = live.slice(figE, live.indexOf('id="fusion-hero"', figE));
+assert(afterFig.indexOf('Created with Grok') === -1, 'no Grok credit line below the hero frame');
 assert(live.indexOf('.rt-grok-credit {') !== -1, 'the credit has its own style');
 assert(!/<p class="rt-grok-credit[^"]*">[^<]*<a /.test(foot), 'the credit is plain text, not a link');
 
