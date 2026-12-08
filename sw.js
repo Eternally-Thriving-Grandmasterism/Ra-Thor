@@ -1,9 +1,9 @@
 /* sw.js — Ra-Thor vanilla offline worker
- * Workspace 14.15.6 · LOCK 20261207g · i18n pack token 20260924a
+ * Workspace 14.15.6 · LOCK 20261207h · i18n pack token 20260924a
  * Pass-through documents. Fetch handler present for Chrome installability.
  * Contact: info@Rathor.ai
  */
-var LOCK = '20261207g'; /* HERO-FIT-GROK-CREDIT-1: bumped 2026-12-07 — refresh the offline copy of index.html for the still-first hero stage and the credit in the footer (was 20261207f) */
+var LOCK = '20261207h'; /* HERO-FIT-GROK-CREDIT-1: bumped 2026-12-07 — refresh the offline copy of index.html for the still-first hero stage and the credit in the footer; bumped again for the footer credit wording "Hero image and video: Created with Grok" (main is 20261207e) */
 var CACHE = 'rathor-core-' + LOCK;
 var PRECACHE = [
   '/', '/index.html', '/chat.html', '/contact.html', '/privacy.html', '/licence.html',
