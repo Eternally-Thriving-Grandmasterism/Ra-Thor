@@ -184,9 +184,9 @@ fs.readdirSync(path.join(root, 'assets/art')).filter(function (n) { return n.ind
 /* 4. Locked files: landing hero, reels, crossfade helper, service worker, claim lock, chat prompt. */
 var LOCKED = {
   'js/home-x-reel.js': '1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e',
-  'js/home-hero.js': 'ab35364b1dd10df98a07d8adbfce219dbad894f31bb07c63929327adceab15dd',
+  'js/home-hero.js': '02eedc184956a54e149a0bbd7d5f0f14e3e018d5c06de160c1d17942253f3f55',
   'js/loop-xfade.js': '751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757',
-  'sw.js': 'b29bd1fdd5753382c82f6e7dd62a24f555f3df4c4c69563c6de7630d30c79faa',
+  'sw.js': 'e3d6716ca387eebafe39dde06dedaa22adf99acc34f8b4ad9c55b5d18637a476',
   'PUBLIC_CLAIM.lock.md': '0512587025bbe5a86ea2e505b40a1742792eb28c6344bd3b449716d3bc6ee22f',
   'js/chat.js': '817ec1c2d235f4cb587e3926c0659a24d7e00a7ae51d66bbce7eb72f3a82548c',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',

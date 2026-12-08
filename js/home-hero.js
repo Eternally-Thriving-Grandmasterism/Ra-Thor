@@ -1,5 +1,6 @@
-/* Home hero — still image first. Attach the muted mp4 only when motion,
- * network, and width allow. Without this script the picture remains.
+/* Home hero — still image first. Attach the muted mp4 only when motion and
+ * network allow (width does not matter: phones on a fast connection get the
+ * loop too). Without this script the picture remains.
  * window.rtMutedClip is the same gate the home X reel uses.
  * Contact: info@Rathor.ai
  */
@@ -109,23 +110,68 @@
   }
   if (typeof module !== 'undefined' && module.exports) module.exports = rtMutedClip;
 
+  // HERO-FIT-GROK-CREDIT-1 (Dec 7, Mate: "Have the still, then animate video when loaded"):
+  // the home hero shows its still first at every width, phones included. The loop is attached
+  // when motion and network allow (reduced motion, saveData, slow-2g/2g/3g still keep the still),
+  // and it fades in only after canplaythrough. On error, or if it is not ready within
+  // HERO_READY_MS, it is released and the still stays. The shared heroVideoAllowed gate used by
+  // the home X reel is unchanged; only the hero ignores the narrow-width rule.
+  var HERO_READY_MS = 12000;
+
+  function heroLoopAllowed(env) {
+    var e = {};
+    env = env || {};
+    for (var k in env) if (Object.prototype.hasOwnProperty.call(env, k)) e[k] = env[k];
+    e.narrow = false;
+    return heroVideoAllowed(e);
+  }
+  if (typeof window !== 'undefined') window.rtHomeHeroLoopAllowed = heroLoopAllowed;
+  rtMutedClip.heroLoopAllowed = heroLoopAllowed;
+
   function boot() {
     var figure = document.getElementById('rt-home-hero');
     if (!figure) return;
     var video = figure.querySelector('video');
     if (!video) return;
+    var readyTimer = null;
+    var gaveUp = false;
+
+    function clearReady() {
+      if (readyTimer) { clearTimeout(readyTimer); readyTimer = null; }
+      video.removeAttribute('data-rt-ready');
+    }
+
+    function giveUp() {
+      gaveUp = true;
+      clearReady();
+      releaseMutedClip(video);
+    }
+
+    function markReady() {
+      if (video.getAttribute('data-rt-live') !== '1') return;
+      if (readyTimer) { clearTimeout(readyTimer); readyTimer = null; }
+      video.setAttribute('data-rt-ready', '1');
+    }
+
+    video.addEventListener('canplaythrough', markReady);
+    video.addEventListener('error', giveUp, true);
 
     function attach() {
+      if (gaveUp) return;
       if (video.getAttribute('data-rt-live') === '1') return;
-      if (!heroVideoAllowed(readEnv())) return;
+      if (!heroLoopAllowed(readEnv())) return;
       var still = figure.querySelector('img');
       var poster = (still && still.currentSrc) ? still.currentSrc : POSTER;
+      clearReady();
       bindMutedClip(video, MP4, poster, 'metadata');
+      readyTimer = setTimeout(function () {
+        if (video.getAttribute('data-rt-ready') !== '1') giveUp();
+      }, HERO_READY_MS);
     }
 
     function sync() {
-      if (heroVideoAllowed(readEnv())) attach();
-      else releaseMutedClip(video);
+      if (heroLoopAllowed(readEnv())) attach();
+      else { clearReady(); releaseMutedClip(video); }
     }
 
     video.addEventListener('volumechange', function () {
@@ -134,7 +180,7 @@
 
     watchEnv(sync);
 
-    if (!heroVideoAllowed(readEnv())) {
+    if (!heroLoopAllowed(readEnv())) {
       releaseMutedClip(video);
       return;
     }
