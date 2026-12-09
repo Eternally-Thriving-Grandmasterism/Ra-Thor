@@ -17,6 +17,7 @@
  * RATHORAI-CLOSE-1: index.html re-pinned for the parked template hero alt (name replaced, image unchanged); go-x.html hero markup re-pinned for its alt (name replaced, image unchanged); sw.js re-pinned for LOCK 20261207c. 
  * RATHORAI-OG-1: index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-1200x630.png); hero markup unchanged.
  * RATHORAI-MEANING-1: index.html re-pinned for the meaning line "creative ethical intelligence" (Sherif t1691u); hero markup unchanged.
+ * CANON-V33-HERO-ALT-1: index.html re-pinned for the hero alt (adds the Canon v3.3 helm horn plates; image and all other markup unchanged).
  * HERO-FIT-GROK-CREDIT-1: index.html re-pinned after the "Created with Grok" credit moved from the hero figure to the site footer (media unchanged); sw.js re-pinned for LOCK 20261207f; then index.html, js/home-hero.js and sw.js (LOCK 20261207g) re-pinned for the still-first hero stage (media unchanged); then index.html, js/home-hero.js and sw.js (LOCK 20261207h, main is 20261207e) re-pinned for the footer credit wording "Hero image and video: Created with Grok" and the corrected loop-gate comments (media unchanged); then, on HERO-V3-CAPE-1, index.html and sw.js (LOCK 20261207i) re-pinned for the footer credit link to the untouched Grok original and the cape canon hero. */
 var fs = require('fs');
 var path = require('path');
@@ -77,7 +78,7 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "4ac33fd5eced91f7c6f754f3b117f724167b3aa511cac9c16ed9355e82693e96",
+  "index.html": "242db8a8354977656328669741c7c0a78dd858b01892fe561332aa083339fa1d",
   "licence.html": "8424d45bb9a1ea58703b2bb1c774c7e4d67626a86eda556ed56fbcdb8cecde4c",
   "third-party-models.html": "2bd96d849e969bcc3f56c5e3a1f1ad93b52eefee8c96f2fcf7364a2462149d47",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
