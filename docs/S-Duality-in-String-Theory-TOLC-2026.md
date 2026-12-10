@@ -16,7 +16,7 @@ This master synthesis file unifies **S-duality** across the string theory web, w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **S-Duality in String Theory — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
+RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.
 
 **Explicit Mechanism of S-Duality**
 

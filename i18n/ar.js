@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["ar"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "الولاية الحصرية لشريف سامي بطرس (@AlphaProMega) منذ تشرين الثاني/نوفمبر 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "أسطح الجلسة",
   "optionalSurfacesNote": "البطاقة الأولى هي جلسة الشبكة الأكثر اكتمالاً. الوسطى سطح Grok-على-X أخف. لا واحدة منهما هي الشبكة نفسها.",

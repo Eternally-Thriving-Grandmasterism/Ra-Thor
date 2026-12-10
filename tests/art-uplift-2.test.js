@@ -186,7 +186,7 @@ var LOCKED = {
   'js/home-x-reel.js': '1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e',
   'js/home-hero.js': 'b860508cc9f4cf6005ed6090b523c17177b4bf155228ab26b82e98dac543edf0',
   'js/loop-xfade.js': '751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757',
-  'sw.js': '4fdc6ba1cdbd9c6e24e1464f9640e6b011da0d75df5edb156d5eda6848ac7a27',
+  'sw.js': '6a9176f618d1e1b9fd72bb68e1458d5127c9dae729f99931305f115cd4d203b5',
   'PUBLIC_CLAIM.lock.md': '0512587025bbe5a86ea2e505b40a1742792eb28c6344bd3b449716d3bc6ee22f',
   'js/chat.js': '817ec1c2d235f4cb587e3926c0659a24d7e00a7ae51d66bbce7eb72f3a82548c',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',

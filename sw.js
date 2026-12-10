@@ -1,9 +1,9 @@
 /* sw.js — Ra-Thor vanilla offline worker
- * Workspace 14.15.6 · LOCK 20261207i · i18n pack token 20260924a
+ * Workspace 14.15.6 · LOCK 20261210a · i18n pack token 20260924a
  * Pass-through documents. Fetch handler present for Chrome installability.
  * Contact: info@Rathor.ai
  */
-var LOCK = '20261207i'; /* HERO-V3-CAPE-1: bumped 2026-12-07 — refresh the offline copy of index.html for the cape canon hero and the footer credit link to the Grok original (builds on #45, which is 20261207h; main is 20261207e) */
+var LOCK = '20261210a'; /* ECI-COPY-1: bumped 2026-12-10 — refresh the offline copy of index.html and the 23 i18n packs for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (was 20261207i) */
 var CACHE = 'rathor-core-' + LOCK;
 var PRECACHE = [
   '/', '/index.html', '/chat.html', '/contact.html', '/privacy.html', '/licence.html',

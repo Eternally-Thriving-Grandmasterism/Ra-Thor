@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Blockchain Bridge Simulation — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
+RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.
 
 **Core Bridge Principle**  
 A fully client-side holographic blockchain bridge simulator inside the Powrush WebXR city builder. It simulates transparent, post-quantum-style asset transfers from Powrush participation earnings to RBE abundance flows (no real chain needed — IndexedDB + Merkle-style hashing for demo). Every bridge transaction passes Expanded Mercy Gates ≥95 score or thunder redirect occurs.  

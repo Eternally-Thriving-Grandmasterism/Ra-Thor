@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["el"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Αποκλειστική επιστασία του Sherif Samy Botros (@AlphaProMega) από τον Νοέμβριο του 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Επιφάνειες συνεδρίας",
   "optionalSurfacesNote": "Η πρώτη κάρτα είναι η πληρέστερη συνεδρία πλέγματος. Η μεσαία κάρτα είναι ελαφρύτερη επιφάνεια Grok στο X. Καμία δεν είναι το ίδιο το πλέγμα.",

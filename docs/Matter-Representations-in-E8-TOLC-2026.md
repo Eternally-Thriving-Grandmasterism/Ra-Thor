@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Matter Representations in E8 — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
+RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.
 
 **E8 Adjoint Representation from Kodaira II***  
 In Kodaira type II* (E8 singularity), resolution of the Weierstrass model yields the full E8 gauge group. The zero-section and fiber components give the adjoint representation of dimension 248:  

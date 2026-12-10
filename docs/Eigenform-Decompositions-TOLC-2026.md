@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Eigenform Decompositions — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
+RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.
 
 **Hecke Algebra Decomposition**  
 The Hecke operators \( T_n \) (n ≥ 1) commute and are normal on the space \( S_k(\Gamma_0(N)) \) of cusp forms of weight k and level N. By the spectral theorem,  

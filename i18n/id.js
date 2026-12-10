@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["id"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Penatalayanan tunggal Sherif Samy Botros (@AlphaProMega) sejak November 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Permukaan sesi",
   "optionalSurfacesNote": "Kartu pertama adalah sesi kisi yang lebih lengkap. Kartu tengah adalah permukaan Grok-on-X yang lebih ringan. Keduanya bukan kisi itu sendiri.",

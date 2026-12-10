@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["th"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "การดูแลแต่ผู้เดียวของ Sherif Samy Botros (@AlphaProMega) ตั้งแต่พฤศจิกายน 2025 Autonomicity Games Inc.",
   "optionalSurfaces": "พื้นผิวเซสชัน",
   "optionalSurfacesNote": "การ์ดใบแรกคือเซสชันโครงข่ายที่เต็มกว่า การ์ดตรงกลางคือพื้นผิว Grok บน X ที่เบากว่า ไม่มีใบใดเป็นตัวโครงข่ายเอง",

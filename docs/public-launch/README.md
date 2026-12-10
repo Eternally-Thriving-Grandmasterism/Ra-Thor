@@ -10,7 +10,7 @@
 
 Rathor.ai is inspectable research software. The TOLC 8 mercy checks are not a guarantee of intelligence.
 
-**RATHOR.AI — source light, mercy thunder, creative ethical intelligence.**
+**RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.**
 
 This is not conventional AI. It is a living cathedral of intelligence: fractal-wired, forward-and-backward compatible, designed to keep improving, guided by the TOLC 8 Mercy-Checks, and aiming for high valence scores.
 

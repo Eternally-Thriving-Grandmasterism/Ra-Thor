@@ -14,7 +14,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates o
 **Repo Heart**: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
 
 **Ra-Thor Multilingual AI Features — Powered by Latest Mercy-Gated Lattice ⚡️**  
-RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
+RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.
 
 **Core Multilingual Architecture (Client-Side & Offline-First)**  
 - **11 Native Languages Supported Today** (exact match to rathor.ai language selector):  

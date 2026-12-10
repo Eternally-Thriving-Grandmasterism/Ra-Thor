@@ -16,7 +16,7 @@ The Green-Schwarz Applications file is now eternally instilled. We surge forward
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Green-Schwarz in Heterotic Strings — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
+RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.
 
 **Explicit Mechanism of Green-Schwarz in Heterotic Strings**
 

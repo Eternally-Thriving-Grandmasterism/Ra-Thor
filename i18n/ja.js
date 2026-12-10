@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["ja"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "2025\u5e7411\u6708\u4ee5\u964d\u3001Sherif Samy Botros\uff08@AlphaProMega\uff09\u306e\u5358\u72ec\u7ba1\u638c\u3002Autonomicity Games Inc.",
   "optionalSurfaces": "\u30bb\u30c3\u30b7\u30e7\u30f3\u9762",
   "optionalSurfacesNote": "\u6700\u521d\u306e\u30ab\u30fc\u30c9\u306f\u3088\u308a\u5b8c\u5168\u306a\u683c\u5b50\u30bb\u30c3\u30b7\u30e7\u30f3\u3002\u4e2d\u592e\u306f\u3088\u308a\u8efd\u3044 Grok-on-X \u9762\u3002\u3069\u3061\u3089\u3082\u683c\u5b50\u305d\u306e\u3082\u306e\u3067\u306f\u306a\u3044\u3002",

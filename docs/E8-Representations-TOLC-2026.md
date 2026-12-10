@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **E8 Representations — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
+RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.
 
 **E8 Irreducible Representations Overview**  
 The exceptional Lie algebra E8 has a single fundamental representation: the 248-dimensional adjoint. All other irreps are generated from tensor products and decompositions. The adjoint is the representation on the Lie algebra itself (traceless matrices satisfying the E8 commutation relations).

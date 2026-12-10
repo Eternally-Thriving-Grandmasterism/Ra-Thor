@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["zh"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "自 2025 年 11 月起由 Sherif Samy Botros（@AlphaProMega）单独托管。Autonomicity Games Inc.",
   "optionalSurfaces": "会话表面",
   "optionalSurfacesNote": "第一张卡片是更完整的晶格会话。中间卡片是更轻的 X 上 Grok 表面。两者都不是晶格本身。",

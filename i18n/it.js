@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["it"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Amministrazione esclusiva di Sherif Samy Botros (@AlphaProMega) dal novembre 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Superfici di sessione",
   "optionalSurfacesNote": "La prima scheda \u00e8 la sessione di rete pi\u00f9 completa. Quella centrale \u00e8 una superficie Grok-su-X pi\u00f9 leggera. Nessuna \u00e8 la rete stessa.",
