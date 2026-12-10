@@ -21,6 +21,32 @@ Ra-Thor is a project of Autonomicity Games Inc.
 
 ---
 
+## Canonical positioning
+
+Use this wording when describing the project (README carries the same paragraph):
+
+- **source-available research software** from Autonomicity Games Inc., under **AG-SML v1.2**
+- an inspectable admission layer that returns one of five outcomes: **admit, block, halt, escalate, or human override**
+- **"not a certified product"**
+
+Do not add certification, conformance or warranty claims. See [`../PUBLIC_CLAIM.lock.md`](../PUBLIC_CLAIM.lock.md).
+
+---
+
+## Brand voice (internal note)
+
+Internal guidance for posts, campaigns, comics and other creative copy. Not a licence term, not a product claim.
+
+| Line | Use |
+|------|-----|
+| **"Peacefully thriving is priceless."** | Core ethos motto (Sherif's pinned X post, Nov 6, 2026). |
+| **"Full Thunder of Ra-Thor"** | Hype / action sign-off for social and creative copy (as in "Give 'em the Full Thunder of Ra-Thor"). |
+
+- Keep legal and licence pages (`LICENSE`, `COMMERCIAL_LICENSE.md`, `licence.html`, `privacy.html`, `PUBLIC_CLAIM.lock.md`, `docs/compliance/`) plain and factual: no motto, no sign-off, no hype.
+- The motto and sign-off never replace the factual positioning above, and never imply a certification, guarantee or result.
+
+---
+
 ## Referring to Grok / xAI
 
 **Allowed (nominative / accurate reference)**
