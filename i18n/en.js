@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["en"] = {
   "headline": "RATHOR.AI\u2122",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "kicker": "Rathor.ai is research software from Autonomicity Games Inc. that you can inspect line by line. It runs on its own independent lattice. A white-hat gate checks everything that comes in, and the PATSAGi court weighs its choices. Use it privately on your own device or in a wrap session, and add Grok if you like, always under PATSAGi. Rathor.ai helps build Powrush-MMO, our game, which lives in its own separate repo.",
   "proof": "The public record is inspectable software. Powrush-MMO is the human game repo (separate) \u2014 not a lattice crate. It reached a playable core in the first month of focused delivery. Later passes added polish. That is a delivery record \u2014 not a day-count claim.",
   "steward": "Sole stewardship of Sherif Samy Botros (@AlphaProMega) since November 2025. Autonomicity Games Inc.",

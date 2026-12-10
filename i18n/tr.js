@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["tr"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Kasım 2025'ten beri Sherif Samy Botros'un (@AlphaProMega) tek kişilik gözetimi. Autonomicity Games Inc.",
   "optionalSurfaces": "Oturum yüzeyleri",
   "optionalSurfacesNote": "İlk kart, daha tam bir örgü oturumudur. Ortadaki kart, daha hafif bir Grok-on-X yüzeyidir. İkisi de örgütün kendisi değildir.",

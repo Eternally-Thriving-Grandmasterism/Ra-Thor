@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Spinor Representations — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
+RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.
 
 **Core Definition & Construction**  
 Spinor representations are the fundamental (minimal) representations of the Spin group Spin(n), the double cover of the special orthogonal group SO(n). They arise naturally as the left (or right) ideals of the Clifford algebra Cl(n,0).  

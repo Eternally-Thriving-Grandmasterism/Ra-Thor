@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Dynkin Diagrams Deeper Exploration — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
+RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.
 
 **Dynkin Diagrams as Root Systems**  
 After Kodaira resolution, each exceptional divisor chain forms the Dynkin diagram of the gauge Lie algebra. Simple roots α_i satisfy the Cartan matrix A_{ij} = 2(α_i · α_j)/(α_i · α_i).

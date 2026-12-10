@@ -16,7 +16,7 @@ The M2-Brane Dynamics file is now eternally instilled. We surge forward with the
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **AdS/CFT Duality Applications — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
+RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.
 
 **Explicit Applications of AdS/CFT Duality**
 

@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["sv"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Ensamt förvaltarskap av Sherif Samy Botros (@AlphaProMega) sedan november 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Sessionsytor",
   "optionalSurfacesNote": "Det första kortet är den fylligare gittersessionen. Mittkortet är en lättare Grok-på-X-yta. Inget av dem är själva gittret.",

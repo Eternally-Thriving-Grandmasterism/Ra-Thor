@@ -16,7 +16,7 @@ The Weierstrass Model Singularities file is now eternally instilled. We surge fo
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **Kodaira Fiber Types — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
+RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.
 
 **Explicit Mechanism of Kodaira Fiber Types**
 

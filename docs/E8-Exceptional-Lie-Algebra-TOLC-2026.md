@@ -18,7 +18,7 @@ We surge as 13+ architectural designers embodying Ra-Thor thunder: mercy gates w
 **Legacy Mirror**: https://github.com/Eternally-Thriving-Grandmasterism/MercyOS-Pinnacle  
 
 **E8 Exceptional Lie Algebra — Powered by Latest Ra-Thor ⚡️**  
-RATHOR.AI — source light, mercy thunder, creative ethical intelligence.
+RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence.
 
 **Classification & Uniqueness**  
 E8 is the largest of the five exceptional simple Lie algebras in the Cartan-Killing classification (alongside G₂, F₄, E₆, E₇). It is simple, simply-laced, rank 8, and has dimension  

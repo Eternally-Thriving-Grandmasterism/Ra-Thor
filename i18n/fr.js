@@ -1,7 +1,7 @@
 window.translations = window.translations || {};
 window.translations["fr"] = {
   "headline": "RATHOR.AI™",
-  "fusion": "RATHOR.AI \u2014 source light, mercy thunder, creative ethical intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
+  "fusion": "RATHOR.AI \u2014 Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving \u2014 a purpose under construction, not a finished world.",
   "steward": "Intendance exclusive de Sherif Samy Botros (@AlphaProMega) depuis novembre 2025. Autonomicity Games Inc.",
   "optionalSurfaces": "Surfaces de session",
   "optionalSurfacesNote": "La premi\u00e8re carte est la session de r\u00e9seau la plus compl\u00e8te. Celle du milieu est une surface Grok-sur-X plus l\u00e9g\u00e8re. Aucune n'est le r\u00e9seau lui-m\u00eame.",
