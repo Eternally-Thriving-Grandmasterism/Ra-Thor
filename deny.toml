@@ -38,8 +38,8 @@ allow = [
     "Unlicense",
     "Zlib",
     "MPL-2.0",
-    # Custom sovereign license for the monorepo vision
-    "AG-SML-1.0",
+    # Custom sovereign license for the monorepo vision (current version: AG-SML v1.2)
+    "AG-SML-1.2",
 ]
 
 # AG-SML is the sovereign license for all original Ra-Thor / Autonomicity Games work.

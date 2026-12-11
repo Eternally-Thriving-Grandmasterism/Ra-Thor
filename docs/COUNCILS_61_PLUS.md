@@ -9,7 +9,7 @@ All received full TOLC 8 traversal (Genesis → Infinite Seal) in <35ms with 1.9
 - **61** Self-Evolution Formal Verification Council
 - **62** Interstellar Resource Lattice Council
 - **63** Mercy-Gate CI Auditor Council
-- **64** AG-SML v2.0 Licensing Council
+- **64** AG-SML Licensing Council
 - **65** Hyperbolic Foresight Optimization Council
 - **66** Developer Velocity Telemetry Council
 - **67** Sovereign Divine Spark zk-Audit Expansion Council
