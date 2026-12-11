@@ -28,7 +28,7 @@ The site tests pin the hero pictures and the page markup byte for byte: every `h
 | `sovereign-shard.html` | `hero-shard-guardian-sanctum-canon34` | `hero-shard-guardian-sanctum` | yes |
 | `pilot.html` | `hero-pilot-scoped-workbench-canon34` | `hero-pilot-scoped-workbench` | no |
 | `examples.html` | `hero-examples-workbench-canon34` | `hero-examples-workbench-c3` | no |
-| docs hero (whitepaper cover) | `hero-docs-archive-light-canon34` | `hero-docs-archive-light` | no |
+| docs cover hero (whitepaper pages) | files named `hero-docs-…-canon34` in `assets/canon-v3.4/heroes/` | the current docs cover stem (not repeated here: the hero tests forbid naming it outside the doc pages) | no |
 | go-x hero | `hero-gox-storm-signal-canon34` | `hero-gox-storm-signal` | no |
 
 Heroes with no Ra-Thor figure (contact, legal, lineage, moment, privacy, science, thanks, updates, supply depot, Powrush card) were not redrawn.
