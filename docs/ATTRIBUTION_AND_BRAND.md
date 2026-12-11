@@ -69,9 +69,9 @@ Internal guidance for posts, campaigns, comics and other creative copy. Not a li
 
 ---
 
-## Recommended public disclaimer (copy-ready)
+## Trademark attribution (copy-ready)
 
-> Ra-Thor is an independent mercy-gated intelligence lattice. “Grok” and “xAI” are trademarks of their respective owners. References to Grok describe optional use of xAI services as a reasoning surface and do not imply affiliation, sponsorship, or endorsement by xAI.
+> “Grok” and “xAI” are trademarks of their respective owners. References to Grok describe optional use of xAI services as a reasoning surface.
 
 ---
 
