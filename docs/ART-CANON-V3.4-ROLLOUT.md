@@ -1,6 +1,6 @@
 # Rathor.ai site art: Canon v3.4 rollout (staging)
 
-Status: **draft for human review.** Nothing here is wired into a page yet.
+Status: page heroes, card thumbnails and docs cover wired (see "Wired" below); home hero still open.
 
 Mate, Dec 11, 2026, 12:52 PM ET: "Canon v3.4 Turnaround V3 and specs are officially approved — lock it and start the comic art rebuild (starting with cheap roughs for review) and site rollout."
 
@@ -46,3 +46,8 @@ Obsidian-black plate with bright polished gold; helm with two stepped zigzag gol
 
 ## Revisions
 - **Dec 11, 2026, 1:28 PM ET (owner review):** "The black background seems empty for this page, but the rest are excellent!" The sovereign-shard hero and its two thumbnails (`hero-shard-guardian-sanctum-canon34-1280.webp`, `-768.webp`, `thumb-shard-guardian-sanctum-canon34-720.webp`, `-480.webp`) were rebuilt. The empty black sky is replaced by a vaulted obsidian-and-gold sanctum (carved pillars and arches, a starlit near-black sky with a deep royal-purple tint, a black floor with gold inlay, and a pale white-gold crystal with a faint emerald inner glow on a carved pedestal). The figure is smaller in frame so the whole halo and Eye sit inside the hero and both thumbnails. All four files pass the canon gate (automated checks plus the manual checklist). The 1280 hero is lossless WebP (about 1.1 MB) because lossy WebP shifted dark gold edges to copper and failed the palette check; the 768 hero and the thumbnails are WebP quality 92.
+
+## Wired (CANON-V34-SITE-ART-WIRE-1, Dec 11, 2026)
+Mate, Dec 11, 2026, 11:38 PM ET: "Finish Rathor.ai website art here and wrap up the acitygames.com PR #54 and Powrush.com PR #25 palette PRs too."
+
+The ten page heroes, the five card thumbnails and the docs cover above are now copied into `assets/art/` under their `-canon34` stems and wired into `Launch-Ra-Thor.html`, `briefing.html`, `chat.html`, `employ.html`, `web-forge.html`, `sovereign-shard.html`, `pilot.html`, `examples.html`, `go-x.html` and the five docs pages (the four built docs plus the dated `docs/WHITEPAPER_v4.2.html`). The replaced older-look files are removed, alts describe the v3.4 figure, and the hero tests are re-pinned deliberately. The home hero, social card and footer are separate changes.
