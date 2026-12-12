@@ -82,7 +82,7 @@ body { font-family: 'Inter', system-ui, sans-serif; }
        the hero is a stage. The still (640x960 poster) shows first at every width, whole and uncropped
        (object-fit: contain, centred). The v3 loop is attached by js/home-hero.js and fades in over the
        still only once it can play through; on error, a slow load or reduced motion the still stays.
-       When the stage is wider than the 768:1152 (2:3) art, the sides show a soft blurred copy of the same
+       When the stage is wider than the 720:960 (3:4) art, the sides show a soft blurred copy of the same
        poster under a deep royal purple and gold wash, so there are no letterbox bars. */
     figure.rt-art-hero.rt-art-hero-rathor {
       position: relative;
@@ -90,7 +90,7 @@ body { font-family: 'Inter', system-ui, sans-serif; }
       display: block;
       width: 100%;
       max-width: 100%;
-      aspect-ratio: 768 / 1152;
+      aspect-ratio: 720 / 960;
       height: auto;
       max-height: calc(100vh - 300px);
       max-height: calc(100svh - 300px);
@@ -114,7 +114,7 @@ body { font-family: 'Inter', system-ui, sans-serif; }
       position: absolute;
       inset: -8%;
       z-index: 0;
-      background: url('/assets/art/rathorai-hero-cape-loop-poster.jpg') center / cover no-repeat;
+      background: url('/assets/art/rathorai-hero-canon34-720x960.jpg') center / cover no-repeat;
       filter: blur(22px) saturate(1.25) brightness(0.9);
       transform: scale(1.1);
       pointer-events: none;
@@ -149,14 +149,14 @@ body { font-family: 'Inter', system-ui, sans-serif; }
       width: auto;
       max-width: 100%;
       max-height: none;
-      aspect-ratio: 768 / 1152;
+      aspect-ratio: 720 / 960;
       transform: translateX(-50%);
       object-fit: contain;
       object-position: center center;
       background: transparent;
     }
     /* Only when the stage is wider than the art: feather the outer 1% of the art's left and right edges (the cape reaches 0.6% from the right edge of the frame and the hammer head starts at 2.7%) into the blurred backdrop. */
-    @container rthero (min-aspect-ratio: 806 / 1152) {
+    @container rthero (min-aspect-ratio: 756 / 960) {
       figure.rt-art-hero.rt-art-hero-rathor img,
       figure.rt-art-hero.rt-art-hero-rathor video[data-rt-live="1"] {
         -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 1%, #000 99%, transparent 100%);
@@ -608,10 +608,9 @@ body { font-family: 'Inter', system-ui, sans-serif; }
           <h1 id="hero-headline" data-i18n="headline" class="title-font thunder-glow">RATHOR.AI™</h1>
           <span class="hero-bolt" aria-hidden="true">⚡</span>
         </div>
-        <!-- RATHORAI-HERO-V3-1: canon v3 hero (see CANON-v3). HERO-V3-CAPE-1: the cape canon still and loop replace the first v3 loop, which stays on disk unchanged. The poster loads first; js/home-hero.js attaches the muted loop when motion and network allow (width does not matter, so phones on a fast connection get it too). The older Thunder Stand hero and the winged-hammer reel stay on disk, unchanged. -->
+        <!-- CANON-V34-HOME-HERO-1 (Mate, Dec 11 2026, 11:38 PM ET): the Canon v3.4 master still (A10, straight resize) is the home hero. No v3.4 loop has passed the canon gate yet, so the figure has no video and js/home-hero.js attaches nothing; the older cape loop and posters stay on disk, unreferenced by this page. -->
         <figure class="rt-art-hero rt-art-hero-rathor rounded-2xl" id="rt-home-hero">
-          <img src="/assets/art/rathorai-hero-cape-loop-poster.jpg" width="640" height="960" alt="Rathor.ai, a tall black-and-gold armoured figure with a sunburst halo and a black cape with a gold Greek-key border, holding an upright crystal-faced hammer and a large black-and-gold kite shield, under gold lightning" fetchpriority="high" decoding="async">
-          <video muted autoplay loop playsinline preload="metadata" poster="/assets/art/rathorai-hero-cape-loop-poster.jpg" aria-hidden="true" tabindex="-1"></video>
+          <img src="/assets/art/rathorai-hero-canon34-720x960.jpg" width="720" height="960" alt="RATHOR.AI, a tall obsidian-black and polished-gold armoured figure with a radiant gold halo bearing the Eye of Horus, green eye slits and green Eye of Horus shoulder seals, holding an upright gold hammer and a tall black-and-gold shield carved with a scarab and the Tree of Life, under gold lightning" fetchpriority="high" decoding="async">
         </figure>
         <p id="fusion-hero" data-i18n="fusion" class="text-lg sm:text-xl md:text-2xl text-amber-200/90 mb-6 max-w-3xl mx-auto leading-snug">RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving — a purpose under construction, not a finished world.</p>
       </div>

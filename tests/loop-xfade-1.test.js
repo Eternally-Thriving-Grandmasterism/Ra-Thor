@@ -42,7 +42,8 @@ var hero = html.slice(heroAt, html.indexOf('</figure>', heroAt));
 assert(hero.indexOf('data-loop-xfade') === -1, 'landing hero has its crossfade baked into the mp4');
 // RATHORAI-HERO-V3-1: hero markup re-pinned for the canon v3 figure (unparked; new alt and v3 poster).
 // HERO-V3-CAPE-1: re-pinned for the cape canon poster, its 640x960 size and the cape alt.
-assert(sha(hero) === '107c1799b8cd03f3babd2e93e5e851dd576f82be40d60c28f5f90f6a78e3a82f', 'hero markup byte-identical');
+// CANON-V34-HOME-HERO-1 (Mate, Dec 11 2026, 11:38 PM ET: "Finish Rathor.ai website art here ..."): the home hero is the Canon v3.4 master still (assets/art/rathorai-hero-canon34-720x960.jpg, a straight resize of A10), with no video until a v3.4 loop passes the canon gate; the cape loop files stay on disk, unreferenced. Re-pinned for the new still, its 720x960 size, the v3.4 alt and no video.
+assert(sha(hero) === 'bfbd749f7faf39d182f4ab13d660c29b649b838238a2ffe9829ce877bc13b1cb', 'hero markup byte-identical');
 
 // Hash of each session-card block on main 90fc7a14; the only change allowed is the attribute.
 // RATHORAI-COPY-1: handshake and xsession re-pinned after the card titles and subtitle moved to RATHOR.AI / Rathor.ai (text only; reels, posters, hrefs and JS unchanged).

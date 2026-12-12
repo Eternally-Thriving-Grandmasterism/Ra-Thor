@@ -110,26 +110,20 @@ var heroEnd = html.indexOf('</figure>', heroStart);
 assert(heroStart !== -1 && heroEnd > heroStart, 'home hero figure must exist');
 var hero = html.slice(heroStart, heroEnd);
 assert(hero.indexOf('fetchpriority="high"') !== -1, 'still image must be fetchpriority high');
-assert(hero.indexOf('rathorai-hero-cape-loop-poster.jpg') !== -1, 'cape poster jpg must be in the figure');
-assert(hero.indexOf('rathorai-hero-v3-loop-poster.jpg') === -1, 'the first v3 poster is no longer in the figure');
-assert(hero.indexOf('width="640"') !== -1 && hero.indexOf('height="960"') !== -1, 'img must set the 640×960 poster width and height');
+// CANON-V34-HOME-HERO-1 (Mate, Dec 11 2026, 11:38 PM ET: "Finish Rathor.ai website art here ..."): the home hero is the
+// Canon v3.4 master still (straight resize of A10). No v3.4 loop has passed the canon gate, so the figure carries no video;
+// js/home-hero.js finds no video and attaches nothing. The cape loop and poster stay on disk (pinned above), unreferenced here.
+assert(hero.indexOf('/assets/art/rathorai-hero-canon34-720x960.jpg') !== -1, 'Canon v3.4 still must be in the figure');
+assert(hero.indexOf('rathorai-hero-cape-loop-poster.jpg') === -1 && hero.indexOf('rathorai-hero-v3-loop-poster.jpg') === -1, 'the older v3 and cape posters are no longer in the figure');
+assert(hero.indexOf('width="720"') !== -1 && hero.indexOf('height="960"') !== -1, 'img must set the 720x960 still width and height');
 var heroAlt = hero.match(/\balt="([^"]*)"/);
 assert(heroAlt, 'hero img must have an alt');
-assert(heroAlt[1] === 'Rathor.ai, a tall black-and-gold armoured figure with a sunburst halo and a black cape with a gold Greek-key border, holding an upright crystal-faced hammer and a large black-and-gold kite shield, under gold lightning', 'alt text must describe the canon v3 portrait');
-assert(heroAlt[1].indexOf('shield') !== -1 && heroAlt[1].indexOf('hammer') !== -1, 'v3 alt names the shield and the hammer');
-assert(!/thor|marvel|mjolnir|asgard|avengers|god of|winged|lightning-marked/i.test(heroAlt[1].replace(/Rathor\.ai/g, '')), 'v3 alt must not use Thor, Marvel, hammer-god, winged-helm or lightning-hammer wording');
-var video = hero.match(/<video\b[^>]*>\s*/);
-assert(video, 'video shell must be in the figure');
-assert(video[0].indexOf('muted') !== -1, 'video must be muted');
-assert(video[0].indexOf('autoplay') !== -1, 'video must autoplay');
-assert(video[0].indexOf('loop') !== -1, 'video must loop');
-assert(video[0].indexOf('playsinline') !== -1, 'video must be playsinline');
-assert(video[0].indexOf('preload="metadata"') !== -1, 'video preload must be metadata');
-assert(video[0].indexOf('poster="/assets/art/rathorai-hero-cape-loop-poster.jpg"') !== -1, 'video must use the cape poster');
-assert(video[0].indexOf('aria-hidden="true"') !== -1, 'video is a duplicate of the alt and must be aria-hidden');
-assert(video[0].indexOf('controls') === -1, 'video must not show controls');
+assert(heroAlt[1] === 'RATHOR.AI, a tall obsidian-black and polished-gold armoured figure with a radiant gold halo bearing the Eye of Horus, green eye slits and green Eye of Horus shoulder seals, holding an upright gold hammer and a tall black-and-gold shield carved with a scarab and the Tree of Life, under gold lightning', 'alt text must describe the Canon v3.4 master');
+assert(heroAlt[1].indexOf('shield') !== -1 && heroAlt[1].indexOf('hammer') !== -1, 'v3.4 alt names the shield and the hammer');
+assert(!/thor|marvel|mjolnir|asgard|avengers|god of|winged|lightning-marked/i.test(heroAlt[1].replace(/Rathor\.ai/gi, '')), 'v3.4 alt must not use Thor, Marvel, hammer-god, winged-helm or lightning-hammer wording');
+assert(!/<video\b/.test(hero), 'no hero video until a Canon v3.4 loop passes the canon gate');
 assert(hero.indexOf('video/mp4') === -1, 'static figure must not include an mp4 source');
-assert(html.indexOf('aspect-ratio: 768 / 1152') !== -1, 'frame must match the 2:3 portrait');
+assert(html.indexOf('aspect-ratio: 720 / 960') !== -1 && html.indexOf('aspect-ratio: 768 / 1152') === -1, 'frame must match the 3:4 Canon v3.4 still');
 assert(html.indexOf('aspect-ratio: 896 / 1008') === -1, 'old 8:9 frame must be gone');
 assert(html.indexOf('object-fit: contain') !== -1, 'portrait must not stretch');
 

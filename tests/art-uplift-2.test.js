@@ -208,7 +208,7 @@ var home = read('index.html');
 // RATHORAI-HERO-V3-1: video tags re-pinned; only the hero video's poster changed (the v3 poster).
 // HERO-V3-CAPE-1: re-pinned; only the hero video's poster changed (the cape poster).
 var vids = home.match(/<video\b[^>]*>/g) || [];
-assert(vids.length === 8 && sha(vids.join('\n')) === '9a23df8e3a6e2c3580d5d1c0d1f26c39a4fb88ba8f9fe1892c157894bf1166d4',
-  'home video tags (hero, 4 session reels, 3 X reels) incl. data-loop-xfade stay byte-identical');
+assert(vids.length === 7 && sha(vids.join('\n')) === '92844e0951c56954296d3afcae84ac739b9e63c6957f6adbe2060c5f8d84d556',
+  'home video tags (4 session reels, 3 X reels; CANON-V34-HOME-HERO-1 removed the hero loop) incl. data-loop-xfade stay byte-identical');
 
 console.log('art-uplift-2.test.js ok (' + HERO_PAGES.length + ' heroes, ' + Object.keys(usedThumbs).length + ' thumbnail files)');

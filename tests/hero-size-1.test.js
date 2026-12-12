@@ -14,13 +14,14 @@ assert(html.indexOf('max-height: min(calc(100svh - 180px), 60rem);') !== -1, 'si
 assert(html.indexOf('grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);') !== -1, 'side-by-side column rule');
 assert(html.indexOf('@media (max-width: 639.98px), (max-width: 959.98px) and (orientation: portrait) {') !== -1, 'phones and portrait tablets stack, figure first');
 assert(html.indexOf('width: min(calc(100vw - 4rem), 84rem);') !== -1, 'wide screens let the hero row grow past the page column');
-assert(/aspect-ratio: 768 \/ 1152;/.test(html), 'aspect ratio kept');
+// CANON-V34-HOME-HERO-1 (Mate, Dec 11 2026, 11:38 PM ET: "Finish Rathor.ai website art here ..."): the home hero is the Canon v3.4 master still (assets/art/rathorai-hero-canon34-720x960.jpg, a straight resize of A10), with no video until a v3.4 loop passes the canon gate; the cape loop files stay on disk, unreferenced.
+assert(/aspect-ratio: 720 \/ 960;/.test(html) && !/aspect-ratio: 768 \/ 1152;/.test(html), 'stage and art use the 3:4 Canon v3.4 still ratio');
 assert(/object-fit: contain;/.test(html), 'art is never cropped');
 assert(/border-radius: 1\.15rem;/.test(html), 'rounded corners kept');
 assert(/rgba\(240, 211, 106, 0\.38\)/.test(html), 'gold border kept');
-assert(html.indexOf("background: url('/assets/art/rathorai-hero-cape-loop-poster.jpg') center / cover no-repeat;") !== -1, 'side fill is a blurred copy of the same poster');
+assert(html.indexOf("background: url('/assets/art/rathorai-hero-canon34-720x960.jpg') center / cover no-repeat;") !== -1, 'side fill is a blurred copy of the same poster');
 assert(/filter: blur\(\d+px\)/.test(html), 'side fill is blurred');
-assert(html.indexOf('container-name: rthero;') !== -1 && html.indexOf('@container rthero (min-aspect-ratio: 806 / 1152)') !== -1, 'edge feather only when the stage is wider than the art');
+assert(html.indexOf('container-name: rthero;') !== -1 && html.indexOf('@container rthero (min-aspect-ratio: 756 / 960)') !== -1, 'edge feather only when the stage is wider than the art');
 assert(html.indexOf('video[data-rt-live="1"][data-rt-ready="1"] { opacity: 1; }') !== -1, 'video fades in only when ready');
 assert(/video\[data-rt-live="1"\] \{\s*z-index: 2;\s*opacity: 0;\s*transition: opacity 0\.9s ease;/.test(html), 'video starts transparent and fades');
 assert(js.indexOf("video.addEventListener('canplaythrough', markReady);") !== -1, 'ready means canplaythrough');

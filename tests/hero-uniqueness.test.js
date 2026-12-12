@@ -247,7 +247,7 @@ Object.keys(scenic).forEach(function (page) {
 });
 
 var homeHtml = read('index.html');
-assert(homeHtml.indexOf('/assets/art/rathorai-hero-cape-loop-poster.jpg') !== -1, 'home uses the cape canon v3 poster');
+assert(homeHtml.indexOf('/assets/art/rathorai-hero-canon34-720x960.jpg') !== -1, 'home uses the Canon v3.4 still (CANON-V34-HOME-HERO-1)');
 assert(homeHtml.indexOf('rathor-hero-living-thunder') === -1, 'home no longer points at the living thunder backup');
 assert(homeHtml.indexOf('hero-home-rathor') === -1, 'home no longer points at the older portrait');
 pages.forEach(function (page) {
@@ -256,13 +256,13 @@ pages.forEach(function (page) {
   assert(read(page).indexOf('rathor-hero-thunder-stand') === -1, page + ' must keep its own hero');
 });
 var homeAlt = figureImg(homeHtml).match(/\balt="([^"]*)"/)[1];
-// HERO-V3-1: the home alt describes the canon v3 figure (Legal Mate rules on the wording).
-assert(homeAlt.indexOf('black-and-gold armoured figure') !== -1, 'home alt names the armour');
-assert(homeAlt.indexOf('sunburst halo') !== -1, 'home alt names the halo');
-assert(homeAlt.indexOf('crystal-faced hammer') !== -1, 'home alt names the hammer');
-assert(homeAlt.indexOf('kite shield') !== -1, 'home alt names the shield');
+// CANON-V34-HOME-HERO-1: the home alt describes the Canon v3.4 master (A10).
+assert(homeAlt.indexOf('obsidian-black and polished-gold armoured figure') !== -1, 'home alt names the armour');
+assert(homeAlt.indexOf('radiant gold halo') !== -1, 'home alt names the halo');
+assert(homeAlt.indexOf('upright gold hammer') !== -1, 'home alt names the hammer');
+assert(homeAlt.indexOf('Tree of Life') !== -1, 'home alt names the shield tree');
 assert(homeAlt.indexOf('under gold lightning') !== -1, 'home alt names the storm');
-assert(!/lightning-marked|winged gold helm|thor|marvel/i.test(homeAlt.replace(/Rathor\.ai/g, '')), 'home alt keeps no old-hero, Thor or Marvel wording');
+assert(!/lightning-marked|winged gold helm|thor|marvel/i.test(homeAlt.replace(/Rathor\.ai/gi, '')), 'home alt keeps no old-hero, Thor or Marvel wording');
 
 [
   'assets/art/hero-contact-relay-station-768.webp',
