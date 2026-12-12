@@ -353,7 +353,7 @@ window.translations["tr"] = {
   "goxPrimary": "Birincil varış yeri x.com’dur — kuruluysa X uygulaması açılabilir. Uygulama yerine bir sekme isterseniz isteğe bağlı tarayıcı düğmeleri durur.",
   "goxRelay": "Bu röle, daha hafif ve daha az aracı olan Grok yüzeyini <strong>x.com/i/grok/share</strong> adresinde X uygulamasında ya da bir tarayıcı sekmesinde açar. Rathor.ai ve PATSAGi Konseyleri işletme duruşu olarak kalır; ilk kartın tam kafes araçları yoktur. Bir web sitesi gizli modu zorlayamaz — isterseniz tarayıcınızın gizli kipini kullanın.",
   "goxWindow": "Çalışma alanı 14.15.6 · X yüzeyi",
-  "homeCopyright": "© 2026 Sherif Samy Botros (tek gözetmen), Autonomicity Games Inc. ve AlphaProMega Air Foundation.<br>Tüm hakları saklıdır. TOLC 8 · merhamet denetimli kafes.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>Tüm hakları saklıdır. TOLC 8 · merhamet denetimli kafes.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Yetenekli · Sınırlı · Düzeltilebilir",
   "homeLaunchMap": "Başlatma haritası",

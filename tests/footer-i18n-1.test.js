@@ -1,6 +1,7 @@
 /* FOOTER-I18N-1: the shared fallback footer (js/family-nav-2026-08-22.js siteFooter())
  * follows the chosen language using EXISTING pack keys only.
  * Checks: the inserted footer elements carry the pack keys, those keys exist in all
+ * FOOTER-COPYRIGHT-AGI-1 (RATHOR.AI + PATSAGi Councils ruling, Dec 12 2026, 9:53 AM ET): homeCopyright in all 23 packs and the fallback footer line now open with "© 2026 Autonomicity Games Inc."; packs re-pinned.
  * 23 packs, pack bytes stay pinned (sha256 moved with the mercy-check wording), English footer
  * hooks stay unchanged, and /pilot.html gets no hooks. */
 var fs = require('fs');
@@ -51,7 +52,7 @@ var hooked = (footer.match(/fk\('([A-Za-z0-9]+)'\)/g) || []).map(function (s) { 
 assert(hooked.length === EXPECT.length, 'unexpected hook count: ' + hooked.length);
 // Lines without a matching pack key stay English and unhooked.
 ['<a href="/chat.html">Lattice Chat</a>', '<a href="/web-forge.html">Web-Forge</a>',
- '<div>© 2026 Sherif Samy Botros — sole steward of Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.'
+ '<div>© 2026 Autonomicity Games Inc. TOLC 8.' /* FOOTER-COPYRIGHT-AGI-1 (Councils ruling Dec 12 2026, 9:53 AM ET) */
 ].forEach(function (s) { assert(footer.indexOf(s) !== -1, 'unkeyed line changed: ' + s); });
 // No data-i18n in the fallback footer: the chrome/essay/site-lock appliers must never touch it.
 assert(footer.indexOf('data-i18n') === -1, 'siteFooter() must not use data-i18n');
@@ -99,29 +100,29 @@ files.forEach(function (f) {
 // every pack's headline is RATHOR.AI™ and its fusion line is the English council meaning line (Legal Mate audit R2/R3/R9, Dec 7 2026).
 // ECI-COPY-1 (Mate t267u, Dec 10 2026): every pack's fusion line reads "Source Light, Mercy Thunder, Ethical Creative Intelligence." (was "source light, mercy thunder, creative ethical intelligence."); English only, no translated text touched.
 var PACKS = {
-  'ar.js': 'e8cc9f633d00c8f2d9323dd66f657ff23f4697e9d45c240f2fb25b81ed4d9060',
-  'de.js': 'a620de3f1de0efc69ed445ac6d78d83aa9b17f2c6139abf0c8b2d2c7844cf7a8',
-  'el.js': 'f579e8500c1a11e7ebbe9d0431d74e35ef7405f42d816a2ba98dd54a810b889a',
-  'en.js': '3855b7598b1dd39b4da4f35afb97f24279878f105fc5be0725e61809286a4593',
-  'es.js': '003f4977db5a7a02085f2d874ba02d89ef1482039dcd823fd4f2a1f98d40c4e1',
-  'fa.js': 'bdb0c5c0faf901d539ae369e634ce4f8a0d7c5564c135dea507ba6fee76a9cfb',
-  'fr.js': '497052a6e000dddc75d15bf7387b7391aa334a4fca3261070c6611b30bdae00d',
-  'he.js': '5d2fd17ffafa2f0f11a3a24783cd400994293ae57724bbcb319420199d4d7287',
-  'hi.js': '3ec45b56b907292d7c8a77af515cd4e60f4ffb6c99d79ffb0cedcfc084b31eb2',
-  'id.js': 'd342d1aa0158eab04a86a645eea66627ee3e12833dd6a78a0b47e7c0d04ed52c',
-  'it.js': '075a9599406bf878841560da29e5e53c44a921839ecd32a59894523260ea79c6',
-  'ja.js': '3b70a5ab5b0c7459cfe548c1d3416324d03ba9282dd835a9174497c8698440b2',
-  'ko.js': 'dd53a06c1daeffe1597c581556b9ae4f493e4c1cf0b6b92755a3a62293104aca',
-  'nl.js': 'e5035028b556705751e43c3b66ba5b82c5cca437f68e6c3f288ec7e36040c957',
-  'pl.js': 'd3c8de851ed08ccda558bbefe44ba7222a5a5f7d18821b102bd784e297b4aee8',
-  'pt.js': '083f49d9203a87ec4f34ada50add3b0f5129b65cb08297c53f4ec20646ccb7f6',
-  'ru.js': '8aaa6b8011a431d766063449e53df71f1e2eae7550fcdd222880843bd0427081',
-  'sv.js': '825fe1bf44d14858f27a0b35f466cb1d572459ff8277772f57b3d5ee34019018',
-  'th.js': '719bb760ae521cbf06f438d2d532800ede3174cd604b9048d8accea33a8acd22',
-  'tr.js': '9562b4b39494fd121af64faa5b4f96ff08b1acc4918fc24ea7ce8be15a465f28',
-  'uk.js': '79c82c82024587587fa3743c696ffc28038a12c3a2e5efdfcd67580c3f9cc7b4',
-  'vi.js': '255bf79d9d80758a9ba73d5f350a7ffd492849fbdf4d5ea852cd9b26b0326713',
-  'zh.js': '6255c3525857f5e908be6c7a10a5ab372711e1c8ad684897402a67a564b080bf',
+  'ar.js': '6c14ad7c8b1f742feb505416dd68021c4371dce01e85903bd5ed99f4714dfc42',
+  'de.js': '8c18358eb6a22fee4b7d7f79d9fe1109ceb394f68a1a2ba8db7736dc7972254a',
+  'el.js': '52c1d1404e15937c29a6e5ce611ca58944e0bbf25e9af4065ef7a1d52ed8950c',
+  'en.js': 'c52c96bdf426c2051d3e8a78e6fd327dd25929e680020056249ec8b1fca61b91',
+  'es.js': '606c32c4cb1a0865c0150a4d1810a87f83fc9e3dbfaf7d59a4140d8b3e381112',
+  'fa.js': '2fa506efa049444ef962fde351ba43d07eb9b75ae5b1e65b351336dc69191923',
+  'fr.js': 'ce74b283ad122e121762108b96f7505e7a4ed861e23d5c3b82f616edc5cc3811',
+  'he.js': 'de2610f2af75ce5b322c9a57172520deaac9238b3cee40359c3fc9ef3d14aea2',
+  'hi.js': '4c5069e77ceb5d510400079dad9415f571b7b38e0b26c50a6b80c34fb680cc21',
+  'id.js': 'b4da985ac05504a104b0a107619901e66417c871122dbea5f2f2233c5bed97b6',
+  'it.js': '0cdf769fcaf4faac1178a0de46f31c5487527ef31ddd88c2942b6e8de8150014',
+  'ja.js': '4c18305fbfc00aa18e8eb556df619936a419403d13a3f2de184ca2d22e5acf66',
+  'ko.js': 'd30671edae719f1168da2f0183dc1ca520425783ced44fbd5e34d3a511de2709',
+  'nl.js': '6870c56a6682ec35037782fa953e7904e1c4168f606a6e33dc0c8a66ad5bea2c',
+  'pl.js': '22e89932d8eb7b26fb51a730fe155bed385ec23be4a45a210e79d16826b7360f',
+  'pt.js': '495b3ec7ba2a37e21eed6d82609c673af025872bc7000731fd313c480682ebd3',
+  'ru.js': 'b69a54bbdac31b7f95f196ef2ae434622c890402ffd3c33c99163c20d36d196f',
+  'sv.js': 'd974915ee9c0e7caee8c5bbe25e67c18c4014b95c265fb15eb379f1b061e6e80',
+  'th.js': 'dbd3433d89a8e6bf227301a1098c25f2565fe34d063b6e51e2e999526a971542',
+  'tr.js': 'fc667a2adceb07739ca16da8ccf0f8fdfa012a76fe1c6374bb1b81d721d8ed0f',
+  'uk.js': 'cc13502a14aaeccb8f49b90a4ff61d8cd67fbdb55bcbc5731d02ec7430b9e108',
+  'vi.js': 'bea74284a6d9bd1c0286574e47237bf68e2a25ba20ea642d42eaa400926be995',
+  'zh.js': '0b7f1921f139fb77d874b334a8bdea5acdce6935f6fd865b4ff2c9531be9dcb3',
 };
 assert(Object.keys(PACKS).length === 23, 'pack manifest must list 23 packs');
 files.forEach(function (f) {

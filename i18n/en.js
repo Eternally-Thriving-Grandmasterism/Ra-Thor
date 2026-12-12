@@ -362,7 +362,7 @@ window.translations["en"] = {
   "goxPrimary": "Primary destination is x.com — the X app may open if installed. Optional browser buttons stay available if you want a tab instead of the app.",
   "goxRelay": "This relay opens a Grok-on-X session at <strong>x.com/i/grok/share</strong> in the X app or a browser tab. It can use skills, connectors, file upload and voice chat where X offers them. It is a shared Grok chat started from our prompt, not a built-in Grok mode. Incognito cannot be forced by a website — use your browser’s private mode if you want it.",
   "goxWindow": "Rathor.ai on X",
-  "homeCopyright": "© 2026 Sherif Samy Botros (sole steward) of Autonomicity Games Inc. & AlphaProMega Air Foundation.<br>All Rights Reserved. TOLC 8 · Mercy-checked lattice.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>All Rights Reserved. TOLC 8 · Mercy-checked lattice.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "Version 14.15.6 · Licence AG-SML v1.2",
   "homeLaunchMap": "Launch map",
