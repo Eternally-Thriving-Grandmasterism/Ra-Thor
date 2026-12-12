@@ -353,7 +353,7 @@ window.translations["ja"] = {
   "goxPrimary": "主な行き先は x.com です。インストールされていれば X アプリが開くことがあります。アプリではなくタブが欲しいときは、任意のブラウザボタンが残っています。",
   "goxRelay": "この中継は、より軽く、エージェント性の低い Grok 面を <strong>x.com/i/grok/share</strong> で、X アプリまたはブラウザのタブに開きます。Rathor.ai と PATSAGi 評議会は運用姿勢のままです。最初のカードの格子ツール一式はありません。ウェブサイトはシークレットを強制できません。必要ならブラウザのプライベートモードを使ってください。",
   "goxWindow": "ワークスペース 14.15.6 · X 面",
-  "homeCopyright": "© 2026 Sherif Samy Botros（単独管掌）、Autonomicity Games Inc. および AlphaProMega Air Foundation。<br>すべての権利を留保。TOLC 8 · 慈悲チェック済み格子。",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>すべての権利を留保。TOLC 8 · 慈悲チェック済み格子。",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · 能力あり · 境界あり · 訂正可能",
   "homeLaunchMap": "起動マップ",

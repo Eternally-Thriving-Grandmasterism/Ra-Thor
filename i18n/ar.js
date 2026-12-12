@@ -353,7 +353,7 @@ window.translations["ar"] = {
   "goxPrimary": "الوجهة الأولى هي x.com — قد يُفتح تطبيق X إن كان مثبّتاً. أزرار المتصفح الاختيارية تبقى متاحة إن أردتم لساناً بدل التطبيق.",
   "goxRelay": "هذا المرحّل يفتح سطح Grok الأخف والأقل وكالة عند <strong>x.com/i/grok/share</strong> في تطبيق X أو لسان متصفح. يبقى Rathor.ai ومجالس PATSAGi الموقف التشغيلي، بلا أدوات الشبكة الكاملة في البطاقة الأولى. لا يستطيع موقع فرض الوضع الخفي — استخدموا الوضع الخاص في المتصفح إن أردتموه.",
   "goxWindow": "مساحة العمل 14.15.6 · سطح X",
-  "homeCopyright": "© 2026 شريف سامي بطرس (الولي الوحيد) لـ Autonomicity Games Inc. ومؤسسة AlphaProMega Air.<br>جميع الحقوق محفوظة. TOLC 8 · شبكة بفحوصات الرحمة.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>جميع الحقوق محفوظة. TOLC 8 · شبكة بفحوصات الرحمة.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · قادر · محدود · قابل للتصحيح",
   "homeLaunchMap": "خريطة الإطلاق",

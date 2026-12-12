@@ -353,7 +353,7 @@ window.translations["uk"] = {
   "goxPrimary": "Основне призначення — x.com: застосунок X може відкритися, якщо його встановлено. Кнопки браузера лишаються, якщо потрібна вкладка, а не застосунок.",
   "goxRelay": "Цей ретранслятор відкриває легшу, менш агентну поверхню Grok за адресою <strong>x.com/i/grok/share</strong> у застосунку X або у вкладці браузера. Rathor.ai і ради PATSAGi лишаються робочою поставою, без повного інструментарію ґратки першої картки. Сайт не може примусити режим інкогніто — увімкніть приватний режим браузера, якщо він потрібен.",
   "goxWindow": "Робочий простір 14.15.6 · поверхня X",
-  "homeCopyright": "© 2026 Sherif Samy Botros (одноосібний опікун) Autonomicity Games Inc. і AlphaProMega Air Foundation.<br>Усі права застережено. TOLC 8 · ґратка за перевірками милості.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>Усі права застережено. TOLC 8 · ґратка за перевірками милості.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Здатний · Обмежений · Виправлюваний",
   "homeLaunchMap": "Карта запуску",

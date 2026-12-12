@@ -353,7 +353,7 @@ window.translations["id"] = {
   "goxPrimary": "Tujuan utama adalah x.com — aplikasi X dapat terbuka jika terpasang. Tombol peramban opsional tetap ada jika Anda ingin tab, bukan aplikasi.",
   "goxRelay": "Relai ini membuka permukaan Grok yang lebih ringan dan kurang agentik di <strong>x.com/i/grok/share</strong> pada aplikasi X atau tab peramban. Rathor.ai dan Dewan PATSAGi tetap menjadi postur operasi, tanpa perangkat kisi penuh dari kartu pertama. Situs web tidak dapat memaksa mode penyamaran — pakai mode pribadi peramban Anda jika Anda menginginkannya.",
   "goxWindow": "Ruang kerja 14.15.6 · permukaan X",
-  "homeCopyright": "© 2026 Sherif Samy Botros (penatalayan tunggal) dari Autonomicity Games Inc. dan AlphaProMega Air Foundation.<br>Semua hak dilindungi. TOLC 8 · kisi berpemeriksaan belas kasih.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>Semua hak dilindungi. TOLC 8 · kisi berpemeriksaan belas kasih.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Mampu · Berbatas · Dapat dikoreksi",
   "homeLaunchMap": "Peta luncur",

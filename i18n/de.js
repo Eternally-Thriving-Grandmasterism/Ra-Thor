@@ -353,7 +353,7 @@ window.translations["de"] = {
   "goxPrimary": "Das Hauptziel ist x.com — die X-App kann sich öffnen, wenn sie installiert ist. Optionale Browserknöpfe bleiben da, wenn Sie einen Tab statt der App wollen.",
   "goxRelay": "Dieses Relais öffnet die leichtere, weniger agentische Grok-Oberfläche unter <strong>x.com/i/grok/share</strong> in der X-App oder einem Browsertab. Rathor.ai und die PATSAGi-Räte bleiben die Arbeitshaltung, ohne die vollen Gitterwerkzeuge der ersten Karte. Inkognito lässt sich von einer Website nicht erzwingen — nutzen Sie den privaten Modus Ihres Browsers, wenn Sie ihn wollen.",
   "goxWindow": "Workspace 14.15.6 · X-Oberfläche",
-  "homeCopyright": "© 2026 Sherif Samy Botros (alleiniger Treuhänder) von Autonomicity Games Inc. & AlphaProMega Air Foundation.<br>Alle Rechte vorbehalten. TOLC 8 · barmherzigkeitsgeprüftes Gitter.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>Alle Rechte vorbehalten. TOLC 8 · barmherzigkeitsgeprüftes Gitter.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Fähig · Begrenzt · Korrigierbar",
   "homeLaunchMap": "Startkarte",
