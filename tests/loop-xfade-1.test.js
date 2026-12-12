@@ -43,7 +43,9 @@ assert(hero.indexOf('data-loop-xfade') === -1, 'landing hero has its crossfade b
 // RATHORAI-HERO-V3-1: hero markup re-pinned for the canon v3 figure (unparked; new alt and v3 poster).
 // HERO-V3-CAPE-1: re-pinned for the cape canon poster, its 640x960 size and the cape alt.
 // CANON-V34-HOME-HERO-1 (Mate, Dec 11 2026, 11:38 PM ET: "Finish Rathor.ai website art here ..."): the home hero is the Canon v3.4 master still (assets/art/rathorai-hero-canon34-720x960.jpg, a straight resize of A10), with no video until a v3.4 loop passes the canon gate; the cape loop files stay on disk, unreferenced. Re-pinned for the new still, its 720x960 size, the v3.4 alt and no video.
-assert(sha(hero) === 'bfbd749f7faf39d182f4ab13d660c29b649b838238a2ffe9829ce877bc13b1cb', 'hero markup byte-identical');
+assert(sha(hero) === '362331f5533e5463d0caa9dc6b665c9f3944b196f2f174feec3bc3d13b7246a3', 'hero markup byte-identical');
+
+// HERO-BOSS-MODE-LOOP-1 (Mate, Dec 12 2026, 2:45 PM ET: "Use this it's great"): re-pinned for the Boss Mode loop; the figure gains one muted video shell (no data-loop-xfade, the crossfade is baked into the mp4).
 
 // Hash of each session-card block on main 90fc7a14; the only change allowed is the attribute.
 // RATHORAI-COPY-1: handshake and xsession re-pinned after the card titles and subtitle moved to RATHOR.AI / Rathor.ai (text only; reels, posters, hrefs and JS unchanged).
@@ -68,7 +70,7 @@ Object.keys(CARDS).forEach(function (k) {
 
 var FILES = {
   'js/home-x-reel.js': '1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e',
-  'js/home-hero.js': 'b860508cc9f4cf6005ed6090b523c17177b4bf155228ab26b82e98dac543edf0',
+  'js/home-hero.js': 'c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
   'assets/art/reel-grok-x.mp4': '893e9f8ec3cf932d10b9bd2957654395cf1e4e268aef9897de8bcd8ace42549d',
