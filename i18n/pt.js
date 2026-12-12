@@ -353,7 +353,7 @@ window.translations["pt"] = {
   "goxPrimary": "O destino principal é x.com — a app X pode abrir se estiver instalada. Os botões opcionais do navegador permanecem disponíveis se quiser um separador em vez da app.",
   "goxRelay": "Esta retransmissão abre a superfície Grok mais leve e menos agêntica em <strong>x.com/i/grok/share</strong> na app X ou num separador do navegador. Rathor.ai e os Conselhos PATSAGi permanecem a postura operacional, sem as ferramentas completas da rede do primeiro cartão. Um sítio não pode forçar o modo incógnito — use o modo privado do navegador se o quiser.",
   "goxWindow": "Workspace 14.15.6 · superfície X",
-  "homeCopyright": "© 2026 Sherif Samy Botros (administrador único) da Autonomicity Games Inc. & AlphaProMega Air Foundation.<br>Todos os direitos reservados. TOLC 8 · rede com verificações de misericórdia.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>Todos os direitos reservados. TOLC 8 · rede com verificações de misericórdia.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capaz · Delimitado · Corrigível",
   "homeLaunchMap": "Mapa de lançamento",

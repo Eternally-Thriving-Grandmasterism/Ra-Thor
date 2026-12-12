@@ -353,7 +353,7 @@ window.translations["zh"] = {
   "goxPrimary": "主要目的地是 x.com——若已安装，X 应用可能会打开。若你想要标签页而不是应用，可选的浏览器按钮仍然可用。",
   "goxRelay": "这个中转打开更轻、代理性更低的 Grok 表面，位于 <strong>x.com/i/grok/share</strong>，在 X 应用或浏览器标签页中。Rathor.ai 与 PATSAGi 议会仍是运行姿态，没有第一张卡片的全部晶格工具。网站无法强制无痕模式——若你需要，请使用浏览器的隐私模式。",
   "goxWindow": "工作区 14.15.6 · X 表面",
-  "homeCopyright": "© 2026 Sherif Samy Botros（单独托管人），Autonomicity Games Inc. 与 AlphaProMega Air Foundation。<br>保留所有权利。TOLC 8 · 经慈悲检验的晶格。",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>保留所有权利。TOLC 8 · 经慈悲检验的晶格。",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · 有能力 · 有边界 · 可纠正",
   "homeLaunchMap": "启动地图",

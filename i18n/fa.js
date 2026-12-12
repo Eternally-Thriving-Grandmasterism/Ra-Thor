@@ -353,7 +353,7 @@ window.translations["fa"] = {
   "goxPrimary": "مقصد اصلی x.com است — اگر نصب باشد برنامه‌ی X ممکن است باز شود. دکمه‌های اختیاری مرورگر در دسترس می‌مانند اگر زبانه بخواهید نه برنامه.",
   "goxRelay": "این رله سطح سبک‌تر و کمتر عامل‌محور Grok را در <strong>x.com/i/grok/share</strong> در برنامه‌ی X یا زبانه‌ی مرورگر می‌گشاید. Rathor.ai و شوراهای PATSAGi موضع عملیاتی می‌مانند، بدون ابزارهای کامل بافته‌ی کارت نخست. یک وب‌سایت نمی‌تواند حالت ناشناس را تحمیل کند — اگر می‌خواهید از حالت خصوصی مرورگر بهره ببرید.",
   "goxWindow": "فضای کار 14.15.6 · سطح X",
-  "homeCopyright": "© 2026 Sherif Samy Botros (سرپرست انحصاری) از Autonomicity Games Inc و AlphaProMega Air Foundation.<br>همه‌ی حقوق محفوظ است. TOLC 8 · بافته‌ی بررسی‌شده با مهر.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>همه‌ی حقوق محفوظ است. TOLC 8 · بافته‌ی بررسی‌شده با مهر.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · توانا · کران‌مند · اصلاح‌پذیر",
   "homeLaunchMap": "نقشه‌ی آغاز",

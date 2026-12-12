@@ -353,7 +353,7 @@ window.translations["nl"] = {
   "goxPrimary": "De hoofdbestemming is x.com — de X-app kan opengaan als die geïnstalleerd is. Optionele browserknoppen blijven beschikbaar als u een tab wilt in plaats van de app.",
   "goxRelay": "Dit relais opent het lichtere, minder agentische Grok-oppervlak op <strong>x.com/i/grok/share</strong> in de X-app of een browsertab. Rathor.ai en de PATSAGi-Raden blijven de werkhouding, zonder de volledige latticegereedschappen van de eerste kaart. Incognito kan door een website niet worden afgedwongen — gebruik de privémodus van uw browser als u die wilt.",
   "goxWindow": "Workspace 14.15.6 · X-oppervlak",
-  "homeCopyright": "© 2026 Sherif Samy Botros (enige rentmeester) van Autonomicity Games Inc. & AlphaProMega Air Foundation.<br>Alle rechten voorbehouden. TOLC 8 · barmhartigheidsgecontroleerd lattice.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>Alle rechten voorbehouden. TOLC 8 · barmhartigheidsgecontroleerd lattice.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Bekwaam · Begrensd · Corrigeerbaar",
   "homeLaunchMap": "Startkaart",
