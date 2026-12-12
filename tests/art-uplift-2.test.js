@@ -4,6 +4,7 @@
  * - Utility pages privacy and contact carry the slim band, nothing else does (licence and third-party models stay as on main).
  * - Section cards on the Launch map and Examples get small destination thumbnails: each thumbnail
  *   is a crop of the destination page's own hero, lazy, decorative, inside the card's one link.
+ * CANON-V34-SITE-ART-WIRE-1 (Mate, Dec 11 2026, 11:38 PM ET: "Finish Rathor.ai website art here ..."): the Canon v3.4 heroes and thumbnails from assets/canon-v3.4 replace the older-look stems on ten pages, the docs cover and go-x; new "-canon34" stems so cache-first sw.js never serves an old picture; old files removed; pins moved deliberately.
  * - The landing hero, the session-card reels and the crossfade helper stay byte-identical. */
 var fs = require('fs');
 var path = require('path');
@@ -118,16 +119,16 @@ assert(legalClass['licence.html'].indexOf('rt-art-hero-wide') === -1, 'licence k
 /* 3. Destination thumbnails on section cards (ART-UPLIFT-3: re-cut from the new chat, shard, forge, employ and launch heroes). */
 var THUMBS = {
   'Launch-Ra-Thor.html': [
-    ['/chat.html', 'chat-library-counsel-eyes2'],
-    ['/sovereign-shard.html', 'shard-guardian-sanctum-c3'],
-    ['/web-forge.html', 'forge-anvil-lattice-c3'],
-    ['/employ.html', 'employ-commission-hall'],
+    ['/chat.html', 'chat-library-counsel-canon34'],
+    ['/sovereign-shard.html', 'shard-guardian-sanctum-canon34'],
+    ['/web-forge.html', 'forge-anvil-lattice-canon34'],
+    ['/employ.html', 'employ-commission-hall-canon34'],
     ['/contact.html', 'contact-comms-district']
   ],
   'examples.html': [
-    ['/Launch-Ra-Thor.html', 'launch-lattice-terrace-c3'],
-    ['/sovereign-shard.html', 'shard-guardian-sanctum-c3'],
-    ['/web-forge.html', 'forge-anvil-lattice-c3']
+    ['/Launch-Ra-Thor.html', 'launch-lattice-terrace-canon34'],
+    ['/sovereign-shard.html', 'shard-guardian-sanctum-canon34'],
+    ['/web-forge.html', 'forge-anvil-lattice-canon34']
   ]
 };
 var usedThumbs = {};

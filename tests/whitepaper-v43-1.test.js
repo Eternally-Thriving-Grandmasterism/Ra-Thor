@@ -41,7 +41,7 @@ assert(md.indexOf('docs/archive') !== -1, 'history links the archive');
 
 /* Page and links. */
 assert(html.indexOf('>Read the source on GitHub</a>') !== -1, 'v4.3 page button reads Read the source on GitHub');
-assert(html.indexOf('/assets/art/hero-docs-archive-light-1280.webp') !== -1, 'v4.3 keeps the current doc hero art');
+assert(html.indexOf('/assets/art/hero-docs-archive-light-canon34-1280.webp') !== -1, 'v4.3 keeps the current doc hero art');
 assert(fs.existsSync(path.join(root, 'WHITEPAPER_v4.3.md')), 'root pointer exists');
 assert(read('index.html').indexOf('data-i18n="paperKicker">Primary technical paper<') !== -1, 'home keeps the Primary technical paper kicker');
 assert(read('index.html').indexOf('href="/docs/WHITEPAPER_v4.3.html"') !== -1, 'home links v4.3');

@@ -18,6 +18,7 @@
  * RATHORAI-OG-1: index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-1200x630.png); hero markup unchanged.
  * RATHORAI-MEANING-1: index.html re-pinned for the meaning line "creative ethical intelligence" (Sherif t1691u); hero markup unchanged.
  * HERO-FIT-GROK-CREDIT-1: index.html re-pinned after the "Created with Grok" credit moved from the hero figure to the site footer (media unchanged); sw.js re-pinned for LOCK 20261207f; then index.html, js/home-hero.js and sw.js (LOCK 20261207g) re-pinned for the still-first hero stage (media unchanged); then index.html, js/home-hero.js and sw.js (LOCK 20261207h, main is 20261207e) re-pinned for the footer credit wording "Hero image and video: Created with Grok" and the corrected loop-gate comments (media unchanged); then, on HERO-V3-CAPE-1, index.html and sw.js (LOCK 20261207i) re-pinned for the footer credit link to the untouched Grok original and the cape canon hero.
+ * CANON-V34-SITE-ART-WIRE-1 (Mate, Dec 11 2026, 11:38 PM ET: "Finish Rathor.ai website art here ..."): the Canon v3.4 heroes and thumbnails from assets/canon-v3.4 replace the older-look stems on ten pages, the docs cover and go-x; new "-canon34" stems so cache-first sw.js never serves an old picture; old files removed; pins moved deliberately.
  * ECI-COPY-1: index.html re-pinned for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (Mate t267u, Dec 10 2026; was "source light, mercy thunder, creative ethical intelligence."); sw.js re-pinned for LOCK 20261210a; hero markup unchanged. */
 var fs = require('fs');
 var path = require('path');
@@ -32,16 +33,16 @@ function figure(html) {
   return html.slice(s, html.indexOf('</figure>', s) + 9);
 }
 var NEW = {
-  "Launch-Ra-Thor.html": "hero-launch-lattice-terrace",
-  "briefing.html": "hero-briefing-bridge-landing",
-  "chat.html": "hero-chat-library-counsel-eyes2",
-  "employ.html": "hero-employ-commission-hall",
-  "web-forge.html": "hero-forge-anvil-lattice",
-  "sovereign-shard.html": "hero-shard-guardian-sanctum",
+  "Launch-Ra-Thor.html": "hero-launch-lattice-terrace-canon34",
+  "briefing.html": "hero-briefing-bridge-landing-canon34",
+  "chat.html": "hero-chat-library-counsel-canon34",
+  "employ.html": "hero-employ-commission-hall-canon34",
+  "web-forge.html": "hero-forge-anvil-lattice-canon34",
+  "sovereign-shard.html": "hero-shard-guardian-sanctum-canon34",
   "privacy.html": "hero-privacy-sealed-vault",
   "thanks.html": "hero-thanks-message-relay",
-  "pilot.html": "hero-pilot-scoped-workbench",
-  "examples.html": "hero-examples-workbench-c3"
+  "pilot.html": "hero-pilot-scoped-workbench-canon34",
+  "examples.html": "hero-examples-workbench-canon34"
 };
 var seen = {};
 Object.keys(NEW).forEach(function (page) {
@@ -59,7 +60,7 @@ Object.keys(NEW).forEach(function (page) {
   assert(/\balt="[^"]{40,}"/.test(fig), page + ' has a descriptive English alt');
 });
 assert(/rt-art-hero-slim/.test(figure(read('privacy.html'))), 'privacy keeps the slim band');
-var OLD = ["hero-launch-shuttle-port", "hero-briefing-expedition-bridge", "hero-chat-research-district", "hero-employ-briefing-room", "hero-forge-workshop", "hero-shard-crystal-city", "hero-privacy-discovery-gallery", "hero-thanks-cable-car", "hero-pilot-sunrise-crew", "hero-examples-workbench", "thumb-launch-shuttle-port", "thumb-chat-research-district", "thumb-employ-briefing-room", "thumb-forge-workshop", "thumb-shard-crystal-city"];
+var OLD = ["hero-launch-lattice-terrace", "hero-briefing-bridge-landing", "hero-chat-library-counsel-eyes2", "hero-employ-commission-hall", "hero-forge-anvil-lattice", "hero-shard-guardian-sanctum", "hero-pilot-scoped-workbench", "hero-examples-workbench-c3", "hero-gox-storm-signal", "thumb-chat-library-counsel-eyes2", "thumb-employ-commission-hall", "thumb-forge-anvil-lattice-c3", "thumb-launch-lattice-terrace-c3", "thumb-shard-guardian-sanctum-c3", "hero-launch-shuttle-port", "hero-briefing-expedition-bridge", "hero-chat-research-district", "hero-employ-briefing-room", "hero-forge-workshop", "hero-shard-crystal-city", "hero-privacy-discovery-gallery", "hero-thanks-cable-car", "hero-pilot-sunrise-crew", "hero-examples-workbench", "thumb-launch-shuttle-port", "thumb-chat-research-district", "thumb-employ-briefing-room", "thumb-forge-workshop", "thumb-shard-crystal-city"];
 var skip = { '.git': 1, node_modules: 1, target: 1, dist: 1, tests: 1 };
 function walk(dir, out) {
   fs.readdirSync(dir, { withFileTypes: true }).forEach(function (e) {
@@ -103,10 +104,10 @@ var PINS = {
   "assets/art/reel-tolc-heart.mp4": "38c09559c3afffda7aee42e1ebec99d827d19ae117fb2d8ed25113a425343768",
   "assets/art/hero-contact-comms-district-1672.webp": "5499826b3994ae50bf417e61a1cd7eed717d8f7037c0ed84d5e477d6104fee13",
   "assets/art/hero-contact-comms-district-768.webp": "528a9c6f862381105da285c8bd5a38850cfb3ae093a3a1f7763a9eea41bc8f13",
-  "assets/art/hero-docs-archive-light-1280.webp": "dae8cbc63bac6a0493f657a5128a3a5728dc531ccd0736c3e7c4780d4e36af9b",
-  "assets/art/hero-docs-archive-light-768.webp": "9e67389c157ddc73aa6c75a0231e2bc835332a3306d135657e7442b729e70bed",
-  "assets/art/hero-gox-storm-signal-1280.webp": "8516a1f2dd85d31a6e18c7f4c5e25571a7a81068fe1c0b191dc2e606c812b3e1",
-  "assets/art/hero-gox-storm-signal-768.webp": "817d1f4e414d097a0e894904e73090d568decc6dd580b19b43d4d0d2d049010b",
+  "assets/art/hero-docs-archive-light-canon34-1280.webp": "efed852022027fd0223e277d0a6179dc13219329201ddd15b212312d847841d4",
+  "assets/art/hero-docs-archive-light-canon34-768.webp": "d98610a27fd577a18f563f2a3013e378a964ab9c9393baa5c93f6cd99e0fd574",
+  "assets/art/hero-gox-storm-signal-canon34-1280.webp": "e2216ba3c46acb217643dbdd31e3b1ab2288204c9c859677bd1383df5a0db494",
+  "assets/art/hero-gox-storm-signal-canon34-768.webp": "7d4e4ce5bbc8b9066057089fe0580542b6196339cc5a635dde2d349cddfd19d3",
   "assets/art/hero-legal-hall-records-1280.webp": "fbdcd179784989390324cc2327ac72e5f4ad2574400ccbbc185b8f356abc1954",
   "assets/art/hero-legal-hall-records-768.webp": "a3afce7078870718b463f86aa6b978b1c285349007c632f4cb269b32dbd48fb6",
   "assets/art/hero-lineage-thread-1280.webp": "1a4db63d2d667b05ae971a63b7fd3315df324f96ace88c4a433d1862c0db5cb4",
@@ -128,7 +129,7 @@ Object.keys(PINS).forEach(function (rel) {
 var FIGS = {
   "contact.html": "630d366ab7bf7bec00753381e2f6cbfc55460ff1469c4f4ab7c96ac8f2765ddd",
   "lineage.html": "3ecae99d147f91e49e938d0c8d161e3b573ab02496208e2d24a12fc348aff2d5",
-  "go-x.html": "a65dae4a4f4bb970c6a013224c5020bf0936f2a327f32319b35fe411d7413592",
+  "go-x.html": "a64cf7b46fe1e3e6d5de8fa6f0a9aba7a27e8098770008452b7bd9142e891a46",
   "constellation-week.html": "60374213ea075381c2097dbcd185ac8d356cdf60192bc5e94d9ce07697ce8631",
   "science-watches.html": "3310ab0fd8f3f023923528433bfc3ee76ee1ef0b5574eabb8edc0a506987a778",
   "micro-moment.html": "877b5683b96318c69c32a9fdf22b7e600c9f60081365249c8750f1685bf55769"

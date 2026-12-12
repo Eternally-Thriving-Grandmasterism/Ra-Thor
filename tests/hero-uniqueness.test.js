@@ -152,7 +152,7 @@ var docPages = docsGen.DOCS.map(function (d) { return d.html; });
 assert(docPages.slice().sort().join(',') ===
   ['docs/CONTRIBUTIONS.html', 'docs/FAQ.html', 'docs/LINEAGE.html', 'docs/WHITEPAPER_v4.3.html'].join(','),
   'doc cover group is exactly the four styled docs');
-var docCoverId = 'hero-docs-archive-light';
+var docCoverId = 'hero-docs-archive-light-canon34';
 var docSeen = {};
 docPages.forEach(function (rel) {
   var html = read(rel);
@@ -175,10 +175,10 @@ textFiles.forEach(function (rel) {
 var expectId = {
   'contact.html': 'hero-contact-comms-district',
   'micro-moment.html': 'hero-moment-research-garden',
-  'pilot.html': 'hero-pilot-scoped-workbench',
-  'examples.html': 'hero-examples-workbench-c3',
+  'pilot.html': 'hero-pilot-scoped-workbench-canon34',
+  'examples.html': 'hero-examples-workbench-canon34',
   'lineage.html': 'hero-lineage-thread',
-  'go-x.html': 'hero-gox-storm-signal',
+  'go-x.html': 'hero-gox-storm-signal-canon34',
   'licence.html': 'hero-legal-hall-records',
   'third-party-models.html': 'hero-legal-hall-records'
 };
@@ -198,14 +198,14 @@ var scenic = {
   /* ART-UPLIFT-2: the old (max-width: 900px) 192px pattern is gone, so phones pick the large file. */
   'contact.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
   'micro-moment.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 1080px) 100vw, 1024px' },
-  'Launch-Ra-Thor.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 1080px) 100vw, 1024px' },
-  'briefing.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
-  'employ.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
+  'Launch-Ra-Thor.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 1080px) 100vw, 1024px' },
+  'briefing.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
+  'employ.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
   'privacy.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
-  'chat.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 780px) 100vw, 736px' },
+  'chat.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 780px) 100vw, 736px' },
   'science-watches.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 1200px) 100vw, 1152px' },
-  'sovereign-shard.html': { w: 1500, h: 844, load: 'high', sizes: '(max-width: 1200px) 100vw, 1152px' },
-  'web-forge.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 1200px) 100vw, 1152px' },
+  'sovereign-shard.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 1200px) 100vw, 1152px' },
+  'web-forge.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 1200px) 100vw, 1152px' },
   'constellation-week.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 720px) 100vw, 672px' },
   'thanks.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 620px) 100vw, 576px' },
   'pilot.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
@@ -291,23 +291,24 @@ assert(oldHits.length === 0, 'old relay-station / field-lab / gox-beacon / citad
    EXAMPLES-NO-HAMMER-1 (Sherif 5:10 PM ET, Nov 25): the examples hero has the hammer removed, so its byte pins moved, and it has a new file stem so cache-first sw.js serves the new picture.
    EXAMPLES-CANON-2 (Sherif 6:01 PM ET, Nov 25): canon hammer leaning back in, new '-c2' stem and byte pins.
    EYES-CANON-3 (Sherif 8:30 PM ET, Nov 25): hammer head matched to his employ/pilot examples (plain block, bolt panel), new '-c3' stem and byte pins. */
+/* CANON-V34-SITE-ART-WIRE-1: the docs cover, examples, go-x and pilot heroes are the Canon v3.4 "-canon34" files (sizes re-pinned). */
 var supplied = {
   'assets/art/hero-contact-comms-district-1672.webp': 244690,
   'assets/art/hero-contact-comms-district-768.webp': 76200,
   'assets/art/hero-moment-research-garden-1672.webp': 245016,
   'assets/art/hero-moment-research-garden-768.webp': 82366,
-  'assets/art/hero-docs-archive-light-1280.webp': 157536,
-  'assets/art/hero-docs-archive-light-768.webp': 73704,
-  'assets/art/hero-examples-workbench-c3-1280.webp': 131470,
-  'assets/art/hero-examples-workbench-c3-768.webp': 57084,
-  'assets/art/hero-gox-storm-signal-1280.webp': 147906,
-  'assets/art/hero-gox-storm-signal-768.webp': 70348,
+  'assets/art/hero-docs-archive-light-canon34-1280.webp': 168924,
+  'assets/art/hero-docs-archive-light-canon34-768.webp': 74620,
+  'assets/art/hero-examples-workbench-canon34-1280.webp': 157990,
+  'assets/art/hero-examples-workbench-canon34-768.webp': 70810,
+  'assets/art/hero-gox-storm-signal-canon34-1280.webp': 165048,
+  'assets/art/hero-gox-storm-signal-canon34-768.webp': 69408,
   'assets/art/hero-legal-hall-records-1280.webp': 91930,
   'assets/art/hero-legal-hall-records-768.webp': 36706,
   'assets/art/hero-lineage-thread-1280.webp': 110842,
   'assets/art/hero-lineage-thread-768.webp': 47158,
-  'assets/art/hero-pilot-scoped-workbench-1280.webp': 136092,
-  'assets/art/hero-pilot-scoped-workbench-768.webp': 58760
+  'assets/art/hero-pilot-scoped-workbench-canon34-1280.webp': 140190,
+  'assets/art/hero-pilot-scoped-workbench-canon34-768.webp': 60166
 };
 Object.keys(supplied).forEach(function (rel) {
   assert(fs.statSync(path.join(root, rel)).size === supplied[rel], rel + ' must stay the supplied file');
