@@ -13,8 +13,9 @@
   // rathor-hero-living-thunder.mp4 and .jpg.
   // HERO-V3-CAPE-1: the cape canon loop is the live hero. The first v3 loop
   // (rathorai-hero-v3-loop.mp4 and -poster.jpg) stays on disk, unchanged.
-  var MP4 = '/assets/art/rathorai-hero-cape-loop.mp4';
-  var POSTER = '/assets/art/rathorai-hero-cape-loop-poster.jpg';
+  // HERO-BOSS-MODE-LOOP-1 (Mate, Dec 12 2026): the Boss Mode Grok Imagine loop is the live hero; the cape and v3 loops stay on disk, unreferenced.
+  var MP4 = '/assets/art/rathorai-hero-boss-mode-loop.mp4';
+  var POSTER = '/assets/art/rathorai-hero-canon34-720x960.jpg';
 
   function heroVideoAllowed(env) {
     env = env || {};

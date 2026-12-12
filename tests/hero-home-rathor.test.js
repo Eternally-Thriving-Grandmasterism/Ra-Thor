@@ -93,7 +93,7 @@ var html = read('index.html');
 assert(html.indexOf('hero-home-crownstone') === -1, 'index must not reference crownstone');
 assert(html.indexOf('hero-home-rathor') === -1, 'index must stop referencing the older hero');
 assert(html.indexOf('rathor-hero-thunder-stand') === -1, 'index.html must not point at the older thunder stand hero');
-assert(html.indexOf('rathorai-hero-v3-loop.mp4') === -1 && html.indexOf('rathorai-hero-cape-loop.mp4') === -1, 'index.html must not embed the mp4 url');
+assert(html.indexOf('rathorai-hero-v3-loop.mp4') === -1 && html.indexOf('rathorai-hero-cape-loop.mp4') === -1 && html.indexOf('rathorai-hero-boss-mode-loop.mp4') === -1, 'index.html must not embed the mp4 url (js/home-hero.js attaches it)');
 assert(html.indexOf('rathor-hero-living-thunder') === -1, 'index.html must not point at the living thunder backup');
 assert(html.indexOf('/js/home-hero.js') !== -1, 'index must load home-hero.js');
 assert(html.indexOf('id="hero-headline"') !== -1, 'h1 must stay');
@@ -121,7 +121,17 @@ assert(heroAlt, 'hero img must have an alt');
 assert(heroAlt[1] === 'RATHOR.AI, a tall obsidian-black and polished-gold armoured figure with a radiant gold halo bearing the Eye of Horus, green eye slits and green Eye of Horus shoulder seals, holding an upright gold hammer and a tall black-and-gold shield carved with a scarab and the Tree of Life, under gold lightning', 'alt text must describe the Canon v3.4 master');
 assert(heroAlt[1].indexOf('shield') !== -1 && heroAlt[1].indexOf('hammer') !== -1, 'v3.4 alt names the shield and the hammer');
 assert(!/thor|marvel|mjolnir|asgard|avengers|god of|winged|lightning-marked/i.test(heroAlt[1].replace(/Rathor\.ai/gi, '')), 'v3.4 alt must not use Thor, Marvel, hammer-god, winged-helm or lightning-hammer wording');
-assert(!/<video\b/.test(hero), 'no hero video until a Canon v3.4 loop passes the canon gate');
+// HERO-BOSS-MODE-LOOP-1 (Mate, Dec 12 2026, 2:45 PM ET: "Use this it's great, my Dear Brilliant Legendary Mate!"): the Boss Mode Grok Imagine loop is the hero video; the Canon v3.4 still stays the poster and the first paint.
+var video = hero.match(/<video\b[^>]*>\s*/);
+assert(video, 'video shell must be in the figure');
+assert(video[0].indexOf('muted') !== -1 && video[0].indexOf('autoplay') !== -1 && video[0].indexOf('loop') !== -1 && video[0].indexOf('playsinline') !== -1, 'video must be muted, autoplay, loop and playsinline');
+assert(video[0].indexOf('preload="metadata"') !== -1, 'video preload must be metadata');
+assert(video[0].indexOf('poster="/assets/art/rathorai-hero-canon34-720x960.jpg"') !== -1, 'video must use the Canon v3.4 still as its poster');
+assert(video[0].indexOf('aria-hidden="true"') !== -1 && video[0].indexOf('controls') === -1, 'video is aria-hidden and has no controls');
+var bossMp4 = path.join(root, 'assets/art/rathorai-hero-boss-mode-loop.mp4');
+assert(fs.existsSync(bossMp4), 'Boss Mode loop mp4 must exist');
+assert(fs.statSync(bossMp4).size === 3337183, 'Boss Mode loop mp4 must be the 3337183-byte silent 832x1104 H.264 High yuv420p faststart encode (13.67 s, 1.4 s crossfade baked in)');
+assert(fs.statSync(bossMp4).size <= 4 * 1024 * 1024, 'Boss Mode loop mp4 stays at or under 4 MB');
 assert(hero.indexOf('video/mp4') === -1, 'static figure must not include an mp4 source');
 assert(html.indexOf('aspect-ratio: 720 / 960') !== -1 && html.indexOf('aspect-ratio: 768 / 1152') === -1, 'frame must match the 3:4 Canon v3.4 still');
 assert(html.indexOf('aspect-ratio: 896 / 1008') === -1, 'old 8:9 frame must be gone');
@@ -137,8 +147,8 @@ order.forEach(function (token) {
 
 var js = read('js/home-hero.js');
 assert(js.indexOf('hero-home-rathor') === -1, 'script must stop naming the older hero');
-assert(js.indexOf("var MP4 = '/assets/art/rathorai-hero-cape-loop.mp4';") !== -1, 'script must name the mp4');
-assert(js.indexOf("var POSTER = '/assets/art/rathorai-hero-cape-loop-poster.jpg';") !== -1, 'script must name the poster');
+assert(js.indexOf("var MP4 = '/assets/art/rathorai-hero-boss-mode-loop.mp4';") !== -1, 'script must name the Boss Mode mp4');
+assert(js.indexOf("var POSTER = '/assets/art/rathorai-hero-canon34-720x960.jpg';") !== -1, 'script must name the Canon v3.4 still as the poster');
 assert(js.indexOf("'/assets/art/rathor-hero-thunder-stand") === -1, 'script must not load the older thunder stand hero');
 assert(js.indexOf('rathor-hero-living-thunder.mp4 and .jpg') !== -1, 'script must name the living thunder backup in a comment');
 assert(js.indexOf("'/assets/art/rathor-hero-living-thunder") === -1, 'script must not load the backup');

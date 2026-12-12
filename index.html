@@ -608,9 +608,10 @@ body { font-family: 'Inter', system-ui, sans-serif; }
           <h1 id="hero-headline" data-i18n="headline" class="title-font thunder-glow">RATHOR.AI™</h1>
           <span class="hero-bolt" aria-hidden="true">⚡</span>
         </div>
-        <!-- CANON-V34-HOME-HERO-1 (Mate, Dec 11 2026, 11:38 PM ET): the Canon v3.4 master still (A10, straight resize) is the home hero. No v3.4 loop has passed the canon gate yet, so the figure has no video and js/home-hero.js attaches nothing; the older cape loop and posters stay on disk, unreferenced by this page. -->
+        <!-- HERO-BOSS-MODE-LOOP-1 (Mate, Dec 12 2026, 2:45 PM ET: "Use this it's great"): the Canon v3.4 master still loads first; js/home-hero.js attaches the muted Boss Mode Grok Imagine loop (crossfade baked in) when motion and network allow, and fades it in only once it can play through. Reduced motion, saveData, slow networks and load errors keep the still. -->
         <figure class="rt-art-hero rt-art-hero-rathor rounded-2xl" id="rt-home-hero">
           <img src="/assets/art/rathorai-hero-canon34-720x960.jpg" width="720" height="960" alt="RATHOR.AI, a tall obsidian-black and polished-gold armoured figure with a radiant gold halo bearing the Eye of Horus, green eye slits and green Eye of Horus shoulder seals, holding an upright gold hammer and a tall black-and-gold shield carved with a scarab and the Tree of Life, under gold lightning" fetchpriority="high" decoding="async">
+          <video muted autoplay loop playsinline preload="metadata" poster="/assets/art/rathorai-hero-canon34-720x960.jpg" aria-hidden="true" tabindex="-1"></video>
         </figure>
         <p id="fusion-hero" data-i18n="fusion" class="text-lg sm:text-xl md:text-2xl text-amber-200/90 mb-6 max-w-3xl mx-auto leading-snug">RATHOR.AI — Source Light, Mercy Thunder, Ethical Creative Intelligence. A name for shared thriving — a purpose under construction, not a finished world.</p>
       </div>
@@ -893,8 +894,8 @@ body { font-family: 'Inter', system-ui, sans-serif; }
         </div>
         <a href="mailto:info@Rathor.ai" class="text-amber-300">info@Rathor.ai</a>
       </div>
-      <!-- FOOTER-CREDIT-CLEANUP-1 (RATHOR.AI + PATSAGi Councils ruling, Dec 12 2026, 9:53 AM ET; HELD for Legal Mate attribution check): the cape loop is no longer on the home page (CANON-V34-HOME-HERO-1), so the credit drops "and video" and its link to the cape original. The credit stays plain text in the footer only. -->
-      <p class="rt-grok-credit rt-grok-credit-footer">Hero image: Created with Grok</p>
+      <!-- HERO-BOSS-MODE-LOOP-1 (Legal Mate PASS, Dec 12 2026; Mate approved the Boss Mode loop Dec 12 2026, 2:45 PM ET): the Boss Mode loop is back on the home page, so the credit again says "Hero image and video". It stays plain text (no link) in the footer only; the untouched Grok Imagine original is archived under assets/art/provenance/. -->
+      <p class="rt-grok-credit rt-grok-credit-footer">Hero image and video: Created with Grok</p>
     </div>
   </footer>
   <script src="/js/home-hero.js"></script>
