@@ -353,7 +353,7 @@ window.translations["ko"] = {
   "goxPrimary": "주된 목적지는 x.com 입니다. 설치되어 있으면 X 앱이 열릴 수 있습니다. 앱 대신 탭을 원하면, 선택적인 브라우저 버튼이 남아 있습니다.",
   "goxRelay": "이 중계는 더 가볍고 에이전트성이 낮은 Grok 표면을 <strong>x.com/i/grok/share</strong> 에서 X 앱 또는 브라우저 탭으로 엽니다. Rathor.ai와 PATSAGi 평의회는 운용 자세로 남고, 첫 카드의 전체 격자 도구는 없습니다. 웹사이트는 시크릿 모드를 강제할 수 없습니다. 필요하면 브라우저의 사생활 보호 모드를 쓰십시오.",
   "goxWindow": "워크스페이스 14.15.6 · X 표면",
-  "homeCopyright": "© 2026 Sherif Samy Botros(단독 관장), Autonomicity Games Inc. 및 AlphaProMega Air Foundation.<br>모든 권리 보유. TOLC 8 · 자비 검사 격자.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>모든 권리 보유. TOLC 8 · 자비 검사 격자.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · 능력 있음 · 경계 있음 · 교정 가능",
   "homeLaunchMap": "실행 지도",

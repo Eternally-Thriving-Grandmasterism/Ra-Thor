@@ -378,7 +378,7 @@
           '</div>' +
         '</div>' +
         '<div class="pt-8 mt-8 border-t border-amber-300/20 text-xs flex flex-col md:flex-row justify-between items-center gap-4">' +
-          '<div>© 2026 Sherif Samy Botros — sole steward of Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.' +
+          '<div>© 2026 Autonomicity Games Inc. TOLC 8.' +
             '<p class="rt-acity-line"><a href="https://acitygames.com">Company website · acitygames.com</a> · <a href="https://powrush.com">Game website · powrush.com</a></p>' +
             '<p class="rt-companies-line text-xs text-white/60 mt-2">rathor.ai is operated by Autonomicity Games Inc. (<a href="https://acitygames.com" class="hover:text-amber-200">acitygames.com</a>), which sells Rathor.ai commercial licences and games. RATHOR.AI™: Living Thunder comics © 2026 Autonomicity Games Inc. Author: Sherif Botros. AlphaProMega Air Foundation is a not-for-profit.</p>' +
           '</div>' +

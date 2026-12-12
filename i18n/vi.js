@@ -353,7 +353,7 @@ window.translations["vi"] = {
   "goxPrimary": "Đích chính là x.com — ứng dụng X có thể mở nếu đã cài. Các nút trình duyệt tùy chọn vẫn còn nếu bạn muốn một tab thay vì ứng dụng.",
   "goxRelay": "Rơ-le này mở bề mặt Grok nhẹ hơn, ít tác tử hơn tại <strong>x.com/i/grok/share</strong> trong ứng dụng X hoặc một tab trình duyệt. Rathor.ai và các Hội đồng PATSAGi vẫn là tư thế vận hành, không có đủ công cụ lưới của thẻ đầu. Một trang web không thể ép chế độ ẩn danh — hãy dùng chế độ riêng của trình duyệt nếu bạn muốn.",
   "goxWindow": "Không gian làm việc 14.15.6 · bề mặt X",
-  "homeCopyright": "© 2026 Sherif Samy Botros (người giám hộ duy nhất) của Autonomicity Games Inc. và AlphaProMega Air Foundation.<br>Mọi quyền được bảo lưu. TOLC 8 · lưới có kiểm tra lòng thương.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>Mọi quyền được bảo lưu. TOLC 8 · lưới có kiểm tra lòng thương.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Có năng lực · Có biên · Có thể sửa",
   "homeLaunchMap": "Bản đồ khởi chạy",

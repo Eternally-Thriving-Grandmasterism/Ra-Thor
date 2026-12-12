@@ -353,7 +353,7 @@ window.translations["sv"] = {
   "goxPrimary": "Huvudmålet är x.com — X-appen kan öppnas om den är installerad. Valfria webbläsarknappar finns kvar om du vill ha en flik i stället för appen.",
   "goxRelay": "Det här reläet öppnar den lättare, mindre agentiska Grok-ytan på <strong>x.com/i/grok/share</strong> i X-appen eller en webbläsarflik. Rathor.ai och PATSAGi-råden förblir den operativa hållningen, utan det första kortets fulla gitterverktyg. Inkognito kan inte tvingas av en webbplats — använd webbläsarens privata läge om du vill ha det.",
   "goxWindow": "Workspace 14.15.6 · X-yta",
-  "homeCopyright": "© 2026 Sherif Samy Botros (ensam förvaltare) för Autonomicity Games Inc. & AlphaProMega Air Foundation.<br>Alla rättigheter förbehållna. TOLC 8 · barmhärtighetskontrollerat gitter.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>Alla rättigheter förbehållna. TOLC 8 · barmhärtighetskontrollerat gitter.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Kapabel · Avgränsad · Korrigerbar",
   "homeLaunchMap": "Startkarta",

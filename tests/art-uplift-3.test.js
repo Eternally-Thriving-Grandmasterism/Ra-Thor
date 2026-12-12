@@ -20,6 +20,10 @@
  * HERO-FIT-GROK-CREDIT-1: index.html re-pinned after the "Created with Grok" credit moved from the hero figure to the site footer (media unchanged); sw.js re-pinned for LOCK 20261207f; then index.html, js/home-hero.js and sw.js (LOCK 20261207g) re-pinned for the still-first hero stage (media unchanged); then index.html, js/home-hero.js and sw.js (LOCK 20261207h, main is 20261207e) re-pinned for the footer credit wording "Hero image and video: Created with Grok" and the corrected loop-gate comments (media unchanged); then, on HERO-V3-CAPE-1, index.html and sw.js (LOCK 20261207i) re-pinned for the footer credit link to the untouched Grok original and the cape canon hero.
  * CANON-V34-SITE-ART-WIRE-1 (Mate, Dec 11 2026, 11:38 PM ET: "Finish Rathor.ai website art here ..."): the Canon v3.4 heroes and thumbnails from assets/canon-v3.4 replace the older-look stems on ten pages, the docs cover and go-x; new "-canon34" stems so cache-first sw.js never serves an old picture; old files removed; pins moved deliberately.
  * CANON-V34-HOME-HERO-1 (Mate, Dec 11 2026, 11:38 PM ET: "Finish Rathor.ai website art here ..."): the home hero is the Canon v3.4 master still (assets/art/rathorai-hero-canon34-720x960.jpg, a straight resize of A10), with no video until a v3.4 loop passes the canon gate; the cape loop files stay on disk, unreferenced. index.html re-pinned.
+ * FOOTER-COPYRIGHT-AGI-1 (Councils ruling Dec 12 2026, 9:53 AM ET): index.html re-pinned for the homeCopyright line "© 2026 Autonomicity Games Inc."; hero markup unchanged.
+ * CANON-V34-OG-CARD-1 (RATHOR.AI + PATSAGi Councils ruling, Dec 12 2026, 9:53 AM ET): index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-canon34-1200x630.png, Canon v3.4 A10 card); hero markup unchanged. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1).
+ * FOOTER-CREDIT-CLEANUP-1 (Councils ruling Dec 12 2026, 9:53 AM ET): index.html re-pinned for the footer credit "Hero image: Created with Grok" (no link); hero markup unchanged. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1, CANON-V34-OG-CARD-1).
+ * HERO-BOSS-MODE-LOOP-1 (Mate, Dec 12 2026, 2:45 PM ET: "Use this it's great"; Legal Mate PASS): index.html re-pinned for the Boss Mode video shell and the plain-text footer credit "Hero image and video: Created with Grok" (no link); js/home-hero.js re-pinned for the Boss Mode loop and Canon v3.4 poster; the untouched Grok original is archived under assets/art/provenance/. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1, CANON-V34-OG-CARD-1, FOOTER-CREDIT-CLEANUP-1).
  * ECI-COPY-1: index.html re-pinned for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (Mate t267u, Dec 10 2026; was "source light, mercy thunder, creative ethical intelligence."); sw.js re-pinned for LOCK 20261210a; hero markup unchanged. */
 var fs = require('fs');
 var path = require('path');
@@ -80,9 +84,9 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "a251902e2c3bcb0556a6c5e63eb820f75d0893c50365421cae22f282f991e0f3",
-  "licence.html": "8424d45bb9a1ea58703b2bb1c774c7e4d67626a86eda556ed56fbcdb8cecde4c",
-  "third-party-models.html": "2bd96d849e969bcc3f56c5e3a1f1ad93b52eefee8c96f2fcf7364a2462149d47",
+  "index.html": "d594c2cfd8354af61b1b742d4cbd9b1b26700821b9f675bcce115bb8d821365e",
+  "licence.html": "13344e1b74a162e1b838be0254c8df38a95f18be268d22d4f7c9be782d053228",
+  "third-party-models.html": "335ff1f628892edfc6594eb649e01dc935dbc8ae81822bd5da23352f08e9f7e0",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e",
   "js/home-hero.js": "c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22",

@@ -353,7 +353,7 @@ window.translations["he"] = {
   "goxPrimary": "היעד העיקרי הוא x.com — אפליקציית X עשויה להיפתח אם היא מותקנת. כפתורי דפדפן אופציונליים נשארים זמינים אם רוצים לשונית במקום האפליקציה.",
   "goxRelay": "הממסר הזה פותח את משטח Grok הקל יותר ופחות הסוכני ב-<strong>x.com/i/grok/share</strong> באפליקציית X או בלשונית דפדפן. Rathor.ai ומועצות PATSAGi נשארים עמדת ההפעלה, בלי כלי הסריג המלאים של הכרטיס הראשון. אתר אינו יכול לכפות גלישה בסתר — השתמשו במצב הפרטי של הדפדפן אם אתם רוצים אותו.",
   "goxWindow": "סביבת עבודה 14.15.6 · משטח X",
-  "homeCopyright": "© 2026 Sherif Samy Botros (נאמן יחיד) של Autonomicity Games Inc. ו-AlphaProMega Air Foundation.<br>כל הזכויות שמורות. TOLC 8 · סריג בבדיקות הרחמים.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>כל הזכויות שמורות. TOLC 8 · סריג בבדיקות הרחמים.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · מסוגל · תחום · בר-תיקון",
   "homeLaunchMap": "מפת הפעלה",

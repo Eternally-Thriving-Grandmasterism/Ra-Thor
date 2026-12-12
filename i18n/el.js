@@ -353,7 +353,7 @@ window.translations["el"] = {
   "goxPrimary": "Ο κύριος προορισμός είναι το x.com — το πρόγραμμα X μπορεί να ανοίξει αν είναι εγκατεστημένο. Τα προαιρετικά κουμπιά του προγράμματος περιήγησης μένουν διαθέσιμα αν θέλετε καρτέλα αντί για το πρόγραμμα.",
   "goxRelay": "Αυτός ο αναμεταδότης ανοίγει την ελαφρύτερη, λιγότερο πρακτορική επιφάνεια Grok στο <strong>x.com/i/grok/share</strong> στο πρόγραμμα X ή σε καρτέλα προγράμματος περιήγησης. Το Rathor.ai και τα Συμβούλια PATSAGi παραμένουν η επιχειρησιακή στάση, χωρίς τα πλήρη εργαλεία πλέγματος της πρώτης κάρτας. Η ανώνυμη περιήγηση δεν επιβάλλεται από ιστότοπο — χρησιμοποιήστε την ιδιωτική λειτουργία του προγράμματος περιήγησής σας αν τη θέλετε.",
   "goxWindow": "Χώρος εργασίας 14.15.6 · επιφάνεια X",
-  "homeCopyright": "© 2026 Sherif Samy Botros (αποκλειστικός επιστάτης) της Autonomicity Games Inc. και του AlphaProMega Air Foundation.<br>Με επιφύλαξη παντός δικαιώματος. TOLC 8 · πλέγμα με έλεγχοι ελέους.",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>Με επιφύλαξη παντός δικαιώματος. TOLC 8 · πλέγμα με έλεγχοι ελέους.",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Ικανό · Οριοθετημένο · Διορθώσιμο",
   "homeLaunchMap": "Χάρτης εκκίνησης",

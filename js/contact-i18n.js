@@ -25,7 +25,7 @@
       guidance5: "• <strong>Science lattices</strong> — Fusion, High-Tc, Protein Design, Mercy Substrate, Daedalus-Skin, or Air Foundation research contact; same address, same TOLC 8 mercy checks. Research surfaces — not product warranties",
       guidanceNote: "All communications are handled under the TOLC 8 mercy checks. Outputs and replies are drafts for human review — not a certified legal product.",
       return: "Return to Main Rathor.ai Experience",
-      footer: "© 2026 Sherif Samy Botros — Sole Steward of Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.",
+      footer: "© 2026 Autonomicity Games Inc. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible",
       followTitle: "Follow",
       followX: "X / Twitter",
@@ -51,7 +51,7 @@
       guidance5: "• <strong>شبكات العلم</strong> — Fusion وHigh-Tc وتصميم البروتين وMercy Substrate وDaedalus-Skin أو Air Foundation؛ نفس العنوان ونفس فحوصات الرحمة TOLC 8. سطوح بحث — ليست ضمانات منتج",
       guidanceNote: "تُعالَج جميع الاتصالات تحت فحوصات الرحمة TOLC 8. المخرجات والردود مسودات للمراجعة البشرية — وليست منتجاً قانونياً معتمداً.",
       return: "العودة إلى تجربة را-ثور الرئيسية",
-      footer: "© 2026 شريف سامي بطرس — الوصي الوحيد لشركة Autonomicity Games Inc. ومؤسسة AlphaProMega Air. TOLC 8.",
+      footer: "© 2026 Autonomicity Games Inc. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     es: {
@@ -73,7 +73,7 @@
       guidance5: "• <strong>Redes científicas</strong> — Fusion, High-Tc, diseño de proteínas, Mercy Substrate, Daedalus-Skin o Air Foundation; misma dirección, las mismas comprobaciones de misericordia TOLC 8. Superficies de investigación — no garantías de producto",
       guidanceNote: "Todas las comunicaciones se gestionan bajo las comprobaciones de misericordia TOLC 8. Las respuestas son borradores para revisión humana — no un producto jurídico certificado.",
       return: "Volver a la experiencia principal de Rathor.ai",
-      footer: "© 2026 Sherif Samy Botros — Administrador único de Autonomicity Games Inc. y AlphaProMega Air Foundation. TOLC 8.",
+      footer: "© 2026 Autonomicity Games Inc. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     fr: {
@@ -95,7 +95,7 @@
       guidance5: "• <strong>Réseaux scientifiques</strong> — Fusion, High-Tc, conception protéique, Mercy Substrate, Daedalus-Skin ou Air Foundation ; même adresse, mêmes contrôles de miséricorde TOLC 8. Surfaces de recherche — pas des garanties produit",
       guidanceNote: "Toutes les communications sont traitées sous les contrôles de miséricorde TOLC 8. Les réponses sont des brouillons destinés à une relecture humaine — pas un produit juridique certifié.",
       return: "Retour à l'expérience principale Rathor.ai",
-      footer: "© 2026 Sherif Samy Botros — Intendant unique d'Autonomicity Games Inc. et de la AlphaProMega Air Foundation. TOLC 8.",
+      footer: "© 2026 Autonomicity Games Inc. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     nl: {
@@ -117,7 +117,7 @@
       guidance5: "• <strong>Wetenschapslattices</strong> — Fusion, High-Tc, eiwitontwerp, Mercy Substrate, Daedalus-Skin of Air Foundation; zelfde adres, dezelfde barmhartigheidscontroles van TOLC 8. Onderzoeksoppervlakken — geen productgaranties",
       guidanceNote: "Alle communicatie wordt afgehandeld onder de barmhartigheidscontroles van TOLC 8. Antwoorden zijn concepten voor menselijke review — geen gecertificeerd juridisch product.",
       return: "Terug naar de hoofdervaring van Rathor.ai",
-      footer: "© 2026 Sherif Samy Botros — Enige beheerder van Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.",
+      footer: "© 2026 Autonomicity Games Inc. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     de: {
@@ -139,7 +139,7 @@
       guidance5: "• <strong>Wissenschafts-Lattices</strong> — Fusion, High-Tc, Proteindesign, Mercy Substrate, Daedalus-Skin oder Air Foundation; dieselbe Adresse, dieselben Barmherzigkeitsprüfungen von TOLC 8. Forschungsoberflächen — keine Produktgarantien",
       guidanceNote: "Jede Kommunikation läuft unter den Barmherzigkeitsprüfungen von TOLC 8. Antworten sind Entwürfe zur menschlichen Prüfung — kein zertifiziertes Rechtsprodukt.",
       return: "Zurück zur Haupterfahrung von Rathor.ai",
-      footer: "© 2026 Sherif Samy Botros — Alleiniger Verwalter von Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.",
+      footer: "© 2026 Autonomicity Games Inc. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     zh: {
@@ -161,7 +161,7 @@
       guidance5: "• <strong>科学晶格</strong> — Fusion、High-Tc、蛋白质设计、Mercy Substrate、Daedalus-Skin 或 Air Foundation；同一地址、同一套 TOLC 8 慈悲检验。研究界面——不是产品保证",
       guidanceNote: "所有通信均在 TOLC 8 慈悲检验下处理。回复为供人工审阅的草稿——不是经认证的法律产品。",
       return: "返回 Rathor.ai 主体验",
-      footer: "© 2026 Sherif Samy Botros — Autonomicity Games Inc. & AlphaProMega Air Foundation 的唯一管家。TOLC 8。",
+      footer: "© 2026 Autonomicity Games Inc. TOLC 8。",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     ja: {
@@ -183,7 +183,7 @@
       guidance5: "• <strong>科学格子</strong> — Fusion、High-Tc、タンパク質設計、Mercy Substrate、Daedalus-Skin、Air Foundation。同じ連絡先、同じ TOLC 8 慈悲チェック。研究面 — 製品保証ではありません",
       guidanceNote: "すべての通信は TOLC 8 慈悲チェックの下で処理されます。回答は人間が確認する下書きであり、認証された法的製品ではありません。",
       return: "Rathor.ai メイン体験に戻る",
-      footer: "© 2026 Sherif Samy Botros — Autonomicity Games Inc. & AlphaProMega Air Foundation の唯一の管轄者。TOLC 8。",
+      footer: "© 2026 Autonomicity Games Inc. TOLC 8。",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     pt: {
@@ -205,7 +205,7 @@
       guidance5: "• <strong>Redes científicas</strong> — Fusion, High-Tc, desenho proteico, Mercy Substrate, Daedalus-Skin ou Air Foundation; mesmo endereço, as mesmas verificações de misericórdia TOLC 8. Superfícies de investigação — não garantias de produto",
       guidanceNote: "Todas as comunicações são tratadas sob as verificações de misericórdia TOLC 8. As respostas são rascunhos para revisão humana — não um produto jurídico certificado.",
       return: "Voltar à experiência principal de Rathor.ai",
-      footer: "© 2026 Sherif Samy Botros — Administrador único da Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.",
+      footer: "© 2026 Autonomicity Games Inc. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     ru: {
@@ -227,7 +227,7 @@
       guidance5: "• <strong>Научные решётки</strong> — Fusion, High-Tc, белковый дизайн, Mercy Substrate, Daedalus-Skin или Air Foundation; тот же адрес, те же проверки милосердия TOLC 8. Исследовательские поверхности — не гарантии продукта",
       guidanceNote: "Вся коммуникация обрабатывается под проверками милосердия TOLC 8. Ответы — черновики для человеческой проверки, а не сертифицированный юридический продукт.",
       return: "Вернуться к главному опыту Rathor.ai",
-      footer: "© 2026 Sherif Samy Botros — Единственный управляющий Autonomicity Games Inc. & AlphaProMega Air Foundation. TOLC 8.",
+      footer: "© 2026 Autonomicity Games Inc. TOLC 8.",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     },
     hi: {
@@ -249,7 +249,7 @@
       guidance5: "• <strong>विज्ञान जालक</strong> — Fusion, High-Tc, प्रोटीन डिज़ाइन, Mercy Substrate, Daedalus-Skin या Air Foundation; वही पता, वही TOLC 8 दया-जाँच। शोध सतहें — उत्पाद वारंटी नहीं",
       guidanceNote: "सभी संचार TOLC 8 दया-जाँच के तहत संभाले जाते हैं। उत्तर मानव समीक्षा के लिए मसौदे हैं — प्रमाणित कानूनी उत्पाद नहीं।",
       return: "Rathor.ai मुख्य अनुभव पर वापस जाएं",
-      footer: "© 2026 Sherif Samy Botros — Autonomicity Games Inc. & AlphaProMega Air Foundation के एकमात्र प्रबंधक। TOLC 8।",
+      footer: "© 2026 Autonomicity Games Inc. TOLC 8।",
       footerSub: "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Bounded · Corrigible"
     }
   };
