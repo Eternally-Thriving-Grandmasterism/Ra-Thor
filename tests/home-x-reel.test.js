@@ -56,7 +56,7 @@ var heroEnd = html.indexOf('</figure>', heroStart);
 assert(heroStart !== -1 && heroEnd > heroStart, 'home hero figure must stay');
 var hero = html.slice(heroStart, heroEnd);
 assert(hero.indexOf('reel-') === -1, 'home hero figure must not gain the reel');
-assert(hero.indexOf('rathorai-hero-cape-loop-poster.jpg') !== -1, 'home hero still must be the cape canon v3 poster');
+assert(hero.indexOf('/assets/art/rathorai-hero-canon34-720x960.jpg') !== -1, 'home hero still must be the Canon v3.4 still'); // CANON-V34-HOME-HERO-1
 
 var reelStart = html.indexOf('id="rt-x-reel"');
 var reelEnd = html.indexOf('</section>', reelStart);

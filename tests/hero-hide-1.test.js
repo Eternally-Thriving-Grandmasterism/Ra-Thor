@@ -15,7 +15,8 @@ var live = outsideTemplates(html);
 // The hero figure is live (not in a template) and shows the canon v3 poster; the old hero art is not live.
 assert(html.indexOf('<template id="rt-home-hero-parked">') === -1, 'the hero is no longer parked in a template');
 assert(live.indexOf('id="rt-home-hero"') !== -1, 'the hero figure is live');
-assert(live.indexOf('rathorai-hero-cape-loop-poster.jpg') !== -1, 'the live hero uses the cape v3 poster');
+// CANON-V34-HOME-HERO-1 (Mate, Dec 11 2026, 11:38 PM ET: "Finish Rathor.ai website art here ..."): the home hero is the Canon v3.4 master still (assets/art/rathorai-hero-canon34-720x960.jpg, a straight resize of A10), with no video until a v3.4 loop passes the canon gate; the cape loop files stay on disk, unreferenced.
+assert(live.indexOf('/assets/art/rathorai-hero-canon34-720x960.jpg') !== -1, 'the live hero uses the Canon v3.4 still');
 assert(live.indexOf('rathor-hero-thunder-stand') === -1, 'no live thunder-stand art on the home page');
 assert(live.indexOf('class="rt-home-hero-layout"') !== -1, 'layout no longer uses the bolt-only class');
 assert(live.indexOf('rt-hero-bolt-only') === -1, 'no live bolt-only layout class');

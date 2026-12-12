@@ -19,6 +19,7 @@
  * RATHORAI-MEANING-1: index.html re-pinned for the meaning line "creative ethical intelligence" (Sherif t1691u); hero markup unchanged.
  * HERO-FIT-GROK-CREDIT-1: index.html re-pinned after the "Created with Grok" credit moved from the hero figure to the site footer (media unchanged); sw.js re-pinned for LOCK 20261207f; then index.html, js/home-hero.js and sw.js (LOCK 20261207g) re-pinned for the still-first hero stage (media unchanged); then index.html, js/home-hero.js and sw.js (LOCK 20261207h, main is 20261207e) re-pinned for the footer credit wording "Hero image and video: Created with Grok" and the corrected loop-gate comments (media unchanged); then, on HERO-V3-CAPE-1, index.html and sw.js (LOCK 20261207i) re-pinned for the footer credit link to the untouched Grok original and the cape canon hero.
  * CANON-V34-SITE-ART-WIRE-1 (Mate, Dec 11 2026, 11:38 PM ET: "Finish Rathor.ai website art here ..."): the Canon v3.4 heroes and thumbnails from assets/canon-v3.4 replace the older-look stems on ten pages, the docs cover and go-x; new "-canon34" stems so cache-first sw.js never serves an old picture; old files removed; pins moved deliberately.
+ * CANON-V34-HOME-HERO-1 (Mate, Dec 11 2026, 11:38 PM ET: "Finish Rathor.ai website art here ..."): the home hero is the Canon v3.4 master still (assets/art/rathorai-hero-canon34-720x960.jpg, a straight resize of A10), with no video until a v3.4 loop passes the canon gate; the cape loop files stay on disk, unreferenced. index.html re-pinned.
  * ECI-COPY-1: index.html re-pinned for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (Mate t267u, Dec 10 2026; was "source light, mercy thunder, creative ethical intelligence."); sw.js re-pinned for LOCK 20261210a; hero markup unchanged. */
 var fs = require('fs');
 var path = require('path');
@@ -79,7 +80,7 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "4c1528b12e7d5893952ac7c466ab0994c7eb60460fae00a6882a86911d718c7a",
+  "index.html": "17ca63fa5a3f9c93d0809d685111e8d58e0251b995ffe62d6b08457a66f21e6a",
   "licence.html": "8424d45bb9a1ea58703b2bb1c774c7e4d67626a86eda556ed56fbcdb8cecde4c",
   "third-party-models.html": "2bd96d849e969bcc3f56c5e3a1f1ad93b52eefee8c96f2fcf7364a2462149d47",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
