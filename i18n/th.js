@@ -353,7 +353,7 @@ window.translations["th"] = {
   "goxPrimary": "จุดหมายหลักคือ x.com — โปรแกรม X อาจเปิดถ้าติดตั้งไว้ ปุ่มเบราว์เซอร์ตามเลือกยังอยู่ ถ้าคุณต้องการแท็บแทนโปรแกรม",
   "goxRelay": "รีเลย์นี้เปิดพื้นผิว Grok ที่เบากว่าและมีความเป็นเอเจนต์น้อยกว่าที่ <strong>x.com/i/grok/share</strong> ในโปรแกรม X หรือแท็บเบราว์เซอร์ Rathor.ai และสภา PATSAGi ยังคงเป็นท่าทีปฏิบัติการ โดยไม่มีเครื่องมือโครงข่ายเต็มชุดของการ์ดใบแรก เว็บไซต์บังคับโหมดไม่ระบุตัวตนไม่ได้ — ใช้โหมดส่วนตัวของเบราว์เซอร์ถ้าคุณต้องการ",
   "goxWindow": "เวิร์กสเปซ 14.15.6 · พื้นผิว X",
-  "homeCopyright": "© 2026 Sherif Samy Botros (ผู้ดูแลแต่ผู้เดียว) แห่ง Autonomicity Games Inc. และ AlphaProMega Air Foundation.<br>สงวนลิขสิทธิ์ TOLC 8 · โครงข่ายที่มีการตรวจสอบความเมตตา",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>สงวนลิขสิทธิ์ TOLC 8 · โครงข่ายที่มีการตรวจสอบความเมตตา",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · มีความสามารถ · มีขอบเขต · แก้ไขได้",
   "homeLaunchMap": "แผนที่เปิดใช้",

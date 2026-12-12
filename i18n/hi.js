@@ -353,7 +353,7 @@ window.translations["hi"] = {
   "goxPrimary": "प्राथमिक गंतव्य x.com है — स्थापित हो तो X ऐप खुल सकता है। यदि आप ऐप के बजाय टैब चाहते हैं तो वैकल्पिक ब्राउज़र बटन उपलब्ध रहते हैं।",
   "goxRelay": "यह रिले हल्की, कम एजेंटिक Grok सतह <strong>x.com/i/grok/share</strong> को X ऐप या ब्राउज़र टैब में खोलता है। Rathor.ai और PATSAGi परिषदें संचालन मुद्रा रहती हैं, पहले कार्ड के पूरे जालक उपकरणों के बिना। वेबसाइट गुप्त मोड थोप नहीं सकती — चाहें तो अपने ब्राउज़र का निजी मोड उपयोग करें।",
   "goxWindow": "कार्यक्षेत्र 14.15.6 · X सतह",
-  "homeCopyright": "© 2026 शरीफ़ सामी बोत्रोस (एकमात्र संरक्षक), Autonomicity Games Inc. और AlphaProMega Air Foundation।<br>सर्वाधिकार सुरक्षित। TOLC 8 · दया-जाँचयुक्त जालक।",
+  "homeCopyright": "© 2026 Autonomicity Games Inc.<br>सर्वाधिकार सुरक्षित। TOLC 8 · दया-जाँचयुक्त जालक।",
   "homeFooterPrivacy": "The site itself collects no personal data. Computation remains in the browser. No cookies, tracking, or analytics we control. Optional third-party services follow their own policies; licence purchases are covered on the Privacy page.",
   "homeFooterWorkspace": "v14.15.6 · AG-SML v1.2 · TOLC 8 · सक्षम · सीमित · सुधार योग्य",
   "homeLaunchMap": "प्रक्षेपण मानचित्र",
