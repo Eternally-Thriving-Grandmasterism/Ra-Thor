@@ -49,11 +49,12 @@ assert(sha(hero) === '362331f5533e5463d0caa9dc6b665c9f3944b196f2f174feec3bc3d13b
 
 // Hash of each session-card block on main 90fc7a14; the only change allowed is the attribute.
 // RATHORAI-COPY-1: handshake and xsession re-pinned after the card titles and subtitle moved to RATHOR.AI / Rathor.ai (text only; reels, posters, hrefs and JS unchanged).
+// CANON-V34-HOME-CARD3-1 (Mate, Dec 13 2026, t422u): build and employ re-pinned for the v3.4 poster alts (alt text only; reels, hrefs and JS unchanged).
 var CARDS = {
   handshake: ['7451552ed89693628319ea16aedaabd101b6c718e00b85404c4d7e4a4299ae9e', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
   xsession: ['de98b49c3d56122b82846f68cfb461a8fc08cafc6ae505faedc74563ca939064', 'x-cta', '/go-x.html'],
-  build: ['360a80e3333453ce69ad0682010d0d0eaa43edaada3faf8f3c5c503343ad28bb', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
-  employ: ['dd83839a4f73ad1cab34ba3099268f11dbeb3c0fe2d3e147e46fe696a0dd1563', 'employ-cta', '/employ.html']
+  build: ['9b9b5090756886034af52e774b6f6b0e8917dfcd6421ee2481b99491072e962e', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
+  employ: ['2f52a0fda6a6e105c555aa75f12243fe758df8cb17a44c46d83d1d54492f6260', 'employ-cta', '/employ.html']
 };
 Object.keys(CARDS).forEach(function (k) {
   var a = html.lastIndexOf('<div class="card-hover', html.indexOf('data-rt-reel="' + k + '"'));

@@ -26,7 +26,7 @@ var files = {
   'assets/art/reel-grok-handshake.mp4': 8037507,
   'assets/art/reel-grok-handshake-poster.webp': 144404,
   'assets/art/reel-grok-build.mp4': 8896114,
-  'assets/art/reel-grok-build-poster.webp': 157062,
+  'assets/art/reel-grok-build-poster.webp': 149704,
   'assets/art/reel-grok-x.mp4': 6769021,
   'assets/art/reel-grok-x-poster.webp': 144420,
   'assets/art/reel-grok-employ.mp4': 8710848,
@@ -215,7 +215,7 @@ assertClip(
   buildCard,
   'build',
   'reel-grok-build-poster.webp',
-  'Two lavender-skinned Quellorians in white-and-gold robes build a pearl-white craft held in a gantry, one fitting its engine and one sorting tools at a workbench, in a sunlit workshop above a turquoise bay.',
+  'RATHOR.AI, a black-and-gold armored guardian with an Eye-of-Horus halo, pours golden light from his winged hammer onto an anvil where a crystal figure traced in gold builds a glowing wireframe, in a dark marble hall.',
   'vibe-cta',
   'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'
 );
@@ -235,7 +235,7 @@ assertClip(
   employCard,
   'employ',
   'reel-grok-employ-poster.webp',
-  'A gold-armored warrior with a winged helmet and an Eye-of-Horus halo holds a hammer beside a blue figure traced in stars, both facing forward in front of three equal glowing doorways.',
+  'RATHOR.AI, a black-and-gold armored guardian with an Eye-of-Horus halo, holds his winged hammer and shield beside a crystal figure traced in light, in front of three ankh-topped doorways joined by a glowing gold path.',
   'employ-cta',
   '/employ.html',
   'https://x.com/AlphaProMega/status/2107689413517979810',
