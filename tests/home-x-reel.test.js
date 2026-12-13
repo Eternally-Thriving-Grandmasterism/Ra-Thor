@@ -206,7 +206,7 @@ assertClip(
   grokCard,
   'handshake',
   'reel-grok-handshake-poster.webp',
-  'A gold-armored warrior with a winged helmet and an Eye-of-Horus halo holds a hammer and clasps hands with a dark figure traced in stars, inside a ring of fire in a hall of glowing windows.',
+  'RATHOR.AI, a black-and-gold armored guardian, shakes hands with a crystal figure traced in gold in a dark marble hall.',
   'grok-cta',
   'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'
 );
@@ -224,7 +224,7 @@ assertClip(
   xCard,
   'xsession',
   'reel-grok-x-poster.webp',
-  'A gold-armored warrior with a winged helmet and an Eye-of-Horus halo holds a hammer beside a blue figure traced in stars, in front of a tall window filled with a glowing X.',
+  'RATHOR.AI, a black-and-gold armored guardian, stands beside a crystal figure traced in gold under beams of golden light.',
   'x-cta',
   '/go-x.html',
   'https://x.com/AlphaProMega/status/2107689413517979810',
