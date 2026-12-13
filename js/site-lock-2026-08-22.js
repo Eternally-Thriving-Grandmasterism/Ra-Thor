@@ -108,7 +108,7 @@
     (document.head || document.documentElement).appendChild(s);
   }
   function wireSessionCards() {
-    var map = {'grok-title':'grokTitle','grok-subtitle':'grokSubtitle','grok-cta':'grokCta','x-title':'xTitle','x-subtitle':'xSubtitle','x-cta':'xCta','vibe-title':'vibeTitle','vibe-subtitle':'vibeSubtitle','vibe-cta':'vibeCta'};
+    var map = {'grok-title':'grokTitle','grok-subtitle':'grokSubtitle','grok-cta':'grokCta','x-title':'xCardTitle','x-subtitle':'xSubtitle','x-cta':'xCta','vibe-title':'vibeTitle','vibe-subtitle':'vibeSubtitle','vibe-cta':'vibeCta'};
     Object.keys(map).forEach(function (id) {
       var el = document.getElementById(id);
       if (el) el.setAttribute('data-i18n', map[id]);

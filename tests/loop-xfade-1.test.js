@@ -53,8 +53,8 @@ assert(sha(hero) === 'c7388f415e4f679286b0a5e13f54ccfd5033a2cdea981f0ad5e4f40bfe
 // CANON-V34-HOME-CARD3-1 (Mate, Dec 13 2026, t422u): build and employ re-pinned for the v3.4 poster alts (alt text only; reels, hrefs and JS unchanged).
 // A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): handshake and xsession re-pinned for the v3.4 poster alts (alt text only; reels, posters, hrefs and JS unchanged).
 var CARDS = {
-  handshake: ['92e003fbe1e77c60a10bbd6f8945e8ea9a0b7122379a25f0e5996853a0952788', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
-  xsession: ['4630ee36389c9060e87348f3e2257284f5c5a2ba6e015c0432e4b721e7faf148', 'x-cta', '/go-x.html'],
+  handshake: ['a3b87540774985626f0e0497cff478401dc28c4bd2e0f9b26275dc659b19399a', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
+  xsession: ['f4d17113ccef2338bcffd5780724890ac5c7c11e89f6d9defc552eba7332e8ab', 'x-cta', '/go-x.html'],
   build: ['8a2ea4bf8d78440cad7aa282f5e22a1ff0026718bfac34e30e222874e61bc7c7', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
   employ: ['a93e2c085d7d55716c75086ec161d797e022bf0df0429c3178dcc8d6cf41b711', 'employ-cta', '/employ.html']
 };
