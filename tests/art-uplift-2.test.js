@@ -184,7 +184,7 @@ fs.readdirSync(path.join(root, 'assets/art')).filter(function (n) { return n.ind
 
 /* 4. Locked files: landing hero, reels, crossfade helper, service worker, claim lock, chat prompt. */
 var LOCKED = {
-  'js/home-x-reel.js': '1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e',
+  'js/home-x-reel.js': '987804ad35bba79f05e2b650361c78ba1f431637b279582da269855bcdf48b88',
   'js/home-hero.js': 'c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22',
   'js/loop-xfade.js': '751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757',
   'sw.js': '6a9176f618d1e1b9fd72bb68e1458d5127c9dae729f99931305f115cd4d203b5',
@@ -195,7 +195,12 @@ var LOCKED = {
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
   'assets/art/reel-grok-x.mp4': '893e9f8ec3cf932d10b9bd2957654395cf1e4e268aef9897de8bcd8ace42549d',
   'assets/art/reel-grok-build.mp4': '524970b0752e6050c36c6acf7cfd9608c90e745bd6521c35eb3227f0cb89622f',
+  // LM-91 (Dec 13 2026): Canon v3.4 session-card loops; the older card mp4s stay pinned, unreferenced.
   'assets/art/reel-grok-employ.mp4': '4cea95bc3619c66a751b2b6317242475e34aa26769313d95f7cad12c95d8ddba',
+  'assets/art/reel-grok-handshake-v34.mp4': 'ef8e2a67e81fe417772414579e6ae1dff8417c9544029fa6d69415bb5ca160b1',
+  'assets/art/reel-grok-x-v34.mp4': 'e7ea0db9d27e768eac3cb6ae5817ae59b9289044b10891d0e8b83e1c2d08f71e',
+  'assets/art/reel-grok-build-v34.mp4': '7635ab6e078d5d8de15f1bf6d4bf23f6f5c74a920db285ba0da1baa485b6873b',
+  'assets/art/reel-grok-employ-v34.mp4': '64983d95dc4f9916263f6fa365af5e136e6da096ac4021ccf75d7e925ab96d3b',
   'assets/art/reel-grok-build-poster.webp': '299fb5c1ff353fa49dd660fd30f028d5d7cf92bdd36853c24f634aca585eb27f',
   'assets/art/reel-grok-employ-poster.webp': '7d26d5ffa9306b7b68f4e103253b2ba699233b73251497f6ade024dfc1447257',
   'assets/art/reel-grok-handshake-poster.webp': '7a65ea24835d8179cf419e24be6305397e637caa09f524dc19b88bd4a265e2c3',

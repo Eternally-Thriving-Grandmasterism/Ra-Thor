@@ -53,15 +53,15 @@ assert(sha(hero) === 'c7388f415e4f679286b0a5e13f54ccfd5033a2cdea981f0ad5e4f40bfe
 // CANON-V34-HOME-CARD3-1 (Mate, Dec 13 2026, t422u): build and employ re-pinned for the v3.4 poster alts (alt text only; reels, hrefs and JS unchanged).
 // A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): handshake and xsession re-pinned for the v3.4 poster alts (alt text only; reels, posters, hrefs and JS unchanged).
 var CARDS = {
-  handshake: ['2506e7189d2f7bc6a08e4008f06c22ac403f0dc521bd215efceb6a0ddbeda02a', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
-  xsession: ['7a8f7d19e220f0fb8179c060734de229e391560e60ccd840f755d7da92e81587', 'x-cta', '/go-x.html'],
-  build: ['9b9b5090756886034af52e774b6f6b0e8917dfcd6421ee2481b99491072e962e', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
-  employ: ['2f52a0fda6a6e105c555aa75f12243fe758df8cb17a44c46d83d1d54492f6260', 'employ-cta', '/employ.html']
+  handshake: ['40d51d83bfa90540dacf25c756f15ca6496e952d04ea0292d2b6ad538baf9ddf', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
+  xsession: ['4630ee36389c9060e87348f3e2257284f5c5a2ba6e015c0432e4b721e7faf148', 'x-cta', '/go-x.html'],
+  build: ['e0c9707851d8c4d1c1acb7779accf5d4dc7095d3d47c24d4a92cb685a7689aae', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
+  employ: ['a93e2c085d7d55716c75086ec161d797e022bf0df0429c3178dcc8d6cf41b711', 'employ-cta', '/employ.html']
 };
 Object.keys(CARDS).forEach(function (k) {
   var a = html.lastIndexOf('<div class="card-hover', html.indexOf('data-rt-reel="' + k + '"'));
   var b = html.indexOf('</div>\n        <div class="card-hover', a);
-  var e = b === -1 ? html.indexOf('Open how to employ →</a>', a) + 30 : b;
+  var e = b === -1 ? html.indexOf('See how to employ →</a>', a) + 29 : b;
   var card = html.slice(a, e);
   var vids = card.match(/<video\b[^>]*>/g) || [];
   assert(vids.length === 1 && vids[0].indexOf(' data-loop-xfade') !== -1, k + ' session reel is opted in');
@@ -72,13 +72,18 @@ Object.keys(CARDS).forEach(function (k) {
 });
 
 var FILES = {
-  'js/home-x-reel.js': '1b704ad9d3ec06a7656a9a0c2fd6af3fcd3b39e3df556868901d75ad44b96a4e',
+  'js/home-x-reel.js': '987804ad35bba79f05e2b650361c78ba1f431637b279582da269855bcdf48b88',
   'js/home-hero.js': 'c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
   'assets/art/reel-grok-x.mp4': '893e9f8ec3cf932d10b9bd2957654395cf1e4e268aef9897de8bcd8ace42549d',
   'assets/art/reel-grok-build.mp4': '524970b0752e6050c36c6acf7cfd9608c90e745bd6521c35eb3227f0cb89622f',
+  // LM-91 (Dec 13 2026): Canon v3.4 session-card loops; the older card mp4s stay pinned, unreferenced.
   'assets/art/reel-grok-employ.mp4': '4cea95bc3619c66a751b2b6317242475e34aa26769313d95f7cad12c95d8ddba',
+  'assets/art/reel-grok-handshake-v34.mp4': 'ef8e2a67e81fe417772414579e6ae1dff8417c9544029fa6d69415bb5ca160b1',
+  'assets/art/reel-grok-x-v34.mp4': 'e7ea0db9d27e768eac3cb6ae5817ae59b9289044b10891d0e8b83e1c2d08f71e',
+  'assets/art/reel-grok-build-v34.mp4': '7635ab6e078d5d8de15f1bf6d4bf23f6f5c74a920db285ba0da1baa485b6873b',
+  'assets/art/reel-grok-employ-v34.mp4': '64983d95dc4f9916263f6fa365af5e136e6da096ac4021ccf75d7e925ab96d3b',
   'assets/art/reel-sentinel-architecture.mp4': 'c0355b1e5ad0382b0220f6e2e33b54185d6ea01e6c2a1af5b6b6a49734f47c4e',
   'assets/art/reel-tolc-heart.mp4': '38c09559c3afffda7aee42e1ebec99d827d19ae117fb2d8ed25113a425343768',
   'assets/art/reel-rathor-winged-hammer.mp4': '5061aa72c0b649cab2c8c7da0ccef053006cca27c01da09f64f21bacb88e7789'
