@@ -50,9 +50,10 @@ assert(sha(hero) === '362331f5533e5463d0caa9dc6b665c9f3944b196f2f174feec3bc3d13b
 // Hash of each session-card block on main 90fc7a14; the only change allowed is the attribute.
 // RATHORAI-COPY-1: handshake and xsession re-pinned after the card titles and subtitle moved to RATHOR.AI / Rathor.ai (text only; reels, posters, hrefs and JS unchanged).
 // CANON-V34-HOME-CARD3-1 (Mate, Dec 13 2026, t422u): build and employ re-pinned for the v3.4 poster alts (alt text only; reels, hrefs and JS unchanged).
+// A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): handshake and xsession re-pinned for the v3.4 poster alts (alt text only; reels, posters, hrefs and JS unchanged).
 var CARDS = {
-  handshake: ['7451552ed89693628319ea16aedaabd101b6c718e00b85404c4d7e4a4299ae9e', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
-  xsession: ['de98b49c3d56122b82846f68cfb461a8fc08cafc6ae505faedc74563ca939064', 'x-cta', '/go-x.html'],
+  handshake: ['2506e7189d2f7bc6a08e4008f06c22ac403f0dc521bd215efceb6a0ddbeda02a', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
+  xsession: ['7a8f7d19e220f0fb8179c060734de229e391560e60ccd840f755d7da92e81587', 'x-cta', '/go-x.html'],
   build: ['9b9b5090756886034af52e774b6f6b0e8917dfcd6421ee2481b99491072e962e', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
   employ: ['2f52a0fda6a6e105c555aa75f12243fe758df8cb17a44c46d83d1d54492f6260', 'employ-cta', '/employ.html']
 };
