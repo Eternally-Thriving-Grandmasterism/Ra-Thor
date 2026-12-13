@@ -24,7 +24,8 @@
  * CANON-V34-OG-CARD-1 (RATHOR.AI + PATSAGi Councils ruling, Dec 12 2026, 9:53 AM ET): index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-canon34-1200x630.png, Canon v3.4 A10 card); hero markup unchanged. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1).
  * FOOTER-CREDIT-CLEANUP-1 (Councils ruling Dec 12 2026, 9:53 AM ET): index.html re-pinned for the footer credit "Hero image: Created with Grok" (no link); hero markup unchanged. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1, CANON-V34-OG-CARD-1).
  * HERO-BOSS-MODE-LOOP-1 (Mate, Dec 12 2026, 2:45 PM ET: "Use this it's great"; Legal Mate PASS): index.html re-pinned for the Boss Mode video shell and the plain-text footer credit "Hero image and video: Created with Grok" (no link); js/home-hero.js re-pinned for the Boss Mode loop and Canon v3.4 poster; the untouched Grok original is archived under assets/art/provenance/. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1, CANON-V34-OG-CARD-1, FOOTER-CREDIT-CLEANUP-1).
- * ECI-COPY-1: index.html re-pinned for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (Mate t267u, Dec 10 2026; was "source light, mercy thunder, creative ethical intelligence."); sw.js re-pinned for LOCK 20261210a; hero markup unchanged. */
+ * ECI-COPY-1: index.html re-pinned for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (Mate t267u, Dec 10 2026; was "source light, mercy thunder, creative ethical intelligence."); sw.js re-pinned for LOCK 20261210a; hero markup unchanged.
+ * CANON-V34-HOME-STILLS-4 (Mate, Dec 12 2026, 10:26 PM ET: "Open PR A now for the 4 already-approved stills (Cards 1, 2, 4, and 5)..."): the handshake, xsession, employ and winged-hammer reel posters re-pinned to the Canon v3.4 stills; index.html re-pinned for the winged-hammer poster alt (RA-THOR to RATHOR.AI); build poster, all MP4s and the footer credit unchanged. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -84,7 +85,7 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "d594c2cfd8354af61b1b742d4cbd9b1b26700821b9f675bcce115bb8d821365e",
+  "index.html": "bfa414ec635c3e104b26864b72d0179ba715351c4eebd21360ab49e3ad4ad82d",
   "licence.html": "13344e1b74a162e1b838be0254c8df38a95f18be268d22d4f7c9be782d053228",
   "third-party-models.html": "335ff1f628892edfc6594eb649e01dc935dbc8ae81822bd5da23352f08e9f7e0",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
@@ -95,13 +96,13 @@ var PINS = {
   "js/chat.js": "817ec1c2d235f4cb587e3926c0659a24d7e00a7ae51d66bbce7eb72f3a82548c",
   "assets/art/reel-grok-build-poster.webp": "b9c8d4b14428ed56d09bc918120ee5792a0c2e52e9c3d2cffd80b5320216de92",
   "assets/art/reel-grok-build.mp4": "524970b0752e6050c36c6acf7cfd9608c90e745bd6521c35eb3227f0cb89622f",
-  "assets/art/reel-grok-employ-poster.webp": "9c36476c826e10d52e35332aa6df068b882f71768b67d35896eb362acec46901",
+  "assets/art/reel-grok-employ-poster.webp": "7d26d5ffa9306b7b68f4e103253b2ba699233b73251497f6ade024dfc1447257",
   "assets/art/reel-grok-employ.mp4": "4cea95bc3619c66a751b2b6317242475e34aa26769313d95f7cad12c95d8ddba",
-  "assets/art/reel-grok-handshake-poster.webp": "0fa8f8fd65139e4dde586cc04cd86495c6ad823e6688c44163a05cf1978ed764",
+  "assets/art/reel-grok-handshake-poster.webp": "7a65ea24835d8179cf419e24be6305397e637caa09f524dc19b88bd4a265e2c3",
   "assets/art/reel-grok-handshake.mp4": "984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1",
-  "assets/art/reel-grok-x-poster.webp": "ca741e9a2750a7acb74bd511b91927e4ec73ff6911ab1cc93d99013fedce0093",
+  "assets/art/reel-grok-x-poster.webp": "5849066cb3725d1963923df4f9a3229b4b5d2685d75163582eef0832acc11c7f",
   "assets/art/reel-grok-x.mp4": "893e9f8ec3cf932d10b9bd2957654395cf1e4e268aef9897de8bcd8ace42549d",
-  "assets/art/reel-rathor-winged-hammer-poster.webp": "bc2cedb917761c58382a16bf96c4e92d51607519653d7139b982389b6c3b1c64",
+  "assets/art/reel-rathor-winged-hammer-poster.webp": "de2964f6e48e13dd12f6294fc9760d6175b24661aed293bc43d92f1ed8f8efe1",
   "assets/art/reel-rathor-winged-hammer.mp4": "5061aa72c0b649cab2c8c7da0ccef053006cca27c01da09f64f21bacb88e7789",
   "assets/art/reel-sentinel-architecture-poster.webp": "740d72a3b345241e742c82e2fb0507de0ce254c69c89f10a07173c939f59364f",
   "assets/art/reel-sentinel-architecture.mp4": "c0355b1e5ad0382b0220f6e2e33b54185d6ea01e6c2a1af5b6b6a49734f47c4e",

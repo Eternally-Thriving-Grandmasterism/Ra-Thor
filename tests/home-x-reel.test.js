@@ -22,15 +22,15 @@ var files = {
   'assets/art/reel-tolc-heart.mp4': 1472913,
   'assets/art/reel-tolc-heart-poster.webp': 53848,
   'assets/art/reel-rathor-winged-hammer.mp4': 1397223,
-  'assets/art/reel-rathor-winged-hammer-poster.webp': 58124,
+  'assets/art/reel-rathor-winged-hammer-poster.webp': 117832,
   'assets/art/reel-grok-handshake.mp4': 8037507,
-  'assets/art/reel-grok-handshake-poster.webp': 161624,
+  'assets/art/reel-grok-handshake-poster.webp': 144404,
   'assets/art/reel-grok-build.mp4': 8896114,
   'assets/art/reel-grok-build-poster.webp': 157062,
   'assets/art/reel-grok-x.mp4': 6769021,
-  'assets/art/reel-grok-x-poster.webp': 97898,
+  'assets/art/reel-grok-x-poster.webp': 144420,
   'assets/art/reel-grok-employ.mp4': 8710848,
-  'assets/art/reel-grok-employ-poster.webp': 113738
+  'assets/art/reel-grok-employ-poster.webp': 112580
 };
 Object.keys(files).forEach(function (rel) {
   var full = path.join(root, rel);
@@ -74,7 +74,7 @@ assert(reel.indexOf('rel="noopener"') !== -1 && reel.indexOf('target="_blank"') 
 var alts = [
   ['464', '664', 'A luminous blue-white humanoid figure stands between a bright sun and a spiral galaxy, inside glowing circles and geometric marks.'],
   ['640', '952', 'A blue lightning-lined robot figure holds out an open hand under a glowing pink heart with the word TOLC.'],
-  ['960', '644', 'A dark hammer with fiery wings and lightning sits in front of a glowing ring, above fiery title text reading RA-THOR.']
+  ['960', '644', 'RATHOR.AI, a black-and-gold armored guardian with an Eye-of-Horus halo, raises his winged hammer in front of a glowing green-and-gold ring.']
 ];
 alts.forEach(function (row) {
   assert(reel.indexOf('width="' + row[0] + '"') !== -1 && reel.indexOf('height="' + row[1] + '"') !== -1, row[0] + ' poster must set width and height');

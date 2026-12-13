@@ -197,9 +197,9 @@ var LOCKED = {
   'assets/art/reel-grok-build.mp4': '524970b0752e6050c36c6acf7cfd9608c90e745bd6521c35eb3227f0cb89622f',
   'assets/art/reel-grok-employ.mp4': '4cea95bc3619c66a751b2b6317242475e34aa26769313d95f7cad12c95d8ddba',
   'assets/art/reel-grok-build-poster.webp': 'b9c8d4b14428ed56d09bc918120ee5792a0c2e52e9c3d2cffd80b5320216de92',
-  'assets/art/reel-grok-employ-poster.webp': '9c36476c826e10d52e35332aa6df068b882f71768b67d35896eb362acec46901',
-  'assets/art/reel-grok-handshake-poster.webp': '0fa8f8fd65139e4dde586cc04cd86495c6ad823e6688c44163a05cf1978ed764',
-  'assets/art/reel-grok-x-poster.webp': 'ca741e9a2750a7acb74bd511b91927e4ec73ff6911ab1cc93d99013fedce0093'
+  'assets/art/reel-grok-employ-poster.webp': '7d26d5ffa9306b7b68f4e103253b2ba699233b73251497f6ade024dfc1447257',
+  'assets/art/reel-grok-handshake-poster.webp': '7a65ea24835d8179cf419e24be6305397e637caa09f524dc19b88bd4a265e2c3',
+  'assets/art/reel-grok-x-poster.webp': '5849066cb3725d1963923df4f9a3229b4b5d2685d75163582eef0832acc11c7f'
 };
 Object.keys(LOCKED).forEach(function (rel) {
   assert(sha(fs.readFileSync(path.join(root, rel))) === LOCKED[rel], rel + ' must stay byte-identical');

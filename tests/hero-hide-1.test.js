@@ -33,7 +33,7 @@ var pins = {
   'assets/art/rathor-hero-thunder-stand.jpg': 'cf747cd6ee9ca5093e60ce21b4c76071121ac89aa0a9881e37c0648eac7b4d52',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-rathor-winged-hammer.mp4': '5061aa72c0b649cab2c8c7da0ccef053006cca27c01da09f64f21bacb88e7789',
-  'assets/art/reel-rathor-winged-hammer-poster.webp': 'bc2cedb917761c58382a16bf96c4e92d51607519653d7139b982389b6c3b1c64'
+  'assets/art/reel-rathor-winged-hammer-poster.webp': 'de2964f6e48e13dd12f6294fc9760d6175b24661aed293bc43d92f1ed8f8efe1'
 };
 Object.keys(pins).forEach(function (rel) {
   assert(crypto.createHash('sha256').update(fs.readFileSync(path.join(root, rel))).digest('hex') === pins[rel], rel + ' must stay byte-identical');
