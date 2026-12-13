@@ -1,4 +1,6 @@
-/* Home X reel — stills first. Each muted mp4 is attached only when the
+/* Home X reel — stills first.
+ * LM-91 (Dec 13 2026): the four session cards play Canon v3.4 loops (*-v34.mp4) made from their
+ * approved posters; the older card mp4s stay on disk, unreferenced. Each muted mp4 is attached only when the
  * shared hero gate allows it and the frame is near the viewport.
  * The same gate covers the home-card clips.
  * Without this script the pictures remain.
@@ -11,10 +13,10 @@
     sentinel: '/assets/art/reel-sentinel-architecture.mp4',
     tolc: '/assets/art/reel-tolc-heart.mp4',
     hammer: '/assets/art/reel-rathor-winged-hammer.mp4',
-    handshake: '/assets/art/reel-grok-handshake.mp4',
-    build: '/assets/art/reel-grok-build.mp4',
-    xsession: '/assets/art/reel-grok-x.mp4',
-    employ: '/assets/art/reel-grok-employ.mp4'
+    handshake: '/assets/art/reel-grok-handshake-v34.mp4',
+    build: '/assets/art/reel-grok-build-v34.mp4',
+    xsession: '/assets/art/reel-grok-x-v34.mp4',
+    employ: '/assets/art/reel-grok-employ-v34.mp4'
   };
 
   function shared() {

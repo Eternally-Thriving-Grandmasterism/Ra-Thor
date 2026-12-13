@@ -97,7 +97,7 @@ var files = fs.readdirSync(path.join(root, 'i18n')).filter(function (f) { return
 assert(files.length === 23, 'product uses 23 locale packs, found ' + files.length);
 
 var en = loadPack('en');
-assert(en.employCta === 'Open how to employ →', 'English employ CTA must say how to employ');
+assert(en.employCta === 'See how to employ →', 'English employ CTA must say how to employ');
 assert(en.employCta.indexOf('employment guide') === -1, 'English employ CTA must not say employment guide');
 assert(en.weekTitle === 'Recent Updates', 'English recent-updates title stays undated');
 assert(en.pathPlayTitle === 'Play', 'English play card title');

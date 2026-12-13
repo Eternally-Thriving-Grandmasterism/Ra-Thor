@@ -53,10 +53,11 @@ var foot = live.slice(footS, footE);
 // untouched Grok Imagine original (with its C2PA manifest). The visible wording stays "Hero image and video: Created with Grok".
 // FOOTER-CREDIT-CLEANUP-1 (Councils ruling Dec 12 2026, 9:53 AM ET; held for Legal Mate): the cape video left the home page, so the credit reads "Hero image: Created with Grok", plain text, no link.
 // HERO-BOSS-MODE-LOOP-1 (Legal Mate PASS, Dec 12 2026): the Boss Mode loop is on the home page again, so the credit reads "Hero image and video: Created with Grok", plain text, no link, footer only.
-var CREDIT_HTML = '<p class="rt-grok-credit rt-grok-credit-footer">Hero image and video: Created with Grok</p>';
-assert(foot.indexOf(CREDIT_HTML) !== -1, 'the site footer carries the plain-text credit "Hero image and video: Created with Grok"');
+// LM-91 (Legal Mate PASS WITH CHANGES, Dec 13 2026): the credit also covers the card posters and card videos.
+var CREDIT_HTML = '<p class="rt-grok-credit rt-grok-credit-footer">Hero image, card posters and card videos: Created with Grok and Grok Imagine.</p>';
+assert(foot.indexOf(CREDIT_HTML) !== -1, 'the site footer carries the plain-text credit "Hero image, card posters and card videos: Created with Grok and Grok Imagine."');
 var creditTexts = (live.match(/<(?:p|figcaption) class="rt-grok-credit[^"]*">[\s\S]*?<\/(?:p|figcaption)>/g) || []).map(function (s) { return s.replace(/<[^>]+>/g, ''); });
-assert(creditTexts.length === 1 && creditTexts[0] === 'Hero image and video: Created with Grok', 'exactly one visible Grok credit element on the home page, reading "Hero image and video: Created with Grok"');
+assert(creditTexts.length === 1 && creditTexts[0] === 'Hero image, card posters and card videos: Created with Grok and Grok Imagine.', 'exactly one visible Grok credit element on the home page, reading "Hero image, card posters and card videos: Created with Grok and Grok Imagine."');
 // Mate, Dec 7, 8:16 PM ET: keep the noise in the footer. Nothing new between the hero figure and the line under it.
 var afterFig = live.slice(figE, live.indexOf('id="fusion-hero"', figE));
 assert(afterFig.indexOf('Created with Grok') === -1, 'no Grok credit line below the hero frame');
