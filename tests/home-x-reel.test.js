@@ -35,7 +35,10 @@ var files = {
   'assets/art/reel-grok-handshake-v34.mp4': 1062112,
   'assets/art/reel-grok-x-v34.mp4': 813138,
   'assets/art/reel-grok-build-v34.mp4': 1215238,
-  'assets/art/reel-grok-employ-v34.mp4': 734099
+  'assets/art/reel-grok-employ-v34.mp4': 734099,
+  // LM-93 (Mate, Dec 13 2026): Mate's own Grok Imagine loop for the Continue on X card; the v34 loop and old poster stay on disk, unreferenced.
+  'assets/art/reel-grok-x-v35.mp4': 2202320,
+  'assets/art/reel-grok-x-v35-poster.webp': 88382
 };
 Object.keys(files).forEach(function (rel) {
   var full = path.join(root, rel);
@@ -112,7 +115,8 @@ assert(js.indexOf('reel-tolc-heart.mp4') !== -1, 'script must name the tolc mp4'
 assert(js.indexOf('reel-rathor-winged-hammer.mp4') !== -1, 'script must name the hammer mp4');
 assert(js.indexOf('reel-grok-handshake-v34.mp4') !== -1, 'script must name the handshake v3.4 mp4');
 assert(js.indexOf('reel-grok-build-v34.mp4') !== -1, 'script must name the build v3.4 mp4');
-assert(js.indexOf('reel-grok-x-v34.mp4') !== -1, 'script must name the x v3.4 mp4');
+assert(js.indexOf('reel-grok-x-v35.mp4') !== -1, 'script must name the x v3.5 mp4');
+assert(js.indexOf('reel-grok-x-v34.mp4') === -1, 'script no longer names the x v3.4 mp4');
 assert(js.indexOf('reel-grok-employ-v34.mp4') !== -1, 'script must name the employ v3.4 mp4');
 assert(js.indexOf('video.twimg.com') === -1, 'script must not leave a video.twimg.com src');
 assert(js.indexOf("document.querySelectorAll('[data-rt-reel]')") !== -1, 'card clips use the same reel wiring');
@@ -228,7 +232,7 @@ var xCard = cardSlice('x-title', 'vibe-title');
 assertClip(
   xCard,
   'xsession',
-  'reel-grok-x-poster.webp',
+  'reel-grok-x-v35-poster.webp',
   'RATHOR.AI, a black-and-gold armored guardian, stands beside a crystal figure traced in gold under beams of golden light.',
   'x-cta',
   '/go-x.html',
@@ -250,7 +254,7 @@ assert(html.indexOf('<a href="/go-x.html" target="_blank" rel="noopener" class="
 assert(html.indexOf('<a href="/employ.html" class="card-hover') === -1, 'employ card is not one link');
 assert(grokCard.indexOf('2107689413517979810') === -1 && grokCard.indexOf('data-rt-reel="xsession"') === -1, 'grok card stays the handshake clip');
 assert(buildCard.indexOf('2107689413517979810') === -1 && buildCard.indexOf('data-rt-reel="employ"') === -1, 'build card stays the hammer clip');
-assert(reelApi.CLIPS.xsession === '/assets/art/reel-grok-x-v34.mp4', 'xsession key points at the local mp4');
+assert(reelApi.CLIPS.xsession === '/assets/art/reel-grok-x-v35.mp4', 'xsession key points at the local mp4');
 assert(reelApi.CLIPS.employ === '/assets/art/reel-grok-employ-v34.mp4', 'employ key points at the local mp4');
 assert(reel.indexOf('reel-grok-') === -1 && reel.indexOf('2107582671530475617') === -1 && reel.indexOf('2107689413517979810') === -1, 'intro reel does not take the card clips');
 assert(html.indexOf('Draft visual. Not a product.') === -1, 'home page has no disclaimer caption');
