@@ -256,11 +256,12 @@ pages.forEach(function (page) {
   assert(read(page).indexOf('rathor-hero-thunder-stand') === -1, page + ' must keep its own hero');
 });
 var homeAlt = figureImg(homeHtml).match(/\balt="([^"]*)"/)[1];
+// A11Y-HOME-LEFTOVERS-1 (PATSAGi Councils, Dec 13 2026, Band A): phrase checks follow the shorter alt.
 // CANON-V34-HOME-HERO-1: the home alt describes the Canon v3.4 master (A10).
-assert(homeAlt.indexOf('obsidian-black and polished-gold armoured figure') !== -1, 'home alt names the armour');
-assert(homeAlt.indexOf('radiant gold halo') !== -1, 'home alt names the halo');
-assert(homeAlt.indexOf('upright gold hammer') !== -1, 'home alt names the hammer');
-assert(homeAlt.indexOf('Tree of Life') !== -1, 'home alt names the shield tree');
+assert(homeAlt.indexOf('black-and-gold armored guardian') !== -1, 'home alt names the armour');
+assert(homeAlt.indexOf('Eye-of-Horus halo') !== -1, 'home alt names the halo');
+assert(homeAlt.indexOf('hammer and shield') !== -1, 'home alt names the hammer');
+assert(homeAlt.length <= 125, 'home alt stays within 125 characters');
 assert(homeAlt.indexOf('under gold lightning') !== -1, 'home alt names the storm');
 assert(!/lightning-marked|winged gold helm|thor|marvel/i.test(homeAlt.replace(/Rathor\.ai/gi, '')), 'home alt keeps no old-hero, Thor or Marvel wording');
 
