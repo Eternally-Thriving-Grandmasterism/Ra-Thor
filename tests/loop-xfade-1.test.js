@@ -43,7 +43,8 @@ assert(hero.indexOf('data-loop-xfade') === -1, 'landing hero has its crossfade b
 // RATHORAI-HERO-V3-1: hero markup re-pinned for the canon v3 figure (unparked; new alt and v3 poster).
 // HERO-V3-CAPE-1: re-pinned for the cape canon poster, its 640x960 size and the cape alt.
 // CANON-V34-HOME-HERO-1 (Mate, Dec 11 2026, 11:38 PM ET: "Finish Rathor.ai website art here ..."): the home hero is the Canon v3.4 master still (assets/art/rathorai-hero-canon34-720x960.jpg, a straight resize of A10), with no video until a v3.4 loop passes the canon gate; the cape loop files stay on disk, unreferenced. Re-pinned for the new still, its 720x960 size, the v3.4 alt and no video.
-assert(sha(hero) === '362331f5533e5463d0caa9dc6b665c9f3944b196f2f174feec3bc3d13b7246a3', 'hero markup byte-identical');
+// A11Y-HOME-LEFTOVERS-1 (PATSAGi Councils, Dec 13 2026, Band A): hero markup re-pinned for the shorter v3.4 alt (alt text only).
+assert(sha(hero) === 'c7388f415e4f679286b0a5e13f54ccfd5033a2cdea981f0ad5e4f40bfe642d0e', 'hero markup byte-identical');
 
 // HERO-BOSS-MODE-LOOP-1 (Mate, Dec 12 2026, 2:45 PM ET: "Use this it's great"): re-pinned for the Boss Mode loop; the figure gains one muted video shell (no data-loop-xfade, the crossfade is baked into the mp4).
 

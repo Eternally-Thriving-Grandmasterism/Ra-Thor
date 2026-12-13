@@ -116,9 +116,10 @@ assert(hero.indexOf('fetchpriority="high"') !== -1, 'still image must be fetchpr
 assert(hero.indexOf('/assets/art/rathorai-hero-canon34-720x960.jpg') !== -1, 'Canon v3.4 still must be in the figure');
 assert(hero.indexOf('rathorai-hero-cape-loop-poster.jpg') === -1 && hero.indexOf('rathorai-hero-v3-loop-poster.jpg') === -1, 'the older v3 and cape posters are no longer in the figure');
 assert(hero.indexOf('width="720"') !== -1 && hero.indexOf('height="960"') !== -1, 'img must set the 720x960 still width and height');
+// A11Y-HOME-LEFTOVERS-1 (PATSAGi Councils, Dec 13 2026, Band A): alt shortened to one plain sentence of 125 characters or fewer.
 var heroAlt = hero.match(/\balt="([^"]*)"/);
 assert(heroAlt, 'hero img must have an alt');
-assert(heroAlt[1] === 'RATHOR.AI, a tall obsidian-black and polished-gold armoured figure with a radiant gold halo bearing the Eye of Horus, green eye slits and green Eye of Horus shoulder seals, holding an upright gold hammer and a tall black-and-gold shield carved with a scarab and the Tree of Life, under gold lightning', 'alt text must describe the Canon v3.4 master');
+assert(heroAlt[1] === 'RATHOR.AI, a black-and-gold armored guardian with an Eye-of-Horus halo, holds his hammer and shield under gold lightning.', 'alt text must describe the Canon v3.4 master');
 assert(heroAlt[1].indexOf('shield') !== -1 && heroAlt[1].indexOf('hammer') !== -1, 'v3.4 alt names the shield and the hammer');
 assert(!/thor|marvel|mjolnir|asgard|avengers|god of|winged|lightning-marked/i.test(heroAlt[1].replace(/Rathor\.ai/gi, '')), 'v3.4 alt must not use Thor, Marvel, hammer-god, winged-helm or lightning-hammer wording');
 // HERO-BOSS-MODE-LOOP-1 (Mate, Dec 12 2026, 2:45 PM ET: "Use this it's great, my Dear Brilliant Legendary Mate!"): the Boss Mode Grok Imagine loop is the hero video; the Canon v3.4 still stays the poster and the first paint.

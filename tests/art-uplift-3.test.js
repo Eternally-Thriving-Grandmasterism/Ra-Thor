@@ -27,7 +27,8 @@
  * ECI-COPY-1: index.html re-pinned for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (Mate t267u, Dec 10 2026; was "source light, mercy thunder, creative ethical intelligence."); sw.js re-pinned for LOCK 20261210a; hero markup unchanged.
  * CANON-V34-HOME-STILLS-4 (Mate, Dec 12 2026, 10:26 PM ET: "Open PR A now for the 4 already-approved stills (Cards 1, 2, 4, and 5)..."): the handshake, xsession, employ and winged-hammer reel posters re-pinned to the Canon v3.4 stills; index.html re-pinned for the winged-hammer poster alt (RA-THOR to RATHOR.AI); build poster, all MP4s and the footer credit unchanged.
  * CANON-V34-HOME-CARD3-1 (Mate, Dec 13 2026, t422u: "Approved card 3"; Gate B: "merge it and open the Card 3 follow-up PR right after"): the build reel poster re-pinned to the Canon v3.4 Card 3 still; index.html re-pinned for the build and employ poster alts (now RATHOR.AI and the v3.4 art); all MP4s and the footer credit unchanged.
- * A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the handshake and xsession poster alts (now RATHOR.AI and the v3.4 art); posters, MP4s and the footer credit unchanged. */
+ * A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the handshake and xsession poster alts (now RATHOR.AI and the v3.4 art); posters, MP4s and the footer credit unchanged.
+ * A11Y-HOME-LEFTOVERS-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the shorter home hero alt and the history line '(now RATHOR.AI)'; assets, MP4s and the footer credit unchanged. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -87,7 +88,7 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "aaec885181690a8573e1f00bc8f785f5cd6f7d2cfc20ee98ccc6a80420cc54e4",
+  "index.html": "2b3e0f79d8831d886b08fb03e48f5ba83f445b687146ffb4bd68023a0bbb7d25",
   "licence.html": "13344e1b74a162e1b838be0254c8df38a95f18be268d22d4f7c9be782d053228",
   "third-party-models.html": "335ff1f628892edfc6594eb649e01dc935dbc8ae81822bd5da23352f08e9f7e0",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
