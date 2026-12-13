@@ -25,7 +25,8 @@
  * FOOTER-CREDIT-CLEANUP-1 (Councils ruling Dec 12 2026, 9:53 AM ET): index.html re-pinned for the footer credit "Hero image: Created with Grok" (no link); hero markup unchanged. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1, CANON-V34-OG-CARD-1).
  * HERO-BOSS-MODE-LOOP-1 (Mate, Dec 12 2026, 2:45 PM ET: "Use this it's great"; Legal Mate PASS): index.html re-pinned for the Boss Mode video shell and the plain-text footer credit "Hero image and video: Created with Grok" (no link); js/home-hero.js re-pinned for the Boss Mode loop and Canon v3.4 poster; the untouched Grok original is archived under assets/art/provenance/. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1, CANON-V34-OG-CARD-1, FOOTER-CREDIT-CLEANUP-1).
  * ECI-COPY-1: index.html re-pinned for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (Mate t267u, Dec 10 2026; was "source light, mercy thunder, creative ethical intelligence."); sw.js re-pinned for LOCK 20261210a; hero markup unchanged.
- * CANON-V34-HOME-STILLS-4 (Mate, Dec 12 2026, 10:26 PM ET: "Open PR A now for the 4 already-approved stills (Cards 1, 2, 4, and 5)..."): the handshake, xsession, employ and winged-hammer reel posters re-pinned to the Canon v3.4 stills; index.html re-pinned for the winged-hammer poster alt (RA-THOR to RATHOR.AI); build poster, all MP4s and the footer credit unchanged. */
+ * CANON-V34-HOME-STILLS-4 (Mate, Dec 12 2026, 10:26 PM ET: "Open PR A now for the 4 already-approved stills (Cards 1, 2, 4, and 5)..."): the handshake, xsession, employ and winged-hammer reel posters re-pinned to the Canon v3.4 stills; index.html re-pinned for the winged-hammer poster alt (RA-THOR to RATHOR.AI); build poster, all MP4s and the footer credit unchanged.
+ * CANON-V34-HOME-CARD3-1 (Mate, Dec 13 2026, t422u: "Approved card 3"; Gate B: "merge it and open the Card 3 follow-up PR right after"): the build reel poster re-pinned to the Canon v3.4 Card 3 still; index.html re-pinned for the build and employ poster alts (now RATHOR.AI and the v3.4 art); all MP4s and the footer credit unchanged. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -85,7 +86,7 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "bfa414ec635c3e104b26864b72d0179ba715351c4eebd21360ab49e3ad4ad82d",
+  "index.html": "c8954a54deaeb5afa439f39cb588c494bef719b18485d993c3e0ee75295a7494",
   "licence.html": "13344e1b74a162e1b838be0254c8df38a95f18be268d22d4f7c9be782d053228",
   "third-party-models.html": "335ff1f628892edfc6594eb649e01dc935dbc8ae81822bd5da23352f08e9f7e0",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
@@ -94,7 +95,7 @@ var PINS = {
   "sw.js": "6a9176f618d1e1b9fd72bb68e1458d5127c9dae729f99931305f115cd4d203b5",
   "PUBLIC_CLAIM.lock.md": "0512587025bbe5a86ea2e505b40a1742792eb28c6344bd3b449716d3bc6ee22f",
   "js/chat.js": "817ec1c2d235f4cb587e3926c0659a24d7e00a7ae51d66bbce7eb72f3a82548c",
-  "assets/art/reel-grok-build-poster.webp": "b9c8d4b14428ed56d09bc918120ee5792a0c2e52e9c3d2cffd80b5320216de92",
+  "assets/art/reel-grok-build-poster.webp": "299fb5c1ff353fa49dd660fd30f028d5d7cf92bdd36853c24f634aca585eb27f",
   "assets/art/reel-grok-build.mp4": "524970b0752e6050c36c6acf7cfd9608c90e745bd6521c35eb3227f0cb89622f",
   "assets/art/reel-grok-employ-poster.webp": "7d26d5ffa9306b7b68f4e103253b2ba699233b73251497f6ade024dfc1447257",
   "assets/art/reel-grok-employ.mp4": "4cea95bc3619c66a751b2b6317242475e34aa26769313d95f7cad12c95d8ddba",

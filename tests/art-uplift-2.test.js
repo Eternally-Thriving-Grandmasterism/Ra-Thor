@@ -196,7 +196,7 @@ var LOCKED = {
   'assets/art/reel-grok-x.mp4': '893e9f8ec3cf932d10b9bd2957654395cf1e4e268aef9897de8bcd8ace42549d',
   'assets/art/reel-grok-build.mp4': '524970b0752e6050c36c6acf7cfd9608c90e745bd6521c35eb3227f0cb89622f',
   'assets/art/reel-grok-employ.mp4': '4cea95bc3619c66a751b2b6317242475e34aa26769313d95f7cad12c95d8ddba',
-  'assets/art/reel-grok-build-poster.webp': 'b9c8d4b14428ed56d09bc918120ee5792a0c2e52e9c3d2cffd80b5320216de92',
+  'assets/art/reel-grok-build-poster.webp': '299fb5c1ff353fa49dd660fd30f028d5d7cf92bdd36853c24f634aca585eb27f',
   'assets/art/reel-grok-employ-poster.webp': '7d26d5ffa9306b7b68f4e103253b2ba699233b73251497f6ade024dfc1447257',
   'assets/art/reel-grok-handshake-poster.webp': '7a65ea24835d8179cf419e24be6305397e637caa09f524dc19b88bd4a265e2c3',
   'assets/art/reel-grok-x-poster.webp': '5849066cb3725d1963923df4f9a3229b4b5d2685d75163582eef0832acc11c7f'
