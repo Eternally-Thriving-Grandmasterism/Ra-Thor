@@ -83,9 +83,9 @@ var FILES = {
   'assets/art/reel-grok-employ.mp4': '4cea95bc3619c66a751b2b6317242475e34aa26769313d95f7cad12c95d8ddba',
   'assets/art/reel-grok-handshake-v34.mp4': 'ef8e2a67e81fe417772414579e6ae1dff8417c9544029fa6d69415bb5ca160b1',
   'assets/art/reel-grok-x-v34.mp4': 'e7ea0db9d27e768eac3cb6ae5817ae59b9289044b10891d0e8b83e1c2d08f71e',
-  // LM-93: Mate's Grok Imagine loop for the Continue on X card (muted, no audio track, letterboxed 960x644).
-  'assets/art/reel-grok-x-v35.mp4': 'd26f7b64d2640788d0988da6f013951e960353e030701ca4f72e297c7fc0ed5d',
-  'assets/art/reel-grok-x-v35-poster.webp': '61567159e60c9a9856830d94807e7414715190cd02652fd4101d4911f7ea8aae',
+  // LM-93: Mate's Grok Imagine loop for the Continue on X card (muted, no audio track, letterboxed 960x644; picture 896x504 centred, 70 px top/bottom margin after the Steward's M20 hold).
+  'assets/art/reel-grok-x-v35.mp4': '6f4021e6854e7b9cd19f210a29fb1adef3f13f777336af8c0627cea1b1ff609f',
+  'assets/art/reel-grok-x-v35-poster.webp': '4b5cec1c7f7f089c760c486e525add426f389f6cf498650ebd096bd87bd7e6a8',
   'assets/art/reel-grok-build-v34.mp4': '7635ab6e078d5d8de15f1bf6d4bf23f6f5c74a920db285ba0da1baa485b6873b',
   'assets/art/reel-grok-employ-v34.mp4': '64983d95dc4f9916263f6fa365af5e136e6da096ac4021ccf75d7e925ab96d3b',
   'assets/art/reel-sentinel-architecture.mp4': 'c0355b1e5ad0382b0220f6e2e33b54185d6ea01e6c2a1af5b6b6a49734f47c4e',
