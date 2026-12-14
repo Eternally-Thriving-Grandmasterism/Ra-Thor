@@ -49,7 +49,7 @@ var NEW = {
   "employ.html": "hero-employ-commission-hall-canon34",
   "web-forge.html": "hero-forge-anvil-lattice-canon34",
   "sovereign-shard.html": "hero-shard-guardian-sanctum-canon34",
-  "privacy.html": "hero-privacy-sealed-vault",
+  "privacy.html": "hero-privacy-vault-guard-canon34",
   "thanks.html": "hero-thanks-message-relay",
   "pilot.html": "hero-pilot-scoped-workbench-canon34",
   "examples.html": "hero-examples-workbench-canon34"
@@ -114,8 +114,8 @@ var PINS = {
   "assets/art/reel-sentinel-architecture.mp4": "c0355b1e5ad0382b0220f6e2e33b54185d6ea01e6c2a1af5b6b6a49734f47c4e",
   "assets/art/reel-tolc-heart-poster.webp": "30c50db2a692385048c8a6f747c34d7af923cc91fa0407dd9f7209cc8286e398",
   "assets/art/reel-tolc-heart.mp4": "38c09559c3afffda7aee42e1ebec99d827d19ae117fb2d8ed25113a425343768",
-  "assets/art/hero-contact-comms-district-1672.webp": "5499826b3994ae50bf417e61a1cd7eed717d8f7037c0ed84d5e477d6104fee13",
-  "assets/art/hero-contact-comms-district-768.webp": "528a9c6f862381105da285c8bd5a38850cfb3ae093a3a1f7763a9eea41bc8f13",
+  "assets/art/hero-contact-message-hall-canon34-1672.webp": "3d1c051131f1ef18343bc439c6e6750c75f5bfdead74c4c1c33d773c8639ec04",
+  "assets/art/hero-contact-message-hall-canon34-768.webp": "eb871bc7d8cbbdf69e8c44376607aa07ce1c6cf9619eaade5bb9b1a5b2fe1fc4",
   "assets/art/hero-docs-archive-light-canon34-1280.webp": "efed852022027fd0223e277d0a6179dc13219329201ddd15b212312d847841d4",
   "assets/art/hero-docs-archive-light-canon34-768.webp": "d98610a27fd577a18f563f2a3013e378a964ab9c9393baa5c93f6cd99e0fd574",
   "assets/art/hero-gox-storm-signal-canon34-1280.webp": "e2216ba3c46acb217643dbdd31e3b1ab2288204c9c859677bd1383df5a0db494",
@@ -128,10 +128,10 @@ var PINS = {
   "assets/art/hero-moment-research-garden-768.webp": "f2d8e5895f506702f910637b63a134c7ceecd3a0d8c5da67402636d79d66d491",
   "assets/art/hero-science-weather-observatory-1672.webp": "8da7efcb8179f4346b6f450be40babe8290f9a80408cf1bfe10a8d9a3abba317",
   "assets/art/hero-science-weather-observatory-768.webp": "e0ed88a4401e3cf3084c1132c6bd1af05b2110e757fc0d8e06123dc725000296",
-  "assets/art/hero-updates-observation-tower-1672.webp": "27ffeafd36d4cb889573b873eb496e4b3fd3b1d86128a9b96881c988c9e01ea3",
-  "assets/art/hero-updates-observation-tower-768.webp": "c5c03ea620a7aaba314104a938a776b3b9c69576c85bd62001ba20f1ced965dc",
-  "assets/art/thumb-contact-comms-district-480.webp": "58da7b2d80b36176b783951cace2b3a0ca650d755d295b5e756906954cb79f4f",
-  "assets/art/thumb-contact-comms-district-720.webp": "5f5c8d40850549cdaee1e4ec8df538404ace86f959009951505f9683b70915bc",
+  "assets/art/hero-updates-tower-terrace-canon34-1672.webp": "8ae8d9430bc80eedfc39d2278a12cea36808fdd37b7d271c40f1359e121d1b07",
+  "assets/art/hero-updates-tower-terrace-canon34-768.webp": "3edacbee2c8ffd12e8ccac06e66b4b75a425596a4e6e6a167e8ddb6ebb0d042b",
+  "assets/art/thumb-contact-message-hall-canon34-480.webp": "d407691d820917260d41841a55c89710943c21a2c0f8559a4196612593c3a582",
+  "assets/art/thumb-contact-message-hall-canon34-720.webp": "3ff9c1efb2d887143fe08a7cd8bb2053746bb9235731bf913bcab44a7fa55005",
   "assets/art/rathor-hero-thunder-stand.jpg": "cf747cd6ee9ca5093e60ce21b4c76071121ac89aa0a9881e37c0648eac7b4d52",
   "assets/art/rathor-hero-thunder-stand.mp4": "b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23"
 };
@@ -139,10 +139,10 @@ Object.keys(PINS).forEach(function (rel) {
   assert(sha(fs.readFileSync(path.join(root, rel))) === PINS[rel], rel + ' must stay byte-identical');
 });
 var FIGS = {
-  "contact.html": "630d366ab7bf7bec00753381e2f6cbfc55460ff1469c4f4ab7c96ac8f2765ddd",
+  "contact.html": "948881c6b92b77a057309a1718251024c49dbb37e007ca4941ef1f60673c3522",
   "lineage.html": "3ecae99d147f91e49e938d0c8d161e3b573ab02496208e2d24a12fc348aff2d5",
   "go-x.html": "a64cf7b46fe1e3e6d5de8fa6f0a9aba7a27e8098770008452b7bd9142e891a46",
-  "constellation-week.html": "60374213ea075381c2097dbcd185ac8d356cdf60192bc5e94d9ce07697ce8631",
+  "constellation-week.html": "eb1e91fb88a7e5507afd200b03fe1b0b3d8f8551a63babd0ad41394342a25d13",
   "science-watches.html": "3310ab0fd8f3f023923528433bfc3ee76ee1ef0b5574eabb8edc0a506987a778",
   "micro-moment.html": "877b5683b96318c69c32a9fdf22b7e600c9f60081365249c8750f1685bf55769"
 };

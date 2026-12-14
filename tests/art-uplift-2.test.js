@@ -123,7 +123,7 @@ var THUMBS = {
     ['/sovereign-shard.html', 'shard-guardian-sanctum-canon34'],
     ['/web-forge.html', 'forge-anvil-lattice-canon34'],
     ['/employ.html', 'employ-commission-hall-canon34'],
-    ['/contact.html', 'contact-comms-district']
+    ['/contact.html', 'contact-message-hall-canon34']
   ],
   'examples.html': [
     ['/Launch-Ra-Thor.html', 'launch-lattice-terrace-canon34'],

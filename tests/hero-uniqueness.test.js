@@ -173,7 +173,7 @@ textFiles.forEach(function (rel) {
 });
 
 var expectId = {
-  'contact.html': 'hero-contact-comms-district',
+  'contact.html': 'hero-contact-message-hall-canon34',
   'micro-moment.html': 'hero-moment-research-garden',
   'pilot.html': 'hero-pilot-scoped-workbench-canon34',
   'examples.html': 'hero-examples-workbench-canon34',
@@ -294,8 +294,8 @@ assert(oldHits.length === 0, 'old relay-station / field-lab / gox-beacon / citad
    EYES-CANON-3 (Sherif 8:30 PM ET, Nov 25): hammer head matched to his employ/pilot examples (plain block, bolt panel), new '-c3' stem and byte pins. */
 /* CANON-V34-SITE-ART-WIRE-1: the docs cover, examples, go-x and pilot heroes are the Canon v3.4 "-canon34" files (sizes re-pinned). */
 var supplied = {
-  'assets/art/hero-contact-comms-district-1672.webp': 244690,
-  'assets/art/hero-contact-comms-district-768.webp': 76200,
+  'assets/art/hero-contact-message-hall-canon34-1672.webp': 243514,
+  'assets/art/hero-contact-message-hall-canon34-768.webp': 56524,
   'assets/art/hero-moment-research-garden-1672.webp': 245016,
   'assets/art/hero-moment-research-garden-768.webp': 82366,
   'assets/art/hero-docs-archive-light-canon34-1280.webp': 168924,
