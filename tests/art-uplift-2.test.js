@@ -184,7 +184,7 @@ fs.readdirSync(path.join(root, 'assets/art')).filter(function (n) { return n.ind
 
 /* 4. Locked files: landing hero, reels, crossfade helper, service worker, claim lock, chat prompt. */
 var LOCKED = {
-  'js/home-x-reel.js': '987804ad35bba79f05e2b650361c78ba1f431637b279582da269855bcdf48b88',
+  'js/home-x-reel.js': 'cef8f71b769d3ced28323a995a5dbaa34fba6520bad253495e0d0355a05e02d7',
   'js/home-hero.js': 'c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22',
   'js/loop-xfade.js': '751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757',
   'sw.js': '6a9176f618d1e1b9fd72bb68e1458d5127c9dae729f99931305f115cd4d203b5',
@@ -199,6 +199,8 @@ var LOCKED = {
   'assets/art/reel-grok-employ.mp4': '4cea95bc3619c66a751b2b6317242475e34aa26769313d95f7cad12c95d8ddba',
   'assets/art/reel-grok-handshake-v34.mp4': 'ef8e2a67e81fe417772414579e6ae1dff8417c9544029fa6d69415bb5ca160b1',
   'assets/art/reel-grok-x-v34.mp4': 'e7ea0db9d27e768eac3cb6ae5817ae59b9289044b10891d0e8b83e1c2d08f71e',
+  'assets/art/reel-grok-x-v35.mp4': '76e0ac281595083ab9fe60d6f627e0dbe80dffc130450b7c824eac166d9937e7',
+  'assets/art/reel-grok-x-v35-poster.webp': '4b452357157e2afd5c00c351b4bf027d2b210423c59217e2552a361c3c6edcaa',
   'assets/art/reel-grok-build-v34.mp4': '7635ab6e078d5d8de15f1bf6d4bf23f6f5c74a920db285ba0da1baa485b6873b',
   'assets/art/reel-grok-employ-v34.mp4': '64983d95dc4f9916263f6fa365af5e136e6da096ac4021ccf75d7e925ab96d3b',
   'assets/art/reel-grok-build-poster.webp': '299fb5c1ff353fa49dd660fd30f028d5d7cf92bdd36853c24f634aca585eb27f',
