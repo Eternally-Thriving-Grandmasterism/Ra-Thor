@@ -37,8 +37,8 @@ var files = {
   'assets/art/reel-grok-build-v34.mp4': 1215238,
   'assets/art/reel-grok-employ-v34.mp4': 734099,
   // LM-93 (Mate, Dec 13 2026): Mate's own Grok Imagine loop for the Continue on X card; the v34 loop and old poster stay on disk, unreferenced.
-  'assets/art/reel-grok-x-v35.mp4': 2025522,
-  'assets/art/reel-grok-x-v35-poster.webp': 80078
+  'assets/art/reel-grok-x-v35.mp4': 1399003,
+  'assets/art/reel-grok-x-v35-poster.webp': 232794
 };
 Object.keys(files).forEach(function (rel) {
   var full = path.join(root, rel);
