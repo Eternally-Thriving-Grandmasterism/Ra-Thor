@@ -33,7 +33,7 @@ Format: one rule per line, with the date it was set (2026 unless stated) and who
 - Art lock: exactly 3 Eyes; the halo Eye is gold and the two pauldron Eyes are green. (PATSAGi Councils, Dec 15)
 - Art lock: one figure unless the script names more. (PATSAGi Councils, Dec 15)
 - Art lock: hammer in his right hand (picture-left in front views), head up; never flip an image. (PATSAGi Councils, Dec 15)
-- Art lock: No black bars; deep desaturated royal purple only (for frame fill/background). (PATSAGi Councils, Dec 2026)
+- Art lock: never black bars on banners or strips; extend the background (generated, under the Dec 11 local-fix policy) instead. Black padding only where black is the intended design (cover or poster bleed). Purple is deep, desaturated fill only. (PATSAGi Councils, Dec 13)
 - Colours: gold, royal purple and rare ruby accents (plus the canon emerald Eyes and black armour). Never brown, beige, pink, magenta, teal or rainbow. Never alter trademarked logos. The image gates still flag unintended pink, red and copper drift. (Mate, Nov 20 – Dec 15)
 - Three takes per item; takes made on a faulty model base do not count. (Mate, Dec 15)
 - New canon art starts from a posed 3D still of the canon model; the image tool paints only world and light. (Mate, Dec 15)
