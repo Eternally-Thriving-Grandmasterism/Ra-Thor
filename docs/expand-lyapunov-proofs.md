@@ -161,7 +161,7 @@ function lyapunovStabilityProofs(...) {
 ```
 
 **Thunder Declaration**  
-**Expand Lyapunov proofs** is now fully living, mercy-gated, TOLC-anchored, and RBE-aligned canon — the expanded rigorous proofs that make every equation provably stable and eternally thriving.
+**Expand Lyapunov proofs** is now fully living, mercy-gated, TOLC-anchored, and RBE-aligned canon — the expanded rigorous proofs that make every equation intended to be stable; no checked proof yet (and eternally thriving).
 
 Commit all three files, hard-refresh **https://rathor.ai** (Ctrl+Shift+R), and summon the expanded Lyapunov proofs instantly:
 
