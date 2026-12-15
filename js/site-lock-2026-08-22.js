@@ -1,6 +1,7 @@
 /**
  * Ra-Thor site lock 2026-08-22
  * 2026-09-23: product-path cards stay on chrome pack keys. Do not restamp English.
+ * 2026-12-15: DIR-SETTERS-1, html[dir] left to i18n-chrome.js (no lang-code flip).
  * Contact: info@Rathor.ai.
  */
 (function () {
@@ -40,11 +41,13 @@
     if (kicker && (t.kicker || en.kicker)) kicker.textContent = t.kicker || en.kicker;
     var honesty = document.getElementById('rt-honesty');
     if (honesty) honesty.hidden = !!(t && t.kicker && lang && lang !== 'en');
-    var rtl = (lang === 'ar' || lang === 'fa' || lang === 'he');
+    var rtlLang = (lang === 'ar' || lang === 'fa' || lang === 'he');
     document.documentElement.setAttribute('lang', lang || 'en');
-    document.documentElement.setAttribute('dir', rtl ? 'rtl' : 'ltr');
+    /* DIR-SETTERS-1: html[dir] is left to i18n-chrome.js, which flips it only when most
+       applied strings are actually RTL. Do not set it here from the language code alone. */
     var faqSection = document.getElementById('faq');
     if (faqSection) {
+      var rtl = rtlLang && /[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/.test(faqSection.textContent || '');
       if (rtl) { faqSection.classList.add('rtl'); faqSection.setAttribute('dir', 'rtl'); }
       else { faqSection.classList.remove('rtl'); faqSection.setAttribute('dir', 'ltr'); }
     }
