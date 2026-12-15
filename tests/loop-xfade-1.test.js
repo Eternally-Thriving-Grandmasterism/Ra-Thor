@@ -53,11 +53,12 @@ assert(sha(hero) === 'c7388f415e4f679286b0a5e13f54ccfd5033a2cdea981f0ad5e4f40bfe
 // CANON-V34-HOME-CARD3-1 (Mate, Dec 13 2026, t422u): build and employ re-pinned for the v3.4 poster alts (alt text only; reels, hrefs and JS unchanged).
 // LM-93-X-LOOP-V35 (Mate, Dec 13 2026): xsession re-pinned for the v35 poster src only (alt, href, reel wiring unchanged).
 // A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): handshake and xsession re-pinned for the v3.4 poster alts (alt text only; reels, posters, hrefs and JS unchanged).
+// LM-94-EMPLOY-LOOP-V35 (Mate, Dec 14 2026): employ re-pinned for the v35 poster src only (alt, href, reel wiring unchanged); handshake unchanged.
 var CARDS = {
   handshake: ['a3b87540774985626f0e0497cff478401dc28c4bd2e0f9b26275dc659b19399a', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
   xsession: ['975930a2e4426946e92de9d83c27ef9d891a13bd00a70d44f450ccd20e779f26', 'x-cta', '/go-x.html'],
   build: ['8a2ea4bf8d78440cad7aa282f5e22a1ff0026718bfac34e30e222874e61bc7c7', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
-  employ: ['a93e2c085d7d55716c75086ec161d797e022bf0df0429c3178dcc8d6cf41b711', 'employ-cta', '/employ.html']
+  employ: ['876b07175dcf9b14bc544308339ef1d699b4e166a4b36882c9218746215b804d', 'employ-cta', '/employ.html']
 };
 Object.keys(CARDS).forEach(function (k) {
   var a = html.lastIndexOf('<div class="card-hover', html.indexOf('data-rt-reel="' + k + '"'));
@@ -73,7 +74,7 @@ Object.keys(CARDS).forEach(function (k) {
 });
 
 var FILES = {
-  'js/home-x-reel.js': 'cef8f71b769d3ced28323a995a5dbaa34fba6520bad253495e0d0355a05e02d7',
+  'js/home-x-reel.js': '9a3652d96eb995667f5d9c1f2a1159e96355919977b8063ccd9f9b5d2feebc19',
   'js/home-hero.js': 'c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
@@ -86,6 +87,9 @@ var FILES = {
   // LM-93: Mate's Grok Imagine loop for the Continue on X card (muted, no audio track, letterboxed 960x644; M20 trim: source frames 55-303 kept, 0.5 s loop crossfade, 9.875 s).
   'assets/art/reel-grok-x-v35.mp4': '76e0ac281595083ab9fe60d6f627e0dbe80dffc130450b7c824eac166d9937e7',
   'assets/art/reel-grok-x-v35-poster.webp': '4b452357157e2afd5c00c351b4bf027d2b210423c59217e2552a361c3c6edcaa',
+  // LM-94: canon remake of the How to employ card loop (Grok Imagine image-to-video from the v3.4 card still; muted, no audio track, letterboxed 960x644, 10 s seamless loop, deterministic gold grade + speck recolour under the Dec 11 local-fix policy).
+  'assets/art/reel-grok-employ-v35.mp4': 'b01797b0df134a2e047982d3e3b38c8dd906dc307ea8ef647da99e6c9bf79a49',
+  'assets/art/reel-grok-employ-v35-poster.webp': '0c911f41d065629b2d0968a6d21665024cb8c8af3aad9dd7d04a072747224b23',
   'assets/art/reel-grok-build-v34.mp4': '7635ab6e078d5d8de15f1bf6d4bf23f6f5c74a920db285ba0da1baa485b6873b',
   'assets/art/reel-grok-employ-v34.mp4': '64983d95dc4f9916263f6fa365af5e136e6da096ac4021ccf75d7e925ab96d3b',
   'assets/art/reel-sentinel-architecture.mp4': 'c0355b1e5ad0382b0220f6e2e33b54185d6ea01e6c2a1af5b6b6a49734f47c4e',

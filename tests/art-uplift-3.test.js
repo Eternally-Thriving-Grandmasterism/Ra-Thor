@@ -29,6 +29,7 @@
  * CANON-V34-HOME-CARD3-1 (Mate, Dec 13 2026, t422u: "Approved card 3"; Gate B: "merge it and open the Card 3 follow-up PR right after"): the build reel poster re-pinned to the Canon v3.4 Card 3 still; index.html re-pinned for the build and employ poster alts (now RATHOR.AI and the v3.4 art); all MP4s and the footer credit unchanged.
  * A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the handshake and xsession poster alts (now RATHOR.AI and the v3.4 art); posters, MP4s and the footer credit unchanged.
  * LM-93-X-LOOP-V35 (Mate, Dec 13 2026: "let's replace the other 3 with these for now"; only the Continue on X clip passed Canon QC): index.html re-pinned for the xsession poster src (reel-grok-x-v35-poster.webp); js/home-x-reel.js re-pinned for the xsession clip (reel-grok-x-v35.mp4); the v34 loop and old poster stay on disk, unreferenced.
+ * LM-94-EMPLOY-LOOP-V35 (Mate, Dec 14 2026: approved the employ remake, rejected the handshake remake): index.html re-pinned for the employ poster src (reel-grok-employ-v35-poster.webp); js/home-x-reel.js re-pinned for the employ v35 clip; handshake unchanged; employ v34 loop and old poster stay on disk, unreferenced.
  * A11Y-HOME-LEFTOVERS-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the shorter home hero alt and the history line '(now RATHOR.AI)'; assets, MP4s and the footer credit unchanged. */
 var fs = require('fs');
 var path = require('path');
@@ -89,11 +90,11 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "3a097187edcc5e93c2e3a5a8c8552caed1ce83a20b08289ceb3ad31a2c5078b4",
+  "index.html": "c60becc5be1202ab959da7143bb0ef4232e1ad6afba4476fb42556a405a52fe7",
   "licence.html": "13344e1b74a162e1b838be0254c8df38a95f18be268d22d4f7c9be782d053228",
   "third-party-models.html": "335ff1f628892edfc6594eb649e01dc935dbc8ae81822bd5da23352f08e9f7e0",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
-  "js/home-x-reel.js": "cef8f71b769d3ced28323a995a5dbaa34fba6520bad253495e0d0355a05e02d7",
+  "js/home-x-reel.js": "9a3652d96eb995667f5d9c1f2a1159e96355919977b8063ccd9f9b5d2feebc19",
   "js/home-hero.js": "c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22",
   "sw.js": "6a9176f618d1e1b9fd72bb68e1458d5127c9dae729f99931305f115cd4d203b5",
   "PUBLIC_CLAIM.lock.md": "0512587025bbe5a86ea2e505b40a1742792eb28c6344bd3b449716d3bc6ee22f",
@@ -108,6 +109,8 @@ var PINS = {
   "assets/art/reel-grok-x.mp4": "893e9f8ec3cf932d10b9bd2957654395cf1e4e268aef9897de8bcd8ace42549d",
   "assets/art/reel-grok-x-v35.mp4": "76e0ac281595083ab9fe60d6f627e0dbe80dffc130450b7c824eac166d9937e7",
   "assets/art/reel-grok-x-v35-poster.webp": "4b452357157e2afd5c00c351b4bf027d2b210423c59217e2552a361c3c6edcaa",
+  "assets/art/reel-grok-employ-v35.mp4": "b01797b0df134a2e047982d3e3b38c8dd906dc307ea8ef647da99e6c9bf79a49",
+  "assets/art/reel-grok-employ-v35-poster.webp": "0c911f41d065629b2d0968a6d21665024cb8c8af3aad9dd7d04a072747224b23",
   "assets/art/reel-rathor-winged-hammer-poster.webp": "de2964f6e48e13dd12f6294fc9760d6175b24661aed293bc43d92f1ed8f8efe1",
   "assets/art/reel-rathor-winged-hammer.mp4": "5061aa72c0b649cab2c8c7da0ccef053006cca27c01da09f64f21bacb88e7789",
   "assets/art/reel-sentinel-architecture-poster.webp": "740d72a3b345241e742c82e2fb0507de0ce254c69c89f10a07173c939f59364f",
