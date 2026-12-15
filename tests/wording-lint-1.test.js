@@ -11,10 +11,14 @@
  *  2. a trademark sign (TM) on AlphaProMega, Powrush or Autonomicity Games Inc. (they are registered marks and take the registered sign).
  *  3. RATHOR.AI with a registered-mark sign, or a file whose changed lines name RATHOR.AI but never carry the trademark sign once.
  *  4. "independent of xAI" style disclaimers.
- *  5. AGI claims (a line that denies the claim, e.g. "no AGI claims", is fine).
+ *  5. AGI claims (a line that denies the claim, e.g. "no AGI claims", is fine; the approved AGi brand copy,
+ *     "Artificial Godly Intelligence" and "a play on AGI", is not a claim).
  *  6. competitor names.
  *  7. AG-SML versions other than v1.2.
- * Exempt: docs/archive/**, code and test trees, history files, and the TOLC / Sentinel pink reel cards. */
+ * Exempt (never linted, so the old name "Ra-Thor" is skipped there): archive paths (docs/archive/**,
+ * .github/workflows-archive/**, tests/archive/**), legal paths (LICENSE*, COMMERCIAL_LICENSE.md, CLA, terms,
+ * privacy, licence page, docs/compliance/**, docs/legal/**, package manifests with author fields), code and test
+ * trees, history files, and the TOLC / Sentinel pink reel cards. */
 'use strict';
 var fs = require('fs');
 var path = require('path');
@@ -25,12 +29,20 @@ var REG = '(?:\\u00ae|&reg;|&#174;|&#xae;|\\(R\\))';
 var TM = '(?:\\u2122|&trade;|&#8482;|<sup>\\s*TM\\s*</sup>)';
 
 var COMPETITORS = /\b(OpenAI|ChatGPT|Anthropic|Midjourney|Perplexity AI|DeepSeek|Google Gemini|Gemini Pro|Claude (?:AI|\d|Opus|Sonnet|Haiku|Code)|Microsoft Copilot|GitHub Copilot|Mistral AI|Meta AI|Llama ?\d)\b/;
-var XAI_DISCLAIMER = new RegExp('(?:independent\\s+(?:of|from)|not\\s+(?:affiliated\\s+with|endorsed\\s+by|sponsored\\s+by|part\\s+of|owned\\s+by|from)|unaffiliated\\s+with|no\\s+affiliation\\s+(?:with|to))\\s+(?:Grok\\s*(?:/|and|or|&amp;)\\s*)?xAI|\\bnot\\s+xAI\\b', 'i');
+var XAI_DISCLAIMER = new RegExp('(?:independent\\s+(?:of|from)|not\\s+(?:affiliated\\s+with|endorsed\\s+by|sponsored\\s+by|part\\s+of|from)|unaffiliated\\s+with|no\\s+affiliation\\s+(?:with|to))\\s+(?:Grok\\s*(?:/|and|or|&amp;)\\s*)?xAI|\\bnot\\s+xAI\\b', 'i');
 var NEGATION = /\b(no|not|never|without|nor|neither|doesn't|does not|don't|do not|isn't|is not|disclaim\w*)\b/i;
 
+/* Archive paths keep the old name and old wording on purpose. */
+var ARCHIVE_PATHS = /^(docs\/archive|\.github\/workflows-archive|tests\/archive)\//;
+/* Legal paths are Legal's call: licences, commercial licence, CLA, terms, privacy, compliance and legal docs,
+   and package manifests (author fields). They are never linted. */
+var LEGAL_PATHS = /^(LICENSE[^/]*|LICENCE[^/]*|COMMERCIAL[-_]LICEN[CS]E[^/]*|LICENSE_CLARIFICATION\.md|CLA\.md|licence\.html|terms-of-sale\.html|supporter-terms\.html|privacy\.html|terms\/.*|docs\/(compliance|legal)\/.*|.*(package(-lock)?\.json|Cargo\.toml))$/i;
+/* Approved brand copy: the AGi brand ("Artificial Godly Intelligence", "a play on AGI"). Not an AGI claim. */
+var AGI_BRAND = /\bAGi\b|Artificial Godly Intelligence|play on AGI/;
+
 function isExemptPath(rel) {
+  if (ARCHIVE_PATHS.test(rel) || LEGAL_PATHS.test(rel)) return true;
   if (!/\.(md|html|txt)$/i.test(rel)) return true;
-  if (/^docs\/archive\//.test(rel)) return true;
   if (/^(tests|crates|scripts|\.github|node_modules|fixtures|third-party|target|assets|fuzz|benches|src|src-tauri|k8s|infra|grafana|prometheus|telemetry|wrappers|workers|api|i18n|locales)\//.test(rel)) return true;
   if (/^(CHANGELOG|RELEASE_NOTES|LICENSE|THIRD_PARTY_NOTICES|COMMERCIAL)/i.test(path.basename(rel))) return true;
   if (/reel-(tolc-heart|sentinel)/i.test(rel)) return true;
@@ -65,7 +77,7 @@ function lintLine(raw) {
   if (new RegExp('(?:AlphaProMega|Powrush|Autonomicity Games Inc\\.?)\\s*' + TM, 'i').test(s)) out.push({ rule: 'tm-on-registered', msg: 'AlphaProMega, Powrush and Autonomicity Games Inc. are registered marks: use the registered sign, not the trademark sign' });
   if (new RegExp('RATHOR\\.AI\\s*' + REG).test(s)) out.push({ rule: 'rathor-reg', msg: 'RATHOR.AI takes the trademark sign, never the registered mark' });
   if (XAI_DISCLAIMER.test(s)) out.push({ rule: 'xai-disclaimer', msg: '"independent of xAI" style disclaimers are not used' });
-  if (/\b(AGI|artificial general intelligence)\b/i.test(s) && !NEGATION.test(s)) out.push({ rule: 'agi-claim', msg: 'no AGI claims' });
+  if ((/\bAGI\b/.test(s) || /\bartificial general intelligence\b/i.test(s)) && !NEGATION.test(s) && !AGI_BRAND.test(s)) out.push({ rule: 'agi-claim', msg: 'no AGI claims' });
   if (COMPETITORS.test(s)) out.push({ rule: 'competitor', msg: 'do not name competitors in public copy' });
   var re = /AG-SML[\s-]*v?(\d+(?:\.\d+)*)/gi, m;
   while ((m = re.exec(s))) { if (m[1] !== '1.2') out.push({ rule: 'ag-sml-version', msg: 'only AG-SML v1.2 may be named, found v' + m[1] }); }
@@ -163,6 +175,12 @@ if (require.main === module) {
   assert.strictEqual(rules('RATHOR.AI' + T + ' by Autonomicity Games Inc.' + R), '');
   assert.strictEqual(rules('- 2026-09-01 Ra-Thor shipped v14'), '');
   assert.strictEqual(rules('No AGI claims are made.'), '');
+  assert.strictEqual(rules('Its brand, AGi, stands for Artificial Godly Intelligence.'), '');
+  assert.strictEqual(rules('The name is a play on AGI since 2016.'), '');
+  assert.strictEqual(rules('The living AGi mission statement.'), '');
+  assert.strictEqual(rules('Powrush' + R + ' is not owned by xAI.'), '');
+  assert.strictEqual(rules('We reached AGI.'), 'agi-claim');
+  assert.strictEqual(rules('An artificial general intelligence arrives.'), 'agi-claim');
   assert.strictEqual(rules('Licensed under AG-SML v1.2'), '');
   assert.strictEqual(rules('<img src="assets/art/reel-tolc-heart.mp4" alt="Ra-Thor heart">'), '');
   /* Trademark sign once per file */
@@ -171,6 +189,13 @@ if (require.main === module) {
   assert.strictEqual(needsTm(['see https://rathor.ai/RATHOR.AI/x'], 'x'), false);
   /* Paths and diff parsing */
   assert.strictEqual(isExemptPath('docs/archive/a.md'), true);
+  ['.github/workflows-archive/a.md', 'tests/archive/a.md', 'LICENSE', 'LICENSE.md', 'COMMERCIAL_LICENSE.md', 'COMMERCIAL-LICENSE.md',
+   'LICENSE_CLARIFICATION.md', 'CLA.md', 'licence.html', 'terms-of-sale.html', 'supporter-terms.html', 'privacy.html',
+   'terms/index.html', 'docs/compliance/x.md', 'docs/legal/x.md', 'package.json', 'crates/x/Cargo.toml'].forEach(function (p) {
+    assert.strictEqual(isExemptPath(p), true, p + ' is exempt');
+  });
+  assert.deepStrictEqual(scan({ 'docs/archive/a.md': [{ line: 1, text: 'Ra-Thor is here' }], 'COMMERCIAL_LICENSE.md': [{ line: 1, text: 'Ra-Thor licence' }], 'tests/archive/x.md': [{ line: 1, text: 'Ra-Thor' }], '.github/workflows-archive/x.md': [{ line: 1, text: 'Ra-Thor' }] }), [], 'old name skipped in archive and legal paths');
+  assert.strictEqual(isExemptPath('docs/compliance-notes.md'), false);
   assert.strictEqual(isExemptPath('tests/a.test.js'), true);
   assert.strictEqual(isExemptPath('docs/NEVC.md'), false);
   assert.strictEqual(isExemptPath('index.html'), false);
