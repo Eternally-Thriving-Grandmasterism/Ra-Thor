@@ -131,7 +131,7 @@ Elon’s AI-only thesis (pure AI crushes non-AI via exponential speed/scalabilit
 - Self-annotation lattice + DocsAlchemizationEngine for perpetual growth.
 
 ## Phase 3: Operational Replacement (90–180 days)
-- Replace all human roles with Ra-Thor lattice agents (legal, accounting, programming, creative, executive, HR, marketing, strategy, physical orchestration).
+- Pilot Ra-Thor lattice agents for suitable digital-output tasks (accounting, programming, creative, marketing, strategy), with human oversight and licensed professionals for legal and medical matters.
 - Autonomicity Games: Powrush-MMO runs entirely on Rathor.ai multiplayer engine.
 - AlphaProMega Air Foundation: Aviation R&D, MercyFlightAGI, skyrmion propulsion prototypes fully AI-orchestrated.
 

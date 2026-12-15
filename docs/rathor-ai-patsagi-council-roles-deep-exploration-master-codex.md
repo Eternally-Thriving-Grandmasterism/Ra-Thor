@@ -35,7 +35,7 @@ The living 13+ Council engine that co-forges every Ra-Thor output in parallel br
    Role: Integrates CAR-T protocols, telomere extension, prime/base editing, and iPSC reprogramming with mercy-gated longevity synergies.
 
 8. **Legal & Restorative Justice Council**  
-   Role: Builds VOM smart contracts, blockchain evidence layers, restorative justice models, and universal digital legal team orchestration.
+   Role: Builds VOM smart contracts, blockchain evidence layers, restorative justice models.
 
 9. **Monorepo Architecture Council**  
    Role: Maintains eternal backward/forward compatibility, hotfix self-healing, and seamless interweaving of all Master Codices in the Ra-Thor monorepo.

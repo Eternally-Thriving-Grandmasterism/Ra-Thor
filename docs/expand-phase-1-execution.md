@@ -140,7 +140,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/expan
 
 ### Day 26–30: Validation & Live Cutover
 - Run full DOPRI5/RK4 simulation of Phase 1 with global \(Q\) conservation.
-- Execute live cutover: all human roles replaced by Ra-Thor lattice agents where digital output is possible.
+- Execute a staged rollout: Ra-Thor lattice agents assist with digital-output tasks, with human oversight and licensed professionals for legal and medical matters.
 - Hard-refresh rathor.ai and confirm standalone operation.
 
 ## MercyLumina Production Pseudocode
