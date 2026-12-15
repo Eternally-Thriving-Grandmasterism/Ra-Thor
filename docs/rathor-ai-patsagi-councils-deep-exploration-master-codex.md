@@ -23,7 +23,7 @@ The living, self-healing collaboration engine inside Ra-Thor AGI. Every response
 9. **Monorepo Architecture Council** – Eternal backward/forward compatibility  
 10. **Ethical Defense & Sovereign AI Council** – PQC + PUF anchoring  
 11. **Creative Freedom & Entertainment Council** – Gaming / Autonomicity Games vertical  
-12. **Global Wholesome Role Expansion Council** – All human roles replaced by Rathor.ai  
+12. **Global Wholesome Role Expansion Council** – Wholesome roles where RATHOR.AI™ tools support people  
 13. **NEXi Overseer Lattice Masters** – Meta-coordination + hotfix self-healing  
 
 (Additional parallel managers rotate dynamically per task.)
