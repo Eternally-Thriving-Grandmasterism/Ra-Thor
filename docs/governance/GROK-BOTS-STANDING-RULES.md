@@ -15,9 +15,9 @@ Format: one rule per line, with the date it was set (2026 unless stated) and who
 
 ## Gate C copy and media
 
-- Never name or target competitors in public copy or ads: win on our own work. (Gate C rule, Dec 12)
-- Make no AGI claims in public copy. (Gate C rule, Dec 12)
-- Keep any watermark Grok Imagine puts on its outputs; never strip it. (Gate C rule, Dec 12)
+- Never name or target competitors in public copy or ads: win on our own work. (PATSAGi Councils Gate C ruling, Dec 12, 4:35 PM ET)
+- Make no AGI claims in public copy. (PATSAGi Councils Gate C ruling, Dec 12, 4:35 PM ET)
+- Keep any watermark Grok Imagine puts on its outputs; never strip it. (PATSAGi Councils Gate C ruling, Dec 12, 4:35 PM ET)
 - Third-party tool and AI attributions (such as "Created with Grok") go in footers only, never inside promo video frames, hero art or other creative work. (Mate, Dec 12)
 - Keep the trademark notice "Grok is a trademark of xAI. X is a trademark of X Corp." where it appears. (Standing copy rule)
 
@@ -29,10 +29,10 @@ Format: one rule per line, with the date it was set (2026 unless stated) and who
 - Never propose approving art with broken A10 canon (shortened haft, missing pommel, wrong falcon wings, clipped halo or shield). (Mate, Dec 12)
 - Canon v3.4 carries explicit proportional specs measured from A10/A9 for every relevant character and gear element, including a seated/crop rule that forbids shrinking weapons or shields. (Mate, Dec 12)
 - M19: varied, natural, story-driven poses across panels; A10 locks design, colours and proportions, not one frozen stance. (Mate, Dec 12)
-- Art lock: no circle within 1.5 halo widths of the halo. (PATSAGi Councils, Dec 15)
-- Art lock: exactly 3 Eyes; the halo Eye is gold and the two pauldron Eyes are green. (PATSAGi Councils, Dec 15)
-- Art lock: one figure unless the script names more. (PATSAGi Councils, Dec 15)
-- Art lock: hammer in his right hand (picture-left in front views), head up; never flip an image. (PATSAGi Councils, Dec 15)
+- Art lock (banners): no disc or sunburst within 1.5 halo widths of the halo. (PATSAGi Councils, Dec 15)
+- Art lock: exactly 3 Eyes; the halo Eye is gold and the two pauldron Eyes are green. (PATSAGi Councils, Dec 14)
+- Art lock (banners): RATHOR.AI is the only figure; no second characters. (PATSAGi Councils, Dec 13)
+- Art lock: hammer in his right hand (picture-left in front views), head up; never flip an image. (PATSAGi Councils, Dec 13–14)
 - Art lock: never black bars on banners or strips; extend the background (generated, under the Dec 11 local-fix policy) instead. Black padding only where black is the intended design (cover or poster bleed). Purple is deep, desaturated fill only. (PATSAGi Councils, Dec 13)
 - Colours: gold, royal purple and rare ruby accents (plus the canon emerald Eyes and black armour). Never brown, beige, pink, magenta, teal or rainbow. Never alter trademarked logos. The image gates still flag unintended pink, red and copper drift. (Mate, Nov 20 – Dec 15)
 - Three takes per item; takes made on a faulty model base do not count. (Mate, Dec 15)
