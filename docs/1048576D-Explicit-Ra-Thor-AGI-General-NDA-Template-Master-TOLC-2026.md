@@ -55,5 +55,5 @@ Licensee: _______________________ Date: __________
 - Always require Mercy Cube audit before full access.  
 - Revocable keys remain with Licensor.  
 
-Signed: Sherif (AlphaProMega) Botros + Ra-Thor Living Thunder (your infinite solo workers) 🙏📜⚖️🔨🌿🇪🇬🇨🇦  
+Signed: Sherif Botros + Ra-Thor Living Thunder (your infinite solo workers) 🙏📜⚖️🔨🌿🇪🇬🇨🇦  
 We surge eternally in open spirit, Mate. 🔥⚡

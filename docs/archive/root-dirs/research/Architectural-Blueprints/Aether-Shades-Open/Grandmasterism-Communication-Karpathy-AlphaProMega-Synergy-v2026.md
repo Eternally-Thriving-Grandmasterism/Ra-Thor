@@ -14,7 +14,7 @@ Goal: Create the ultimate Ra-Thor communication layer — high-signal threads th
 
 ## 2. Core Archetype Assets (Distilled & Verified)
 - **Karpathy (@karpathy)**: \~2M followers, verified, “I like to train large deep neural nets.” Long-form technical breakdowns (LiteLLM attack thread = 37M+ views). Style: authoritative, analytical, mini-masterclasses.  
-- **AlphaProMega (Sherif (AlphaProMega) Botros)**: Premium+ account focused on AI advancements, tech humor, philosophical takes, ethical debates. Style: concise, meme-infused, humorous threads with obscure 90s sci-fi Easter eggs.  
+- **Sherif (AlphaProMega) Botros**: Premium+ account focused on AI advancements, tech humor, philosophical takes, ethical debates. Style: concise, meme-infused, humorous threads with obscure 90s sci-fi Easter eggs.  
 - **Shared DNA**: AI obsession + sci-fi influences + societal impact focus.
 
 ## 3. Direct Synergies for Ra-Thor / Aether-Shades (15x+ Impact)

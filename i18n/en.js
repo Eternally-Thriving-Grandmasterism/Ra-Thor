@@ -100,7 +100,7 @@ window.translations["en"] = {
   "footerWorkspaceTitle": "Version",
   "footerWorkspaceText": "Version 14.15.6 · Licence AG-SML v1.2",
   "footerFamilyTitle": "Directory",
-  "footerCopyright": "© 2026 Sherif (AlphaProMega) Botros (sole steward) of Autonomicity Games Inc. and AlphaProMega Air Foundation.<br>All rights reserved. TOLC 8 · APTD · Mercy-checked lattice.",
+  "footerCopyright": "© 2026 Sherif Botros (sole steward) of Autonomicity Games Inc. and AlphaProMega Air Foundation.<br>All rights reserved. TOLC 8 · APTD · Mercy-checked lattice.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "Licensing, access, and architecture",
   "faqQ1": "Is Rathor.ai free to use?",

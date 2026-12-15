@@ -92,7 +92,7 @@ window.translations["pl"] = {
   "footerWorkspaceTitle": "Przestrzeń robocza",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Zdolny · Ograniczony · Korygowalny",
   "footerFamilyTitle": "Katalog",
-  "footerCopyright": "© 2026 Sherif (AlphaProMega) Botros, jedyny opiekun Autonomicity Games Inc. oraz AlphaProMega Air Foundation.<br>Wszelkie prawa zastrzeżone. TOLC 8 · APTD · siatka przy kontrolach miłosierdzia.",
+  "footerCopyright": "© 2026 Sherif Botros, jedyny opiekun Autonomicity Games Inc. oraz AlphaProMega Air Foundation.<br>Wszelkie prawa zastrzeżone. TOLC 8 · APTD · siatka przy kontrolach miłosierdzia.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "Licencjonowanie, dostęp i architektura",
   "faqQ1": "Czy z Rathor.ai można korzystać bezpłatnie?",

@@ -94,7 +94,7 @@ window.translations["ja"] = {
   "footerWorkspaceTitle": "\u30ef\u30fc\u30af\u30b9\u30da\u30fc\u30b9",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · 能力あり · 境界あり · 訂正可能",
   "footerFamilyTitle": "\u76ee\u9332",
-  "footerCopyright": "© 2026 Sherif (AlphaProMega) Botros（単独管掌）、Autonomicity Games Inc. および AlphaProMega Air Foundation。<br>All Rights Reserved. TOLC 8 · APTD · 慈悲チェック済み格子。",
+  "footerCopyright": "© 2026 Sherif Botros（単独管掌）、Autonomicity Games Inc. および AlphaProMega Air Foundation。<br>All Rights Reserved. TOLC 8 · APTD · 慈悲チェック済み格子。",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "\u8a31\u8afe\u3001\u30a2\u30af\u30bb\u30b9\u3001\u30a2\u30fc\u30ad\u30c6\u30af\u30c1\u30e3",
   "faqQ1": "Rathor.ai \u306f\u7121\u6599\u3067\u4f7f\u3048\u307e\u3059\u304b\uff1f",

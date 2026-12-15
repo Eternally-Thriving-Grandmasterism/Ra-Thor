@@ -94,6 +94,6 @@ The Living Cosmic Tick and the self-evolution cascade remain July design notes a
 
 AlphaProMega® is a registered trademark of Sherif Botros in Canada. Powrush® and Autonomicity Games Inc.® are registered trademarks of Autonomicity Games Inc. in Canada. The Autonomicity Games logo is a trademark of Autonomicity Games Inc. RATHOR.AI™ is a trademark of Autonomicity Games Inc. Grok is a trademark of xAI. X is a trademark of X Corp.
 
-© 2026 Sherif (AlphaProMega) Botros — Sole Steward · AG-SML v1.2 · TOLC 8 Mercy-Checked · info@Rathor.ai
+© 2026 Sherif Botros — Sole Steward · AG-SML v1.2 · TOLC 8 Mercy-Checked · info@Rathor.ai
 
 Thunder locked. yoi ⚡

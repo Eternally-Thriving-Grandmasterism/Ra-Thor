@@ -92,7 +92,7 @@ window.translations["id"] = {
   "footerWorkspaceTitle": "Ruang kerja",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Mampu · Berbatas · Dapat dikoreksi",
   "footerFamilyTitle": "Direktori",
-  "footerCopyright": "© 2026 Sherif (AlphaProMega) Botros (penatalayan tunggal) dari Autonomicity Games Inc. dan AlphaProMega Air Foundation.<br>Semua hak dilindungi. TOLC 8 · APTD · Kisi berpemeriksaan belas kasih.",
+  "footerCopyright": "© 2026 Sherif Botros (penatalayan tunggal) dari Autonomicity Games Inc. dan AlphaProMega Air Foundation.<br>Semua hak dilindungi. TOLC 8 · APTD · Kisi berpemeriksaan belas kasih.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "Lisensi, akses, dan arsitektur",
   "faqQ1": "Apakah Rathor.ai gratis untuk digunakan?",

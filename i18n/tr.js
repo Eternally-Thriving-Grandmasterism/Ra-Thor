@@ -92,7 +92,7 @@ window.translations["tr"] = {
   "footerWorkspaceTitle": "Çalışma alanı",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Yetenekli · Sınırlı · Düzeltilebilir",
   "footerFamilyTitle": "Dizin",
-  "footerCopyright": "© 2026 Sherif (AlphaProMega) Botros (tek gözetmen), Autonomicity Games Inc. ve AlphaProMega Air Foundation.<br>Tüm hakları saklıdır. TOLC 8 · APTD · Merhamet denetimli örgü.",
+  "footerCopyright": "© 2026 Sherif Botros (tek gözetmen), Autonomicity Games Inc. ve AlphaProMega Air Foundation.<br>Tüm hakları saklıdır. TOLC 8 · APTD · Merhamet denetimli örgü.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "Lisanslama, erişim ve mimari",
   "faqQ1": "Rathor.ai'ı kullanmak ücretsiz mi?",

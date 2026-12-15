@@ -1,6 +1,6 @@
 //! Design-only (STUB-AUDIT-1 CONDUCTOR-LEGACY-RETIRE-1 council note): not compiled; example of deprecated lattice-conductor-v13; the library is a method fragment; this card does not retarget the example onto lattice-conductor-v14.
 /// AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
-/// Copyright (c) 2016–2026 Sherif (AlphaProMega) Botros / Autonomicity Games Inc.
+/// Copyright (c) 2016–2026 Sherif Botros / Autonomicity Games Inc.
 ///
 /// This file is part of the Ra-Thor monorepo.
 /// Licensed under AG-SML v1.2 (see LICENSE)

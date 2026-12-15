@@ -92,7 +92,7 @@ window.translations["uk"] = {
   "footerWorkspaceTitle": "Робочий простір",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Здатний · Обмежений · Виправлюваний",
   "footerFamilyTitle": "Каталог",
-  "footerCopyright": "© 2026 Sherif (AlphaProMega) Botros, одноосібний опікун Autonomicity Games Inc. та AlphaProMega Air Foundation.<br>Усі права застережено. TOLC 8 · APTD · ґратка за перевірками милості.",
+  "footerCopyright": "© 2026 Sherif Botros, одноосібний опікун Autonomicity Games Inc. та AlphaProMega Air Foundation.<br>Усі права застережено. TOLC 8 · APTD · ґратка за перевірками милості.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "Ліцензування, доступ і архітектура",
   "faqQ1": "Чи можна користуватися Rathor.ai безкоштовно?",

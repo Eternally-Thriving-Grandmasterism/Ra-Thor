@@ -92,7 +92,7 @@ window.translations["fr"] = {
   "footerWorkspaceTitle": "Espace de travail",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Capable · Borné · Corrigible",
   "footerFamilyTitle": "Répertoire",
-  "footerCopyright": "© 2026 Sherif (AlphaProMega) Botros (intendant unique) d'Autonomicity Games Inc. et AlphaProMega Air Foundation.<br>Tous droits réservés. TOLC 8 · APTD · Réseau à contrôles de miséricorde.",
+  "footerCopyright": "© 2026 Sherif Botros (intendant unique) d'Autonomicity Games Inc. et AlphaProMega Air Foundation.<br>Tous droits réservés. TOLC 8 · APTD · Réseau à contrôles de miséricorde.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "Licences, acc\u00e8s et architecture",
   "faqQ1": "Rathor.ai est-il gratuit ?",
