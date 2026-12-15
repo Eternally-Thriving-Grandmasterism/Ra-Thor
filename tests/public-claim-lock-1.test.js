@@ -31,7 +31,15 @@ has('**Not** a lawyer, law firm, certified legal product, or \u201clegal team.\u
 has('**Not** ISO/IEC 42001 certified, EU AI Act conformant, or AGSi-warrantied.');
 has('**Contact:** info@Rathor.ai');
 
-/* No registered-mark symbol on the brand names in this file */
-assert(!/(RATHOR\.AI|AlphaProMega|Powrush|Autonomicity Games Inc\.?)\s*\u00ae/.test(s), 'no \u00ae on RATHOR.AI, AlphaProMega, Powrush or Autonomicity Games Inc.');
+/* Marks: RATHOR.AI is unregistered and takes the trademark sign, never the registered sign.
+   AlphaProMega, Powrush and Autonomicity Games Inc. are registered: the registered sign is allowed on them, the trademark sign is not. */
+assert(!/RATHOR\.AI\s*(\u00ae|&reg;)/.test(s), 'no \u00ae on RATHOR.AI (use \u2122)');
+assert(!/(AlphaProMega|Powrush|Autonomicity Games Inc\.?)\s*(\u2122|&trade;)/.test(s), 'no \u2122 on AlphaProMega, Powrush or Autonomicity Games Inc. (registered marks take \u00ae)');
+/* Self-check of the mark rules on sample text */
+assert(/RATHOR\.AI\s*(\u00ae|&reg;)/.test('RATHOR.AI\u00ae') && !/(AlphaProMega|Powrush|Autonomicity Games Inc\.?)\s*(\u2122|&trade;)/.test('Powrush\u00ae, AlphaProMega\u00ae, Autonomicity Games Inc.\u00ae'), 'mark rule self-check');
+
+/* Running copy uses RATHOR.AI */
+has('RATHOR.AI\u2122 does not hold funds or keys');
+has('which sells RATHOR.AI\u2122 commercial licences and games.');
 
 console.log('public-claim-lock-1: source-available line, RATHOR.AI name, comics copyright, AG-SML v1.2 and non-certification lines locked');
