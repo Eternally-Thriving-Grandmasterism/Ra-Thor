@@ -2,7 +2,7 @@
 
 Search terms: binding after redesign, uncontrolled self-evolution, reflective stability, ASI warranty, Marks Coxon gap.
 
-**Contact:** info@Rathor.ai. Independent of xAI. Not certified.
+**Contact:** info@Rathor.ai. Not certified.
 **Workspace:** 14.15.6. No 15.x. No ninth gate.
 
 ## Law (one screen)

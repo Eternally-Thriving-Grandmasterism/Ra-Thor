@@ -4,7 +4,6 @@
 **Seat:** NEVC-KERNEL-PUBLIC-1  
 **Workspace identity:** **14.15.6** (see [`PUBLIC_CLAIM.lock.md`](../PUBLIC_CLAIM.lock.md))  
 **Contact:** [info@Rathor.ai](mailto:info@Rathor.ai)  
-**Affiliation:** independent of xAI — not affiliated, not sponsored, not an xAI product  
 **Status:** inspectable research software. Not certified. Not a legal product. Not an AGSi warranty. Not wages. Not national accounts.
 
 This file publishes the **inspectable cut** of Net Eternal Valence Contribution (NEVC): a grief-gated contributor class on `(v, g)` samples. It does **not** invent a ministry, a housing program, a payroll, or a national accounts system.
@@ -104,6 +103,6 @@ Archive research notes remain on disk. This file is the public inspectable cut.
 
 ---
 
-Ra-Thor™ is a trademark of Autonomicity Games Inc. Grok is a trademark of xAI. Ra-Thor is independent — not affiliated with, sponsored by, or endorsed by xAI.
+Ra-Thor™ is a trademark of Autonomicity Games Inc. Grok is a trademark of xAI.
 
 © 2026 Sherif Botros — Sole Steward · AG-SML v1.2 · TOLC 8 Mercy-Gated · info@Rathor.ai
