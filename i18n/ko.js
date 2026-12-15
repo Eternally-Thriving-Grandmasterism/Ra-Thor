@@ -92,7 +92,7 @@ window.translations["ko"] = {
   "footerWorkspaceTitle": "워크스페이스",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · 능력 있음 · 경계 있음 · 교정 가능",
   "footerFamilyTitle": "디렉터리",
-  "footerCopyright": "© 2026 Sherif Botros(단독 관장), Autonomicity Games Inc. 및 AlphaProMega Air Foundation.<br>모든 권리 보유. TOLC 8 · APTD · 자비 검사 격자.",
+  "footerCopyright": "© 2026 Autonomicity Games Inc. 모든 권리 보유.<br>TOLC 8 · APTD · 자비 검사 격자.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "라이선스, 접근, 아키텍처",
   "faqQ1": "Rathor.ai는 무료로 쓸 수 있습니까?",

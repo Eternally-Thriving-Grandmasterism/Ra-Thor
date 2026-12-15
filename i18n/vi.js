@@ -92,7 +92,7 @@ window.translations["vi"] = {
   "footerWorkspaceTitle": "Không gian làm việc",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Có năng lực · Có biên · Có thể sửa",
   "footerFamilyTitle": "Danh mục",
-  "footerCopyright": "© 2026 Sherif Botros (người giám hộ duy nhất) của Autonomicity Games Inc. và AlphaProMega Air Foundation.<br>Mọi quyền được bảo lưu. TOLC 8 · APTD · Lưới có kiểm tra lòng thương.",
+  "footerCopyright": "© 2026 Autonomicity Games Inc. Mọi quyền được bảo lưu.<br>TOLC 8 · APTD · Lưới có kiểm tra lòng thương.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "Cấp phép, truy cập và kiến trúc",
   "faqQ1": "Rathor.ai có miễn phí để dùng không?",

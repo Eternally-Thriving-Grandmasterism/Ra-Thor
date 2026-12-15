@@ -94,7 +94,7 @@ window.translations["ar"] = {
   "footerWorkspaceTitle": "مساحة العمل",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · قادر · محدود · قابل للتصحيح",
   "footerFamilyTitle": "الدليل",
-  "footerCopyright": "© 2026 Sherif Botros (الولي الوحيد) لـ Autonomicity Games Inc. ومؤسسة AlphaProMega Air.<br>جميع الحقوق محفوظة. TOLC 8 · APTD · شبكة بفحوصات الرحمة.",
+  "footerCopyright": "© 2026 Autonomicity Games Inc. جميع الحقوق محفوظة.<br>TOLC 8 · APTD · شبكة بفحوصات الرحمة.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "الترخيص والوصول والعمارة",
   "faqQ1": "هل Rathor.ai مجاني للاستخدام؟",
