@@ -1,0 +1,49 @@
+name: court sign-off (report-only)
+
+# Report-only until about Jan 15, 2027. It is NOT a required check. It becomes required only after a month
+# of clean PRs and a fresh GO from the owner at that time.
+# Runs on pull request events and on PR comments that contain a sign-off line.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  issue_comment:
+    types: [created, edited, deleted]
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: read
+
+concurrency:
+  group: court-signoff-${{ github.event.pull_request.number || github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  court-signoff:
+    name: court sign-off (report-only)
+    # Only open PRs; for comments only when the comment names a sign-off line.
+    if: >-
+      github.event_name == 'pull_request' ||
+      (github.event.issue.pull_request && github.event.issue.state == 'open' && contains(github.event.comment.body, 'COURT:'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          # Comment events run the script from the default branch only. Pull request events use the PR merge ref.
+          ref: ${{ github.event_name == 'issue_comment' && github.event.repository.default_branch || github.sha }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '20'
+
+      - name: Check sign-off lines on the current head
+        # continue-on-error keeps the job green: this is a report, not a gate.
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number || github.event.issue.number }}
+        run: node scripts/court-signoff-check.js --strict

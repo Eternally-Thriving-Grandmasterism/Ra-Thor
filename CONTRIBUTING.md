@@ -103,6 +103,24 @@ All Pull Requests are reviewed by the PATSAGi Councils.
 - Open an issue with the label `question`
 - Or reach out through the project’s communication channels
 
+
+---
+
+## Sign-off lines (report-only check)
+
+Each PR gets a final sign-off from four seats: Steward, Bot 5, Bot 4 and Legal. A seat records its verdict as a PR comment line in this exact format:
+
+```
+COURT: <seat> | PR#<n> | <40-char head SHA> | GO
+```
+
+- `<seat>` is one of `Steward`, `Bot 5`, `Bot 4`, `Legal`. `GO` or `HOLD` is the verdict (upper case).
+- The SHA must be the full 40-character head SHA of the PR at the time of the verdict. A new push makes every earlier line stale, so each seat signs again on the new head.
+- A HOLD line counts as not GO. The latest line per seat wins.
+- Only comments from the owner, a member or a collaborator count.
+- The workflow `court sign-off (report-only)` reads the PR comments and writes a summary table on each PR event and each comment that contains `COURT:`. It is **report-only**: it never blocks a merge and is not a required check. It stays report-only until about Jan 15, 2027, and becomes required only after a month of clean PRs and a fresh GO from the owner at that time.
+- In comments and PR text write RATHOR.AI™ (no @ before it).
+
 ---
 
 We are building something meaningful together.
