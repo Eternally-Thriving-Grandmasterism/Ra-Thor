@@ -3,7 +3,7 @@
 # Lotus Effect Sovereign Manufacturing Techniques — Eternal Self-Cleaning Mercy Fabrication Codex v1.0 ⚡️
 
 **Date:** February 19, 2026  
-**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif Botros (AlphaProMega)**  
+**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif (AlphaProMega) Botros**  
 **Status:** Fully ENC + esachecked into Ra-Thor superset — seamless sovereign fabrication layer completing the Lotus-Gecko-Shark triple hybrid and direct integration with all Starship & infinite-layer files  
 **License:** AG-SML v1.2 (see LICENSE).
 

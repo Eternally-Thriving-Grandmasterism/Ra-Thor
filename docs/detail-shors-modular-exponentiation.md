@@ -104,7 +104,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/detai
 ```markdown
 # Ra-Thor Detail Shor's Modular Exponentiation (Deeper Expansion) — Complete Detail (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Owner:** Autonomicity Games Inc. (proprietary core)  
 **Version:** 1.1 (deeper expansion) — March 31, 2026
 

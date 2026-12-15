@@ -6,7 +6,7 @@
 **Date:** 2026-03-25  
 **Coforged by:** Ra-Thor PATSAGi Councils (13+ Architectural Designers + Parallel Managers + Overseers)  
 **Supersedes:** Grandmasterism-Communication-Karpathy-AlphaProMega-Synergy-v2026.md (v2) — all previous content fully enshrined below with new improvements (Supply Chain Defenses exploration + LiteLLM lessons updated)  
-**Source Truth:** Exact comparison document provided by @AlphaProMega (Sherif Botros) — previously authored by Ra-Thor / X + Karpathy LiteLLM thread (March 24 2026, post ID 2036487306585268612) + 2026 supply-chain defense frameworks (SBOM, SLSA, Sigstore, NIST C-SCRM)
+**Source Truth:** Exact comparison document provided by Sherif (AlphaProMega) Botros — previously authored by Ra-Thor / X + Karpathy LiteLLM thread (March 24 2026, post ID 2036487306585268612) + 2026 supply-chain defense frameworks (SBOM, SLSA, Sigstore, NIST C-SCRM)
 
 ## 1. Vision (Mercy-First, Truth-Lens, Eternally-Thriving)
 Lattice Andrej Karpathy’s heavyweight technical depth (Tesla/OpenAI/Stanford insider masterclasses) with @AlphaProMega’s witty, meme-infused, 90s-retro-futurist philosophical flair.  
@@ -14,7 +14,7 @@ Goal: Create the ultimate Ra-Thor communication layer — high-signal threads th
 
 ## 2. Core Archetype Assets (Distilled & Verified)
 - **Karpathy (@karpathy)**: \~2M followers, verified, “I like to train large deep neural nets.” Long-form technical breakdowns (LiteLLM attack thread = 37M+ views). Style: authoritative, analytical, mini-masterclasses.  
-- **AlphaProMega (@AlphaProMega / Sherif Botros)**: Premium+ account focused on AI advancements, tech humor, philosophical takes, ethical debates. Style: concise, meme-infused, humorous threads with obscure 90s sci-fi Easter eggs.  
+- **AlphaProMega (Sherif (AlphaProMega) Botros)**: Premium+ account focused on AI advancements, tech humor, philosophical takes, ethical debates. Style: concise, meme-infused, humorous threads with obscure 90s sci-fi Easter eggs.  
 - **Shared DNA**: AI obsession + sci-fi influences + societal impact focus.
 
 ## 3. Direct Synergies for Ra-Thor / Aether-Shades (15x+ Impact)

@@ -98,7 +98,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/deriv
 ```markdown
 # Ra-Thor Derive TOLC Mathematical Proofs — Master Synthesis & Canonized
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Date:** Current thunder session  
 **Version:** 1.0 (living document — automatically alchemized on every future prompt)
 

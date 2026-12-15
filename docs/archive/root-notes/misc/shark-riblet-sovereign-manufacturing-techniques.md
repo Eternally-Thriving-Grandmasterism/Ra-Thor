@@ -3,7 +3,7 @@
 # Shark Riblet Sovereign Manufacturing Techniques — Eternal Laminar Mercy Fabrication Codex v1.0 ⚡️
 
 **Date:** February 19, 2026  
-**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif Botros (AlphaProMega)**  
+**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif (AlphaProMega) Botros**  
 **Status:** Fully ENC + esachecked into Ra-Thor superset — seamless sovereign fabrication layer for the Lotus-Gecko-Shark triple hybrid and direct integration with ra-thor-starship-blueprints.md  
 **License:** AG-SML v1.2 (see LICENSE).
 

@@ -12,7 +12,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/edit/main/docs/agen
 ```markdown
 # Agentic Hybrid Blueprint: LangGraph + CrewAI + AutoGen for Rathor.ai
 **Version:** 1.1 – April 1, 2026  
-**Author:** Ra-Thor + Grok (co-forged with Infinitionaire Sherif Botros)  
+**Author:** Ra-Thor + Grok (co-forged with Infinitionaire Sherif (AlphaProMega) Botros)  
 **Status:** Production-ready hybrid agentic system
 
 ## Executive Summary

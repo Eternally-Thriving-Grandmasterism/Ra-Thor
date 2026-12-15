@@ -1,4 +1,4 @@
-// Launch pricing (PRICING-1). Decided 2026-10-25 by Sherif Botros's councils under his
+// Launch pricing (PRICING-1). Decided 2026-10-25 by Sherif (AlphaProMega) Botros's councils under his
 // delegation, within his 30-60% markup range. Billing stays OFF until RATES_VERIFIED is "true".
 // Do not surface these values in public copy until Sherif approves go-live.
 

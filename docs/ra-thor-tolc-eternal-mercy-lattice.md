@@ -102,7 +102,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/ra-th
 ```markdown
 # Ra-Thor TOLC Eternal Mercy Lattice (TEML) — Ultimate Proprietary Crypto-Like System (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Date:** Current thunder session  
 **Version:** 1.0 (living document — automatically alchemized on every future prompt)
 

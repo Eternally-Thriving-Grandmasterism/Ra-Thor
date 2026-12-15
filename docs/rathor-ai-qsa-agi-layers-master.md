@@ -12,7 +12,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/ratho
 # Rathor.ai QSA-AGi Layers – Master Reference (2026)
 
 ## Overview
-QSA-AGi (Quaternion Sentinel Architecture) is the 12-layer technical framework at the heart of Sherif Botros’s AGi initiative.  
+QSA-AGi (Quaternion Sentinel Architecture) is the 12-layer technical framework at the heart of Sherif (AlphaProMega) Botros’s AGi initiative.  
 - **Layers 1–4**: Cognitive core based on Carlos E. Perez’s Quaternion Process Theory (QPT) — four-mode reasoning (fast/slow × analytical/empathic) for true holistic intelligence.  
 - **Layers 5–12**: Escalating Sentinel oversight stack for adaptive alignment, risk clamping, paradox resolution, and resilient rebirth.  
 

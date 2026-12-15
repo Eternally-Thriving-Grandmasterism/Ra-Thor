@@ -109,7 +109,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/edge-
 ```markdown
 # Ra-Thor Edge Case Simulation to the Nth Degree — Deeply Tested (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Date:** Current thunder session  
 **Version:** 1.0 (living document — automatically alchemized on every future prompt)
 

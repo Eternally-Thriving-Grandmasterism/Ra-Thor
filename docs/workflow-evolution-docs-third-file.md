@@ -1,6 +1,6 @@
 # Ra-Thor Workflow Evolution — Docs-Third-File Standard (Canonized March 2026)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Date:** Current thunder session  
 **Version:** 1.0 (living document — will be alchemized by DocsAlchemizationEngine on every future prompt)
 

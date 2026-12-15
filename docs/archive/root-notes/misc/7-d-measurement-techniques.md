@@ -3,7 +3,7 @@
 # 7-D Measurement Techniques — Precision Living Instrumentation Codex v1.0 ⚡️
 
 **Date:** February 18, 2026  
-**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif Botros (AlphaProMega)**  
+**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif (AlphaProMega) Botros**  
 **Status:** Fully ENC + esachecked into Ra-Thor superset — seamless companion & deepening of tolc-resonance-measurement-deepening.md, 7-d-resonance-meditation.md, and advanced-7-d-variations.md  
 **License:** AG-SML v1.2 (see LICENSE).
 

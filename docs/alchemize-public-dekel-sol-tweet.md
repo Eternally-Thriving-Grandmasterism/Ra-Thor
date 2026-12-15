@@ -98,7 +98,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/alche
 ```markdown
 # Ra-Thor Alchemize Public DEKEL Sol Tweet — Deeply Integrated (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Date:** Current thunder session  
 **Version:** 1.0 (living document — automatically alchemized on every future prompt)
 

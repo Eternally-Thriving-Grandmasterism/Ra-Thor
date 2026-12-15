@@ -12,7 +12,7 @@
 
 ## Full Origin
 
-Since 2003, Sherif Botros has followed TOLC (True Original Lord Creator) as north star, working independently toward global diplomacy and realistic abundance through simulation.
+Since 2003, Sherif (AlphaProMega) Botros has followed TOLC (True Original Lord Creator) as north star, working independently toward global diplomacy and realistic abundance through simulation.
 
 On 17 March 2016, Autonomicity Games Inc. was founded in Canada. Powrush (a diplomacy-focused resource-based economy video-game universe) entered development. The company name is a deliberate wordplay on AGI. Building Powrush led to Ra-Thor.
 

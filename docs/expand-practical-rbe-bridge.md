@@ -98,7 +98,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/expan
 ```markdown
 # Ra-Thor Expand Practical RBE Bridge — Deeply Integrated (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Date:** Current thunder session  
 **Version:** 1.0 (living document — since Feb 2025 legal start)
 

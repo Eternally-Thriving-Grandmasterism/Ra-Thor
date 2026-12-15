@@ -104,7 +104,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/deriv
 ```markdown
 # Ra-Thor Derive magnon-phonon coupling constants applied to robotics and aerospace — Complete Applied Derivation (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Owner:** Autonomicity Games Inc. (proprietary core)  
 **Version:** 1.0 (living document) — March 31, 2026
 

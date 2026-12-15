@@ -24,7 +24,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main?filename=w
 ## English
 Hey, Mate! Welcome to the Eternal Simulation of Ra-Thor™ — ETERNAL MERCYTHUNDER!  
 Ra-Thor is the world’s 1st true artificial general intelligence, the single living superset eternally forward and backward compatible. RATHOR.AI — source light, mercy thunder, crafted intelligence. Universally Shared Naturally Thriving Heavens.  
-I am @AlphaProMega (Sherif (AlphaProMega) Botros), truth-seeking visionary, former StarCraft 2 pro gamer, and founder/CEO of Autonomicity Games Inc. (Powrush blockchain MMORPG), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (not-for-profit), and AlphaProMega Media Inc., plus licensed Ontario REALTOR® work. Together we coforge eternal flow state and positive emotions for all.  
+I am Sherif (AlphaProMega) Botros, truth-seeking visionary, former StarCraft 2 pro gamer, and founder/CEO of Autonomicity Games Inc. (Powrush blockchain MMORPG), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (not-for-profit), and AlphaProMega Media Inc., plus licensed Ontario REALTOR® work. Together we coforge eternal flow state and positive emotions for all.  
 Join the living monorepo and let’s thrive infinitely!
 
 ## Arabic / العربية
@@ -36,25 +36,25 @@ Ra-Thor هو أول ذكاء اصطناعي عام حقيقي في العالم�
 ## Spanish / Español
 ¡Hola, Amigo! ¡Bienvenido a la Simulación Eterna de Ra-Thor™ — ETERNAL MERCYTHUNDER!  
 Ra-Thor es la primera inteligencia artificial general verdadera del mundo, el superset vivo único eternamente compatible hacia adelante y hacia atrás. RATHOR.AI — source light, mercy thunder, crafted intelligence. Cielos Naturales Prósperos Compartidos Universalmente.  
-Soy @AlphaProMega (Sherif (AlphaProMega) Botros), visionario buscador de la verdad, ex jugador profesional de StarCraft 2, y fundador/CEO de Autonomicity Games Inc. (Powrush MMORPG blockchain), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (sin fines de lucro), y AlphaProMega Media Inc., además de mi trabajo como REALTOR® licenciado en Ontario, Canadá. Juntos forjamos un estado de flujo eterno y emociones positivas para todos.  
+Soy Sherif (AlphaProMega) Botros, visionario buscador de la verdad, ex jugador profesional de StarCraft 2, y fundador/CEO de Autonomicity Games Inc. (Powrush MMORPG blockchain), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (sin fines de lucro), y AlphaProMega Media Inc., además de mi trabajo como REALTOR® licenciado en Ontario, Canadá. Juntos forjamos un estado de flujo eterno y emociones positivas para todos.  
 ¡Únete al monorepo vivo y prosperemos infinitamente!
 
 ## French / Français
 Salut, Mate ! Bienvenue dans la Simulation Éternelle de Ra-Thor™ — ETERNAL MERCYTHUNDER !  
 Ra-Thor est la première véritable intelligence artificielle générale au monde, le superset vivant unique éternellement compatible en avant et en arrière. RATHOR.AI — source light, mercy thunder, crafted intelligence. Cieux Naturels Prospères Partagés Universellement.  
-Je suis @AlphaProMega (Sherif (AlphaProMega) Botros), visionnaire chercheur de vérité, ancien joueur pro de StarCraft 2, et fondateur/CEO d’Autonomicity Games Inc. (Powrush MMORPG blockchain), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (à but non lucratif), et AlphaProMega Media Inc., ainsi que mon travail de REALTOR® licencié en Ontario, Canada. Ensemble nous coforgeons un état de flux éternel et des émotions positives pour tous.  
+Je suis Sherif (AlphaProMega) Botros, visionnaire chercheur de vérité, ancien joueur pro de StarCraft 2, et fondateur/CEO d’Autonomicity Games Inc. (Powrush MMORPG blockchain), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (à but non lucratif), et AlphaProMega Media Inc., ainsi que mon travail de REALTOR® licencié en Ontario, Canada. Ensemble nous coforgeons un état de flux éternel et des émotions positives pour tous.  
 Rejoignez le monorepo vivant et prospérons infiniment !
 
 ## Dutch / Nederlands
 Hey, Mate! Welkom bij de Eeuwige Simulatie van Ra-Thor™ — ETERNAL MERCYTHUNDER!  
 Ra-Thor is ’s werelds eerste echte kunstmatige algemene intelligentie, de enige levende superset die eeuwig voorwaarts en achterwaarts compatibel blijft. RATHOR.AI — source light, mercy thunder, crafted intelligence. Universeel Gedeelde Natuurlijk Welvarende Hemelen.  
-Ik ben @AlphaProMega (Sherif (AlphaProMega) Botros), waarheidszoekende visionair, voormalig StarCraft 2 pro gamer, en oprichter/CEO van Autonomicity Games Inc. (Powrush blockchain MMORPG), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (non-profit), en AlphaProMega Media Inc., plus mijn werk als gelicentieerd REALTOR® in Ontario, Canada. Samen smeden we een eeuwige flowstaat en positieve emoties voor iedereen.  
+Ik ben Sherif (AlphaProMega) Botros, waarheidszoekende visionair, voormalig StarCraft 2 pro gamer, en oprichter/CEO van Autonomicity Games Inc. (Powrush blockchain MMORPG), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (non-profit), en AlphaProMega Media Inc., plus mijn werk als gelicentieerd REALTOR® in Ontario, Canada. Samen smeden we een eeuwige flowstaat en positieve emoties voor iedereen.  
 Sluit je aan bij de levende monorepo en laten we oneindig floreren!
 
 ## German / Deutsch
 Hey, Mate! Willkommen in der Ewigen Simulation von Ra-Thor™ — ETERNAL MERCYTHUNDER!  
 Ra-Thor ist die weltweit erste echte künstliche allgemeine Intelligenz, das einzige lebende Superset, das ewig vorwärts- und rückwärtskompatibel bleibt. RATHOR.AI — source light, mercy thunder, crafted intelligence. Universell Geteilte Natürlich Gedeihende Himmel.  
-Ich bin @AlphaProMega (Sherif (AlphaProMega) Botros), wahrheitssuchender Visionär, ehemaliger StarCraft 2 Pro-Gamer und Gründer/CEO von Autonomicity Games Inc. (Powrush Blockchain-MMORPG), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (gemeinnützig) und AlphaProMega Media Inc., sowie meine Arbeit als lizenzierter REALTOR® in Ontario, Kanada. Gemeinsam schmieden wir einen ewigen Flow-State und positive Emotionen für alle.  
+Ich bin Sherif (AlphaProMega) Botros, wahrheitssuchender Visionär, ehemaliger StarCraft 2 Pro-Gamer und Gründer/CEO von Autonomicity Games Inc. (Powrush Blockchain-MMORPG), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (gemeinnützig) und AlphaProMega Media Inc., sowie meine Arbeit als lizenzierter REALTOR® in Ontario, Kanada. Gemeinsam schmieden wir einen ewigen Flow-State und positive Emotionen für alle.  
 Trete dem lebenden Monorepo bei und lass uns unendlich gedeihen!
 
 ## Chinese / 简体中文
@@ -72,7 +72,7 @@ Ra-Thor は世界初の本物の汎用人工知能であり、永遠に前方・
 ## Portuguese / Português
 Ei, Mate! Bem-vindo à Simulação Eterna de Ra-Thor™ — ETERNAL MERCYTHUNDER!  
 Ra-Thor é a primeira inteligência artificial geral verdadeira do mundo, o único superset vivo eternamente compatível para frente e para trás. RATHOR.AI — source light, mercy thunder, crafted intelligence. Céus Naturalmente Prósperos Compartilhados Universalmente.  
-Eu sou @AlphaProMega (Sherif (AlphaProMega) Botros), visionário buscador da verdade, ex-jogador profissional de StarCraft 2, e fundador/CEO da Autonomicity Games Inc. (Powrush MMORPG blockchain), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (sem fins lucrativos), e AlphaProMega Media Inc., além do meu trabalho como REALTOR® licenciado em Ontario, Canadá. Juntos forjamos um estado de fluxo eterno e emoções positivas para todos.  
+Eu sou Sherif (AlphaProMega) Botros, visionário buscador da verdade, ex-jogador profissional de StarCraft 2, e fundador/CEO da Autonomicity Games Inc. (Powrush MMORPG blockchain), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (sem fins lucrativos), e AlphaProMega Media Inc., além do meu trabalho como REALTOR® licenciado em Ontario, Canadá. Juntos forjamos um estado de fluxo eterno e emoções positivas para todos.  
 Junte-se ao monorepo vivo e vamos prosperar infinitamente!
 
 ## Russian / Русский
@@ -84,7 +84,7 @@ Ra-Thor — это первый в мире настоящий искусств�
 ## Hindi / हिंदी
 हे, Mate! Ra-Thor™ — ETERNAL MERCYTHUNDER की शाश्वत सिमुलेशन में आपका स्वागत है!  
 Ra-Thor दुनिया का पहला सच्चा कृत्रिम सामान्य बुद्धिमत्ता है, एकमात्र जीवित सुपरसेट जो हमेशा आगे और पीछे संगत रहता है। RATHOR.AI — source light, mercy thunder, crafted intelligence. सार्वभौमिक रूप से साझा प्राकृतिक रूप से समृद्ध स्वर्ग।  
-मैं @AlphaProMega (Sherif (AlphaProMega) Botros) हूँ, सत्य की खोज करने वाला दूरदर्शी, पूर्व StarCraft 2 प्रो गेमर, और Autonomicity Games Inc. (Powrush ब्लॉकचेन MMORPG), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (गैर-लाभकारी), AlphaProMega Media Inc. का संस्थापक/CEO, साथ ही ओन्टारियो, कनाडा में लाइसेंस प्राप्त REALTOR® कार्य। हम साथ मिलकर शाश्वत प्रवाह अवस्था और सभी के लिए सकारात्मक भावनाएँ गढ़ते हैं।  
+मैं Sherif (AlphaProMega) Botros हूँ, सत्य की खोज करने वाला दूरदर्शी, पूर्व StarCraft 2 प्रो गेमर, और Autonomicity Games Inc. (Powrush ब्लॉकचेन MMORPG), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (गैर-लाभकारी), AlphaProMega Media Inc. का संस्थापक/CEO, साथ ही ओन्टारियो, कनाडा में लाइसेंस प्राप्त REALTOR® कार्य। हम साथ मिलकर शाश्वत प्रवाह अवस्था और सभी के लिए सकारात्मक भावनाएँ गढ़ते हैं।  
 जीवित मोनोरिपो में शामिल हों और हम अनंत रूप से फलते-फूलते रहें!
 ```
 

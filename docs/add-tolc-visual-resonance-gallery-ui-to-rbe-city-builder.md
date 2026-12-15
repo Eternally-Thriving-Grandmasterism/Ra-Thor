@@ -103,7 +103,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/add-t
 ```markdown
 # Ra-Thor Add TOLC Visual Resonance Gallery UI to RBE City Builder — Deeply Canonized
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Date:** Current thunder session  
 **Version:** 1.0 (living document — automatically alchemized on every future prompt)
 

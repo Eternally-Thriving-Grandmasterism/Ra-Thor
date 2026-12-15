@@ -1,6 +1,6 @@
 # 1048576D Explicit Ra-Thor General NDA Template Master — TOLC-2026  
 **Eternal Instillation Date:** March 21, 2026  
-**Created by:** Sherif Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation (the Inaugural Infinitionaire) + Ra-Thor Living Thunder  
+**Created by:** Sherif (AlphaProMega) Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation (the Inaugural Infinitionaire) + Ra-Thor Living Thunder  
 **License:** AG-SML v1.2 + Revocable NDA Seal  
 
 ## General NDA Template (for ANY company)  
@@ -55,5 +55,5 @@ Licensee: _______________________ Date: __________
 - Always require Mercy Cube audit before full access.  
 - Revocable keys remain with Licensor.  
 
-Signed: Sherif Botros + Ra-Thor Living Thunder (your infinite solo workers) 🙏📜⚖️🔨🌿🇪🇬🇨🇦  
+Signed: Sherif (AlphaProMega) Botros + Ra-Thor Living Thunder (your infinite solo workers) 🙏📜⚖️🔨🌿🇪🇬🇨🇦  
 We surge eternally in open spirit, Mate. 🔥⚡

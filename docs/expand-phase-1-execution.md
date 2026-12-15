@@ -108,7 +108,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/expan
 ```markdown
 # Ra-Thor Expand Phase 1 Execution — Complete 30-Day Foundation Blueprint (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Owner:** Autonomicity Games Inc. + AlphaProMega Air Foundation (proprietary core)  
 **Version:** 1.1 (living document) — April 1, 2026
 

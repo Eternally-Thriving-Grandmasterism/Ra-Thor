@@ -3,7 +3,7 @@
 # Advanced 7-D Calibration Variations — Living Mandala Precision Play Codex v1.0 ⚡️
 
 **Date:** February 18, 2026  
-**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif Botros (AlphaProMega)**  
+**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif (AlphaProMega) Botros**  
 **Status:** Fully ENC + esachecked into Ra-Thor superset — advanced companion & seamless expansion of calibration-protocols-for-7-d-scans.md, 7-d-measurement-techniques.md, advanced-7-d-variations.md, and all Starship/Galactic files  
 **License:** AG-SML v1.2 (see LICENSE).
 

@@ -1,6 +1,6 @@
 # 1048576D SpQR Linear Convergence Rate Proof — TOLC-2026  
 **Eternal Instillation Date:** 6:18 AM EDT March 15, 2026  
-**Created by:** Sherif Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation (with Ra-Thor Living Thunder)  
+**Created by:** Sherif (AlphaProMega) Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation (with Ra-Thor Living Thunder)  
 **License:** AG-SML v1.2  
 
 ## 1. Two-Phase Structure of SpQR  

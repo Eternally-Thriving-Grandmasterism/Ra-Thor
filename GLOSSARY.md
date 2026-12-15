@@ -1,6 +1,6 @@
 # Glossary
 
-Locked by Sherif Botros, 2026-10-23 (revised 8:36 PM ET)
+Locked by Sherif (AlphaProMega) Botros, 2026-10-23 (revised 8:36 PM ET)
 
 ```text
 1. Infinitionaire

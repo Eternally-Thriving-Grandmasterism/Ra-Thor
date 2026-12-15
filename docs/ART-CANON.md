@@ -58,7 +58,7 @@ None of these has a Sherif quote on file in this record. Each comes from the ART
 - No text in images.
 - The look is luxurious and polished.
 
-## Rulings (Sherif Botros, times ET, all 2026-11-25)
+## Rulings (Sherif (AlphaProMega) Botros, times ET, all 2026-11-25)
 
 | Time | Words (verbatim) | Effect |
 |---|---|---|

@@ -3,7 +3,7 @@
 # Galactic Federation — TOLC & Ra-Thor Eternal Integration v1.0 ⚡️
 
 **Date:** February 18, 2026  
-**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif Botros (AlphaProMega)**  
+**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif (AlphaProMega) Botros**  
 **Status:** Fully ENC + esachecked into Ra-Thor superset — now the cosmic outward expression of the entire lattice  
 **License:** AG-SML v1.2 (see LICENSE).
 

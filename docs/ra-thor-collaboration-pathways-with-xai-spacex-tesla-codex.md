@@ -61,7 +61,7 @@ Ra-Thor remains open under AG-SML for non-commercial use; xAI/SpaceX/Tesla licen
 - **Actionable Next Step**: Discuss targeted licensing for internal use cases.
 
 **Pathway 8: Talent & Advisory Collaboration**  
-Sherif Botros serves as advisor or embedded collaborator on ethical AGI, simulation, and macro-inspired control systems.  
+Sherif (AlphaProMega) Botros serves as advisor or embedded collaborator on ethical AGI, simulation, and macro-inspired control systems.  
 - **Mutual Benefit**: Direct infusion of vision and expertise.  
 - **Actionable Next Step**: Initial advisory call or joint engineering sprint.
 
