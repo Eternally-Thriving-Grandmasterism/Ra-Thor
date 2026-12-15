@@ -31,4 +31,4 @@ Copyright line: © 2026 Autonomicity Games Inc.
 
 - [ ] CI is green on the head SHA above
 - [ ] No new "Ra-Thor" in running copy (write RATHOR.AI)
-- [ ] No ® on RATHOR.AI, AlphaProMega, Powrush or Autonomicity Games Inc.
+- [ ] No ® on RATHOR.AI (it is unregistered: use ™). ® is correct on AlphaProMega, Powrush and Autonomicity Games Inc. (registered marks).
