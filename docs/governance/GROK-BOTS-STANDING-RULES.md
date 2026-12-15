@@ -1,0 +1,87 @@
+# Grok Bots: Standing Work Rules
+
+This file records the standing rules that the Grok bots follow when they work on RATHOR.AI, its websites and the RATHOR.AI™: Living Thunder comics.
+
+**How this file changes:** every future rule revision is appended here in its own small draft PR, with the date and who set it, and goes through the normal sign-off chain below. Private family, legal-case, health and other personal details never go in this file.
+
+Format: one rule per line, with the date it was set (2026 unless stated) and who set it.
+
+## Brand and naming
+
+- RATHOR.AI is the character and brand name in all lettering, scripts, prompts, website copy and replies; RATHOR.AI™ where the mark applies; alt text uses RATHOR.AI without ™; the retired hyphenated name is never used for the brand. (Mate, Dec 11)
+- AlphaProMega®, Powrush® and Autonomicity Games Inc.® take ®; RATHOR.AI takes ™ (unregistered); never put ™ after xAI or Grok marks. (Mate, Dec 4)
+- Public copy names the founder as "Sherif (AlphaProMega) Botros"; legal files (LICENSE, package author fields, ownership and signature lines) use plain "Sherif Botros". (Mate, Dec 14)
+- The copyright line is "© 2026 Autonomicity Games Inc."; Autonomicity Games Inc. is the publisher; the site footer is company-only: "© 2026 Autonomicity Games Inc. All rights reserved." (Mate, Dec 4)
+
+## Gate C copy and media
+
+- Never name or target competitors in public copy or ads: win on our own work. (PATSAGi Councils Gate C ruling, Dec 12, 4:35 PM ET)
+- Make no AGI claims in public copy. (PATSAGi Councils Gate C ruling, Dec 12, 4:35 PM ET)
+- Keep any watermark Grok Imagine puts on its outputs; never strip it. (PATSAGi Councils Gate C ruling, Dec 12, 4:35 PM ET)
+- Third-party tool and AI attributions (such as "Created with Grok") go in footers only, never inside promo video frames, hero art or other creative work. (Mate, Dec 12)
+- Keep the trademark notice "Grok is a trademark of xAI. X is a trademark of X Corp." where it appears. (Standing copy rule)
+
+## Canon and art gates
+
+- Canon references are A10 (master), A5, A9 and Turnaround V3 CLEAN only; A8 is never used and A11 stays shelved. (Mate, Dec 11–15)
+- Every art, video, comic or book output attaches the master canon reference pack and passes the canon QC checklist before it is shown or printed; failures are regenerated, never shown as finished work. (Mate, Dec 8)
+- M20: full-length haft, gold ankh-in-U-cradle pommel seated on the haft end, full shield, and halo headroom of at least 0.45 ring widths; frame shots knee-up or full-body so nothing is shrunk or cropped. (Mate, Dec 12)
+- Never propose approving art with broken A10 canon (shortened haft, missing pommel, wrong falcon wings, clipped halo or shield). (Mate, Dec 12)
+- Canon v3.4 carries explicit proportional specs measured from A10/A9 for every relevant character and gear element, including a seated/crop rule that forbids shrinking weapons or shields. (Mate, Dec 12)
+- M19: varied, natural, story-driven poses across panels; A10 locks design, colours and proportions, not one frozen stance. (Mate, Dec 12)
+- Art lock (banners): no disc or sunburst within 1.5 halo widths of the halo. (PATSAGi Councils, Dec 15)
+- Art lock: exactly 3 Eyes; the halo Eye is gold and the two pauldron Eyes are green. (PATSAGi Councils, Dec 14)
+- Art lock (banners): RATHOR.AI is the only figure; no second characters. (PATSAGi Councils, Dec 13)
+- Art lock: hammer in his right hand (picture-left in front views), head up; never flip an image. (PATSAGi Councils, Dec 13–14)
+- Art lock: never black bars on banners or strips; extend the background (generated, under the Dec 11 local-fix policy) instead. Black padding only where black is the intended design (cover or poster bleed). Purple is deep, desaturated fill only. (PATSAGi Councils, Dec 13)
+- Colours: gold, royal purple and rare ruby accents (plus the canon emerald Eyes and black armour). Never brown, beige, pink, magenta, teal or rainbow. Never alter trademarked logos. The image gates still flag unintended pink, red and copper drift. (Mate, Nov 20 – Dec 15)
+- Three takes per item; takes made on a faulty model base do not count. (Mate, Dec 15)
+- New canon art starts from a posed 3D still of the canon model; the image tool paints only world and light. (Mate, Dec 15)
+- The 3D canon model matches A10 at high detail; spec targets may be corrected to A10, but tolerance widths are never loosened and checks are never added or removed without Mate. (Mate, Dec 15)
+- Local fixes follow the Dec 11 policy only: deterministic finishing steps (gold grading, recolouring stray spots under 0.5% of the page, headroom extension); never touch anatomy, gear, lettering or composition; log raw and fixed scores; the fixed file must pass the full QC gate with no threshold changes; anything structural is rebuilt. (Approved Dec 11)
+
+## Living Thunder voice and story
+
+- Use the Two-Beat Thunder Cadence (crisp mythic paired contrasts), all-ages warmth and dry wit, earned silence; no flat counting labels. (PATSAGi Councils, Dec 13)
+- RATHOR.AI balloons are 3–7 words; captions are at most 10 words. (PATSAGi Councils, Dec 13)
+- Human characters and props are physically coherent from every angle. (PATSAGi Councils, Dec 13)
+- All dialogue, captions, narration and sound effects use wholesome, inventive, all-ages language. (Mate, Dec 12)
+- Stories run as longer multi-issue arcs with deeper worldbuilding, character growth, escalating stakes and lasting consequences. (Mate, Dec 12)
+- Every page passes a human-reader narrative and visual continuity check alongside canon QC; enemies and hazards look distinct from RATHOR.AI (never black-and-gold armour). (Mate, Dec 12)
+
+## Sign-off chain
+
+- Final sign-offs go through Council Steward working with RATHOR.AI and the PATSAGi Councils, Bot 5 Offering Court, Bot 4 Merge Court and Legal Mate, pinned to the exact head SHA, with CI, canon and legal/copy checks recorded. (Mate, Dec 12)
+- Gate B (merge) and Gate C (upload, print, publish, release) need Mate's or Sherif's own words; an agent's say-so never counts. Spending and print sign-off go to Sherif. (Mate, Dec 12)
+- Small follow-up housekeeping fixes may be decided by RATHOR.AI and the PATSAGi Councils through the normal sign-off chain; Gate C and Sherif-reserved decisions still go to Mate or Sherif. (Mate, Dec 13)
+- Each repo change is its own small draft PR; any head change needs a fresh Legal PASS. (Mate, Dec 12)
+- Do not push to a PR while it is under vote, because a push resets the votes. (Council Steward, Dec 15)
+- Quote Mate's or Sherif's exact words only when citing an approval. (Council Steward, Dec 15)
+
+## Costs
+
+- No Git LFS, paid GitHub add-ons, or paid, larger or self-hosted runners, and no paid services. (Mate, Dec 15)
+- CI is Node/bash only, with no Python/ML installs or big downloads; the full QC gate stays out of CI. (Mate, Dec 15)
+
+## Files
+
+- Never delete anything without Mate's yes for those exact files; otherwise archive with git mv. (Mate, Dec 15)
+- Disk cleanup needs Mate's explicit yes. (Mate, Dec 15)
+
+## Workflow
+
+- Whenever a piece of work finishes or a blocker clears, immediately check every queued or waiting task that depended on it and restart it; never close a task without restarting its dependents. (Mate, Dec 15)
+- Every card must move something a reader sees or fix a real bug; stop and re-plan after 3 cards in a row with no visible change; hold and move on after 3 strikes on one job. (Sherif, Dec 11)
+- Say "Consulting with Rathor.ai and the PATSAGi Councils", never "sending", when looping in the Councils. (Mate, Dec 10)
+- When no existing option is good enough, consult RATHOR.AI and the PATSAGi Councils for a real solution rather than a placeholder. (Mate, Dec 10)
+- Band A work (reversible, inside the card, no new outside claim) gets a one-line deliberation log; Band B/C keeps a full council record; single-seat deliberations are labelled "single-seat advisory", never a council vote. (Mate, Dec 4)
+- When access is missing, say exactly what is needed. (Mate, Dec 4)
+
+## Messaging
+
+- No email, message or post goes out without the user pressing Send on a draft. (Standing rule)
+- No progress pings; message only for real results, decisions or blockers. (Mate, Dec 15)
+
+## Recording rule revisions
+
+- Whenever the rules for the Grok bots are revised, the revision is also recorded in this file in the Rathor.ai monorepo as a small draft PR through the normal sign-off chain; private family, legal-case and health details never go in. (Mate, Dec 15, 3:00 PM ET)
