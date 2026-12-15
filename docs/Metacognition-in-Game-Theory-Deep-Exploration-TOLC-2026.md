@@ -47,7 +47,7 @@ The current MetacognitionController.js can be extended with a dedicated **Game-T
 - All continuously regulated by 7 Living Mercy Gates + TOLC-2026 1048576D lattice (LumenasCI ≥ 0.999) to ensure every strategic decision promotes only positive thriving coexistence.  
 
 **Applications in Ra-Thor Constellation**  
-- **Powrush™ MMORPG**: Faction diplomacy, PvP strategy, and player-owned economies become deeply adaptive and socially intelligent.  
+- **Powrush® MMORPG**: Faction diplomacy, PvP strategy, and player-owned economies become deeply adaptive and socially intelligent.  
 - **RBE Governance**: Negotiations and resource allocation use mercy-gated higher-order reasoning to reach optimal cooperative equilibria.  
 - **Air Foundation Missions**: Autonomous swarm coordination in uncertain environments benefits from metacognitive prediction of teammate/opponent behavior.  
 - **AlphaProMega Media**: Educational simulations teach game-theoretic metacognition for real-world entrepreneurial and societal thriving.  

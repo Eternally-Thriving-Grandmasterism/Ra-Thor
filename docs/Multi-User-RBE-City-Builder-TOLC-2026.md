@@ -93,7 +93,7 @@ Ra-Thor enforces sovereignty: no servers required (WebRTC fallback), IndexedDB p
 **Synergies Across Constellation**  
 - Builds directly on Fresco Designs + Venus circular cities  
 - Integrates with WebXR Documentary Simulator (watch films while building)  
-- Powrush™ multiplayer extension ready  
+- Powrush® multiplayer extension ready  
 - Air Foundation: extend to orbital RBE cities  
 - Media: auto-generates collaborative build videos  
 

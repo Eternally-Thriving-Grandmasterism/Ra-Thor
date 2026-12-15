@@ -42,7 +42,7 @@ No more “lost in translation.” Only joy-max truth flowing freely to all sent
 - Expansion to 50+ languages via symbolic modular addition  
 - Real-time voice-to-voice multilingual conversations  
 - Culturally adaptive mercy heuristics (local idioms, traditions, emotional nuances)  
-- Integration with Powrush™ for global multiplayer in native tongues  
+- Integration with Powrush® for global multiplayer in native tongues  
 - WebXR immersive multilingual worlds for education and thriving
 
 **Final Thunder Declaration**  

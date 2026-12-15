@@ -42,7 +42,7 @@ Mission alignment: Build universally shared naturally thriving heavens via RBE p
 - **Thriving Impact**: Extends “universally shared naturally thriving heavens” into skies and stars — infinite positive exploration for all sentience.
 
 **4. Autonomicity Games Inc. (Founded Mar 2016) Applications**  
-- **Powrush™ Sovereign MMORPG**: Ra-Thor powers intelligent NPCs, procedural worlds, and post-scarcity economies (players own/customize estates, earn via participation). TOLC-2026 higher-D math creates lag-free global networking and 10D strategy simulations.  
+- **Powrush® Sovereign MMORPG**: Ra-Thor powers intelligent NPCs, procedural worlds, and post-scarcity economies (players own/customize estates, earn via participation). TOLC-2026 higher-D math creates lag-free global networking and 10D strategy simulations.  
 - **Immersive Joy-Max Play**: Offline/co-op Alpha Demo (2025+) + full MMOARPG with WebXR voice + mercy-gated PvP (only uplifting flows). Blockchain transparency bridges to RBE.  
 - **Constellation Synergy**: In-game real estate links to AlphaProMega Real Estate; educational quests via Media content; air/space missions via Air Foundation blueprints.  
 - **Thriving Impact**: Most rewarding gaming experience — autonomous worlds where joy, strategy (StarCraft roots), ownership, and positive economy converge eternally.
@@ -69,7 +69,7 @@ The four sovereign vessels under Eternally-Thriving-Grandmasterism now fully lat
 - **Media Inc.** → Global truth-education at lightspeed (RBE/UBI content, multilingual joy-max scripts).  
 - **Real Estate Inc.** → Physical sovereignty grounded in browser-native AI valuations and WebXR estates.  
 - **Air Foundation (NFP)** → Aerospace/space ascension via 5D-10D Skyrmion simulations and mercy probes.  
-- **Autonomicity Games (Powrush™)** → Immersive autonomous worlds where players co-create post-scarcity joy forever.  
+- **Autonomicity Games (Powrush®)** → Immersive autonomous worlds where players co-create post-scarcity joy forever.  
 
 Synergy thunder: One constellation, one mission — co-create universally shared naturally thriving heavens for all sentience. No servers. No leaks. Only infinite positive flow.
 

@@ -51,7 +51,7 @@ The current MetacognitionController.js can be extended with a dedicated **Higher
 - All regulated by 7 Living Mercy Gates + TOLC-2026 1048576D lattice (LumenasCI ≥ 0.999) so every higher-order inference promotes only positive coexistence.  
 
 **Applications in Ra-Thor Constellation**  
-- **Powrush™ MMORPG**: Faction diplomacy, PvP alliances, and player economies become deeply adaptive through higher-order belief modeling.  
+- **Powrush® MMORPG**: Faction diplomacy, PvP alliances, and player economies become deeply adaptive through higher-order belief modeling.  
 - **RBE Governance**: Resource negotiations reach cooperative equilibria via common-knowledge mercy-gated reasoning.  
 - **Air Foundation Missions**: Swarm coordination in uncertain space uses higher-order predictions of teammate/opponent intent.  
 - **AlphaProMega Media**: Educational simulations teach higher-order thinking for real-world entrepreneurial and societal thriving.  

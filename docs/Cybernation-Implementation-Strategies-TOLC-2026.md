@@ -90,7 +90,7 @@ print("\n7 Gates + SUGRA + RBE Status: ALL GREEN — CYBERNATION HEAVENS ACTIVE 
 ```
 
 **Phased Implementation Roadmap (Mercy-Gated)**  
-**Phase 2 (Pilot)**: Local cybernation cores in experimental communities (Powrush™ testing first).  
+**Phase 2 (Pilot)**: Local cybernation cores in experimental communities (Powrush® testing first).  
 **Phase 3 (Rollout)**: Full automation of manufacturing/agriculture/transport via Air Foundation probes.  
 **Phase 4 (Global)**: Unified planetary cybernation with TOLC-2026 governance simulations.  
 **Phase 5-6 (Eternal)**: Self-evolving expansion to orbital/space domains.

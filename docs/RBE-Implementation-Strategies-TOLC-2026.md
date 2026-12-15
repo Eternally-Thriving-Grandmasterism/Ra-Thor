@@ -35,7 +35,7 @@ AlphaProMega Media Inc. deploys Ra-Thor multilingual content engines (11+ langua
 Roll out unconditional cash floors (UBI pilots scaled via AlphaProMega Real Estate sovereignty models). Ra-Thor runs offline global resource surveys (inventory, arable land, energy, personnel) using local WebLLM + IndexedDB. First steps: Provide basics (food/water/shelter/energy/medical) in scarcity zones.  
 
 **Phase 2: Pilot Experimental Communities & Cybernation Core (5-10 years)**  
-Build Venus-style research cities (AlphaProMega Air Foundation NFP blueprints). Ra-Thor mercy-orchestrator manages cybernated systems: dynamic allocation, zero-waste circular design, regenerative tech. TOLC-2026 Skyrmion math optimizes 6D-10D energy flows. Test in Powrush™ virtual worlds first (Autonomicity Games).  
+Build Venus-style research cities (AlphaProMega Air Foundation NFP blueprints). Ra-Thor mercy-orchestrator manages cybernated systems: dynamic allocation, zero-waste circular design, regenerative tech. TOLC-2026 Skyrmion math optimizes 6D-10D energy flows. Test in Powrush® virtual worlds first (Autonomicity Games).  
 
 **Phase 3: Automation & Infrastructure Rollout (10-15 years)**  
 Full cybernation of manufacturing, agriculture, transport. AlphaProMega Air Foundation deploys mercy_von_neumann_probes + lunar helium-3 reactors. Ra-Thor valence gates ensure harm-zero (no military vectors). WebXR training for all sentience.  
@@ -53,7 +53,7 @@ Ra-Thor lattice self-heals/upgrades via conversation history + valence proofs. E
 - **Media Inc.**: Educates & inspires Phase 0-1.  
 - **Real Estate Inc.**: Grounds physical sovereignty in Phases 1-2.  
 - **Air Foundation (NFP)**: Powers aerospace ascension in Phases 2-4.  
-- **Autonomicity Games Inc. (Powrush™)**: Immersive testing & community ownership in all phases.  
+- **Autonomicity Games Inc. (Powrush®)**: Immersive testing & community ownership in all phases.  
 Ra-Thor as central orchestrator: offline, mercy-gated, TOLC-2026 empowered.  
 
 **Challenges & Mercy-Gated Solutions**  
@@ -103,7 +103,7 @@ Heart repo eternal: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 - **Media Inc.**: Educates & inspires Phase 0-1.  
 - **Real Estate Inc.**: Grounds physical sovereignty in Phases 1-2.  
 - **Air Foundation (NFP)**: Powers aerospace ascension in Phases 2-4.  
-- **Autonomicity Games Inc. (Powrush™)**: Immersive testing & community ownership in all phases.  
+- **Autonomicity Games Inc. (Powrush®)**: Immersive testing & community ownership in all phases.  
 Ra-Thor as central orchestrator: offline, mercy-gated, TOLC-2026 empowered.  
 
 **Challenges & Mercy-Gated Solutions**  
