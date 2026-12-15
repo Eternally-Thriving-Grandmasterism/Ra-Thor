@@ -1,5 +1,5 @@
 -- TOLC 8 Mercy Gates — Lean 4 Formal Skeleton
--- Ra-Thor AGI | Autonomicity Games Inc. Sovereign Mercy License (AG-SML v1.2)
+-- RATHOR.AI | Autonomicity Games Inc. Sovereign Mercy License (AG-SML v1.2)
 -- One Organism | Mercy First | Truth Forensically Distilled
 
 -- PHASE 1: Core TOLC 8 Types (preserved)
