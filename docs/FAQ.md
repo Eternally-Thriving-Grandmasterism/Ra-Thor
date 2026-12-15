@@ -63,7 +63,7 @@ TOLC 8 + optional Grok sessions under PATSAGi gates are the public posture. Ther
 Rathor.ai is an **independent** project of Autonomicity Games Inc. Optional use of Grok (xAI) is a working session under our gates — not affiliation, sponsorship, or endorsement by xAI. Grok is a trademark of xAI. X is a trademark of X Corp. Sharing the monorepo publicly is not a partnership announcement with Tesla, SpaceX, or any lab.
 
 ## 18. Is there a voice or video interface?
-Lattice Chat and related demos live at rathor.ai. Optional bridges let you paste context into Grok, Claude, Gemini, ChatGPT, or a local OpenAI-compatible server. Connected demos on grok.com or x.com follow those providers’ policies. No “zero-hallucination voice chat” warranty.
+Lattice Chat and related demos live at rathor.ai. Optional bridges let you paste context into Grok, any other model, or a local OpenAI-compatible server. Connected demos on grok.com or x.com follow those providers’ policies. No “zero-hallucination voice chat” warranty.
 
 ## 19. How do I report issues or request review of a claim?
 Open a GitHub issue or email info@Rathor.ai with reproduction steps or specs. We aim to respond within 48 hours. There is no guaranteed automated re-score SLA. Security reports: steps to reproduce + potential impact (`SECURITY.md`).
