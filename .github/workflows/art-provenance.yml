@@ -1,6 +1,6 @@
 name: art provenance
 
-# Path-filtered to assets/**: runs only when a PR touches assets (art files or provenance JSON).
+# Path-filtered to assets/** and icons/**: runs only when a PR touches art files, icons or provenance JSON.
 # It recomputes SHA-256s of changed art and fails on a mismatch with a matching provenance JSON.
 # It does not run qc_gate.
 
@@ -8,6 +8,7 @@ on:
   pull_request:
     paths:
       - 'assets/**'
+      - 'icons/**'
       - 'scripts/check-art-provenance.js'
       - '.github/workflows/art-provenance.yml'
 

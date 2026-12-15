@@ -35,6 +35,8 @@ var none = m.checkArt(['assets/art/other.webp'], idx, function () { return want;
 assert.deepStrictEqual(none.errors, []); assert.strictEqual(none.warnings.length, 1, 'unlisted file is only a warning');
 var failIdx = m.buildIndex([{ name: 'p.json', json: doc({ gate: { verdict: 'FAIL', date: '2026-12-15' } }) }]);
 assert.strictEqual(m.checkArt(['assets/art/a.webp'], failIdx, function () { return want; }).errors.length, 1, 'FAIL verdict is an error');
+assert.ok(m.isArtPath('icons/icon-192.png') && m.isArtPath('assets/art/a.webp') && !m.isArtPath('icons/README.md') && !m.isArtPath('js/a.png'), 'art roots are assets/ and icons/');
+assert.deepStrictEqual(m.validate(doc({ files: [{ path: 'icons/icon-192.png', sha256: want }] }), 'x.json'), [], 'icons/ paths are valid');
 assert.ok(m.ART_EXT.test('x.MP4') && !m.ART_EXT.test('x.md') && !m.ART_EXT.test('x.json'));
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log('art-provenance-1: format validation, streaming sha256, mismatch, unlisted-file warning, FAIL verdict');
