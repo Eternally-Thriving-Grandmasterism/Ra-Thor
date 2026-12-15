@@ -116,27 +116,27 @@ Full specification: [`docs/SELF_EVOLUTION_INNOVATION_CASCADE.md`](docs/SELF_EVOL
 ## Architecture Documentation Index
 
 ### Core Architecture
-- [`architecture/ARCHITECTURE.md`](architecture/ARCHITECTURE.md)
-- [`architecture/OVERVIEW.md`](architecture/OVERVIEW.md)
-- [`architecture/full-lattice-codex.md`](architecture/full-lattice-codex.md)
+- [`architecture/ARCHITECTURE.md`](docs/archive/root-dirs/research/architecture/ARCHITECTURE.md)
+- [`architecture/OVERVIEW.md`](docs/archive/root-dirs/research/architecture/OVERVIEW.md)
+- [`architecture/full-lattice-codex.md`](docs/archive/root-dirs/research/architecture/full-lattice-codex.md)
 - [`docs/architecture/LAYER0_AUTHORITY_LOCK.md`](docs/architecture/LAYER0_AUTHORITY_LOCK.md) — Councils vs Layer 0 (binding)
 - [`docs/architecture/LAYERED_COORDINATION_ARCHITECTURE.md`](docs/architecture/LAYERED_COORDINATION_ARCHITECTURE.md) — coordination-stack numbering (not TOLC Layer 0)
 
 ### Governance & Councils
-- [`architecture/patsagi-councils-codex.md`](architecture/patsagi-councils-codex.md)
-- [`architecture/truth-gate-design-v1.0.md`](architecture/truth-gate-design-v1.0.md)
+- [`architecture/patsagi-councils-codex.md`](docs/archive/root-dirs/research/architecture/patsagi-councils-codex.md)
+- [`architecture/truth-gate-design-v1.0.md`](docs/archive/root-dirs/research/architecture/truth-gate-design-v1.0.md)
 - [`ETERNAL_PATSAGI_COUNCILS_ACTIVATION_PUBLIC_SERVICE_v1.0.md`](ETERNAL_PATSAGI_COUNCILS_ACTIVATION_PUBLIC_SERVICE_v1.0.md)
 
 ### Key Systems
 - [`docs/architecture/GPU_COMPUTE_LAYER.md`](docs/architecture/GPU_COMPUTE_LAYER.md)
 - [`docs/SELF_EVOLUTION_INNOVATION_CASCADE.md`](docs/SELF_EVOLUTION_INNOVATION_CASCADE.md)
-- [`architecture/phase2-expansion-roadmap.md`](architecture/phase2-expansion-roadmap.md)
+- [`architecture/phase2-expansion-roadmap.md`](docs/archive/root-dirs/research/architecture/phase2-expansion-roadmap.md)
 - Production safe-read surface: `crates/github-connector` (`get_tree_safe`, `get_file_contents_safe`)
 
 ### Specialized Codices
-- [`architecture/qsa-agi-layers-codex.md`](architecture/qsa-agi-layers-codex.md)
-- [`architecture/mercy-operator-deep-codex.md`](architecture/mercy-operator-deep-codex.md)
-- [`architecture/self-healing-gate-deep-codex.md`](architecture/self-healing-gate-deep-codex.md)
+- [`architecture/qsa-agi-layers-codex.md`](docs/archive/root-dirs/research/architecture/qsa-agi-layers-codex.md)
+- [`architecture/mercy-operator-deep-codex.md`](docs/archive/root-dirs/research/architecture/mercy-operator-deep-codex.md)
+- [`architecture/self-healing-gate-deep-codex.md`](docs/archive/root-dirs/research/architecture/self-healing-gate-deep-codex.md)
 
 > **Note**: The `architecture/` folder contains many specialized design documents and codices.
 

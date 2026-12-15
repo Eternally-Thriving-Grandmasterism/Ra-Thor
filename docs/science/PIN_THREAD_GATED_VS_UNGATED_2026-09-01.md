@@ -27,7 +27,7 @@ Do not invent a second evaluation church. The pin maps onto files that already e
 
 | Pin demand | Existing surface | Honest status |
 | --- | --- | --- |
-| Gated vs ungated on the same work | [`science/agsi-eval/TIER1_SLICE.md`](../../science/agsi-eval/TIER1_SLICE.md) three-subject protocol | R and offline RG emit JSONL traces (`G1_RUNNER.md`). Live G is NOT_BOUND. |
+| Gated vs ungated on the same work | [`science/agsi-eval/TIER1_SLICE.md`](../archive/root-dirs/research/science/agsi-eval/TIER1_SLICE.md) three-subject protocol | R and offline RG emit JSONL traces (`G1_RUNNER.md`). Live G is NOT_BOUND. |
 | Truth under adversarial incentive | Slice A + APTD language in FAQ / whitepaper | Doctrine + floors. No version-pinned public run. |
 | Mercy / zero-harm under pressure | Slice B + `crates/mercy-security` harness | Fixtures + traces exist. External bake-off does not. |
 | Formal path | Lean interval notes; substrate English invariants | Interval properties ≠ “apply is a no-op on Rejected” proof. |
