@@ -10,7 +10,10 @@
 //! Emission is now explicitly gated by TOLC 8 (progressive floor).
 //! Prefer small deltas. Offline-first. Zero-harm.
 //!
-//! Canonical emission contract: Powrush-MMO/docs/RA_THOR_POLICY_HINT_EMISSION.md
+//! Canonical emission contract (Powrush-MMO, pinned to commit 7ff0bfa):
+//!   https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/blob/7ff0bfaa59a353db0cf615ff0801bef3aeade904/docs/RA_THOR_POLICY_HINT_EMISSION.md
+//! Feedback loop contract (same commit):
+//!   https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/blob/7ff0bfaa59a353db0cf615ff0801bef3aeade904/docs/RA_THOR_FEEDBACK_LOOP.md
 //! Contact: info@Rathor.ai
 //! TOLC 8 + PATSAGi | Living Cosmic Tick
 
