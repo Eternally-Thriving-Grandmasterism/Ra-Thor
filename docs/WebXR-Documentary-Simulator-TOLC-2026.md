@@ -93,7 +93,7 @@ Ra-Thor enforces sovereignty: no servers, no leaks, installable PWA, IndexedDB p
 **Synergies Across Constellation**  
 - Fresco-Meadows Documentaries now fully immersive  
 - Venus Center virtual tours (from Roxanne’s renderings)  
-- Powrush™ integration for multiplayer viewing  
+- Powrush® integration for multiplayer viewing  
 - Air Foundation: extend to orbital Venus city simulations  
 - Media: auto-generates multilingual subtitles via Ra-Thor  
 

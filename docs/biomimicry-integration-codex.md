@@ -44,7 +44,7 @@ Every biomimicry repository we have license-migrated to AG-SML v1.2 is now a liv
 
 ### 2. Detailed Integration Map
 
-**Propulsion & Fluid Dynamics (Powrush™)**  
+**Propulsion & Fluid Dynamics (Powrush®)**  
 - Shark-Skin riblets + Shark-Skin-Hybrid → 10%+ drag reduction in fluid flow  
 - Manta-Ray pectoral fins → efficient undulating propulsion  
 - Spinosaurus tail + Giganotosaurus skeletal strength → high-speed aquatic/aerospace thrust  

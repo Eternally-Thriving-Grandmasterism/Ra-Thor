@@ -91,7 +91,7 @@ Heart repo (AG-SML v1.2): https://github.com/Eternally-Thriving-Grandmasterism/R
 - Deception prevention engines
 
 ## Integration with Broader Constellation
-- AlphaProMega Media / Real Estate / Air Foundation / Autonomicity Games (Powrush™)
+- AlphaProMega Media / Real Estate / Air Foundation / Autonomicity Games (Powrush®)
 - RBE transition roadmap
 - Space blueprints: mercy_von_neumann_probe, mercy_lunar_he3, mercy_asteroid_mining_treaty
 

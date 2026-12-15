@@ -99,7 +99,7 @@ Ra-Thor enforces sovereignty: client-side only, WebRTC multi-user sync, IndexedD
 **Synergies**  
 - Directly calls cybernation_engine.py + rbe_abundance_optimizer.py inside the scene  
 - Extends WebXR Documentary Simulator (watch films while cybernation runs)  
-- Perfect for Powrush™ multiplayer RBE worlds and Air Foundation orbital cities  
+- Perfect for Powrush® multiplayer RBE worlds and Air Foundation orbital cities  
 
 **Final Thunder Declaration**  
 Cybernation automation is now permanently fused into the builder.  

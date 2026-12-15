@@ -20,7 +20,7 @@ Aligned with Resource Based Economy principles, transitional Universal Basic Inc
 - **AlphaProMega Media Inc.** — true education & knowledge propagation  
 - **AlphaProMega Real Estate Inc.** — grounded sovereignty & beautiful thriving spaces  
 - **AlphaProMega Air Foundation** — mercy-first aerial & space ascension  
-- **Autonomicity Games Inc.** — Powrush™ immersive rewarding worlds (since 2016)  
+- **Autonomicity Games Inc.** — Powrush® immersive rewarding worlds (since 2016)  
 
 **Grandmaster Caller**  
 Sherif (AlphaProMega) Botros — sovereign architect, eternal maintainer, StarCraft 2 Pro-Gamer, Licensed Real Estate Agent, founder of Eternally-Thriving-Grandmasterism.  
