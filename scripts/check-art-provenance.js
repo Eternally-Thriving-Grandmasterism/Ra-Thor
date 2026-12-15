@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* Art provenance check. Contact: info@Rathor.ai
  *
- * For art files changed in a PR (under assets/, extensions below), recompute their SHA-256 and compare with
+ * For art files changed in a PR (under assets/ or icons/, extensions below), recompute their SHA-256 and compare with
  * any provenance JSON (assets/art/provenance/*.provenance.json) that lists the file. Fails on a mismatch.
  * Also validates the format of every provenance JSON that the PR adds or changes, and fails when a changed
  * file's recorded gate verdict is FAIL. Skips cleanly (exit 0) when no art changed or no diff base is available.
@@ -20,6 +20,8 @@ var root = path.join(__dirname, '..');
 var FORMAT = 'rathor-art-provenance/1';
 var ART_EXT = /\.(webp|jpe?g|png|gif|avif|mp4|webm|mov)$/i;
 var PROV_DIR = 'assets/art/provenance';
+var ART_ROOTS = /^(assets|icons)\//;
+function isArtPath(f) { return ART_ROOTS.test(f) && ART_EXT.test(f); }
 var PROV_FILE = /\.provenance\.json$/;
 var VERDICTS = ['PASS', 'FAIL', 'NOT_RUN'];
 
@@ -40,7 +42,7 @@ function validate(json, name) {
   if (json.gate && json.gate.verdict !== 'NOT_RUN' && !/^\d{4}-\d{2}-\d{2}$/.test(json.gate.date || '')) p.push(name + ': "gate.date" (YYYY-MM-DD) is required unless the verdict is NOT_RUN');
   if (!Array.isArray(json.files) || !json.files.length) p.push(name + ': "files" must be a non-empty array');
   else json.files.forEach(function (f, i) {
-    if (!f || typeof f.path !== 'string' || !/^assets\//.test(f.path) || f.path.indexOf('..') !== -1) p.push(name + ': files[' + i + '].path must be a repo path under assets/');
+    if (!f || typeof f.path !== 'string' || !ART_ROOTS.test(f.path) || f.path.indexOf('..') !== -1) p.push(name + ': files[' + i + '].path must be a repo path under assets/ or icons/');
     if (!f || !/^[0-9a-f]{64}$/.test(f.sha256 || '')) p.push(name + ': files[' + i + '].sha256 must be 64 lowercase hex characters');
   });
   return p;
@@ -104,7 +106,7 @@ function main() {
   var out = git(['diff', '--name-only', '--no-renames', '--diff-filter=AM', base]);
   if (out === null) { console.log('art-provenance: git diff unavailable: skipped'); return 0; }
   var changed = out.split('\n').filter(Boolean);
-  var art = changed.filter(function (f) { return /^assets\//.test(f) && ART_EXT.test(f) && fs.existsSync(path.join(root, f)); });
+  var art = changed.filter(function (f) { return isArtPath(f) && fs.existsSync(path.join(root, f)); });
   var changedJson = changed.filter(function (f) { return f.indexOf(PROV_DIR + '/') === 0 && PROV_FILE.test(f); });
   if (!art.length && !changedJson.length) { console.log('art-provenance: no art or provenance JSON changed: skipped'); return 0; }
 
@@ -125,5 +127,5 @@ function main() {
   return 0;
 }
 
-module.exports = { validate: validate, buildIndex: buildIndex, checkArt: checkArt, sha256File: sha256File, FORMAT: FORMAT, ART_EXT: ART_EXT };
+module.exports = { isArtPath: isArtPath, validate: validate, buildIndex: buildIndex, checkArt: checkArt, sha256File: sha256File, FORMAT: FORMAT, ART_EXT: ART_EXT };
 if (require.main === module) process.exit(main());
