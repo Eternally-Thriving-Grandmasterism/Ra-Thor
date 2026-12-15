@@ -1,0 +1,39 @@
+name: art provenance
+
+# Path-filtered to assets/**: runs only when a PR touches assets (art files or provenance JSON).
+# It recomputes SHA-256s of changed art and fails on a mismatch with a matching provenance JSON.
+# It does not run qc_gate.
+
+on:
+  pull_request:
+    paths:
+      - 'assets/**'
+      - 'scripts/check-art-provenance.js'
+      - '.github/workflows/art-provenance.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: art-provenance-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  art-provenance:
+    name: art provenance
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          # Depth 2 so the PR merge commit can be diffed against its base parent.
+          fetch-depth: 2
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '20'
+
+      - name: Verify art SHA-256s against provenance JSON
+        run: node scripts/check-art-provenance.js

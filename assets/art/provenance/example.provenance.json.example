@@ -1,0 +1,17 @@
+{
+  "format": "rathor-art-provenance/1",
+  "sealed_manifest": {
+    "name": "example-manifest-name",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "gate": {
+    "verdict": "NOT_RUN",
+    "notes": "Format example only. This file is not named *.provenance.json, so CI ignores it."
+  },
+  "files": [
+    {
+      "path": "assets/art/example.webp",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ]
+}
