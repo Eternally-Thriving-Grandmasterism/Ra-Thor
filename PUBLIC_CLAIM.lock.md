@@ -6,9 +6,10 @@ W3 stamp 2026-09-13
 W1 stamp 2026-09-15 (Follow + inspect/Layer 0 one-liners)  
 Employ-loop stamp 2026-09-15 (loop restored; AG-SML v1.2 living grant)
 No-custody stamp 2026-09-26
+Wording stamp 2026-12-15 (source-available wording; RATHOR.AI™ name; comics copyright line)
 **Contact:** info@Rathor.ai
 
-Ra-Thor is **inspectable research software** from Autonomicity Games Inc.
+RATHOR.AI™ is **source-available research software** from Autonomicity Games Inc.
 
 - Optional Grok session under operator / PATSAGi Mercy-Checks.
 - **Not** a lawyer, law firm, certified legal product, or “legal team.”
@@ -24,7 +25,7 @@ Ra-Thor is **inspectable research software** from Autonomicity Games Inc.
 
 ### Companies
 
-rathor.ai is operated by Autonomicity Games Inc. (acitygames.com), which sells Ra-Thor commercial licences and games. Autonomicity Games Inc. publishes and sells the Ra-Thor: Living Thunder comics (copyright Sherif Botros). AlphaProMega Air Foundation is a not-for-profit.
+rathor.ai is operated by Autonomicity Games Inc. (acitygames.com), which sells Ra-Thor commercial licences and games. Autonomicity Games Inc. publishes and sells the RATHOR.AI™: Living Thunder comics (© 2026 Autonomicity Games Inc.). AlphaProMega Air Foundation is a not-for-profit.
 
 ### Follow (steward)
 
