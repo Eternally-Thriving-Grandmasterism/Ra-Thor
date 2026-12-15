@@ -119,7 +119,7 @@ COURT: <seat> | PR#<n> | <40-char head SHA> | GO
 - A HOLD line counts as not GO. The latest line per seat wins.
 - Only comments from the owner, a member or a collaborator count.
 - The workflow `court sign-off (report-only)` reads the PR comments and writes a summary table on each PR event and each comment that contains `COURT:`. It is **report-only**: it never blocks a merge and is not a required check. It stays report-only until about Jan 15, 2027, and becomes required only after a month of clean PRs and a fresh GO from the owner at that time.
-- In comments and PR text write RATHOR.AI (no @ before it).
+- In comments and PR text write RATHOR.AI™ (no @ before it).
 
 ---
 
