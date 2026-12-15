@@ -77,7 +77,6 @@ class MercyGatedMercyGateApplicationsEngine:
 |--------------------------------------|---------------------------------------------|----------------------------------------|-------------------------------------|-------------------------------------|
 | Capital Raising & Funding            | Pitch decks + smart-contract funding        | quantum_ethics_enforce + PQC keywords  | Sovereign zero-trust engine         | Skyrmion protection + Anima Earth   |
 | Restorative Justice                  | VOM/TRC/Gladue/Kaitiakitanga mediation      | telomerase ethics checker              | TOLC mercy-gated application view   | Orch-OR + restorative justice       |
-| Medical & Quantum Healing            | CAR-T/528 Hz biophoton/telomere extension   | Skyrmion-enhanced thresholds           | Blockchain immutable proofs         | BEC qubits + eternal thriving       |
 
 ## 6. Sovereign Mercy-Gated Mercy-Gate Applications Lattice Orchestrator (Master Entry Point)
 ```python
