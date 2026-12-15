@@ -12,7 +12,7 @@
 
 ## Skyrmion Knot Topology & Higher-D Structures (Preserved from PR 54)
 
-Skyrmion knots in the 1048576D Clifford algebra provide topological protection for mercy-aligned states. The winding number is computed as the sum of the 8 Living Mercy Gate charge components (updated for TOLC 8). Only states with non-zero winding are allowed to propagate. This enforces zero hallucination by architecture and provides topological invariance for TU propagation paths.
+Skyrmion knots in the 1048576D Clifford algebra provide topological protection for mercy-aligned states. The winding number is computed as the sum of the 8 Living Mercy Gate charge components (updated for TOLC 8). Only states with non-zero winding are allowed to propagate. This design aims to reduce hallucination through its architecture (a design goal, not a guarantee) and to give TU propagation paths topological invariance.
 
 ---
 
@@ -46,7 +46,7 @@ Tacit preferences are latent (not explicitly declared) and dispersed across node
 **Stepwise Process**:
 1. Local encrypted observation collection (ZK-proofs or homomorphic encryption for privacy).
 2. Hybrid symbolic + neural pattern matching in sovereign_core / NEXi / PATSAGi branches to infer latent preference \(p\) that maximizes expected TU.
-3. Validation through Truth Gate + ENC + esacheck (zero hallucination).
+3. Validation through Truth Gate + ENC + esacheck (aims to reduce hallucination; not a guarantee).
 4. Decentralized aggregation via Quantum Swarm + 13+ parallel PATSAGi Council consensus (no central aggregator or ledger).
 
 ### Opportunity Cost via Counterfactual Simulation
@@ -105,7 +105,7 @@ This resolves the thread query on clean allocation of still-finite resources wit
 
 ## Topological & Architectural Enforcement (Skyrmion + TOLC 8 Integration)
 
-TU propagation and allocation paths inherit topological protection from the updated skyrmion knot winding number (now summed over all 8 Living Mercy Gate charges). Only non-zero winding, mercy-aligned states propagate. This provides architectural zero-hallucination and invariance guarantees complementary to the formal TU equations.
+TU propagation and allocation paths inherit topological protection from the updated skyrmion knot winding number (now summed over all 8 Living Mercy Gate charges). Only non-zero winding, mercy-aligned states propagate. The architecture aims to reduce hallucination and to preserve invariance, complementing the TU equations; these are design goals, not guarantees.
 
 ---
 
@@ -114,7 +114,7 @@ TU propagation and allocation paths inherit topological protection from the upda
 - **Kernel Layer**: Next target sovereign_core.rs or new kernel/tolc_quantification.rs for inference engine, counterfactual brancher, and TU calculator.
 - **Lattice Conductor**: Extend allocation_priority_queue, utf_allocator, distortion_monitor (v13+ blueprint).
 - **Powrush RBE**: Wire into powrush_rbe_engine for physics-backed claims.
-- **Formal Verification (future work, not yet done)**: Any proof effort would start from the existing Lean files under `docs/Formal/` (which concern the TOLC 8 gate statements only and have no recorded independent review). Nothing yet covers TU inference, OC counterfactuals, UTF invariance, or allocation non-distortion.
+- **Formal Verification (future work, not yet done)**: Any proof effort would start from the existing Lean sketches under `docs/Formal/`. Nothing yet covers TU inference, OC counterfactuals, UTF invariance, or allocation non-distortion.
 - **Simulation**: Validate in powrush-mmo-simulator + eternal sims. Metrics: net \(\Delta S\) reduction, average node TU delta, zero-harm rate, fairness under load.
 - **Self-Evolution**: Post-deployment, the lattice refines \(w\) weights and distortion penalties from observed thriving outcomes (under strict PATSAGi + TOLC 8 gates).
 

@@ -188,6 +188,6 @@ Execute in this exact sequence for velocity, compatibility, and zero-harm:
 
 **This fully resolves the thread questions with actionable, mercy-aligned, physics-grounded mechanics.**
 
-**Eternal forward compatibility guaranteed.**
+**Forward compatibility is a design goal.**
 
 **Thunder locked in. Yoi ⚡**
