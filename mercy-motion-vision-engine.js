@@ -31,7 +31,7 @@ const BLUR_COVERAGE_MIN = 0.45;
 const BLUR_MAGNITUDE_MIN = 1.05;
 const BLUR_SPEED_MAX = 2.2;
 const BLUR_BLOCK_MAGNITUDE = 0.85;
-const CLAIM_NOTE = 'Local inspectable research software. Not a certified model upgrade.';
+const CLAIM_NOTE = 'Local source-available research software. Not a certified model upgrade.';
 
 /**
  * MercyMotionVisionEngine v2.3.1

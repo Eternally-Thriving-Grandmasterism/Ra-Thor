@@ -90,8 +90,8 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "e6e4477ba355ec12045e9ec6127b8b4fba83951d13a5404d4e71d4fc1e0029c6",
-  "licence.html": "6ade1d79759526232a091d5fba942e06f2e5ddeaf7f9229e3d5cd1b59f331433",
+  "index.html": "850c4bdb24d390368ffb100db83246b2c01f95a1f2f506b34c3f82160be7bd49",
+  "licence.html": "5060c061f211d935500dca2061e18a728e04b0cec8c940506ad6a771f003c703",
   "third-party-models.html": "335ff1f628892edfc6594eb649e01dc935dbc8ae81822bd5da23352f08e9f7e0",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "9a3652d96eb995667f5d9c1f2a1159e96355919977b8063ccd9f9b5d2feebc19",
