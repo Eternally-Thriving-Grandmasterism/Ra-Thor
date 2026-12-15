@@ -144,7 +144,7 @@ This file will be updated with every new RECO bulletin, every Discipline Committ
 
 **Version:** 1.0  
 **Last Updated:** April 29, 2026  
-**Author:** Sherif Botros <ceo@acitygames.com>  
+**Author:** Sherif (AlphaProMega) Botros <ceo@acitygames.com>  
 **Companies:** AlphaProMega Real Estate Inc. + Autonomicity Games Inc.  
 **Repository:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

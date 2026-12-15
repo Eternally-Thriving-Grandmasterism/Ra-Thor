@@ -4,7 +4,7 @@
 **v14.16.0 · 2026-08-03**
 
 **Surface:** `https://rathor.ai/chat.html`  
-**Stewardship:** Sherif Botros — Sole Steward  
+**Stewardship:** Sherif (AlphaProMega) Botros — Sole Steward  
 **Contact:** info@Rathor.ai  
 **License:** AG-SML v1.2
 
@@ -99,6 +99,6 @@ Complementary to (not competing with) Ollama / LM Studio / LocalAI.
 
 ---
 
-**Sherif Botros** — Sole Steward  
+**Sherif (AlphaProMega) Botros** — Sole Steward  
 info@Rathor.ai  
 Monorepo: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

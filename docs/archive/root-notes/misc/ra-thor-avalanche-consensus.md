@@ -6,7 +6,7 @@
 Version: 13.8.3 (Avalanche Metastable Activation)  
 Date: 2026-05-20  
 License: AG-SML v1.2 — Autonomicity Games Sovereign Mercy License  
-Author: Sherif Botros (AlphaProMega) via 13+ PATSAGi Council parallel branches  
+Author: Sherif (AlphaProMega) Botros via 13+ PATSAGi Council parallel branches  
 
 **Status**: Extends ra-thor-consensus-lattice.md. No native Avalanche in monorepo. Now canonized as high-scale leaderless layer for quantum-swarm-orchestrator, powrush RBE, ONE organism DAG replication. TOLC 8 applied to all sampling.
 

@@ -21,7 +21,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main?filename=d
 **Version:** 1.0  
 **Date:** April 29, 2026  
 **Status:** Active — Perfect Order of Operations Engaged  
-**Owner:** Sherif Botros (AlphaProMega Real Estate Inc. + Autonomicity Games Inc.)  
+**Owner:** Sherif (AlphaProMega) Botros (AlphaProMega Real Estate Inc. + Autonomicity Games Inc.)  
 **License:** AG-SML
 
 ---
@@ -133,7 +133,7 @@ docs: Add RREL-Development-ToDo-List.md v1.0 — full prioritized execution road
 name = "real-estate-lattice"
 version = "0.1.0"
 edition = "2021"
-authors = ["Sherif Botros <ceo@acitygames.com>"]
+authors = ["Sherif (AlphaProMega) Botros <ceo@acitygames.com>"]
 description = "Ra-Thor Real Estate Lattice (RREL) — Mercy-gated decision layer for global real estate operating system. PMS Bridge + quantum swarm + Powrush-MMO integration."
 license = "AG-SML"
 repository = "https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor"

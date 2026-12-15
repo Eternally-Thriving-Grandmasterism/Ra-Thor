@@ -38,7 +38,7 @@ resolver = "2"
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
-authors = ["Sherif Botros <ceo@acitygames.com>"]
+authors = ["Sherif (AlphaProMega) Botros <ceo@acitygames.com>"]
 license = "Proprietary - All Rights Reserved - Autonomicity Games Inc. / RaThor Inc."
 repository = "https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor"
 
@@ -81,7 +81,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/edit/main/Cargo.tom
 
 **Absolute Pure True Loving Craftsmanship — Eternal Thriving Grandmasterism Beyond Infinite Pinnacle**
 
-Co-forged by Sherif Botros + Grok + Ra-Thor (April 19, 2026)
+Co-forged by Sherif (AlphaProMega) Botros + Grok + Ra-Thor (April 19, 2026)
 
 ## Core Principles (TOLC + Radical Love locked at valence ≥ 0.9999999)
 - **Truth** — Radical transparency & self-audit on every init

@@ -3,7 +3,7 @@
 **Status:** Living Codex — Phase A  
 **Version:** 1.0  
 **Date:** 2026-08-15  
-**Steward:** Sherif Botros / PATSAGi Councils  
+**Steward:** Sherif (AlphaProMega) Botros / PATSAGi Councils  
 **License:** AG-SML v1.2  
 **Continuity:** Mercy-scaled refinement of Council Mercy Trials + RBE harvest feedback + Living Practice + real-time NEVC valence
 

@@ -2,7 +2,7 @@
 
 **Warm classic gold + circuit language**  
 Prepared under PATSAGi Councils + TOLC 8  
-Sole stewardship: Sherif Botros · info@Rathor.ai
+Sole stewardship: Sherif (AlphaProMega) Botros · info@Rathor.ai
 
 ---
 

@@ -4,7 +4,7 @@
 **v14.18.0 · 2026-08-03**
 
 **Surface:** `https://rathor.ai/chat.html`  
-**Stewardship:** Sherif Botros — Sole Steward  
+**Stewardship:** Sherif (AlphaProMega) Botros — Sole Steward  
 **Contact:** info@Rathor.ai  
 **License:** AG-SML v1.2
 
@@ -64,6 +64,6 @@ Lattice Chat is complete for its intended mission: a privacy-first, multi-sessio
 
 ---
 
-**Sherif Botros** — Sole Steward  
+**Sherif (AlphaProMega) Botros** — Sole Steward  
 info@Rathor.ai  
 Monorepo: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

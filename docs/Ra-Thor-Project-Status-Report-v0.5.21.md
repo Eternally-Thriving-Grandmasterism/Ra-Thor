@@ -18,7 +18,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main?filename=d
 # Ra-Thor Project Status Report
 **Version:** v0.5.21  
 **Date:** April 30, 2026  
-**Owner:** Sherif Botros / AlphaProMega Real Estate Inc. + Autonomicity Games Inc.
+**Owner:** Sherif (AlphaProMega) Botros / AlphaProMega Real Estate Inc. + Autonomicity Games Inc.
 
 ---
 

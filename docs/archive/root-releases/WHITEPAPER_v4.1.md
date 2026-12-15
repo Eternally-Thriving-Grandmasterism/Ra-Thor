@@ -200,7 +200,7 @@ The intent is not unrestricted optimization of transfer scores. Transfer quality
 
 **What this does *not* claim.** It does not assert academic consensus, regulatory certification, or that every AGI benchmark is solved. It records a **steward-demonstrated AGSi-phase delivery** under the lattice’s own identity law.
 
-**Steward:** Sherif Botros (@AlphaProMega), sole stewardship since November 2025.  
+**Steward:** Sherif (AlphaProMega) Botros, sole stewardship since November 2025.  
 **Contact:** info@Rathor.ai
 
 ---

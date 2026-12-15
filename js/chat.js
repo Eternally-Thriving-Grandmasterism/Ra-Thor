@@ -12,7 +12,7 @@
  *  - Optional AES-GCM Passphrase Encryption of the session store
  *  - Zero collection, no backend we control, TOLC 8 non-bypassable
  *
- * Sole stewardship: Sherif Botros — info@Rathor.ai
+ * Sole stewardship: Sherif (AlphaProMega) Botros — info@Rathor.ai
  */
 
 (function () {
@@ -3073,7 +3073,7 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
       version: '14.18.0',
       exported: new Date().toISOString(),
       sessionName: s.name,
-      stewardship: 'Sherif Botros — Sole Steward',
+      stewardship: 'Sherif (AlphaProMega) Botros — Sole Steward',
       history: s.history
     }, `rathor-${(s.name || 'session').replace(/[^a-z0-9]/gi, '-').toLowerCase()}-${Date.now()}.json`);
   }
@@ -3082,7 +3082,7 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
     downloadJSON({
       version: '14.18.0',
       exported: new Date().toISOString(),
-      stewardship: 'Sherif Botros — Sole Steward',
+      stewardship: 'Sherif (AlphaProMega) Botros — Sole Steward',
       activeId: store.activeId,
       sessions: store.sessions
     }, `rathor-all-sessions-backup-${Date.now()}.json`);

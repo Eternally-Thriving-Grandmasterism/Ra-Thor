@@ -91,6 +91,6 @@ No measured METR numbers. No cert filing. The 31 August 2026 work pack is a draf
 
 Ra-Thor™ is a trademark of Autonomicity Games Inc. Grok is a trademark of xAI. Ra-Thor is independent — not affiliated with, sponsored by, or endorsed by xAI.
 
-© 2026 Sherif Botros — Sole Steward · AG-SML v1.2 · TOLC 8 Mercy-Checked · info@Rathor.ai
+© 2026 Sherif (AlphaProMega) Botros — Sole Steward · AG-SML v1.2 · TOLC 8 Mercy-Checked · info@Rathor.ai
 
 Thunder locked. yoi ⚡

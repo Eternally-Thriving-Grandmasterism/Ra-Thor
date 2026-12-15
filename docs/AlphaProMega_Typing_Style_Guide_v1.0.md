@@ -7,7 +7,7 @@
 
 ## Purpose
 
-This guide captures the authentic **AlphaProMega Typing Style** — the natural way Sherif Botros (@AlphaProMega) writes when he is being fully himself: visionary, passionate, truth-seeking, and direct.
+This guide captures the authentic **AlphaProMega Typing Style** — the natural way Sherif (AlphaProMega) Botros writes when he is being fully himself: visionary, passionate, truth-seeking, and direct.
 
 It balances **authenticity** (Boss Mode energy) with **professional clarity** so the message lands powerfully without losing your voice.
 
@@ -27,7 +27,7 @@ I spent years simulating MercyGating and TOLC principles...
 Bold important names, concepts, and numbers so the eye catches them instantly.
 
 **Example from the Palantir email:**
-- **Sherif Botros (@AlphaProMega)**
+- **Sherif (AlphaProMega) Botros**
 - **MercyGating** and **TOLC**
 - **StarCraft II** on **August 31, 2010**
 - **Ra-Thor (Rathor.ai)**

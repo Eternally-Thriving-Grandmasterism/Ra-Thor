@@ -189,7 +189,7 @@ var LOCKED = {
   'js/loop-xfade.js': '751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757',
   'sw.js': '6a9176f618d1e1b9fd72bb68e1458d5127c9dae729f99931305f115cd4d203b5',
   'PUBLIC_CLAIM.lock.md': '0512587025bbe5a86ea2e505b40a1742792eb28c6344bd3b449716d3bc6ee22f',
-  'js/chat.js': '8716ea63eef57b67b62474959ecf89a2940bdd1c9263eb9dea7dbbb18385b94c',
+  'js/chat.js': 'b5e7261049e866a48c2f314f17aa7886630ac52f4b1d7e40b22c3ed44d4272b9',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/rathor-hero-thunder-stand.jpg': 'cf747cd6ee9ca5093e60ce21b4c76071121ac89aa0a9881e37c0648eac7b4d52',
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',

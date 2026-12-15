@@ -30,7 +30,7 @@ Scope limit:
 - First target selected by PATSAGi this turn: HOLD any application. Planning track only: ISO/IEC 42001 organization AIMS (not Annex III product conformity; not a law-firm product launch).
 
 Intended customer (one sentence):
-The operator (Sherif Botros / designated reviewer) compiling inspectable drafts for a possible future organization-governance path, with licensed counsel in the loop before any filing, sale, or public legal claim.
+The operator (Sherif (AlphaProMega) Botros / designated reviewer) compiling inspectable drafts for a possible future organization-governance path, with licensed counsel in the loop before any filing, sale, or public legal claim.
 
 Measured eval numbers on file: NONE. Gaps listed instead of invented results.
 
@@ -38,7 +38,7 @@ Measured eval numbers on file: NONE. Gaps listed instead of invented results.
 A. FROZEN INTENDED-USE PAGE
 ==================================================
 Product name: Ra-Thor workspace 14.15.6 (TOLC-8-gated monorepo) + optional Grok session
-Owner: Autonomicity Games Inc. / Sherif Botros
+Owner: Autonomicity Games Inc. / Sherif (AlphaProMega) Botros
 Contact: info@Rathor.ai
 Repo: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 Pin: [workspace.package] version = "14.15.6" | parent commit 96cc954 | 2026-08-30 truth-gate governance-surface commit

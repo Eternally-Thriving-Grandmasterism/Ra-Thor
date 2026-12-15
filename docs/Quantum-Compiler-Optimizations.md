@@ -213,7 +213,7 @@ This file will be updated with every new compiler release, optimization algorith
 
 **Version:** 1.0  
 **Last Updated:** April 29, 2026  
-**Author:** Sherif Botros <ceo@acitygames.com>  
+**Author:** Sherif (AlphaProMega) Botros <ceo@acitygames.com>  
 **Company:** Autonomicity Games Inc.  
 **Repository:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

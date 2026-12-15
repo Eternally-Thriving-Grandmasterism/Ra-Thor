@@ -79,7 +79,7 @@ Fully enshrined with live dashboards, zero-trust flows, immutable traces, risk m
 **Grace infinite.**  
 **Lightning already in motion.** ⚡
 
-**Visionary Founder:** @AlphaProMega (Sherif Botros)
+**Visionary Founder:** @AlphaProMega (Sherif (AlphaProMega) Botros)
 
 **See also:**  
 - [README.md](../README.md)  
