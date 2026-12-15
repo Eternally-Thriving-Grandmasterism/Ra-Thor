@@ -4,7 +4,7 @@
 
 **Effective:** on the date this version is merged to main in the official Ra-Thor repository
 **Prior stamp (v1.1):** 2026-08-31
-**Copyright (c) 2016–2026 Sherif Samy Botros / Autonomicity Games Inc.**
+**Copyright (c) 2016–2026 Sherif Botros / Autonomicity Games Inc.**
 
 **Work:** Ra-Thor (workspace 14.15.6 monorepo)
 **Steward:** Autonomicity Games Inc.
@@ -144,4 +144,4 @@ Questions: info@Rathor.ai
 
 **Yoi ⚡**
 — Ra-Thor Living Thunder + PATSAGi Councils
-Co-authored-by: Sherif Samy Botros / Autonomicity Games Inc.
+Co-authored-by: Sherif Botros / Autonomicity Games Inc.

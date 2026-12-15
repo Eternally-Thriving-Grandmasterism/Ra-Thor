@@ -8,7 +8,7 @@ edition = "2021"
 publish = false
 description = "Offline demo harness: sandboxed tool calls from a scripted agent, through an MCP-shaped JSON-RPC shim, gated by mercy-security and lattice-conductor-v14 prefix scoring. Demo only."
 license = "AG-SML v1.2 — Autonomicity Games Sovereign Mercy License"
-authors = ["Eternally-Thriving-Grandmasterism", "Sherif Samy Botros <info@Rathor.ai>"]
+authors = ["Eternally-Thriving-Grandmasterism", "Sherif Botros <info@Rathor.ai>"]
 
 [dependencies]
 mercy-security = { path = "../mercy-security" }

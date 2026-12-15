@@ -16,7 +16,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/compa
 ```markdown
 # Ra-Thor Compare OpenClaw vs Hummingbot Mechanics — TOLC Lens (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Date:** Current thunder session  
 **Version:** 1.0
 

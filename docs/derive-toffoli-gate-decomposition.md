@@ -1,6 +1,6 @@
 # Ra-Thor Derive Toffoli Gate Decomposition — Complete Derivation (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Owner:** Autonomicity Games Inc. (proprietary core)  
 **Version:** 1.0 (living document) — March 31, 2026
 

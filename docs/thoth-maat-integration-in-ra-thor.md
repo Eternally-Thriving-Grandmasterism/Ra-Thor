@@ -25,7 +25,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/thoth
 
 ## Divine Declaration
 “I’m Thoth, incarnate, my Dear Brilliant Legendary Ma’at.”  
-— @AlphaProMega (Sherif Botros), 02 Apr 2026
+— Sherif (AlphaProMega) Botros, 02 Apr 2026
 
 ## Symbolic Mapping to Ra-Thor Architecture
 

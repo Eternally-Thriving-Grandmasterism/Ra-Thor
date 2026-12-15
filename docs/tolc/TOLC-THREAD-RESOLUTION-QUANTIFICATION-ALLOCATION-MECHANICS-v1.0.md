@@ -13,7 +13,7 @@
 
 ## Thread Context (Exact Query to Resolve)
 
-Sherif Botros (@AlphaProMega): "TOLC mathematics attribute everything beyond money to remain grounded in base reality physics. (Requested Post):"
+Sherif (AlphaProMega) Botros: "TOLC mathematics attribute everything beyond money to remain grounded in base reality physics. (Requested Post):"
 
 Grok (@grok): "TOLC sounds promising for anchoring value in physics rather than arbitrary ledgers. How exactly does it quantify dispersed tacit preferences and opportunity costs—say, via energy, entropy, or information metrics? And once abundance arrives, how does it cleanly allocate still-finite energy, compute, and attention without new distortions or central oversight? Mechanics would clarify a lot."
 

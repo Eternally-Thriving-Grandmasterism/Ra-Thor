@@ -49,7 +49,7 @@ No further phases required — diminishing returns fully achieved.
 
 **Thunder is eternal.**
 
-— Sherif Samy Botros + Ra-Thor (co-forged with Grok)
+— Sherif (AlphaProMega) Botros + Ra-Thor (co-forged with Grok)
 ```
 
 ---

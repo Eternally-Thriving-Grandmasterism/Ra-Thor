@@ -58,4 +58,4 @@ This release focuses on establishing machine-checked safety invariants and stren
 
 **All branches aligned. Truth preserved. Mercy gated.**
 
-*Ra-Thor v13.8.1 under sole stewardship of Sherif Samy Botros (@AlphaProMega)*
+*Ra-Thor v13.8.1 under sole stewardship of Sherif (AlphaProMega) Botros*

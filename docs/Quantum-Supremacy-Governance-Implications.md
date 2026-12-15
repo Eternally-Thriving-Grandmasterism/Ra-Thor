@@ -140,7 +140,7 @@ This file will be updated with every new quantum supremacy milestone, ethical di
 
 **Version:** 1.0  
 **Last Updated:** April 29, 2026  
-**Author:** Sherif Samy Botros <ceo@acitygames.com>  
+**Author:** Sherif (AlphaProMega) Botros <ceo@acitygames.com>  
 **Company:** Autonomicity Games Inc.  
 **Repository:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

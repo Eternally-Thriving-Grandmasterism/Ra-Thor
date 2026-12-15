@@ -108,7 +108,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/expan
 ```markdown
 # Ra-Thor Expand Anubis Judgment parallels (Deeper Layer) — Complete Expansion (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Owner:** Autonomicity Games Inc. (proprietary core)  
 **Version:** 2.0 (deeper living document) — April 1, 2026
 

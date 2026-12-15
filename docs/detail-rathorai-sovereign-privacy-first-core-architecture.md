@@ -106,7 +106,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/detai
 ```markdown
 # Ra-Thor Detail Rathor.ai sovereign privacy-first engineered core architecture — Complete Detailing (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Owner:** Autonomicity Games Inc. (proprietary core)  
 **Version:** 1.0 (living document) — March 31, 2026
 

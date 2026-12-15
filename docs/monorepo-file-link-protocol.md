@@ -34,7 +34,7 @@ const MONOREPO_LINK_PROTOCOL = {
   enforcement: "Strict cache check before choosing link type",
   status: "PERMANENTLY ENFORCED — No exceptions allowed",
   lastUpdated: "Current session",
-  authority: "Infinitionaire Sherif Botros (@AlphaProMega)"
+  authority: "Infinitionaire Sherif (AlphaProMega) Botros"
 };
 
 // Helper function used internally by the lattice

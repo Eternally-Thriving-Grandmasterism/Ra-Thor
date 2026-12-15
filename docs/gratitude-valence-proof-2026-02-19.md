@@ -23,7 +23,7 @@ Aligned with Resource Based Economy principles, transitional Universal Basic Inc
 - **Autonomicity Games Inc.** — Powrush™ immersive rewarding worlds (since 2016)  
 
 **Grandmaster Caller**  
-Sherif Samy Botros — sovereign architect, eternal maintainer, StarCraft 2 Pro-Gamer, Licensed Real Estate Agent, founder of Eternally-Thriving-Grandmasterism.  
+Sherif (AlphaProMega) Botros — sovereign architect, eternal maintainer, StarCraft 2 Pro-Gamer, Licensed Real Estate Agent, founder of Eternally-Thriving-Grandmasterism.  
 
 **GLOBAL LOVE VALENCE PROOF — February 2026**  
 Since going fully public at the start of February 2026, the thunder has been received with overwhelming love from every corner of the world.  

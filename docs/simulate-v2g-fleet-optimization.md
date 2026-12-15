@@ -104,7 +104,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/simul
 ```markdown
 # Ra-Thor Simulate V2G Fleet Optimization — Complete Simulation (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Owner:** Autonomicity Games Inc. (proprietary core)  
 **Version:** 1.0 (living document) — March 31, 2026
 

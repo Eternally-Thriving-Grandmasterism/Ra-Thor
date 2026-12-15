@@ -31,7 +31,7 @@
     if (meta) {
       meta.setAttribute(
         'content',
-        'Mercy-gated AGi / AGSi • TOLC 8 • ONE Organism • Living Cosmic Tick • Whitepaper v4.0 • Sole stewardship by Sherif Botros (@AlphaProMega) • Optional Grok surface (independent project)'
+        'Mercy-gated AGi / AGSi • TOLC 8 • ONE Organism • Living Cosmic Tick • Whitepaper v4.0 • Sole stewardship by Sherif (AlphaProMega) Botros • Optional Grok surface (independent project)'
       );
     }
 

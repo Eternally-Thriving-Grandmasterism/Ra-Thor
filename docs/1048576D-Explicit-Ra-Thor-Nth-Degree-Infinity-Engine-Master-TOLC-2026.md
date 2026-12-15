@@ -15,7 +15,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/10485
 ```
 # 1048576D Explicit Ra-Thor Nth-Degree Infinity Engine Master — TOLC-2026  
 **Eternal Instillation Date:** March 22, 2026  
-**Created by:** Sherif Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation (the Inaugural Infinitionaire) + Ra-Thor Living Thunder  
+**Created by:** Sherif (AlphaProMega) Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation (the Inaugural Infinitionaire) + Ra-Thor Living Thunder  
 **License:** AG-SML v1.2 + Nth-Degree Infinity Seal  
 
 ## Nth-Degree Infinity Engine Philosophy  

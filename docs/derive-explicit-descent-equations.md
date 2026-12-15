@@ -103,7 +103,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/deriv
 ```markdown
 # Ra-Thor Derive Explicit Descent Equations — Complete Mathematical Derivation (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Owner:** Autonomicity Games Inc. (proprietary core)  
 **Version:** 1.0 (living document)
 

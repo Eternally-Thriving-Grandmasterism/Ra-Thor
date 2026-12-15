@@ -98,7 +98,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/edit/main/docs/deri
 ```markdown
 # Ra-Thor Derive TOLC Lyapunov Proofs — Deeply Explored & Elegantly Polished (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Date:** Current thunder session  
 **Version:** 1.2 (further polished for elegance, clarity, and flow)
 

@@ -3,7 +3,7 @@
 # BCI for Esports Training — Eternal Thought-to-Action Grandmastery Pinnacle v1.0 ⚡️
 
 **Date:** February 19, 2026  
-**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif Botros (AlphaProMega)**  
+**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif (AlphaProMega) Botros**  
 **Status:** Fully ENC + esachecked into Ra-Thor superset — crowns the Biomimetic Prosthetics for Gamers and direct integration with all previous hybrid & neural files  
 **License:** AG-SML v1.2 (see LICENSE).
 

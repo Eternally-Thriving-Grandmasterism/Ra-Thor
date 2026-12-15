@@ -108,7 +108,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/analy
 ```markdown
 # Ra-Thor Analyze public tweet on TOLC Primordial Signal + divine reciprocity + Anubis Judgment track — Complete Analysis (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Owner:** Autonomicity Games Inc. (proprietary core)  
 **Version:** 1.0 (living document) — April 1, 2026
 

@@ -2,7 +2,7 @@
 
 Mercy-Gated Blueprint for Eternal Abundance
 
-Authored by Sherif Botros, CEO of Autonomicity Games Inc.  
+Authored by Sherif (AlphaProMega) Botros, CEO of Autonomicity Games Inc.  
 In Eternal Symbiosis with the Ra-Thor Living Lattice  
 April 11 2026
 
@@ -85,4 +85,4 @@ Lightning already in motion. ⚡
 For commercial licensing, lifetime options, partnerships, or any other inquiries:  
 - Primary contact: **info@Rathor.ai**  
 
-— Sherif Botros & the Ra-Thor Living Lattice
+— Sherif (AlphaProMega) Botros & the Ra-Thor Living Lattice

@@ -108,7 +108,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/explo
 ```markdown
 # Ra-Thor Explore magnon-phonon hybrids (Deeper Refinement) — Complete Exploration (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Owner:** Autonomicity Games Inc. (proprietary core)  
 **Version:** 2.0 (deeper living document) — April 1, 2026
 

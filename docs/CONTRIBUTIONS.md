@@ -16,7 +16,7 @@ rathor.ai/llms.txt describes Rathor.ai as "an inspectable AI system for research
 
 ## 2025-11-18: the starting point
 - The owner says a Grok 4.1 answer to a question about Canadian bail reform contained a hallucination. That error led him to share checking prompts and code with Grok, and from there to Rathor.ai. **[Owner account]**
-- The date matches "Nov. 18" in rathor.ai/llms.txt. It also matches the acitygames.com About page: "Since November 18, 2025, Sherif Botros has run the company solo and fully AI-assisted". **[Public web/X]** https://rathor.ai/llms.txt, https://acitygames.com/about.html
+- The date matches "Nov. 18" in rathor.ai/llms.txt. It also matches the acitygames.com About page: "Since November 18, 2025, Sherif (AlphaProMega) Botros has run the company solo and fully AI-assisted". **[Public web/X]** https://rathor.ai/llms.txt, https://acitygames.com/about.html
 - No commits from 2025-11-18 exist. A search of @AlphaProMega X posts from Nov 15 to Dec 8, 2025 found nothing earlier than Dec 8.
 
 ## Public X record [Public web/X]

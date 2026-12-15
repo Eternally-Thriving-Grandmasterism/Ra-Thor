@@ -4,7 +4,7 @@ version = "0.2.0"
 edition = "2021"
 description = "String-formatting bridge. reason prefixes a query and concatenates Atomspace, MeTTa, and PLN format strings. Not a MeTTa interpreter or a PLN solver."
 license = "AG-SML v1.2 — Autonomicity Games Sovereign Mercy License"
-authors = ["Sherif Samy Botros <info@Rathor.ai> (@AlphaProMega)", "13+ PATSAGi Councils (Rathor.ai Lattice)"]
+authors = ["Sherif Botros <info@Rathor.ai> (@AlphaProMega)", "13+ PATSAGi Councils (Rathor.ai Lattice)"]
 
 # Standalone workspace, same pattern as crates/fenca, crates/council,
 # crates/powrush, and crates/sovereign-shard-genesis.

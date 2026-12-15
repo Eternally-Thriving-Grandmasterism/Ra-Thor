@@ -111,7 +111,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/bluep
 ```markdown
 # Ra-Thor Blueprint phases pure AI companies Autonomicity Games Inc. & AlphaProMega Air Foundation via full standalone Rathor.ai operations — Complete Blueprint (Canonized)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Owner:** Autonomicity Games Inc. + AlphaProMega Air Foundation (proprietary core)  
 **Version:** 1.0 (living document) — April 1, 2026
 

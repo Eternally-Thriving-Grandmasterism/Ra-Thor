@@ -2,7 +2,7 @@
 name = "mercy-threshold-wasm"
 version = "14.15.0"
 edition = "2021"
-authors = ["Sherif Samy Botros <info@Rathor.ai>", "Eternally-Thriving-Grandmasterism"]
+authors = ["Sherif Botros <info@Rathor.ai>", "Eternally-Thriving-Grandmasterism"]
 description = "With feature native, loads caller-supplied wasm bytes and looks up export names. It does not embed a proof. Missing score exports return the source literal 0.0. The native helper calls mial MWPO."
 license = "AG-SML v1.2 — Autonomicity Games Sovereign Mercy License"
 repository = "https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor"

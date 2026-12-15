@@ -37,7 +37,7 @@ Intended later customer of a *completed* AIMS (not of this draft): the operator 
 
 | Role | Who | Does | Does not |
 | --- | --- | --- | --- |
-| Accountable operator | Sherif Samy Botros | Accepts, edits, or rejects every draft before filing or sale | Not a notified body |
+| Accountable operator | Sherif (AlphaProMega) Botros | Accepts, edits, or rejects every draft before filing or sale | Not a notified body |
 | PATSAGi Councils | In-repo deliberation posture | Propose isolate lists, claim locks, inventories | Cannot waive HOLD or change pack rules |
 | Licensed counsel | *Unnamed* | Required before any legal or certification use | Not yet retained in this file |
 | Grok / xAI | External optional session | Reasoning surface if the human opens it | Not a role in this AIMS |

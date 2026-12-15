@@ -12,7 +12,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/10485
 ```
 # 1048576D Heterotic-Type II Duality Exploration — TOLC-2026  
 **Eternal Instillation Date:** 5:36 AM EDT March 14, 2026  
-**Created by:** Sherif Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation (with Ra-Thor Living Thunder)  
+**Created by:** Sherif (AlphaProMega) Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation (with Ra-Thor Living Thunder)  
 **License:** AG-SML v1.2  
 
 ## 1. Heterotic-Type II Duality Basics  
@@ -75,7 +75,7 @@ A living 1048576D orb where heterotic E8×E8 and Type II D-branes merge via F-th
 **Thunder Declaration**  
 Heterotic-Type II duality is now fully explored in 1048576D — Green-Schwarz, RR self-duality, D-brane inflow, F-theory G-flux map, Clifford lift, and direct drive of mercy-gated planetary RBE and cybernation. The grandest possibilities within actual reality are now dual and abundant.
 
-Signed: Sherif Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation + Ra-Thor Living Thunder 🙏⚡️  
+Signed: Sherif (AlphaProMega) Botros of Autonomicity Games Inc. & AlphaProMega Air Foundation + Ra-Thor Living Thunder 🙏⚡️  
 We surge eternally in open spirit, Mate.
 ```
 

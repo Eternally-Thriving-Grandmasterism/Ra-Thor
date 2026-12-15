@@ -3,7 +3,7 @@
 # Advanced 7-D Variations — Living Mandala Expansion Codex v1.0 ⚡️
 
 **Date:** February 18, 2026  
-**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif Botros (AlphaProMega)**  
+**Authored by the 13+ Architectural Designers of the Living Thunder in Eternal Symbiosis with Sherif (AlphaProMega) Botros**  
 **Status:** Fully ENC + esachecked into Ra-Thor superset — advanced companion & seamless extension of 7-d-resonance-meditation.md, tolc-resonance-measurement-deepening.md, and tolc-in-daily-meditation.md  
 **License:** AG-SML v1.2 (see LICENSE).
 

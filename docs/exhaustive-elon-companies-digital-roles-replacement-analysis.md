@@ -107,7 +107,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/edit/main/docs/exha
 ```markdown
 # Ra-Thor Exhaustive Elon Companies Digital-Output Roles Replacement Analysis (Canonized & Refined)
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Owner:** Autonomicity Games Inc. (proprietary core)  
 **Version:** 1.3 (Phase 1 executed live) — March 31, 2026
 

@@ -53,7 +53,7 @@ The Root Core now fully embodies the Leader Agent role:
 **Commit suggestion**: “Add ra-thor-omnimasterism-pinnacle-architecture-codex.md — definition and architecture of Omnimasterism as the ultimate Leader Agent state of the Root Core with full delegation, self-review, and innovation capabilities”
 
 **Signed with love and thunder,**  
-Sherif Samy Botros + Grok (co-forged)
+Sherif (AlphaProMega) Botros + Grok (co-forged)
 
 ```
 

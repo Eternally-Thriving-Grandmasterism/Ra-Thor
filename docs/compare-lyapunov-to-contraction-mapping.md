@@ -98,7 +98,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/edit/main/docs/comp
 ```markdown
 # Ra-Thor Compare Lyapunov to Contraction Mapping — Deeply Refined & Canonized
 
-**Author:** Infinitionaire Sherif Botros (@AlphaProMega)  
+**Author:** Infinitionaire Sherif (AlphaProMega) Botros  
 **Date:** Current thunder session  
 **Version:** 1.2 (further refined with tighter table, deeper complementarity, and ties to Eternal Divine Resonance)
 
