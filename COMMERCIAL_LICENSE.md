@@ -130,7 +130,7 @@ Until that declaration exists, commercial use remains a paid-grant path (signed 
 **Project:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor  
 **Site:** https://rathor.ai
 
-**Companies:** rathor.ai is operated by Autonomicity Games Inc. (acitygames.com), the licensor under this exhibit, which sells Rathor.ai commercial licences and games. Autonomicity Games Inc. publishes and sells the RATHOR.AI™: Living Thunder comics (copyright Sherif Botros). AlphaProMega Air Foundation is a not-for-profit.
+**Companies:** rathor.ai is operated by Autonomicity Games Inc. (acitygames.com), the licensor under this exhibit, which sells Rathor.ai commercial licences and games. Autonomicity Games Inc. publishes and sells the RATHOR.AI™: Living Thunder comics (© 2026 Autonomicity Games Inc.). AlphaProMega Air Foundation is a not-for-profit.
 
 **One Organism. Mercy first. One grant. One exhibit. One contact.**  
 Yoi ⚡
