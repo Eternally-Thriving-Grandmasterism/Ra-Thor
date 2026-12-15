@@ -1,5 +1,5 @@
 /// AG-SML v1.2 — Autonomicity Games Sovereign Mercy License
-/// Copyright (c) 2016–2026 Sherif Samy Botros / Autonomicity Games Inc.
+/// Copyright (c) 2016–2026 Sherif Botros / Autonomicity Games Inc.
 ///
 /// This file is part of the Ra-Thor monorepo.
 /// Licensed under AG-SML v1.2 (see LICENSE)

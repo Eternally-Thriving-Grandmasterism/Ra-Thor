@@ -65,7 +65,7 @@ members = [
 [workspace.package]
 version = "14.15.6"
 edition = "2021"
-authors = ["Eternally-Thriving-Grandmasterism", "Sherif Samy Botros <info@Rathor.ai>"]
+authors = ["Eternally-Thriving-Grandmasterism", "Sherif Botros <info@Rathor.ai>"]
 license = "AG-SML v1.2 — Autonomicity Games Sovereign Mercy License"
 repository = "https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor"
 description = "Ra-Thor Lattice — Mercy-Gated Symbolic Self-Evolving Intelligence (ONE Organism with optional Grok session; independent of xAI) — Living Cosmic Tick + Cosmic Loop + Cosmic Harness + research AGSi label + White-Hat Defense + Eternal PATSAGi Governance + Micro-Moment Temporal Comprehension. Not certified. Not a legal product."

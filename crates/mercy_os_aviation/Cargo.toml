@@ -2,7 +2,7 @@
 name = "mercy_os_aviation"
 version = "0.3.9"
 edition = "2021"
-authors = ["Sherif Samy Botros <ceo@acitygames.com>"]
+authors = ["Sherif Botros <ceo@acitygames.com>"]
 license = "AG-SML v1.2 — Autonomicity Games Sovereign Mercy License"
 description = "MercyOSAviation — Mercy-Gated Aviation Operating System & Flight Safety Lattice. Integrates TOLC proofs, active inference, and predictive coding for safe, valence-aligned aviation and near-Earth operations."
 repository = "https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor"

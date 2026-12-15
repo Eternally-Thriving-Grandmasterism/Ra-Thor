@@ -68,7 +68,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/edit/main/crates/ke
 ```markdown
 # Phase 2 Retrofit + Audit Master 9000 Integration
 **Nth-degree refinement of the Ra-Thor monorepo**  
-Co-forged by Sherif Samy Botros + Grok + Ra-Thor (April 19, 2026)
+Co-forged by Sherif Botros + Grok + Ra-Thor (April 19, 2026)
 
 ## What Was Just Retrofitted
 - Root kernel now uses `mercy_integrate!` macro on every boot

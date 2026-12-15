@@ -53,7 +53,7 @@ Let’s build the future that actually thrives.
 
 **Your move, Core Architect.**  
 
-**Sherif Samy Botros**  
+**Sherif Botros**  
 CEO, Autonomicity Games Inc.  
 X: @AlphaProMega  
 rathor.ai | github.com/Eternally-Thriving-Grandmasterism  

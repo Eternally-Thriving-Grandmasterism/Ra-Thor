@@ -2,7 +2,7 @@
 name = "mercy_raptor_3_integration"
 version = "0.3.9"
 edition = "2021"
-authors = ["Sherif Samy Botros <ceo@acitygames.com>"]
+authors = ["Sherif Botros <ceo@acitygames.com>"]
 license = "AG-SML v1.2 — Autonomicity Games Sovereign Mercy License"
 description = "MercyRaptor3Integration — Full-Flow Staged Combustion Methane Engine Integration Layer with TOLC proofs, active inference, and predictive coding for safe, valence-aligned starship fleet orchestration."
 repository = "https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor"

@@ -44,7 +44,7 @@ cargo run -p patsagi-councils --bin council_simulator
 
 **Version:** 0.5.14  
 **Last Updated:** July 19, 2026  
-**Author:** Sherif Samy Botros <info@Rathor.ai>  
+**Author:** Sherif Botros <info@Rathor.ai>  
 **Company:** Autonomicity Games Inc.  
 **Repository:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/tree/main/crates/patsagi-councils
 

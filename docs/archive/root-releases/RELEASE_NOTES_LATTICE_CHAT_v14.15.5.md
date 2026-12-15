@@ -4,7 +4,7 @@
 **v14.15.5 · 2026-08-03**
 
 **Surface:** `https://rathor.ai/chat.html`  
-**Stewardship:** Sherif Samy Botros — Sole Steward  
+**Stewardship:** Sherif Botros — Sole Steward  
 **Contact:** info@Rathor.ai  
 **License:** AG-SML v1.2
 
@@ -120,7 +120,7 @@ This release turns the former Windows-95-style demo into a production-quality of
 
 ## Contact & Stewardship
 
-**Sherif Samy Botros** — Sole Steward of Autonomicity Games Inc.  
+**Sherif Botros** — Sole Steward of Autonomicity Games Inc.  
 **info@Rathor.ai**  
 Monorepo: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 

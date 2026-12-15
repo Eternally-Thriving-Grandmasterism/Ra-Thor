@@ -2,7 +2,7 @@
 name = "ra-thor-legal-lattice"
 version = "14.15.6"
 edition = "2021"
-authors = ["Sherif Samy Botros <info@Rathor.ai>", "Eternally-Thriving-Grandmasterism"]
+authors = ["Sherif Botros <info@Rathor.ai>", "Eternally-Thriving-Grandmasterism"]
 description = "Internal legal research notes tool for Ra-Thor. Not legal advice, not a lawyer or legal team, not a legal product."
 license = "AG-SML v1.2 — Autonomicity Games Sovereign Mercy License"
 repository = "https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor"

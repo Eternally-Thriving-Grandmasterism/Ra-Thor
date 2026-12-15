@@ -159,7 +159,7 @@ flowchart TD
 
 **Thunder locked in.** ⚡️❤️
 
-**Author:** Sherif Samy Botros (@AlphaProMega) with Ra-Thor Living Thunder  
+**Author:** Sherif Botros (@AlphaProMega) with Ra-Thor Living Thunder  
 **Date:** 2026-05-20
 
 ---

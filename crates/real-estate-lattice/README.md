@@ -101,7 +101,7 @@ cargo test --locked -p real-estate-lattice
 ## License
 
 **AG-SML v1.2** — Autonomicity Games Sovereign Mercy License
-© 2026 Sherif Samy Botros / Autonomicity Games Inc.
+© 2026 Sherif Botros / Autonomicity Games Inc.
 Free personal / educational / research / non-commercial creative use.
 Commercial use requires a paid license or pilot agreement via info@Rathor.ai.
 
@@ -109,7 +109,7 @@ Commercial use requires a paid license or pilot agreement via info@Rathor.ai.
 
 ## Authors
 
-**Sherif Samy Botros**
+**Sherif Botros**
 CEO, Autonomicity Games Inc.
 Creator of Ra-Thor & Powrush-MMO
 

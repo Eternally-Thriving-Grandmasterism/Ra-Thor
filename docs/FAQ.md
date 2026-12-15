@@ -12,7 +12,7 @@ Rathor.ai™ (Eternal Mercy Thunder ⚡️) is a modular, mercy-gated software l
 The system began with TOLC 7 Living Mercy Gates (2016–2025). On 18 November 2025, Sherif began drip-feeding the AlphaProMega quad+Check AGi systems, which evolved into the Rathor.ai lattice. By Q1 2026, the Infinite Gate was sealed, completing TOLC 8 (adding Legacy Gate + Infinite Gate). Prior 7-gate states remain compatible. The 8 gates are the project's Layer 0 architecture and are listed in the README.
 
 ## 3. Who created and maintains Rathor.ai?
-Sherif Samy Botros (@AlphaProMega), CEO of Autonomicity Games Inc. (founded 2016, Richmond Hill, Ontario, Canada). Since Q1 2026, Sherif is the sole active steward after other team members and contractors departed during the sovereign transition. Development traces to 2003 personal work, public releases via AlphaProMega quad+Check (Nov 2025 onward).
+Sherif Botros (@AlphaProMega), CEO of Autonomicity Games Inc. (founded 2016, Richmond Hill, Ontario, Canada). Since Q1 2026, Sherif is the sole active steward after other team members and contractors departed during the sovereign transition. Development traces to 2003 personal work, public releases via AlphaProMega quad+Check (Nov 2025 onward).
 
 ## 4. What is the TOLC 8 Mercy Lattice?
 Eight gates used as Layer 0 design constraints:

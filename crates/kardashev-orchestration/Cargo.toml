@@ -4,7 +4,7 @@ version = "14.15.0"
 edition = "2021"
 description = "Ra-Thor Kardashev Orchestration Council — S-curve, bottlenecks, PATSAGi sub-nodes, swarm directives (Living Cosmic Tick + ONE Organism 14.15)"
 license = "AG-SML v1.2 — Autonomicity Games Sovereign Mercy License"
-authors = ["Eternally-Thriving-Grandmasterism", "Sherif Samy Botros <info@Rathor.ai>"]
+authors = ["Eternally-Thriving-Grandmasterism", "Sherif Botros <info@Rathor.ai>"]
 
 [dependencies]
 reality-thriving-transfer = { path = "../reality-thriving-transfer", version = "14.15.0" }

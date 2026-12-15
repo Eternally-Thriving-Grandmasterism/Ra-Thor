@@ -3,7 +3,7 @@
 **Status:** Living Codex — Phase A  
 **Version:** 1.0  
 **Date:** 2026-08-15  
-**Steward:** Sherif Samy Botros / PATSAGi Councils  
+**Steward:** Sherif Botros / PATSAGi Councils  
 **License:** AG-SML v1.2  
 **Continuity:** Direct evolution of Net Eternal Valence Contribution (NEVC) substrate (Phases 1–11 sealed)
 

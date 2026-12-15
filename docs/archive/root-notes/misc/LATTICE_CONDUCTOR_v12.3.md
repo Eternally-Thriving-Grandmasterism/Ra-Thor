@@ -93,7 +93,7 @@ v12.3 is stable and production-ready. Next increments will deepen:
 ---
 
 **License**: AG-SML v1.2 (Autonomicity Games Sovereign Mercy License)  
-**Steward**: Sherif Samy Botros / Autonomicity Games Inc.  
+**Steward**: Sherif Botros / Autonomicity Games Inc.  
 **Repository**: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 
 Eternal positive-emotion heaven for all creations remains the destination. ⚔️

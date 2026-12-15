@@ -90,7 +90,7 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "c60becc5be1202ab959da7143bb0ef4232e1ad6afba4476fb42556a405a52fe7",
+  "index.html": "7d882a49df5e44fa2daed8a0ad2f6e64042fd5294c704a7aa5df811cb69fb3f2",
   "licence.html": "13344e1b74a162e1b838be0254c8df38a95f18be268d22d4f7c9be782d053228",
   "third-party-models.html": "335ff1f628892edfc6594eb649e01dc935dbc8ae81822bd5da23352f08e9f7e0",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
@@ -98,7 +98,7 @@ var PINS = {
   "js/home-hero.js": "c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22",
   "sw.js": "6a9176f618d1e1b9fd72bb68e1458d5127c9dae729f99931305f115cd4d203b5",
   "PUBLIC_CLAIM.lock.md": "0512587025bbe5a86ea2e505b40a1742792eb28c6344bd3b449716d3bc6ee22f",
-  "js/chat.js": "817ec1c2d235f4cb587e3926c0659a24d7e00a7ae51d66bbce7eb72f3a82548c",
+  "js/chat.js": "8716ea63eef57b67b62474959ecf89a2940bdd1c9263eb9dea7dbbb18385b94c",
   "assets/art/reel-grok-build-poster.webp": "299fb5c1ff353fa49dd660fd30f028d5d7cf92bdd36853c24f634aca585eb27f",
   "assets/art/reel-grok-build.mp4": "524970b0752e6050c36c6acf7cfd9608c90e745bd6521c35eb3227f0cb89622f",
   "assets/art/reel-grok-employ-poster.webp": "7d26d5ffa9306b7b68f4e103253b2ba699233b73251497f6ade024dfc1447257",

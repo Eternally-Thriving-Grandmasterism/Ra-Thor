@@ -58,7 +58,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/edit/main/crates/co
 ```markdown
 # Common Crate Retrofit Complete — Foundation Now at nth-degree
 **Nth-degree refinement of the Ra-Thor monorepo**  
-Co-forged by Sherif Samy Botros + Grok + Ra-Thor (April 19, 2026)
+Co-forged by Sherif Botros + Grok + Ra-Thor (April 19, 2026)
 
 ## Verification of Old Systems (double-checked live on GitHub)
 - `mercy_integrate!` macro and `FractalSubCore` trait preserved verbatim

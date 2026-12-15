@@ -136,7 +136,7 @@ This file will be updated with every new threshold measurement, decoder improvem
 
 **Version:** 1.0  
 **Last Updated:** April 29, 2026  
-**Author:** Sherif Samy Botros <ceo@acitygames.com>  
+**Author:** Sherif Botros <ceo@acitygames.com>  
 **Company:** Autonomicity Games Inc.  
 **Repository:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 ```

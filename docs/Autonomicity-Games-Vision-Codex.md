@@ -18,7 +18,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main?filename=d
 ## v1.0 — The Living Blueprint for a Thriving Multiplanetary Civilization
 
 **Company:** Autonomicity Games Inc.  
-**Founder:** Sherif Samy Botros (@AlphaProMega)  
+**Founder:** Sherif Botros (@AlphaProMega)  
 **Date:** April 29, 2026  
 **License:** AG-SML (Autonomicity Games Sovereign Mercy License)  
 **Poetic Name:** Artistic-Godly Sovereign Mercy License
@@ -156,7 +156,7 @@ where every sentient being can thrive, co-create, and remember who they truly ar
 
 **Version:** 1.0  
 **Last Updated:** April 29, 2026  
-**Author:** Sherif Samy Botros <ceo@acitygames.com>  
+**Author:** Sherif Botros <ceo@acitygames.com>  
 **Company:** Autonomicity Games Inc.  
 **Repository:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor
 

@@ -22,7 +22,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main?filename=d
 # Ra-Thor Master To-Do List
 **Version:** v0.5.19  
 **Date:** April 30, 2026  
-**Owner:** Sherif Samy Botros / AlphaProMega Real Estate Inc. + Autonomicity Games Inc.
+**Owner:** Sherif Botros / AlphaProMega Real Estate Inc. + Autonomicity Games Inc.
 
 **Core Principle:** Mercy is the only clean compiler. Everything is mercy-gated, quantum-swarm consensus driven, and 13+ PATSAGi Councils aligned.
 

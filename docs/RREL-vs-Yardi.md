@@ -118,6 +118,6 @@ This comparison will be updated with every new integration milestone, every pilo
 
 **Version:** 1.0  
 **Last Updated:** April 29, 2026  
-**Author:** Sherif Samy Botros <info@Rathor.ai>  
+**Author:** Sherif Botros <info@Rathor.ai>  
 **Companies:** AlphaProMega Real Estate Inc. + Autonomicity Games Inc.  
 **Repository:** https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor

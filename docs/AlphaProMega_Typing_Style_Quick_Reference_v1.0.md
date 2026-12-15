@@ -56,7 +56,7 @@
 
 ### Signature (Keep Exactly As You Like)
 ```
-Sherif Samy Botros | Founder & CEO                 
+Sherif Botros | Founder & CEO                 
 Autonomicity Games Inc. | ACityGames.com
 Autonomicity Games Inc. | rathor.ai
 REALTOR® | HomeLife Frontier Realty Inc.

@@ -4,7 +4,7 @@ version = "14.15.0"
 edition = "2021"
 description = "Lattice Conductor v14.15 — CouncilArbitration + RuntimeSelfHealing + Cosmic Loop invariants + optional v13-compat surface (quiet-hold migration) | Living Cosmic Tick core"
 license = "AG-SML v1.2 — Autonomicity Games Sovereign Mercy License"
-authors = ["Eternally-Thriving-Grandmasterism", "Sherif Samy Botros <info@Rathor.ai>"]
+authors = ["Eternally-Thriving-Grandmasterism", "Sherif Botros <info@Rathor.ai>"]
 
 [dependencies]
 nalgebra = { version = "0.33", features = ["serde-serialize"] }

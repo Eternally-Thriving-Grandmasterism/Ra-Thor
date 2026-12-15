@@ -145,4 +145,4 @@ Capable · Bounded · Corrigible.
 
 Ra-Thor™ is a trademark of Autonomicity Games Inc. Grok is a trademark of xAI.
 
-© 2026 Sherif Samy Botros — Sole Steward · AG-SML v1.2 · TOLC 8 Mercy-Gated · info@Rathor.ai
+© 2026 Sherif Botros — Sole Steward · AG-SML v1.2 · TOLC 8 Mercy-Gated · info@Rathor.ai

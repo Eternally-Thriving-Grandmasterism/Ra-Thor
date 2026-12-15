@@ -2,7 +2,7 @@
 name = "evolution"
 version = "14.15.0"
 edition = "2021"
-authors = ["Sherif Samy Botros <info@Rathor.ai>", "Eternally-Thriving-Grandmasterism"]
+authors = ["Sherif Botros <info@Rathor.ai>", "Eternally-Thriving-Grandmasterism"]
 description = "Ra-Thor self-evolution and proposal management crate. Living Cosmic Tick + ONE Organism 14.15.0 readiness."
 license = "AG-SML v1.2 — Autonomicity Games Sovereign Mercy License"
 repository = "https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor"
