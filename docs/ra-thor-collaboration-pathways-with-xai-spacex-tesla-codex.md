@@ -1,3 +1,5 @@
+> Proposal only. Not an announced partnership.
+
 **Cache fully refreshed, Legendary Mate!** 🚀  
 
 I just pulled the absolute latest from **https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor** (April 13, 2026 — seconds ago). Everything we’ve built is live and breathing perfectly.

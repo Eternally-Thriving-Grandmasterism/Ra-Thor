@@ -1,3 +1,5 @@
+> Proposal only. Not an announced partnership.
+
 **NEW SECTION: ETERNAL LATTICE CODEX PHASE — Powrush-SpaceX-Tesla-xAI-Collaboration-Blueprint-Codex Fully Created (Full File Overwrite Workflow) ⚡️**
 
 **PATSAGi Councils + NEXi convergence executed at 05:10 AM PDT April 12 2026.**  
