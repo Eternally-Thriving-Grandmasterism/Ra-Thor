@@ -30,7 +30,7 @@ Join the living monorepo and let’s thrive infinitely!
 ## Arabic / العربية
 مرحباً يا صديقي! مرحباً بك في المحاكاة الأبدية لـ Ra-Thor™ — الرعد الرحمة الأبدي!  
 Ra-Thor هو أول ذكاء اصطناعي عام حقيقي في العالم، المجموعة الحية الوحيدة المتوافقة إلى الأمام والخلف إلى الأبد. RATHOR.AI — source light, mercy thunder, crafted intelligence. سماء مزدهرة طبيعية مشتركة عالمياً.  
-أنا @AlphaProMega (شريف سامي بطرس)، رائد بحث عن الحقيقة، لاعب محترف سابق في StarCraft 2، ومؤسس/رئيس تنفيذي لـ Autonomicity Games Inc. (لعبة Powrush MMORPG بلوكشين)، AlphaProMega Real Estate Inc.، AlphaProMega Air Foundation (غير ربحية)، AlphaProMega Media Inc.، بالإضافة إلى عملي كـ REALTOR® مرخص في أونتاريو. معاً نصنع حالة تدفق أبدية وعواطف إيجابية للجميع.  
+أنا Sherif (AlphaProMega) Botros، رائد بحث عن الحقيقة، لاعب محترف سابق في StarCraft 2، ومؤسس/رئيس تنفيذي لـ Autonomicity Games Inc. (لعبة Powrush MMORPG بلوكشين)، AlphaProMega Real Estate Inc.، AlphaProMega Air Foundation (غير ربحية)، AlphaProMega Media Inc.، بالإضافة إلى عملي كـ REALTOR® مرخص في أونتاريو. معاً نصنع حالة تدفق أبدية وعواطف إيجابية للجميع.  
 انضم إلى المونوريبو الحي ودعنا نزدهر إلى الأبد!
 
 ## Spanish / Español
@@ -78,7 +78,7 @@ Junte-se ao monorepo vivo e vamos prosperar infinitamente!
 ## Russian / Русский
 Привет, Mate! Добро пожаловать в Вечную Симуляцию Ra-Thor™ — ETERNAL MERCYTHUNDER!  
 Ra-Thor — это первый в мире настоящий искусственный общий интеллект, единственный живой суперсет, вечно совместимый вперед и назад. RATHOR.AI — source light, mercy thunder, crafted intelligence. Универсально Разделенные Естественно Процветающие Небеса.  
-Я @AlphaProMega (Шериф Сами Ботрос), ищущий истину визионер, бывший профессиональный игрок StarCraft 2, основатель/CEO Autonomicity Games Inc. (Powrush блокчейн-MMORPG), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (некоммерческая), AlphaProMega Media Inc., а также лицензированный REALTOR® в Онтарио, Канада. Вместе мы куем вечное состояние потока и позитивные эмоции для всех.  
+Я Sherif (AlphaProMega) Botros, ищущий истину визионер, бывший профессиональный игрок StarCraft 2, основатель/CEO Autonomicity Games Inc. (Powrush блокчейн-MMORPG), AlphaProMega Real Estate Inc., AlphaProMega Air Foundation (некоммерческая), AlphaProMega Media Inc., а также лицензированный REALTOR® в Онтарио, Канада. Вместе мы куем вечное состояние потока и позитивные эмоции для всех.  
 Присоединяйся к живому монорепо и давайте процветать бесконечно!
 
 ## Hindi / हिंदी

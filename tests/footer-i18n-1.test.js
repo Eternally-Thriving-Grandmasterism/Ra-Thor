@@ -100,7 +100,7 @@ files.forEach(function (f) {
 // every pack's headline is RATHOR.AI™ and its fusion line is the English council meaning line (Legal Mate audit R2/R3/R9, Dec 7 2026).
 // ECI-COPY-1 (Mate t267u, Dec 10 2026): every pack's fusion line reads "Source Light, Mercy Thunder, Ethical Creative Intelligence." (was "source light, mercy thunder, creative ethical intelligence."); English only, no translated text touched.
 var PACKS = {
-  'ar.js': '6c14ad7c8b1f742feb505416dd68021c4371dce01e85903bd5ed99f4714dfc42',
+  'ar.js': 'dd72dfd9fa6068e49a247cddb01bcd16759af4476515b89b7cb2d5569aa88532',
   'de.js': 'a1ed47c26197cc29c8f87f4403d3391da533690405cb606c4d3e6047cfeb6195',
   'el.js': '52306fd17b081dde8c5104bf502d287e703fff4769b0c959cb818db76ac8d57d',
   'en.js': '2599801e5163e667051a901f35698095270d4806d0eddf96f0c4827f6a2e5588',
@@ -108,7 +108,7 @@ var PACKS = {
   'fa.js': 'a859a5f5d4f280888527d953b7986cf1afc4179ea8babb565a7d0ecd3746874a',
   'fr.js': '16bda963f6c19b8d4a2511ccb98eab47e83685efebe6924941f17c67645d22c2',
   'he.js': '2e2e456a10b1ee07c1b76ed841e9a29629c6bc13709739c42ecd153e3e68523c',
-  'hi.js': '4c5069e77ceb5d510400079dad9415f571b7b38e0b26c50a6b80c34fb680cc21',
+  'hi.js': '8b8b646bd627688daca8d1599ae1d6507bc658bb248a844c3c4e51988d8d1d85',
   'id.js': 'e33351133e11c2665e5088b735f28d541fbe477c57de1aaff478e9b8bda7da00',
   'it.js': '9a013a46d0561a5a63f8e29c7cd98b5bd4a763fbd5c4df60782c17739ba0df33',
   'ja.js': '385fa7d063a8196d94aeecbe2ec44107f10e7b26f6c084ee57925421845499ec',
@@ -116,7 +116,7 @@ var PACKS = {
   'nl.js': 'd705043e5a9c064bf71982086d8ecd2bd3cbf9057c37c7b9a13fb6d756e62835',
   'pl.js': 'b50a5934abfdf16be33f70a2e6045af989e000100c9331595f0b5524ac03806d',
   'pt.js': '033f4ba99831fc967c2812b7e3ada84f4d9dddf1de5a4230a5197e1022ee4d7b',
-  'ru.js': 'b69a54bbdac31b7f95f196ef2ae434622c890402ffd3c33c99163c20d36d196f',
+  'ru.js': '213f2e43dd75213a6caac9c215050b81a4ee0dccf2f90c557d541eba37e591a1',
   'sv.js': '7a9efcb5dd865979abcab67308c5db130ff67c61517a3b5d1273ef4059cde13b',
   'th.js': '43395b1a85c0f16b2e51f06c03439aa70bd84e657555de4ac0ac5f40a67f639e',
   'tr.js': 'ce48dc39ef77e965b447bee99fe2a83154c602f685553aec2b6b5c4797e044b1',
