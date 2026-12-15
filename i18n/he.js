@@ -92,7 +92,7 @@ window.translations["he"] = {
   "footerWorkspaceTitle": "סביבת עבודה",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · מסוגל · תחום · בר-תיקון",
   "footerFamilyTitle": "מדריך",
-  "footerCopyright": "© 2026 Sherif Botros (נאמן יחיד) של Autonomicity Games Inc. ו-AlphaProMega Air Foundation.<br>כל הזכויות שמורות. TOLC 8 · APTD · סריג בבדיקות הרחמים.",
+  "footerCopyright": "© 2026 Autonomicity Games Inc. כל הזכויות שמורות.<br>TOLC 8 · APTD · סריג בבדיקות הרחמים.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "רישוי, גישה וארכיטקטורה",
   "faqQ1": "האם השימוש ב-Rathor.ai חינם?",

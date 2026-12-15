@@ -92,7 +92,7 @@ window.translations["zh"] = {
   "footerWorkspaceTitle": "工作区",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · 有能力 · 有边界 · 可纠正",
   "footerFamilyTitle": "目录",
-  "footerCopyright": "© 2026 Sherif Botros（单独托管人），Autonomicity Games Inc. 与 AlphaProMega Air Foundation。<br>保留所有权利。TOLC 8 · APTD · 经慈悲检验的晶格。",
+  "footerCopyright": "© 2026 Autonomicity Games Inc. 保留所有权利。<br>TOLC 8 · APTD · 经慈悲检验的晶格。",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "许可、访问与架构",
   "faqQ1": "Rathor.ai 可以免费使用吗？",

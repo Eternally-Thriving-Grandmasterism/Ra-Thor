@@ -92,7 +92,7 @@ window.translations["nl"] = {
   "footerWorkspaceTitle": "Workspace",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Bekwaam · Begrensd · Corrigeerbaar",
   "footerFamilyTitle": "Directory",
-  "footerCopyright": "© 2026 Sherif Botros (enige rentmeester) van Autonomicity Games Inc. en AlphaProMega Air Foundation.<br>Alle rechten voorbehouden. TOLC 8 · APTD · barmhartigheidsgecontroleerd lattice.",
+  "footerCopyright": "© 2026 Autonomicity Games Inc. Alle rechten voorbehouden.<br>TOLC 8 · APTD · barmhartigheidsgecontroleerd lattice.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "Licenties, toegang en architectuur",
   "faqQ1": "Is Rathor.ai gratis te gebruiken?",

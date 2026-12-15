@@ -92,7 +92,7 @@ window.translations["fa"] = {
   "footerWorkspaceTitle": "فضای کار",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · توانا · کران‌مند · اصلاح‌پذیر",
   "footerFamilyTitle": "فهرست",
-  "footerCopyright": "© 2026 Sherif Botros (سرپرست انحصاری) از Autonomicity Games Inc و AlphaProMega Air Foundation.<br>همه‌ی حقوق محفوظ است. TOLC 8 · APTD · بافته‌ی بررسی‌شده با مهر.",
+  "footerCopyright": "© 2026 Autonomicity Games Inc. همه‌ی حقوق محفوظ است.<br>TOLC 8 · APTD · بافته‌ی بررسی‌شده با مهر.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "پروانه، دسترسی و معماری",
   "faqQ1": "آیا استفاده از Rathor.ai رایگان است؟",

@@ -92,7 +92,7 @@ window.translations["de"] = {
   "footerWorkspaceTitle": "Workspace",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Fähig · Begrenzt · Korrigierbar",
   "footerFamilyTitle": "Verzeichnis",
-  "footerCopyright": "© 2026 Sherif Botros (alleiniger Treuhänder) von Autonomicity Games Inc. und AlphaProMega Air Foundation.<br>Alle Rechte vorbehalten. TOLC 8 · APTD · barmherzigkeitsgeprüftes Gitter.",
+  "footerCopyright": "© 2026 Autonomicity Games Inc. Alle Rechte vorbehalten.<br>TOLC 8 · APTD · barmherzigkeitsgeprüftes Gitter.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "Lizenzierung, Zugang und Architektur",
   "faqQ1": "Ist Rathor.ai kostenlos nutzbar?",

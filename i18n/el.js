@@ -92,7 +92,7 @@ window.translations["el"] = {
   "footerWorkspaceTitle": "Χώρος εργασίας",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · Ικανό · Οριοθετημένο · Διορθώσιμο",
   "footerFamilyTitle": "Κατάλογος",
-  "footerCopyright": "© 2026 Sherif Botros (αποκλειστικός επιστάτης) της Autonomicity Games Inc. και του AlphaProMega Air Foundation.<br>Με επιφύλαξη παντός δικαιώματος. TOLC 8 · APTD · Πλέγμα με έλεγχοι ελέους.",
+  "footerCopyright": "© 2026 Autonomicity Games Inc. Με επιφύλαξη παντός δικαιώματος.<br>TOLC 8 · APTD · Πλέγμα με έλεγχοι ελέους.",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "Άδειες, πρόσβαση και αρχιτεκτονική",
   "faqQ1": "Είναι το Rathor.ai δωρεάν στη χρήση;",
