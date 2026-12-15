@@ -5,7 +5,6 @@
 **Workspace:** 14.15.6  
 **License:** AG-SML v1.2 — free personal, educational, research, and non-commercial creative work use. Commercial use needs a paid license or pilot.  
 **Contact:** [info@Rathor.ai](mailto:info@Rathor.ai)  
-**Affiliation:** Independent of xAI. Not affiliated, not sponsored, not an xAI product.  
 **Lock:** [`PUBLIC_CLAIM.lock.md`](../PUBLIC_CLAIM.lock.md)
 
 Capable · Bounded · Corrigible.
