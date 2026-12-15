@@ -81,7 +81,7 @@ No HTML, JS, `Cargo.toml`, `crates/`, or `.github/` changes.
 Moved:
 
 - `index.html backup`
-- `index.html.newbackupenglish`
+- `index.html.newbackupenglish` (later removed; outdated homepage backup)
 - `mercy-gate-v1-part1.bin`
 - `mercy-gate-v1-part2.bin`
 - `mercy-gate-v1-part3.bin`
