@@ -36,7 +36,7 @@
       back: "العودة إلى را-ثور",
       headline: "تواصل مع را-ثور™",
       subtitle: "اكتبوا إلى info@Rathor.ai",
-      intro: "نقطة الاتصال الرسمية الوحيدة تحت الوصاية الوحيدة لـ <span class=\"font-semibold text-amber-300\">شريف سامي بطرس (@AlphaProMega)</span>",
+      intro: "نقطة الاتصال الرسمية الوحيدة تحت الوصاية الوحيدة لـ <span class=\"font-semibold text-amber-300\">Sherif (AlphaProMega) Botros</span>",
       mainSubtitle: "البريد الإلكتروني الرسمي الأبدي الوحيد لجميع الكيانات",
       sendButton: "أرسل بريداً الآن",
       responseTime: "نسعى للرد خلال 48 ساعة",

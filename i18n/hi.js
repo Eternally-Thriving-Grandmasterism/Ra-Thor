@@ -92,7 +92,7 @@ window.translations["hi"] = {
   "footerWorkspaceTitle": "\u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0937\u0947\u0924\u094d\u0930",
   "footerWorkspaceText": "v14.15.6 · AG-SML v1.2 · TOLC 8 · सक्षम · सीमित · सुधार योग्य",
   "footerFamilyTitle": "\u0928\u093f\u0930\u094d\u0926\u0947\u0936\u093f\u0915\u093e",
-  "footerCopyright": "© 2026 शरीफ़ सामी बोत्रोस (एकमात्र संरक्षक), Autonomicity Games Inc. और AlphaProMega Air Foundation।<br>सर्वाधिकार सुरक्षित। TOLC 8 · APTD · दया-जाँचयुक्त जाली।",
+  "footerCopyright": "© 2026 Sherif Botros (एकमात्र संरक्षक), Autonomicity Games Inc. और AlphaProMega Air Foundation।<br>सर्वाधिकार सुरक्षित। TOLC 8 · APTD · दया-जाँचयुक्त जाली।",
   "footerContact": "info@Rathor.ai",
   "faqTitle": "\u0905\u0928\u0941\u092e\u0924\u093f, \u092a\u0939\u0941\u0901\u091a \u0914\u0930 \u0935\u093e\u0938\u094d\u0924\u0941\u0915\u0932\u093e",
   "faqQ1": "\u0915\u094d\u092f\u093e Rathor.ai \u0928\u093f\u0903\u0936\u0941\u0932\u094d\u0915 \u0909\u092a\u092f\u094b\u0917 \u0915\u093f\u092f\u093e \u091c\u093e \u0938\u0915\u0924\u093e \u0939\u0948?",
