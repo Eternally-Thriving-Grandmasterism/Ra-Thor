@@ -52,18 +52,18 @@ k=s/0.92
 new_bg=bg_render(TX0+(p[0]-x0)*s, H/2+(p[1]-315)*1.0, p[2]*k, p[3]*max(k,0.85))
 # scale delta (signed) via float images per channel
 dl=np.stack([np.array(Image.fromarray(delta[...,c].astype(np.float32),mode='F').resize((tw,th),Image.LANCZOS)) for c in range(3)],2)
-# backdrop falls off to the master's own black within 90 px of the figure box, so the box edge does not read as a step
+# the purple glow falls off to the card's own dark edge colour within 90 px of the figure box, so the box edge does not read as a step
 FALL=90
 dxo=np.maximum(np.maximum(FX-xx,xx-(FX+FW-1)),0); dyo=np.maximum(np.maximum(FY-yy,yy-(FY+FH-1)),0)
 fall=np.clip(np.sqrt(dxo**2+dyo**2)/FALL,0,1); fall=fall*fall*(3-2*fall)
-new_bg=new_bg*fall[...,None]
+new_bg=edge+(new_bg-edge)*fall[...,None]
 out=new_bg.copy()
 out[TY:TY+th,TX0:TX0+tw]+=dl
 # figure: approved master, resized (Lanczos) + 48 px edge blend below
 M=Image.open('/workspace/rathor-landing-shield-v3.4/canon-v3.4-release/rathor-ai-hero-3d-v3.4-MASTER-4x-3456x4608.png').convert('RGB').resize((FW,FH),Image.LANCZOS)
 m=np.array(M).astype(np.float64)
-# 48 px edge blend into the backdrop: inside the 48 px band the master is lightened over the backdrop
-# (max per channel), and dim haze (luma < ~25) fades to the backdrop at the box edge so no box outline shows;
+# 48 px edge blend into the backdrop: inside the 48 px band the master is mixed with the backdrop by brightness;
+# dim haze (luma < ~25) fades to the backdrop at the box edge so no box outline shows;
 # bright gold (hammer, halo, lightning) stays at full strength. Beyond 48 px from the edge the master is untouched.
 fe=48
 yy2,xx2=np.mgrid[0:FH,0:FW]
@@ -72,7 +72,7 @@ ramp=np.clip(dist/fe,0,1); ramp=ramp*ramp*(3-2*ramp)
 luma=m.max(2)
 key=np.clip((luma-25)/35.0,0,1); key=key*key*(3-2*key)
 reg=out[FY:FY+FH,FX:FX+FW]
-edge_mix=reg+key[...,None]*(np.maximum(m,reg)-reg)
+edge_mix=reg*(1-key[...,None])+m*key[...,None]
 blend=edge_mix*(1-ramp[...,None])+m*ramp[...,None]
 blend[dist>=fe]=m[dist>=fe]
 out[FY:FY+FH,FX:FX+FW]=blend
