@@ -85,3 +85,15 @@ Format: one rule per line, with the date it was set (2026 unless stated) and who
 ## Recording rule revisions
 
 - Whenever the rules for the Grok bots are revised, the revision is also recorded in this file in the Rathor.ai monorepo as a small draft PR through the normal sign-off chain; private family, legal-case and health details never go in. (Mate, Dec 15, 3:00 PM ET)
+
+## 3D canon model QC gate
+
+- QC gate rows (Mate, Dec 16, 8:26 AM ET): "Yes, re-base the 5 rows on the frozen A10 masks". The five L-normalised proportion rows (upper assembly, pommel, head width, head height, wing tip above head) are re-based on the frozen A10 wing masks in the frozen registration frame (s 0.9551, tx 23.78, ty 45.94, no rotation). This accounts for the 0.0425 m shift in L (2.0763 m → 2.1188 m). No tolerances are loosened and no checks are added or removed.
+- Gate scope (Mate, Dec 16, 8:26 AM ET): "Yes: landmarks for H4, halo check as info on tight crops, gated on the wide 984×1332 render". H4 is scored on model landmarks. HR1 halo headroom is INFO on tight-crop cameras and gates on the wide 984×1332 render. The M20 threshold (halo headroom of at least 0.45 ring widths) is unchanged.
+- Frozen A10 wing mask set cited by these rows (SHA-256; the masks themselves are kept outside this repo):
+  - MANIFEST.json: `0b5f59caebfbbab0f987fefddbfa6139cf02e7ba3b7a0986aa36120508c0ba3a`
+  - FROZEN-SHA256SUMS: `3d947b4f0caa36c274fdc0244eb79b15984521d87edd1ca58d40edfacb6fa2b5`
+  - FRAME-steward-v2.json (registration frame): `74ffb2ad4b0a8a636ee5e6fda20421dce0a2009eb994390da866816e9140a4ad`
+  - seg_a10_v3.py (segmentation script): `0d5bda40476437298e7577e2f7e275e69f0153a322583a81da65c7f7df59f7a8`
+  - A10-wing-R-notch-ref-v3.png (R notch reference): `d027ad8f151155a339b22a550cb7307dcb5fabeca9c934ec0e5a8e59e8ba34ad`
+  - A10-wing-L-notch-ref-v3.png (L notch reference): `8f83859b26e0b39ef97965768e523bb1c84977ff7456c97f7a0e71ac940212ee`
