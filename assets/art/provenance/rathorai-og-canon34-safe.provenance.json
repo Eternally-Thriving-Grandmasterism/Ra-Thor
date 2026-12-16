@@ -1,0 +1,16 @@
+{
+  "format": "rathor-art-provenance/1",
+  "sealed_manifest": {
+    "name": "og-safe-area-1-reframe-of-canon34-og-card"
+  },
+  "gate": {
+    "verdict": "NOT_RUN",
+    "notes": "Reframe of icons/rathorai-og-canon34-1200x630.png (sha256 dc07aa68f3e23c18b2de71f09a00554ca116adddc17525d6a2d7fa2b6a979eea) with the Canon v3.4 Master A10 resized + 48 px edge blend (bright gold pixels unchanged; the purple glow falls off to the card edge colour near the figure box). qc_gate.py automated run 2026-12-15 on this file: AUTO-PASS (P1-P7, E1-E2, S1, H1-H4). Manual checklist not yet ticked, so the recorded verdict stays NOT_RUN until Council Steward sign-off."
+  },
+  "files": [
+    {
+      "path": "icons/rathorai-og-canon34-safe-1200x630.png",
+      "sha256": "c84fcb583a758db767bdc4d7122cd0bf6a5415b10251df3fc01c1c2ca403bccb"
+    }
+  ]
+}

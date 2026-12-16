@@ -30,7 +30,8 @@
  * A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the handshake and xsession poster alts (now RATHOR.AI and the v3.4 art); posters, MP4s and the footer credit unchanged.
  * LM-93-X-LOOP-V35 (Mate, Dec 13 2026: "let's replace the other 3 with these for now"; only the Continue on X clip passed Canon QC): index.html re-pinned for the xsession poster src (reel-grok-x-v35-poster.webp); js/home-x-reel.js re-pinned for the xsession clip (reel-grok-x-v35.mp4); the v34 loop and old poster stay on disk, unreferenced.
  * LM-94-EMPLOY-LOOP-V35 (Mate, Dec 14 2026: approved the employ remake, rejected the handshake remake): index.html re-pinned for the employ poster src (reel-grok-employ-v35-poster.webp); js/home-x-reel.js re-pinned for the employ v35 clip; handshake unchanged; employ v34 loop and old poster stay on disk, unreferenced.
- * A11Y-HOME-LEFTOVERS-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the shorter home hero alt and the history line '(now RATHOR.AI)'; assets, MP4s and the footer credit unchanged. */
+ * A11Y-HOME-LEFTOVERS-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the shorter home hero alt and the history line '(now RATHOR.AI)'; assets, MP4s and the footer credit unchanged.
+ * OG-SAFE-AREA-1 (Mate, Dec 15 2026: "The art is accidentally cropped in some thumbnails of Rathor.ai"; builder diagnosis: the LinkedIn ~1.49:1 comment-card crop cut the RATHOR.AI wordmark and figure): index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-canon34-safe-1200x630.png, same art reframed into a centred safe area) plus og:image:width/height/type/alt and twitter:image:alt; hero markup unchanged. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -90,9 +91,9 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "850c4bdb24d390368ffb100db83246b2c01f95a1f2f506b34c3f82160be7bd49",
-  "licence.html": "5060c061f211d935500dca2061e18a728e04b0cec8c940506ad6a771f003c703",
-  "third-party-models.html": "335ff1f628892edfc6594eb649e01dc935dbc8ae81822bd5da23352f08e9f7e0",
+  "index.html": "d7791bde8d599c32625b0071e7b6fbb02b8dc89777c28d71bcb5b0e805202c2e",
+  "licence.html": "dda0a5732ff161c3c3046fe5e36aaa1ef2b343833f48ea0bde24f1ec4f6fb8ef",
+  "third-party-models.html": "5ac9c8fd6a6af1beca99049fa9fe50ae53a6a3ce311635f4c0daf5aaac0855b1",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "9a3652d96eb995667f5d9c1f2a1159e96355919977b8063ccd9f9b5d2feebc19",
   "js/home-hero.js": "c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22",
