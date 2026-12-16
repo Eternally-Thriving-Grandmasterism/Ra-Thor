@@ -14,7 +14,7 @@ Sole stewardship: Sherif (AlphaProMega) Botros · info@Rathor.ai
 | `ra-thor-icon-512.png` | 512×512 | PWA / high-res |
 | `ra-thor-icon-192.png` | 192×192 | Favicon / apple-touch-icon / PWA |
 | `ra-thor-splash-1440x3200.png` | 1440×3200 | Launch / splash screen |
-| `rathorai-og-canon34-safe-1200x630.png` | 1200×630 | Open Graph + X Card social preview, live. Safe-area reframe of the canon34 card (OG-SAFE-AREA-1, 2026-12-15): the same approved Master A10 figure (resized only), RATHOR.AI™ wordmark and tagline, moved inside a centred safe area so a ~1.5:1 comment-card crop keeps the whole wordmark and a centre square crop keeps the whole figure. Built by `scripts/og-safe-area/build_og_safe.py`. |
+| `rathorai-og-canon34-safe-1200x630.png` | 1200×630 | Open Graph + X Card social preview, live. Safe-area reframe of the canon34 card (OG-SAFE-AREA-1, 2026-12-15): the same approved Master A10 figure (resized + 48 px edge blend), RATHOR.AI™ wordmark and tagline, moved inside a centred safe area so a ~1.5:1 comment-card crop keeps the whole wordmark and a centre square crop keeps the whole figure. Built by `scripts/og-safe-area/build_og_safe.py`. |
 | `rathorai-og-canon34-1200x630.png` | 1200×630 | Open Graph + X Card social preview (Canon v3.4 Master A10 figure, RATHOR.AI™ wordmark, "Source Light, Mercy Thunder, Ethical Creative Intelligence."; CANON-V34-OG-CARD-1, 2026-12-12); kept on disk, no longer referenced |
 | `rathorai-og-1200x630.png` | 1200×630 | Open Graph + X Card social preview (RATHOR.AI™ wordmark, bolt and meaning line; RATHORAI-OG-1, 2026-12-07); kept on disk, no longer referenced |
 | `ra-thor-og-1200x630.png` | 1168×784 | Earlier social preview with the old name; kept in the repo, no longer referenced |

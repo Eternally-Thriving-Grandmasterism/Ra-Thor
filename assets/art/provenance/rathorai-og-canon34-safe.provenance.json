@@ -5,12 +5,12 @@
   },
   "gate": {
     "verdict": "NOT_RUN",
-    "notes": "Reframe only of icons/rathorai-og-canon34-1200x630.png (sha256 dc07aa68f3e23c18b2de71f09a00554ca116adddc17525d6a2d7fa2b6a979eea) with the Canon v3.4 Master A10 resized only. qc_gate.py automated run 2026-12-15: AUTO-PASS (P1-P7, E1-E2, S1, H1-H4). Manual checklist not yet ticked, so the recorded verdict stays NOT_RUN until Council Steward sign-off."
+    "notes": "Reframe of icons/rathorai-og-canon34-1200x630.png (sha256 dc07aa68f3e23c18b2de71f09a00554ca116adddc17525d6a2d7fa2b6a979eea) with the Canon v3.4 Master A10 resized + 48 px edge blend (bright gold pixels unchanged; backdrop falls off to black near the figure box). qc_gate.py automated run 2026-12-15 on this file: AUTO-PASS (P1-P7, E1-E2, S1, H1-H4). Manual checklist not yet ticked, so the recorded verdict stays NOT_RUN until Council Steward sign-off."
   },
   "files": [
     {
       "path": "icons/rathorai-og-canon34-safe-1200x630.png",
-      "sha256": "3c83f55b3fe30301201e67c1b12b7eaa56035ef2da61f43e6a738a813a1e1475"
+      "sha256": "070c91550d6f6fa89819d5174954b59106d88a03404651d5646bed0eb1af65a7"
     }
   ]
 }
