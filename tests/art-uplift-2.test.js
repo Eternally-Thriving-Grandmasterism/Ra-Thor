@@ -121,14 +121,14 @@ var THUMBS = {
   'Launch-Ra-Thor.html': [
     ['/chat.html', 'chat-library-counsel-canon34'],
     ['/sovereign-shard.html', 'shard-guardian-sanctum-canon34'],
-    ['/web-forge.html', 'forge-anvil-lattice-canon34'],
-    ['/employ.html', 'employ-commission-hall-canon34'],
-    ['/contact.html', 'contact-comms-district']
+    ['/web-forge.html', 'forge-rathor-painted-r6q'],
+    ['/employ.html', 'employ-rathor-painted-r6q'],
+    ['/contact.html', 'contact-rathor-painted-r6q']
   ],
   'examples.html': [
-    ['/Launch-Ra-Thor.html', 'launch-lattice-terrace-canon34'],
+    ['/Launch-Ra-Thor.html', 'launch-rathor-painted-r6q'],
     ['/sovereign-shard.html', 'shard-guardian-sanctum-canon34'],
-    ['/web-forge.html', 'forge-anvil-lattice-canon34']
+    ['/web-forge.html', 'forge-rathor-painted-r6q']
   ]
 };
 var usedThumbs = {};
@@ -143,12 +143,15 @@ Object.keys(THUMBS).forEach(function (page) {
     from = at + tag.length;
     var id = pair[1];
     assert(attr(tag, 'src') === '/assets/art/thumb-' + id + '-480.webp', page + ' thumbnail ' + i + ' is thumb-' + id);
-    assert(attr(tag, 'srcset') === '/assets/art/thumb-' + id + '-480.webp 480w, /assets/art/thumb-' + id + '-720.webp 720w', page + ' thumb srcset');
-    assert(attr(tag, 'width') === '720' && attr(tag, 'height') === '315', page + ' thumb declares 720x315');
+    /* R6Q-PAINTED-1 (RATHOR.AI + PATSAGi Councils, Dec 16 2026): the 2D-painted r6q thumbs ship 480/768/1440 (16:7) and keep the 720x315 layout box. */
+    var r6q = /-rathor-painted-r6q$/.test(id);
+    var TD = r6q ? [[480, 210], [768, 336], [1440, 630]] : [[480, 210], [720, 315]];
+    assert(attr(tag, 'srcset') === TD.map(function (d) { return '/assets/art/thumb-' + id + '-' + d[0] + '.webp ' + d[0] + 'w'; }).join(', '), page + ' thumb srcset');
+    assert(attr(tag, 'width') === '720' && attr(tag, 'height') === '315', page + ' thumb declares 720x315 (16:7 layout box)');
     assert(attr(tag, 'loading') === 'lazy' && attr(tag, 'decoding') === 'async', page + ' thumb lazy-loads');
     assert(attr(tag, 'alt') === '', page + ' thumb is decorative; the card title names the destination');
     assert(attr(tag, 'sizes'), page + ' thumb sizes');
-    [[480, 210], [720, 315]].forEach(function (d) {
+    TD.forEach(function (d) {
       var rel = 'assets/art/thumb-' + id + '-' + d[0] + '.webp';
       var dim = webpSize(fs.readFileSync(path.join(root, rel)));
       assert(dim.w === d[0] && dim.h === d[1], rel + ' is ' + dim.w + 'x' + dim.h);

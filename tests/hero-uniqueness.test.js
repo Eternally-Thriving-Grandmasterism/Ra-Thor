@@ -152,7 +152,7 @@ var docPages = docsGen.DOCS.map(function (d) { return d.html; });
 assert(docPages.slice().sort().join(',') ===
   ['docs/CONTRIBUTIONS.html', 'docs/FAQ.html', 'docs/LINEAGE.html', 'docs/WHITEPAPER_v4.3.html'].join(','),
   'doc cover group is exactly the four styled docs');
-var docCoverId = 'hero-docs-archive-light-canon34';
+var docCoverId = 'hero-docs-rathor-painted-r6q';
 var docSeen = {};
 docPages.forEach(function (rel) {
   var html = read(rel);
@@ -173,12 +173,12 @@ textFiles.forEach(function (rel) {
 });
 
 var expectId = {
-  'contact.html': 'hero-contact-comms-district',
-  'micro-moment.html': 'hero-moment-research-garden',
-  'pilot.html': 'hero-pilot-scoped-workbench-canon34',
-  'examples.html': 'hero-examples-workbench-canon34',
+  'contact.html': 'hero-contact-rathor-painted-r6q',
+  'micro-moment.html': 'hero-moment-rathor-painted-r6q',
+  'pilot.html': 'hero-pilot-rathor-painted-r6q',
+  'examples.html': 'hero-examples-rathor-painted-r6q',
   'lineage.html': 'hero-lineage-thread',
-  'go-x.html': 'hero-gox-storm-signal-canon34',
+  'go-x.html': 'hero-gox-rathor-painted-r6q',
   'licence.html': 'hero-legal-hall-records',
   'third-party-models.html': 'hero-legal-hall-records'
 };
@@ -196,28 +196,28 @@ function figureImg(html) {
 
 var scenic = {
   /* ART-UPLIFT-2: the old (max-width: 900px) 192px pattern is gone, so phones pick the large file. */
-  'contact.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
-  'micro-moment.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 1080px) 100vw, 1024px' },
-  'Launch-Ra-Thor.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 1080px) 100vw, 1024px' },
-  'briefing.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
-  'employ.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
-  'privacy.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
+  'contact.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
+  'micro-moment.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 1080px) 100vw, 1024px' },
+  'Launch-Ra-Thor.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 1080px) 100vw, 1024px' },
+  'briefing.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
+  'employ.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
+  'privacy.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
   'chat.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 780px) 100vw, 736px' },
-  'science-watches.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 1200px) 100vw, 1152px' },
+  'science-watches.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 1200px) 100vw, 1152px' },
   'sovereign-shard.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 1200px) 100vw, 1152px' },
-  'web-forge.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 1200px) 100vw, 1152px' },
-  'constellation-week.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 720px) 100vw, 672px' },
-  'thanks.html': { w: 1672, h: 941, load: 'high', sizes: '(max-width: 620px) 100vw, 576px' },
-  'pilot.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
-  'examples.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
+  'web-forge.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 1200px) 100vw, 1152px' },
+  'constellation-week.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 720px) 100vw, 672px' },
+  'thanks.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 620px) 100vw, 576px' },
+  'pilot.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
+  'examples.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
   'lineage.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
-  'go-x.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 720px) 100vw, 640px' },
+  'go-x.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 720px) 100vw, 640px' },
   'licence.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
   'third-party-models.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 800px) 100vw, 768px' },
-  'docs/WHITEPAPER_v4.3.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 840px) 100vw, 800px' },
-  'docs/FAQ.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 840px) 100vw, 800px' },
-  'docs/LINEAGE.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 840px) 100vw, 800px' },
-  'docs/CONTRIBUTIONS.html': { w: 1280, h: 720, load: 'high', sizes: '(max-width: 840px) 100vw, 800px' }
+  'docs/WHITEPAPER_v4.3.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 840px) 100vw, 800px' },
+  'docs/FAQ.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 840px) 100vw, 800px' },
+  'docs/LINEAGE.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 840px) 100vw, 800px' },
+  'docs/CONTRIBUTIONS.html': { w: 1920, h: 1080, load: 'high', sizes: '(max-width: 840px) 100vw, 800px' }
 };
 Object.keys(scenic).forEach(function (page) {
   var spec = scenic[page];
@@ -294,22 +294,22 @@ assert(oldHits.length === 0, 'old relay-station / field-lab / gox-beacon / citad
    EYES-CANON-3 (Sherif 8:30 PM ET, Nov 25): hammer head matched to his employ/pilot examples (plain block, bolt panel), new '-c3' stem and byte pins. */
 /* CANON-V34-SITE-ART-WIRE-1: the docs cover, examples, go-x and pilot heroes are the Canon v3.4 "-canon34" files (sizes re-pinned). */
 var supplied = {
-  'assets/art/hero-contact-comms-district-1672.webp': 244690,
-  'assets/art/hero-contact-comms-district-768.webp': 76200,
-  'assets/art/hero-moment-research-garden-1672.webp': 245016,
-  'assets/art/hero-moment-research-garden-768.webp': 82366,
-  'assets/art/hero-docs-archive-light-canon34-1280.webp': 168924,
-  'assets/art/hero-docs-archive-light-canon34-768.webp': 74620,
-  'assets/art/hero-examples-workbench-canon34-1280.webp': 157990,
-  'assets/art/hero-examples-workbench-canon34-768.webp': 70810,
-  'assets/art/hero-gox-storm-signal-canon34-1280.webp': 165048,
-  'assets/art/hero-gox-storm-signal-canon34-768.webp': 69408,
+  'assets/art/hero-contact-rathor-painted-r6q-1920.webp': 1950538,
+  'assets/art/hero-contact-rathor-painted-r6q-768.webp': 58064,
+  'assets/art/hero-moment-rathor-painted-r6q-1920.webp': 1953136,
+  'assets/art/hero-moment-rathor-painted-r6q-768.webp': 59060,
+  'assets/art/hero-docs-rathor-painted-r6q-1920.webp': 1954128,
+  'assets/art/hero-docs-rathor-painted-r6q-768.webp': 59084,
+  'assets/art/hero-examples-rathor-painted-r6q-1920.webp': 1954120,
+  'assets/art/hero-examples-rathor-painted-r6q-768.webp': 59138,
+  'assets/art/hero-gox-rathor-painted-r6q-1920.webp': 1811668,
+  'assets/art/hero-gox-rathor-painted-r6q-768.webp': 47952,
   'assets/art/hero-legal-hall-records-1280.webp': 91930,
   'assets/art/hero-legal-hall-records-768.webp': 36706,
   'assets/art/hero-lineage-thread-1280.webp': 110842,
   'assets/art/hero-lineage-thread-768.webp': 47158,
-  'assets/art/hero-pilot-scoped-workbench-canon34-1280.webp': 140190,
-  'assets/art/hero-pilot-scoped-workbench-canon34-768.webp': 60166
+  'assets/art/hero-pilot-rathor-painted-r6q-1920.webp': 1954332,
+  'assets/art/hero-pilot-rathor-painted-r6q-768.webp': 59036
 };
 Object.keys(supplied).forEach(function (rel) {
   assert(fs.statSync(path.join(root, rel)).size === supplied[rel], rel + ' must stay the supplied file');
