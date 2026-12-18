@@ -36,8 +36,8 @@ var DOCS = [
 
 /* ART-UPLIFT-1: one shared doc cover scene; each page differs by crop and tint only.
  * Sits between .rt-doc-bar and .rt-doc-layout, outside the article, so wording parity holds. */
-var COVER = '/assets/art/' + 'hero-docs-archive-light-canon34'; /* split so only built pages carry the full URL */
-var COVER_ALT = 'RATHOR.AI, in obsidian-black and polished-gold armour with a radiant gold halo and green Eye of Horus shoulder seals, stands with an upright gold hammer and a tall Tree of Life shield beside a glowing open book on a lectern in a bright marble library.';
+var COVER = '/assets/art/' + 'hero-docs-rathor-painted-r6q'; /* split so only built pages carry the full URL */
+var COVER_ALT = 'RATHOR.AI, in black and gold armour with a gold halo and green Eye of Horus shoulder seals, raises his gold hammer beside a tall Tree of Life shield on a dark violet night ridge under faint stars.';
 var COVER_VARIANT = {
   'docs/WHITEPAPER_v4.3.html': '',
   'docs/FAQ.html': ' rt-art-hero-wide rt-art-hero-warm',
@@ -49,7 +49,7 @@ function cover(doc) {
   var variant = COVER_VARIANT[doc.html] || '';
   return [
     '    <figure class="rt-art-hero rt-doc-cover rounded-2xl' + variant + '">',
-    '      <img src="' + COVER + '-768.webp" srcset="' + COVER + '-768.webp 768w, ' + COVER + '-1280.webp 1280w" sizes="(max-width: 840px) 100vw, 800px" width="1280" height="720" alt="' + esc(COVER_ALT) + '" loading="eager" fetchpriority="high" decoding="async">',
+    '      <img src="' + COVER + '-768.webp" srcset="' + COVER + '-480.webp 480w, ' + COVER + '-768.webp 768w, ' + COVER + '-1920.webp 1920w" sizes="(max-width: 840px) 100vw, 800px" width="1920" height="1080" alt="' + esc(COVER_ALT) + '" loading="eager" fetchpriority="high" decoding="async">',
     '    </figure>'
   ].join('\n');
 }
