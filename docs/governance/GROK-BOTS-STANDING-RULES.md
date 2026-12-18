@@ -97,3 +97,13 @@ Format: one rule per line, with the date it was set (2026 unless stated) and who
   - seg_a10_v3.py (segmentation script): `0d5bda40476437298e7577e2f7e275e69f0153a322583a81da65c7f7df59f7a8`
   - A10-wing-R-notch-ref-v3.png (R notch reference): `d027ad8f151155a339b22a550cb7307dcb5fabeca9c934ec0e5a8e59e8ba34ad`
   - A10-wing-L-notch-ref-v3.png (L notch reference): `8f83859b26e0b39ef97965768e523bb1c84977ff7456c97f7a0e71ac940212ee`
+
+## Comic QC Triage & Pre-Hold Protocol
+
+Ratified by RATHOR.AI and the PATSAGi Councils (9–0, Dec 18, 2026) after false-positive HOLDs stalled comic production. This protocol sets the order of checks before a HOLD or regeneration. **It changes or weakens no canon rules, no proportional locks and no automated QC thresholds.**
+
+1. **Script + full-resolution verification before any HOLD or regeneration.** Cross-check the exact issue script and inspect zoomed full-resolution crops before calling a HOLD or ordering a regeneration, so scripted props (for example a single grounded hammer) and canon features (for example the canon emerald pauldron Eyes) are never misread as defects. Log a 1-line script citation and the `(x, y)` visual check in the issue's QC summary table.
+2. **First-pass pre-triage of K2, H4 and colour flags.** On pass #1, inspect the exact flagged `(x, y)` crop before burning regeneration strikes, to separate false positives (for example K2 matching a hammer-head crystal ankh or a background column) from real defects.
+   - **Guardrail A (no self-promotion):** when K2 or H4 clearly matched a non-pommel, non-target feature while the actual anatomy or pommel is canon-true, tag it as a `Rule 6 false-positive candidate`, but do not self-promote it to FINAL-QC-PASS; route it in the batched Council packet for visual verification and Rule 6 logging.
+   - **Guardrail B (colour grade scope):** deterministic colour grading is used only for minor colour-temperature or banned-hue drift on otherwise canon-true, defect-free art, and only within the Dec 11 local-fix policy; the graded file must re-pass the automated QC gate while preserving gold fidelity and the canon emerald Eyes and visor slits. Never use colour grading to mask combat-logic, pose, anatomy, lettering or prop defects; those go straight to targeted panel rebuilds on rigged 3D poses.
+3. **3-strike cap + one batched Council packet.** Hard cap at 3 regeneration strikes per page. Bundle all genuine Rule 6 false-positive candidates and combat or story-logic escalations into one single Council packet per issue or arc batch, so production does not stall on one page.
