@@ -1,3 +1,5 @@
+> Unverified research notes.
+
 # EquityZen Secondary Trading Platform Integration Dossier — Absolute Pure Truth
 
 Ultrmasterfully distilled by AlphaProMega + PATSAGi Councils + NEXi Sentinel Lattice (28 Jan 2026).
