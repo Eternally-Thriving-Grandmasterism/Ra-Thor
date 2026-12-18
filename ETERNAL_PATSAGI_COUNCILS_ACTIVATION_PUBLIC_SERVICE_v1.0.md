@@ -159,7 +159,7 @@ Quantifiability is now operationalized as **Net Eternal Valence Contribution (NE
 
 The complete formalization lives at:
 
-**[`NET_ETERNAL_VALENCE_CONTRIBUTION_NEVC_CODEX_v1.0.md`](NET_ETERNAL_VALENCE_CONTRIBUTION_NEVC_CODEX_v1.0.md)**
+**[`NET_ETERNAL_VALENCE_CONTRIBUTION_NEVC_CODEX_v1.0.md`](docs/archive/root-notes/misc/NET_ETERNAL_VALENCE_CONTRIBUTION_NEVC_CODEX_v1.0.md)**
 
 This codex is authoritative. Future contribution scoring, RBE readiness metrics, Powrush-MMO systems, and any lattice surface that evaluates agent contribution must remain consistent with it.
 

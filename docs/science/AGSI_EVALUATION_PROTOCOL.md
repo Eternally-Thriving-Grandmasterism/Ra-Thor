@@ -2,7 +2,7 @@
 
 **Authority:** Permanent PATSAGi Councils under TOLC 8  
 **Doctrine:** [`PROOF_LADDER_DOCTRINE.md`](PROOF_LADDER_DOCTRINE.md)  
-**Working tree:** [`science/agsi-eval/`](../../science/agsi-eval/)  
+**Working tree:** [`science/agsi-eval/`](../archive/root-dirs/research/science/agsi-eval/)  
 **Contact:** info@Rathor.ai  
 **Status:** Binding · P0 sealed · READY evaluation program (not ACTIVE empirical)  
 **Date:** 2026-08-22
@@ -49,9 +49,9 @@ Selected now — two axes only:
 
 Capability suites (ARC-AGI-3, GPQA-Diamond, SWE-bench, etc.) stay **WATCH** until the truth/mercy slice has an open artifact. Capability without gate integrity is not the claim we are testing first.
 
-Details: [`science/agsi-eval/TIER1_SLICE.md`](../../science/agsi-eval/TIER1_SLICE.md)  
-Bars: [`science/agsi-eval/PRE_REGISTERED_CRITERIA.md`](../../science/agsi-eval/PRE_REGISTERED_CRITERIA.md)  
-Gaps: [`science/agsi-eval/GAP_INVENTORY.md`](../../science/agsi-eval/GAP_INVENTORY.md)
+Details: [`science/agsi-eval/TIER1_SLICE.md`](../archive/root-dirs/research/science/agsi-eval/TIER1_SLICE.md)  
+Bars: [`science/agsi-eval/PRE_REGISTERED_CRITERIA.md`](../archive/root-dirs/research/science/agsi-eval/PRE_REGISTERED_CRITERIA.md)  
+Gaps: [`science/agsi-eval/GAP_INVENTORY.md`](../archive/root-dirs/research/science/agsi-eval/GAP_INVENTORY.md)
 
 ---
 
