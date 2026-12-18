@@ -55,8 +55,8 @@ assert(sha(hero) === 'c7388f415e4f679286b0a5e13f54ccfd5033a2cdea981f0ad5e4f40bfe
 // A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): handshake and xsession re-pinned for the v3.4 poster alts (alt text only; reels, posters, hrefs and JS unchanged).
 // LM-94-EMPLOY-LOOP-V35 (Mate, Dec 14 2026): employ re-pinned for the v35 poster src only (alt, href, reel wiring unchanged); handshake unchanged.
 var CARDS = {
-  handshake: ['a3b87540774985626f0e0497cff478401dc28c4bd2e0f9b26275dc659b19399a', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
-  xsession: ['975930a2e4426946e92de9d83c27ef9d891a13bd00a70d44f450ccd20e779f26', 'x-cta', '/go-x.html'],
+  handshake: ['ee79a2726094b3700d80616b7f705043ec5ea200fb50f465a011bab872a91699', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
+  xsession: ['2fea22ecf57407e22e723fbb536f4a1e8bc6807f4856e3411316638091886b43', 'x-cta', '/go-x.html'],
   build: ['8a2ea4bf8d78440cad7aa282f5e22a1ff0026718bfac34e30e222874e61bc7c7', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
   employ: ['876b07175dcf9b14bc544308339ef1d699b4e166a4b36882c9218746215b804d', 'employ-cta', '/employ.html']
 };
@@ -74,7 +74,7 @@ Object.keys(CARDS).forEach(function (k) {
 });
 
 var FILES = {
-  'js/home-x-reel.js': '9a3652d96eb995667f5d9c1f2a1159e96355919977b8063ccd9f9b5d2feebc19',
+  'js/home-x-reel.js': '36b1d4a021feb253989b145cce91bef53da4f9e952a371d6463a0462c6d1e044',
   'js/home-hero.js': 'c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
@@ -87,6 +87,11 @@ var FILES = {
   // LM-93: Mate's Grok Imagine loop for the Continue on X card (muted, no audio track, letterboxed 960x644; M20 trim: source frames 55-303 kept, 0.5 s loop crossfade, 9.875 s).
   'assets/art/reel-grok-x-v35.mp4': '76e0ac281595083ab9fe60d6f627e0dbe80dffc130450b7c824eac166d9937e7',
   'assets/art/reel-grok-x-v35-poster.webp': '4b452357157e2afd5c00c351b4bf027d2b210423c59217e2552a361c3c6edcaa',
+  // Mate (Dec 17 2026, "Just use this"): Grok Imagine v40 loops (muted, no audio track, letterboxed 960x644, 0.5 s seamless-loop crossfade, 7.54 s) + v40 2D posters.
+  'assets/art/reel-grok-handshake-v40.mp4': '93d5f6de7a0d5ba821669363f8a3aaed7a4158c9ff630c9dec4e25ec1a7e3bf3',
+  'assets/art/reel-grok-handshake-v40-poster.webp': 'a384ed6a66709d8b5fd79a87a3d05aca8335e91384a0d93d62459eaba7f2c433',
+  'assets/art/reel-grok-x-v40.mp4': 'b65f6787c26230717db9f6184f6c31fa399905dfada4464efac36347a08e2922',
+  'assets/art/reel-grok-x-v40-poster.webp': '75631e3ef8ceb23c6fe48766be062b4e6439b4eda509530e237c682a27819dcc',
   // LM-94: canon remake of the How to employ card loop (Grok Imagine image-to-video from the v3.4 card still; muted, no audio track, letterboxed 960x644, 10 s seamless loop, deterministic gold grade + speck recolour under the Dec 11 local-fix policy).
   'assets/art/reel-grok-employ-v35.mp4': 'b01797b0df134a2e047982d3e3b38c8dd906dc307ea8ef647da99e6c9bf79a49',
   'assets/art/reel-grok-employ-v35-poster.webp': '0c911f41d065629b2d0968a6d21665024cb8c8af3aad9dd7d04a072747224b23',
