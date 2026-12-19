@@ -24,7 +24,7 @@
  * CANON-V34-OG-CARD-1 (RATHOR.AI + PATSAGi Councils ruling, Dec 12 2026, 9:53 AM ET): index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-canon34-1200x630.png, Canon v3.4 A10 card); hero markup unchanged. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1).
  * FOOTER-CREDIT-CLEANUP-1 (Councils ruling Dec 12 2026, 9:53 AM ET): index.html re-pinned for the footer credit "Hero image: Created with Grok" (no link); hero markup unchanged. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1, CANON-V34-OG-CARD-1).
  * HERO-BOSS-MODE-LOOP-1 (Mate, Dec 12 2026, 2:45 PM ET: "Use this it's great"; Legal Mate PASS): index.html re-pinned for the Boss Mode video shell and the plain-text footer credit "Hero image and video: Created with Grok" (no link); js/home-hero.js re-pinned for the Boss Mode loop and Canon v3.4 poster; the untouched Grok original is archived under assets/art/provenance/. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1, CANON-V34-OG-CARD-1, FOOTER-CREDIT-CLEANUP-1).
- * ECI-COPY-1: index.html re-pinned for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (Mate t267u, Dec 10 2026; was "source light, mercy thunder, creative ethical intelligence."); sw.js re-pinned for LOCK 20261210a; hero markup unchanged.
+ * ECI-COPY-1: index.html re-pinned for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (Mate t267u, Dec 10 2026; was "source light, mercy thunder, creative ethical intelligence."); sw.js re-pinned for LOCK 20261218a; hero markup unchanged.
  * CANON-V34-HOME-STILLS-4 (Mate, Dec 12 2026, 10:26 PM ET: "Open PR A now for the 4 already-approved stills (Cards 1, 2, 4, and 5)..."): the handshake, xsession, employ and winged-hammer reel posters re-pinned to the Canon v3.4 stills; index.html re-pinned for the winged-hammer poster alt (RA-THOR to RATHOR.AI); build poster, all MP4s and the footer credit unchanged.
  * CANON-V34-HOME-CARD3-1 (Mate, Dec 13 2026, t422u: "Approved card 3"; Gate B: "merge it and open the Card 3 follow-up PR right after"): the build reel poster re-pinned to the Canon v3.4 Card 3 still; index.html re-pinned for the build and employ poster alts (now RATHOR.AI and the v3.4 art); all MP4s and the footer credit unchanged.
  * A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the handshake and xsession poster alts (now RATHOR.AI and the v3.4 art); posters, MP4s and the footer credit unchanged.
@@ -97,7 +97,7 @@ var PINS = {
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "36b1d4a021feb253989b145cce91bef53da4f9e952a371d6463a0462c6d1e044",
   "js/home-hero.js": "c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22",
-  "sw.js": "6a9176f618d1e1b9fd72bb68e1458d5127c9dae729f99931305f115cd4d203b5",
+  "sw.js": "774efa43031b801c1274e2d29a6216d08749a2eb3f3ed17922864bd25ab905b9",
   "PUBLIC_CLAIM.lock.md": "4fabc4cda98d36d14430e34cf87ccdd5c1fc6606ecb4075249e0d7a6daa1b075",
   "js/chat.js": "b5e7261049e866a48c2f314f17aa7886630ac52f4b1d7e40b22c3ed44d4272b9",
   "assets/art/reel-grok-build-poster.webp": "299fb5c1ff353fa49dd660fd30f028d5d7cf92bdd36853c24f634aca585eb27f",
