@@ -108,6 +108,58 @@
       .golden-star { animation: none !important; }
       #mic-btn.listening { animation: none; }
     }
+    /* CHAT-UX-1: inline SVG icons replace the removed Font Awesome icon font (site CSS hid the empty <i> glyphs). */
+    .rt-ico { width: 1.15em; height: 1.15em; display: inline-block; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -0.18em; pointer-events: none; overflow: visible; }
+    .rt-ico-spin { animation: rt-ico-spin 0.9s linear infinite; }
+    @keyframes rt-ico-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .rt-ico-spin { animation: none; } }
+    .ctrl-btn .rt-ico { width: 1.05rem; height: 1.05rem; }
+    #new-session-btn, #rename-session-btn, #delete-session-btn, #export-session-btn, #export-all-btn, #import-session-btn, #copy-context-btn, #voice-settings-btn, #encrypt-btn, #chat-guide-btn {
+      min-width: 2.25rem; min-height: 2.25rem; padding: 0.35rem; border-radius: 999px;
+    }
+    #chat-guide-btn { gap: 0.3rem; padding: 0.35rem 0.65rem; }
+    .chat-guide-label { font-size: 0.72rem; font-weight: 600; }
+    #chat-guide-btn[aria-expanded="true"] { border-color: var(--rt-gold-hot); background: rgba(245, 200, 74, 0.16); }
+    #doc-btn, #mic-btn { min-width: 2.75rem; min-height: 2.75rem; }
+    #doc-btn { background: #1a1033; color: #f0d36a; border: 1px solid rgba(240, 211, 106, 0.45); }
+    #mic-btn { background: #1e1240; color: #f0d36a; border: 1px solid rgba(167, 139, 250, 0.55); }
+    #doc-btn .rt-ico, #mic-btn .rt-ico { width: 1.25rem; height: 1.25rem; }
+    #mic-btn.listening { background: #4c1d95; color: #fff7d6; }
+    .ctrl-btn:hover:not(:disabled), #doc-btn:hover, #mic-btn:hover { border-color: var(--rt-gold-hot); filter: brightness(1.12); }
+    #session-select, #search-input { min-height: 2.25rem; }
+    .msg-copy { min-width: 1.75rem; min-height: 1.75rem; display: inline-flex; align-items: center; justify-content: center; }
+    .msg-copy .rt-ico { width: 0.95rem; height: 0.95rem; color: var(--rt-gold); }
+    .doc-chip .rt-ico { width: 0.85rem; height: 0.85rem; }
+    #delete-session-btn { color: #fca5a5; }
+    .chat-guide { margin: 0 0 0.65rem; padding: 0.7rem 0.85rem; border-radius: 1rem; border: 1px solid rgba(240, 211, 106, 0.35); background: rgba(20, 10, 40, 0.85); }
+    .chat-guide.hidden { display: none; }
+    .chat-guide-title { margin: 0 0 0.45rem; font-size: 0.82rem; font-weight: 700; color: var(--rt-gold); }
+    .chat-guide-hint { display: block; font-weight: 400; font-size: 0.7rem; color: var(--text-calm); opacity: 0.8; margin-top: 0.15rem; }
+    .chat-guide-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 0.35rem; }
+    @media (min-width: 640px) { .chat-guide-list { grid-template-columns: 1fr 1fr; } }
+    .chat-guide-list li { display: flex; gap: 0.5rem; align-items: flex-start; font-size: 0.74rem; line-height: 1.4; color: var(--text-calm); }
+    .chat-guide-list strong { color: var(--rt-gold); }
+    .chat-guide-ico { flex: 0 0 auto; width: 1.6rem; height: 1.6rem; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--rt-line); color: var(--rt-gold); background: var(--rt-bg-elev); }
+    .chat-guide-ico .rt-ico { width: 0.95rem; height: 0.95rem; }
+    #rt-tip { position: fixed; z-index: 1000; max-width: min(20rem, calc(100vw - 16px)); padding: 0.55rem 0.7rem; border-radius: 0.75rem; border: 1px solid #d4af37; background: #140a28; color: #f6f1e4; font-size: 0.78rem; line-height: 1.45; box-shadow: 0 8px 24px rgba(0,0,0,0.55), 0 0 0 1px rgba(76, 29, 149, 0.6); pointer-events: none; opacity: 0; transition: opacity 0.12s; }
+    #rt-tip.rt-tip-on { opacity: 1; }
+    #rt-tip .rt-tip-title { display: block; font-weight: 700; color: #f5c84a; margin-bottom: 0.15rem; }
+    #rt-tip .rt-tip-foot { display: block; margin-top: 0.25rem; font-size: 0.68rem; opacity: 0.7; }
+    [data-tip] { -webkit-touch-callout: none; }
+    html[data-theme="light"] #rt-tip { background: #fbf8ee; color: #1d1233; border-color: #2e1257; box-shadow: 0 8px 24px rgba(46,18,87,0.22); }
+    html[data-theme="light"] #rt-tip .rt-tip-title { color: #4c1d95; }
+    html[data-theme="light"] .chat-guide { background: var(--rt-bg-card); }
+    html[data-theme="light"] #doc-btn, html[data-theme="light"] #mic-btn { background: var(--rt-bg-card) !important; color: #2e1257 !important; border: 1px solid #2e1257 !important; }
+    html[data-theme="light"] #mic-btn.listening { background: #4c1d95 !important; color: #fff7d6 !important; }
+    html[data-theme="light"] #delete-session-btn { color: #9f1239 !important; }
+    html[data-theme="light"] #chat-input { background: #ffffff !important; color: #1d1233 !important; border-color: #2e1257 !important; }
+    html[data-theme="light"] #chat-input::placeholder { color: #4b3a6b !important; opacity: 1; }
+    html[data-theme="light"] #copy-context-btn-alt { background: #fbf8ee !important; color: #2e1257 !important; border-color: #2e1257 !important; }
+    .msg-copy { opacity: 0.8; }
+    .msg-copy:hover, .msg-copy:focus-visible { opacity: 1; }
+    .message.user .msg-copy .rt-ico { color: var(--rt-on-gold); }
+    #copy-context-btn-alt { background: rgba(46, 18, 87, 0.55); color: #f0d36a; border: 1px solid rgba(240, 211, 106, 0.55); }
+    #copy-context-btn-alt:hover { border-color: var(--rt-gold-hot); }
     /* LANG-HIDE-1: scoped to html.rt-lang-hide so setting RT_LANG_HIDE=false is the whole revert */
     html.rt-lang-hide #lang-selector { display: none !important; }
     html.rt-lang-hide #rathor-lang-offer { display: none !important; }
@@ -134,22 +186,23 @@
         </span>
         <span class="text-white/30 text-xs">•</span>
         <span id="active-path-badge" class="path-badge" data-i18n="chatPathFast">Fast Responder</span>
-        <span id="encrypt-status" class="encrypt-badge hidden"><i class="fa-solid fa-lock text-[9px]"></i> Encrypted</span>
+        <span id="encrypt-status" class="encrypt-badge hidden"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.2"/></svg> Encrypted</span>
         <span id="session-meta" class="text-white/40 text-xs ml-auto"></span>
       </div>
       <div class="flex flex-wrap items-center gap-1">
-        <select id="session-select" title="Switch session"></select>
-        <button id="new-session-btn" class="ctrl-btn" title="New session"><i class="fa-solid fa-plus"></i></button>
-        <button id="rename-session-btn" class="ctrl-btn" title="Rename"><i class="fa-solid fa-pen"></i></button>
-        <button id="delete-session-btn" class="ctrl-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+        <select id="session-select" title="Switch session" aria-label="Switch session" data-tip-title="Switch session" data-tip="Pick which saved conversation is open. Each session keeps its own messages on this device."></select>
+        <button id="new-session-btn" class="ctrl-btn" type="button" aria-label="New session" title="New session" data-tip-title="New session" data-tip="Starts a fresh, separate conversation and asks for an optional name. Your other sessions stay saved on this device, and you can switch back with the session menu."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button>
+        <button id="rename-session-btn" class="ctrl-btn" type="button" aria-label="Rename session" title="Rename session" data-tip-title="Rename session" data-tip="Asks for a new name for the session that is open now. Only the label changes; its messages stay exactly as they are."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg></button>
+        <button id="delete-session-btn" class="ctrl-btn" type="button" aria-label="Delete session" title="Delete session" data-tip-title="Delete session" data-tip="Deletes the session that is open now, after a confirmation prompt. This cannot be undone, so export it first if you want to keep it. Other sessions are not affected."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg></button>
         <span class="text-white/15 mx-0.5">|</span>
-        <input id="search-input" type="search" placeholder="Search…" title="Search current session" data-i18n="chatSearch" data-i18n-attr="placeholder">
-        <button id="export-session-btn" class="ctrl-btn" title="Export"><i class="fa-solid fa-download"></i></button>
-        <button id="export-all-btn" class="ctrl-btn" title="Export All"><i class="fa-solid fa-file-export"></i></button>
-        <button id="import-session-btn" class="ctrl-btn" title="Import"><i class="fa-solid fa-upload"></i></button>
-        <button id="copy-context-btn" class="ctrl-btn" title="Copy Context" data-i18n="chatCopyTitle" data-i18n-attr="title"><i class="fa-solid fa-clipboard"></i></button>
-        <button id="voice-settings-btn" class="ctrl-btn" title="Voice / TTS"><i class="fa-solid fa-volume-high"></i></button>
-        <button id="encrypt-btn" class="ctrl-btn" title="Optional Passphrase Encryption"><i class="fa-solid fa-lock"></i></button>
+        <input id="search-input" type="search" placeholder="Search…" title="Search current session" data-i18n="chatSearch" data-i18n-attr="placeholder" aria-label="Search this session" data-tip-title="Search this session" data-tip="Filters the open session to messages that contain what you type. Clear the box to show every message again.">
+        <button id="export-session-btn" class="ctrl-btn" type="button" aria-label="Export session" title="Export this session" data-tip-title="Export this session" data-tip="Downloads the open session as a JSON file to this device, as a personal backup you can keep or import again later. Nothing is uploaded."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></button>
+        <button id="export-all-btn" class="ctrl-btn" type="button" aria-label="Export all sessions" title="Export all sessions" data-tip-title="Export all sessions" data-tip="Downloads every saved session as one JSON backup file to this device. Useful before clearing browser data or moving to another browser. Nothing is uploaded."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8l-5-5z"/><path d="M14 3v5h5"/><path d="M9 15h6"/><path d="M12.5 12.5L15 15l-2.5 2.5"/></svg></button>
+        <button id="import-session-btn" class="ctrl-btn" type="button" aria-label="Import sessions" title="Import sessions" data-tip-title="Import sessions" data-tip="Opens a file picker so you can restore sessions from a JSON backup exported earlier. The file is read on this device only."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V9"/><path d="M7 14l5-5 5 5"/><path d="M5 3h14"/></svg></button>
+        <button id="copy-context-btn" class="ctrl-btn" data-i18n="chatCopyTitle" data-i18n-attr="title" type="button" aria-label="Copy context" title="Copy Context for any LLM" data-tip-title="Copy Context for any LLM" data-tip="Copies a clean system prompt plus this session's full history, and any attached documents, to your clipboard. Paste it into Grok or any external LLM to continue there with the full conversation."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="3" width="8" height="4" rx="1"/><path d="M16 5h2a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h2"/><path d="M9 12h6M9 16h4"/></svg></button>
+        <button id="voice-settings-btn" class="ctrl-btn" type="button" aria-label="Voice settings" title="Voice and read-aloud settings" data-tip-title="Voice and read-aloud settings" data-tip="Opens Voice Settings, where you can turn read-aloud (text to speech) on or off and adjust pitch, rate and volume for spoken replies."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
+        <button id="encrypt-btn" class="ctrl-btn" type="button" aria-label="Passphrase encryption" title="Optional passphrase encryption" data-tip-title="Optional passphrase encryption" data-tip="Locks the session store on this device with a passphrase you choose (PBKDF2 + AES-GCM). You will need it each time you open Lattice Chat. If you forget it, the sessions cannot be recovered."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.2"/></svg></button>
+        <button id="chat-guide-btn" type="button" class="ctrl-btn chat-guide-btn" aria-expanded="false" aria-controls="chat-guide" aria-label="Button guide" title="Button guide" data-tip-title="Button guide" data-tip="Shows a list of every icon button on this page and what it does. Helpful on phones, where there is no hover."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5"/><path d="M12 7.6h.01"/></svg><span class="chat-guide-label">Guide</span></button>
       </div>
     </div>
 
@@ -160,14 +213,14 @@
           <p id="local-llm-status" class="text-[11px] text-white/50 mt-0.5 truncate" data-i18n="chatStatusDefault">Fast responder active (default)</p>
         </div>
         <div class="flex gap-1.5">
-          <button id="local-llm-btn" type="button" class="ctrl-btn border-amber-400/50 text-amber-200 shrink-0" disabled aria-disabled="true" data-llm-action="none" title="The model list is not on this page."><i class="fa-solid fa-microchip"></i> Models list unavailable</button>
-          <button id="local-backend-btn" class="ctrl-btn border-cyan-400/50 text-cyan-200 shrink-0"><i class="fa-solid fa-server"></i> <span data-i18n="chatPathServer">Local Server</span></button>
+          <button id="local-llm-btn" type="button" class="ctrl-btn border-amber-400/50 text-amber-200 shrink-0" disabled aria-disabled="true" data-llm-action="none" title="The model list is not on this page." aria-label="Models list" data-tip-title="In-browser models (WebLLM)" data-tip="Shows or hides the list of optional models that can run inside this browser. A model downloads only after you confirm it, then runs on this device."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg> Models list unavailable</button>
+          <button id="local-backend-btn" class="ctrl-btn border-cyan-400/50 text-cyan-200 shrink-0" type="button" aria-label="Local Server" data-tip-title="Local Server" data-tip="Shows or hides settings to connect a model server running on your own computer, such as Ollama or LM Studio. Your messages go only to that local address."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/><path d="M11 7.5h6M11 16.5h6"/></svg> <span data-i18n="chatPathServer">Local Server</span></button>
         </div>
       </div>
       <div id="net-mode" class="mt-2">
         <div class="flex flex-wrap items-center gap-1.5">
-          <button type="button" id="net-mode-offline" class="ctrl-btn text-xs px-2" aria-pressed="false">Offline only</button>
-          <button type="button" id="net-mode-network" class="ctrl-btn text-xs px-2" aria-pressed="true">Network on</button>
+          <button type="button" id="net-mode-offline" class="ctrl-btn text-xs px-2" aria-pressed="false" data-tip-title="Offline only" data-tip="Stops Lattice Chat from using the network for model downloads. Models already on this device keep working. This switch applies to Lattice Chat models only.">Offline only</button>
+          <button type="button" id="net-mode-network" class="ctrl-btn text-xs px-2" aria-pressed="true" data-tip-title="Network on" data-tip="Allows model downloads when you confirm them. Nothing downloads without your confirmation. This switch applies to Lattice Chat models only.">Network on</button>
           <span id="net-connection" class="webllm-badge">Connected</span>
         </div>
         <p id="net-mode-note" class="text-[10px] text-white/45 mt-1.5 leading-snug">Network on. A download starts only after you confirm it.</p>
@@ -203,7 +256,7 @@
           </div>
         </div>
         <div class="flex items-center gap-2 mt-2">
-          <button id="backend-connect-btn" class="ctrl-btn border-cyan-400/60 text-cyan-200 text-xs px-3"><i class="fa-solid fa-plug"></i> Connect</button>
+          <button id="backend-connect-btn" class="ctrl-btn border-cyan-400/60 text-cyan-200 text-xs px-3" type="button" data-tip-title="Connect Local Server" data-tip="Tries to connect to the Local Server at the endpoint and model above. If it works, replies come from that server on your own machine or network."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 2v5M15 2v5"/><path d="M6 7h12v3a6 6 0 0 1-12 0V7z"/><path d="M12 16v6"/></svg> Connect</button>
           <button id="backend-disconnect-btn" class="ctrl-btn text-xs px-3 hidden">Disconnect</button>
           <span id="backend-status" class="text-[10px] text-white/40 ml-1">Not connected</span>
         </div>
@@ -214,28 +267,46 @@
       <p id="local-llm-note" class="text-[10px] text-white/40 mt-1.5 leading-snug" data-i18n="chatLocalNote">WebLLM = pure browser. Local Server = Ollama / LM Studio / any OpenAI-compatible endpoint on your machine.</p>
     </div>
 
+        <div id="chat-guide" class="chat-guide hidden" role="region" aria-labelledby="chat-guide-title">
+      <p id="chat-guide-title" class="chat-guide-title">Button guide <span class="chat-guide-hint">On a computer, hover or Tab to any button for details. On a phone, press and hold a button to preview its explanation.</span></p>
+      <ul class="chat-guide-list">
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span><span><strong>New session</strong> — Starts a fresh, separate conversation and asks for an optional name. Other sessions stay saved on this device.</span></li>
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg></span><span><strong>Rename session</strong> — Renames the open session. Its messages stay as they are.</span></li>
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg></span><span><strong>Delete session</strong> — Deletes the open session after you confirm. This cannot be undone, so export first if you want to keep it.</span></li>
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></span><span><strong>Export this session</strong> — Downloads the open session as a JSON backup to this device. Nothing is uploaded.</span></li>
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8l-5-5z"/><path d="M14 3v5h5"/><path d="M9 15h6"/><path d="M12.5 12.5L15 15l-2.5 2.5"/></svg></span><span><strong>Export all sessions</strong> — Downloads every saved session as one JSON backup file to this device.</span></li>
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V9"/><path d="M7 14l5-5 5 5"/><path d="M5 3h14"/></svg></span><span><strong>Import sessions</strong> — Restores sessions from a JSON backup exported earlier. The file is read on this device only.</span></li>
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="3" width="8" height="4" rx="1"/><path d="M16 5h2a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h2"/><path d="M9 12h6M9 16h4"/></svg></span><span><strong>Copy Context</strong> — Copies a system prompt plus this session's history so you can paste it into Grok or any external LLM.</span></li>
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></span><span><strong>Voice settings</strong> — Turns read-aloud on or off and adjusts pitch, rate and volume.</span></li>
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.2"/></svg></span><span><strong>Passphrase encryption</strong> — Locks saved sessions on this device with a passphrase. If you forget it, they cannot be recovered.</span></li>
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8l-5-5z"/><path d="M14 3v5h5"/><path d="M8 13h8M8 17h6"/></svg></span><span><strong>Attach document</strong> — Adds a text document to this conversation so replies and Copy Context can use it.</span></li>
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v4M8 22h8"/></svg></span><span><strong>Voice input</strong> — Dictates your speech into the message box. Tap again to stop.</span></li>
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><span><strong>Send</strong> — Sends your message. You can also press Enter.</span></li>
+      </ul>
+    </div>
+
     <div id="docs-bar" class="mb-2 hidden flex flex-wrap items-center gap-1"></div>
     <div id="chat-messages" class="rounded-2xl border border-amber-300/15 bg-zinc-950/50 mb-2.5"></div>
 
     <div class="rounded-2xl border border-amber-300/30 bg-zinc-950/90 p-2.5">
       <div class="input-row">
         <input id="chat-input" type="text" placeholder="Speak your truth…" autocomplete="off" data-i18n="chatSpeak" data-i18n-attr="placeholder">
-        <button id="doc-btn" title="Upload document to inject into context"><i class="fa-solid fa-file-lines"></i></button>
-        <button id="mic-btn" title="Voice input (STT)"><i class="fa-solid fa-microphone"></i></button>
-        <button id="send-btn"><span data-i18n="chatSend">Send</span> <span>⚡️</span></button>
+        <button id="doc-btn" type="button" aria-label="Attach document" title="Attach a document" data-tip-title="Attach a document" data-tip="Opens a file picker for a text document (.txt, .md, .json, .csv, .log). Its text is added to this conversation so replies and Copy Context can use it. The file is read on this device only."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8l-5-5z"/><path d="M14 3v5h5"/><path d="M8 13h8M8 17h6"/></svg></button>
+        <button id="mic-btn" type="button" aria-label="Voice input" title="Voice input (speech to text)" data-tip-title="Voice input (speech to text)" data-tip="Starts or stops dictation. Speak, and your words are typed into the message box; press Send when you are ready. Some browsers send voice to their own speech service to recognise it."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v4M8 22h8"/></svg></button>
+        <button id="send-btn" type="button" aria-label="Send message" title="Send message" data-tip-title="Send message" data-tip="Sends what you typed to RATHOR.AI in this session. You can also press Enter. Replies are generated on this device or by your own Local Server."><span data-i18n="chatSend">Send</span> <span>⚡️</span></button>
       </div>
       <p class="text-[10px] text-white/40 mt-1.5 text-center leading-snug" data-i18n="chatSessionFoot">Local session store • Multi-session • Optional passphrase (PBKDF2 + AES-GCM) • No backend we control</p>
     </div>
 
     <div class="mt-4 rounded-2xl border border-violet-400/30 bg-violet-950/20 px-3.5 py-4 text-center">
       <p class="text-violet-200 font-medium text-sm mb-1" data-i18n="chatBridgeTitle">Bridge to any cloud LLM</p>
-      <p class="text-[11px] text-white/50 mb-3.5 leading-relaxed max-w-sm mx-auto" data-i18n="chatBridgeBody">Recommended on phones: copy a clean system prompt + history, then paste into Grok, Claude, Gemini, ChatGPT, or any model.</p>
-      <button id="copy-context-btn-alt" class="inline-flex items-center justify-center gap-2 w-full max-w-xs mx-auto px-5 py-2.5 rounded-xl bg-violet-500/20 border border-violet-400 text-violet-200 text-sm font-medium mb-3">
-        <i class="fa-solid fa-clipboard"></i> <span data-i18n="chatCopyContext">Copy Context for any LLM</span>
+      <p class="text-[11px] text-white/50 mb-3.5 leading-relaxed max-w-sm mx-auto" data-i18n="chatBridgeBody">Recommended on phones: copy a clean system prompt + history, then paste into Grok or any external LLM.</p>
+      <button id="copy-context-btn-alt" class="inline-flex items-center justify-center gap-2 w-full max-w-xs mx-auto px-5 py-2.5 rounded-xl bg-violet-500/20 border border-violet-400 text-violet-200 text-sm font-medium mb-3" type="button" aria-label="Copy Context for any LLM" data-tip-title="Copy Context for any LLM" data-tip="Copies a clean system prompt plus this session&#39;s full history, and any attached documents, to your clipboard. Paste it into Grok or any external LLM to continue there.">
+        <svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="3" width="8" height="4" rx="1"/><path d="M16 5h2a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h2"/><path d="M9 12h6M9 16h4"/></svg> <span data-i18n="chatCopyContext">Copy Context for any LLM</span>
       </button>
       <div class="flex flex-col gap-2 max-w-xs mx-auto">
-        <a href="https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-sky-300/50 text-sky-200 text-sm"><i class="fa-solid fa-bolt"></i> <span data-i18n="chatOpenGrok">Open Grok Demo</span></a>
-        <a href="/go-x.html" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-cyan-300/40 text-cyan-200 text-sm"><i class="fa-brands fa-x-twitter"></i> <span data-i18n="chatOpenX">Open X Demo</span></a>
+        <a href="https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-sky-300/50 text-sky-200 text-sm"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg> <span data-i18n="chatOpenGrok">Open Grok Demo</span></a>
+        <a href="/go-x.html" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-cyan-300/40 text-cyan-200 text-sm"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4L4 20"/></svg> <span data-i18n="chatOpenX">Open X Demo</span></a>
       </div>
     </div>
   </main>
@@ -263,7 +334,7 @@
 
   <div id="unlock-overlay" class="modal-overlay">
     <div class="modal-content text-center">
-      <div class="mb-3 text-3xl text-amber-300"><i class="fa-solid fa-lock"></i></div>
+      <div class="mb-3 text-3xl text-amber-300"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.2"/></svg></div>
       <h2 class="title-font text-xl text-amber-300 mb-2 thunder-glow">Session Store Locked</h2>
       <p class="text-xs text-white/60 mb-5 leading-relaxed">Your sessions are protected with a passphrase.<br>Enter it to unlock. Nothing leaves your device.</p>
       <input id="unlock-passphrase" type="password" placeholder="Passphrase" autocomplete="current-password" class="w-full bg-black border border-amber-300/40 rounded-xl px-4 py-3 text-white text-sm mb-3 focus:outline-none focus:border-amber-300">
@@ -282,6 +353,177 @@
     voiceOverlay?.addEventListener('click', (e) => {
       if (e.target === voiceOverlay) voiceOverlay.classList.remove('active');
     });
+  </script>
+  <script>
+  /* CHAT-UX-1: js/chat.js still writes Font Awesome <i> markup for message copy buttons, document chips,
+     the WebLLM button and its loading spinner. Swap those for the same inline SVGs used elsewhere, without editing js/chat.js. */
+  (function () {
+    var P = {
+      'fa-copy': '<rect x="9" y="9" width="11" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>',
+      'fa-check': '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+      'fa-file-lines': '<path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8l-5-5z"/><path d="M14 3v5h5"/><path d="M8 13h8M8 17h6"/>',
+      'fa-microchip': '<rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+      'fa-spinner': '<path d="M12 3a9 9 0 1 0 9 9"/>'
+    };
+    function swap(root) {
+      var list = [];
+      if (root.nodeType === 1 && root.matches('i.fa-solid, i.fa-regular, i.fa-brands')) list.push(root);
+      if (root.querySelectorAll) list = list.concat([].slice.call(root.querySelectorAll('i.fa-solid, i.fa-regular, i.fa-brands')));
+      list.forEach(function (i) {
+        var key = [].slice.call(i.classList).filter(function (c) { return P[c]; })[0];
+        var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        svg.setAttribute('class', 'rt-ico' + (key === 'fa-spinner' ? ' rt-ico-spin' : ''));
+        svg.setAttribute('viewBox', '0 0 24 24');
+        svg.setAttribute('aria-hidden', 'true');
+        svg.setAttribute('focusable', 'false');
+        svg.innerHTML = key ? P[key] : '<circle cx="12" cy="12" r="8"/>';
+        i.parentNode.replaceChild(svg, i);
+      });
+      var copies = [];
+      if (root.nodeType === 1 && root.matches('button.msg-copy')) copies.push(root);
+      if (root.querySelectorAll) copies = copies.concat([].slice.call(root.querySelectorAll('button.msg-copy')));
+      copies.forEach(function (b) {
+        if (b.hasAttribute('data-tip')) return;
+        b.setAttribute('type', 'button');
+        b.setAttribute('data-tip-title', 'Copy message');
+        b.setAttribute('data-tip', 'Copies the text of this one message to your clipboard so you can paste it anywhere. Nothing is uploaded; it stays on your device.');
+        b.setAttribute('aria-label', 'Copy this message text to your clipboard');
+      });
+      var removes = [];
+      if (root.nodeType === 1 && root.matches('button.doc-remove')) removes.push(root);
+      if (root.querySelectorAll) removes = removes.concat([].slice.call(root.querySelectorAll('button.doc-remove')));
+      removes.forEach(function (b) {
+        if (b.hasAttribute('data-tip')) return;
+        b.setAttribute('data-tip-title', 'Remove document');
+        b.setAttribute('data-tip', 'Removes this attached document from the current conversation. Future replies and Copy Context will no longer include its text.');
+        b.setAttribute('aria-label', 'Remove this document from the conversation context');
+      });
+    }
+    function start() {
+      swap(document.body);
+      new MutationObserver(function (muts) {
+        muts.forEach(function (m) { [].slice.call(m.addedNodes).forEach(function (n) { if (n.nodeType === 1) swap(n); }); });
+      }).observe(document.body, { childList: true, subtree: true });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  })();
+  </script>
+  <script>
+  /* CHAT-UX-1: contextual tooltips (hover, keyboard focus, touch press-and-hold) + Button guide toggle. */
+  (function () {
+    var tip = null, current = null, holdTimer = null, holdShown = false, holdTarget = null, hideTimer = null;
+    function ensure() {
+      if (tip) return tip;
+      tip = document.createElement('div');
+      tip.id = 'rt-tip';
+      tip.setAttribute('role', 'tooltip');
+      tip.hidden = true;
+      document.body.appendChild(tip);
+      return tip;
+    }
+    function target(el) {
+      return el && el.closest ? el.closest('[data-tip]') : null;
+    }
+    function place(el) {
+      var r = el.getBoundingClientRect();
+      var vw = document.documentElement.clientWidth, vh = window.innerHeight;
+      tip.style.left = '0px'; tip.style.top = '0px';
+      var t = tip.getBoundingClientRect();
+      var left = r.left + r.width / 2 - t.width / 2;
+      left = Math.max(8, Math.min(left, vw - t.width - 8));
+      var top = r.bottom + 8;
+      if (top + t.height > vh - 8) top = r.top - t.height - 8;
+      if (top < 8) top = Math.max(8, vh - t.height - 8);
+      tip.style.left = Math.round(left) + 'px';
+      tip.style.top = Math.round(top) + 'px';
+    }
+    function show(el, touch) {
+      var text = el.getAttribute('data-tip');
+      if (!text) return;
+      ensure();
+      clearTimeout(hideTimer);
+      tip.textContent = '';
+      var title = el.getAttribute('data-tip-title');
+      if (title) { var h = document.createElement('span'); h.className = 'rt-tip-title'; h.textContent = title; tip.appendChild(h); }
+      var b = document.createElement('span'); b.textContent = text; tip.appendChild(b);
+      if (touch) { var f = document.createElement('span'); f.className = 'rt-tip-foot'; f.textContent = 'Release, then tap to use this button.'; tip.appendChild(f); }
+      if (el.disabled || el.getAttribute('aria-disabled') === 'true') { var d = document.createElement('span'); d.className = 'rt-tip-foot'; d.textContent = 'Currently unavailable.'; tip.appendChild(d); }
+      tip.hidden = false;
+      place(el);
+      tip.classList.add('rt-tip-on');
+      if (current && current !== el) current.removeAttribute('aria-describedby');
+      el.setAttribute('aria-describedby', 'rt-tip');
+      current = el;
+    }
+    function hide() {
+      if (!tip) return;
+      tip.classList.remove('rt-tip-on');
+      tip.hidden = true;
+      if (current) current.removeAttribute('aria-describedby');
+      current = null;
+    }
+    document.addEventListener('pointerover', function (e) {
+      if (e.pointerType === 'touch') return;
+      var el = target(e.target);
+      if (el) show(el, false);
+    });
+    document.addEventListener('pointerout', function (e) {
+      if (e.pointerType === 'touch') return;
+      var el = target(e.target);
+      if (el && el === current && !(e.relatedTarget && el.contains(e.relatedTarget)) && document.activeElement !== el) hide();
+    });
+    document.addEventListener('focusin', function (e) {
+      var el = target(e.target);
+      if (el && el.matches && el.matches(':focus-visible')) show(el, false);
+      else if (el && e.target.tagName !== 'INPUT' && e.target.tagName !== 'SELECT') show(el, false);
+    });
+    document.addEventListener('focusout', function (e) {
+      var el = target(e.target);
+      if (el && el === current) hide();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
+    window.addEventListener('scroll', function () { if (current) hide(); }, true);
+    window.addEventListener('resize', function () { if (current) hide(); });
+    /* Touch: press and hold ~450 ms to preview the explanation; the tap itself is then swallowed so nothing fires by accident. */
+    document.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'touch') { if (current && target(e.target) === current) hide(); return; }
+      var el = target(e.target);
+      holdShown = false;
+      if (!el) { hide(); return; }
+      holdTarget = el;
+      clearTimeout(holdTimer);
+      holdTimer = setTimeout(function () { holdShown = true; show(el, true); if (navigator.vibrate) try { navigator.vibrate(10); } catch (x) {} }, 450);
+    }, true);
+    function endHold(e) {
+      if (e.pointerType !== 'touch') return;
+      clearTimeout(holdTimer);
+      if (holdShown) {
+        hideTimer = setTimeout(hide, 2600);
+      }
+    }
+    document.addEventListener('pointerup', endHold, true);
+    document.addEventListener('pointercancel', function (e) { clearTimeout(holdTimer); if (e.pointerType === 'touch') holdShown = false; }, true);
+    document.addEventListener('pointermove', function (e) {
+      if (e.pointerType === 'touch' && !holdShown) clearTimeout(holdTimer);
+    }, true);
+    document.addEventListener('click', function (e) {
+      if (holdShown && holdTarget && holdTarget.contains(e.target)) {
+        e.preventDefault(); e.stopPropagation();
+        holdShown = false;
+      }
+    }, true);
+    document.addEventListener('contextmenu', function (e) {
+      if (holdShown && target(e.target)) e.preventDefault();
+    });
+    var guideBtn = document.getElementById('chat-guide-btn');
+    var guide = document.getElementById('chat-guide');
+    if (guideBtn && guide) {
+      guideBtn.addEventListener('click', function () {
+        var open = guide.classList.toggle('hidden') === false;
+        guideBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+  })();
   </script>
   <script src="/js/rathor-theme.js"></script>
   <script src="/js/pwa-install.js" defer></script>
