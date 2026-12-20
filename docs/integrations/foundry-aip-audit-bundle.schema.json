@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rathor.ai/schemas/foundry-aip-audit-bundle.schema.json",
+  "title": "Rathor.ai governance adapter audit bundle",
+  "description": "SHA-256 hash-chained audit bundle: manifest.json plus events.jsonl (one AuditEvent per line). Pilot-Ready Architecture; requires target Foundry tenant & Ontology mapping.",
+  "type": "object",
+  "required": ["manifest", "events"],
+  "additionalProperties": false,
+  "properties": {
+    "manifest": { "$ref": "#/$defs/AuditManifest" },
+    "events": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/AuditEvent" }
+    }
+  },
+  "$defs": {
+    "Sha256Hex": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "RuleTrace": {
+      "type": "object",
+      "required": ["rule", "result", "detail"],
+      "additionalProperties": false,
+      "properties": {
+        "rule": {
+          "type": "string",
+          "enum": ["required_fields", "schema_validation", "prohibited_action", "jurisdiction_residency", "approval_threshold"]
+        },
+        "result": { "type": "string", "enum": ["PASS", "REVIEW", "DENY"] },
+        "detail": { "type": "string" }
+      }
+    },
+    "DecisionRecord": {
+      "type": "object",
+      "required": ["request_id", "decision", "policy_version", "trace", "input_sha256", "decision_sha256"],
+      "additionalProperties": false,
+      "properties": {
+        "request_id": { "type": ["string", "null"] },
+        "decision": { "type": "string", "enum": ["ALLOW", "REVIEW", "DENY"] },
+        "policy_version": { "type": "string" },
+        "trace": { "type": "array", "items": { "$ref": "#/$defs/RuleTrace" } },
+        "input_sha256": { "$ref": "#/$defs/Sha256Hex" },
+        "decision_sha256": {
+          "$ref": "#/$defs/Sha256Hex",
+          "description": "SHA-256 of the canonical JSON of this decision record without the decision_sha256 field."
+        }
+      }
+    },
+    "AuditEvent": {
+      "type": "object",
+      "description": "One line of events.jsonl. event_hash is the SHA-256 of the canonical JSON of this object without the event_hash field.",
+      "required": ["seq", "prev_hash", "request_id", "input_sha256", "decision", "decision_sha256", "decision_record", "event_hash"],
+      "additionalProperties": false,
+      "properties": {
+        "seq": { "type": "integer", "minimum": 1 },
+        "prev_hash": {
+          "$ref": "#/$defs/Sha256Hex",
+          "description": "event_hash of the previous line; 64 zeros for seq 1."
+        },
+        "request_id": { "type": ["string", "null"] },
+        "input_sha256": { "$ref": "#/$defs/Sha256Hex" },
+        "decision": { "type": "string", "enum": ["ALLOW", "REVIEW", "DENY"] },
+        "decision_sha256": { "$ref": "#/$defs/Sha256Hex" },
+        "decision_record": { "$ref": "#/$defs/DecisionRecord" },
+        "event_hash": { "$ref": "#/$defs/Sha256Hex" }
+      }
+    },
+    "AuditManifest": {
+      "type": "object",
+      "required": ["bundle_version", "record_count", "genesis_hash", "head_hash", "events_sha256", "policy_version"],
+      "additionalProperties": false,
+      "properties": {
+        "bundle_version": { "type": "string" },
+        "record_count": { "type": "integer", "minimum": 0 },
+        "genesis_hash": {
+          "$ref": "#/$defs/Sha256Hex",
+          "description": "64 zeros."
+        },
+        "head_hash": {
+          "$ref": "#/$defs/Sha256Hex",
+          "description": "event_hash of the last line; genesis_hash for an empty ledger."
+        },
+        "events_sha256": {
+          "$ref": "#/$defs/Sha256Hex",
+          "description": "SHA-256 of the exact bytes of events.jsonl."
+        },
+        "policy_version": { "type": "string" }
+      }
+    }
+  }
+}
