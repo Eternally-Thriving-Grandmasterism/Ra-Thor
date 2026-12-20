@@ -1,3 +1,5 @@
+> **Archive / Research-Only.** No live Foundry/AIP connector exists yet. This file describes earlier aspirational symbiosis ideas; archived integration stubs are inspectable research software only and return fixed text, not calls to any outside system.
+
 # Ra-Thor Symbiosis SDK Documentation
 **May 17, 2026**
 

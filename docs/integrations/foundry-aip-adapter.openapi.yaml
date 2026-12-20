@@ -1,0 +1,245 @@
+openapi: 3.1.0
+info:
+  title: Rathor.ai Governance Adapter Contract
+  version: 1.0.0
+  summary: Pilot-Ready Architecture; requires target Foundry tenant & Ontology mapping.
+  description: |
+    Contract for the Rathor.ai governance evaluation and audit-bundle verification adapter.
+
+    Pilot-Ready Architecture; requires target Foundry tenant & Ontology mapping.
+    No live Foundry or AIP connection exists. The security schemes below are
+    pilot-configured: they would be set up with a customer tenant during a paid pilot.
+    The local Stage 1 reference adapter runs offline or on loopback (127.0.0.1) only.
+
+    RATHOR.AI™ is a trademark of Autonomicity Games Inc.
+  license:
+    name: See repository LICENSE
+jsonSchemaDialect: https://json-schema.org/draft/2020-12/schema
+servers:
+  - url: http://127.0.0.1:8787
+    description: Local Stage 1 reference adapter (loopback only)
+paths:
+  /v1/health:
+    get:
+      operationId: getHealth
+      summary: Adapter health and policy version
+      security: []
+      responses:
+        '200':
+          description: Adapter is running
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Health'
+  /v1/governance/evaluate:
+    post:
+      operationId: evaluateGovernanceRequest
+      summary: Evaluate one governance request deterministically
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GovernanceRequest'
+      responses:
+        '200':
+          description: Decision produced (ALLOW, REVIEW or DENY)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GovernanceDecision'
+        '400':
+          description: Body is not valid JSON
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Missing or invalid credentials (pilot-configured deployments only)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '413':
+          description: Request body too large
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/audit/verify:
+    post:
+      operationId: verifyAuditBundle
+      summary: Verify a hash-chained audit bundle
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AuditBundle'
+      responses:
+        '200':
+          description: Verification result (valid true or false, with the first problem found)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/VerifyResult'
+        '400':
+          description: Body is not valid JSON or lacks manifest/events
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Missing or invalid credentials (pilot-configured deployments only)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      description: Pilot-configured. Token issued by the customer's identity provider during a pilot.
+    hmacSignature:
+      type: apiKey
+      in: header
+      name: X-Rathor-Signature
+      description: Pilot-configured. HMAC-SHA256 over the request body with a key held in the customer's key management.
+  schemas:
+    Sha256Hex:
+      type: string
+      pattern: '^[0-9a-f]{64}$'
+    Health:
+      type: object
+      required: [status, adapter, policy_version]
+      properties:
+        status:
+          type: string
+          const: ok
+        adapter:
+          type: string
+        policy_version:
+          type: string
+      additionalProperties: false
+    PolicyChecks:
+      type: object
+      properties:
+        impact:
+          type: string
+          enum: [low, medium, high]
+        approval_ref:
+          type: [string, 'null']
+        data_classification:
+          type: string
+      additionalProperties: true
+    GovernanceRequest:
+      type: object
+      description: A governance or operations decision request. Missing or malformed fields are not rejected with HTTP 400; they produce a DENY decision with the failing rule in the trace.
+      required: [request_id, actor, action, resource, jurisdiction, policy_checks]
+      properties:
+        request_id:
+          type: string
+          minLength: 1
+        actor:
+          type: string
+          minLength: 1
+          description: Role or system identifier. Do not send personal names.
+        action:
+          type: string
+          minLength: 1
+        resource:
+          type: string
+          minLength: 1
+        jurisdiction:
+          type: string
+          description: For example CA-ON or CA-QC.
+        policy_checks:
+          $ref: '#/components/schemas/PolicyChecks'
+        payload:
+          type: object
+      additionalProperties: true
+    RuleTrace:
+      type: object
+      required: [rule, result, detail]
+      properties:
+        rule:
+          type: string
+          enum: [required_fields, schema_validation, prohibited_action, jurisdiction_residency, approval_threshold]
+        result:
+          type: string
+          enum: [PASS, REVIEW, DENY]
+        detail:
+          type: string
+      additionalProperties: false
+    GovernanceDecision:
+      type: object
+      required: [request_id, decision, policy_version, trace, input_sha256, decision_sha256]
+      properties:
+        request_id:
+          type: [string, 'null']
+        decision:
+          type: string
+          enum: [ALLOW, REVIEW, DENY]
+        policy_version:
+          type: string
+        trace:
+          type: array
+          items:
+            $ref: '#/components/schemas/RuleTrace'
+        input_sha256:
+          $ref: '#/components/schemas/Sha256Hex'
+        decision_sha256:
+          $ref: '#/components/schemas/Sha256Hex'
+      additionalProperties: false
+    AuditEvent:
+      $ref: './foundry-aip-audit-bundle.schema.json#/$defs/AuditEvent'
+    AuditManifest:
+      $ref: './foundry-aip-audit-bundle.schema.json#/$defs/AuditManifest'
+    AuditBundle:
+      type: object
+      required: [manifest, events]
+      properties:
+        manifest:
+          $ref: '#/components/schemas/AuditManifest'
+        events:
+          type: array
+          items:
+            $ref: '#/components/schemas/AuditEvent'
+      additionalProperties: false
+    VerifyResult:
+      type: object
+      required: [valid, problems]
+      properties:
+        valid:
+          type: boolean
+        record_count:
+          type: integer
+          minimum: 0
+        head_hash:
+          $ref: '#/components/schemas/Sha256Hex'
+        problems:
+          type: array
+          items:
+            type: object
+            required: [line, field, problem]
+            properties:
+              line:
+                type: [integer, 'null']
+              field:
+                type: string
+              problem:
+                type: string
+      additionalProperties: false
+    Error:
+      type: object
+      required: [error, message]
+      properties:
+        error:
+          type: string
+        message:
+          type: string
+      additionalProperties: false
+security:
+  - bearerAuth: []
+  - hmacSignature: []
