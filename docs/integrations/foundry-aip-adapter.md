@@ -6,6 +6,8 @@ This document describes how Rathor.ai can act as a governance and audit layer be
 
 Rathor.ai is an AI system. RATHOR.AI™ is a trademark of Autonomicity Games Inc. Palantir, Foundry and AIP are names of third-party products used here only to describe a possible integration target. This document does not state or imply any partnership, certification or endorsement.
 
+Palantir, Foundry and AIP are trademarks of their respective owners.
+
 ## 1. What works locally today
 
 These parts run on a normal machine with no Foundry tenant, no network access and no credentials:
@@ -42,7 +44,7 @@ None of the following exists in this repository. Each item depends on the custom
 | Authentication | None; local CLI and optional loopback-only HTTP mode | OAuth2 / OIDC client credentials and token exchange |
 | Data model | Generic request fields (`actor`, `action`, `resource`, `jurisdiction`, `policy_checks`, `payload`) | Foundry Ontology object-type mapping and action scopes |
 | Network | Runs offline; optional HTTP on `127.0.0.1` only | Egress allowlist / VPC peering |
-| Keys | SHA-256 integrity hashes only; no signing keys | Customer KMS / key management |
+| Keys | SHA-256 integrity hashes; optional Ed25519 bundle signatures with a key supplied and held by the operator or customer | Customer KMS / key management |
 | Region | Not applicable locally | Canadian data residency / regional deployment pinning |
 | Registration | Not applicable locally | Live AIP Logic / External Function / Data Connection registration |
 
@@ -71,6 +73,15 @@ The audit bundle format is defined in [`foundry-aip-audit-bundle.schema.json`](f
 | `approval_threshold`: a high-impact request carries a recorded approval reference | `REVIEW` |
 
 The final decision is `DENY` if any rule denies, otherwise `REVIEW` if any rule asks for review, otherwise `ALLOW`.
+
+## 5a. Policy packs and optional bundle signatures (local reference code)
+
+The local reference implementation under `tools/foundry-adapter/` supports:
+
+- **Declarative JSON policy packs.** `--policy <name-or-path>` selects a built-in pack (`default-governance`, `canadian-residency`, `strict-safety`) or a JSON policy file. `default-governance` matches the `foundry-adapter-policy-1` rules above, so default output is unchanged. Packs are validated on load and rejected if malformed.
+- **Optional Ed25519 bundle signatures.** `--sign-key <private.pem>` on `export` or `replay` writes `signature.json`; `verify --verify-key <public.pem> [--require-signature]` checks it. Keys are given only as caller-supplied PEM paths, and a private key file with permissions looser than `0600` is refused on POSIX systems.
+
+**Key custody.** Signing keys are generated, held and managed solely by the operator or customer. Ed25519 signing provides cryptographic integrity and key-holder attestation, not compliance certification. Customer-managed KMS integration remains tenant-gated pilot work.
 
 ## 6. Related archived material in this repository
 
