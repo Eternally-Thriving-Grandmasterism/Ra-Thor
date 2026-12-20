@@ -67,6 +67,9 @@ The project is independent, yet deliberately engineered so that Grok (and simila
 | What | Where |
 |------|-------|
 | **Core lattice (this repo)** | TIER_MAP crates, PATSAGi Councils, Living Cosmic Tick. Default `Cargo.toml` `members` are that set plus `mercy-security`. |
+| **Governance adapter (reference contract & CLI)** | [\`docs/integrations/foundry-aip-adapter.md\`](docs/integrations/foundry-aip-adapter.md) · [\`tools/foundry-adapter/README.md\`](tools/foundry-adapter/README.md) — zero-dependency Node.js CLI (\`node tools/foundry-adapter/cli.js replay\`), JSON policy packs, and customer-keyed Ed25519 audit signing; no live Foundry/AIP tenant or connector yet |
+| **Local \`stdio\` MCP server** | [\`tools/rathor-mcp/README.md\`](tools/rathor-mcp/README.md) — zero-dependency local \`stdio\` MCP server exposing four governance and audit-verification tools (read-only on your files; replay demo uses a temporary directory) for MCP clients such as Claude and Cursor |
+| **Drop-in kits (Claude & Cursor)** | [\`kits/README.md\`](kits/README.md) — scrubbed local config and rule templates for Claude and Cursor; independent compatibility templates, not legal, regulatory, or compliance certification (Claude is a trademark of Anthropic, PBC; Cursor is a trademark of Anysphere, Inc.; not affiliated with or endorsed by either) |
 | **Crate census** | [`docs/CRATE_CENSUS.md`](docs/CRATE_CENSUS.md) — 12 default members vs on-disk research forest; `crates/self-evolution` is not a crate |
 | **Player game** | [Powrush-MMO](https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO) — human game repo (separate); **not** a lattice crate |
 | **Browser client** | [Powrush-MMO-Simulator](https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO-Simulator) — not crate `powrush-mmo-simulator` |
