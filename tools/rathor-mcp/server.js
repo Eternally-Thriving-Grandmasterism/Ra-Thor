@@ -114,6 +114,44 @@ function guardPath(value, label, mustExist) {
   return resolved;
 }
 
+function allowRootReal() {
+  var allowRoot = process.env.RATHOR_MCP_ALLOW_ROOT;
+  if (allowRoot === undefined || allowRoot === '') return null;
+  try { return fs.realpathSync(allowRoot); } catch (e) { throw toolError('RATHOR_MCP_ALLOW_ROOT is set but cannot be resolved; refusing access (fail closed)'); }
+}
+
+/* lstat without following symlinks. Returns null when the entry does not exist. */
+function lstatOrNull(p) {
+  try { return fs.lstatSync(p); } catch (e) {
+    if (e && e.code === 'ENOENT') return null;
+    throw toolError('cannot inspect ' + p + ': ' + (e && e.code));
+  }
+}
+
+/* Check a file that will be read. When present (including as a symlink), it must resolve,
+   stay inside RATHOR_MCP_ALLOW_ROOT when that is set, and be a regular file (no directories,
+   FIFOs, sockets or devices, which could block or mislead reads). Never reads the content.
+   Returns true when the entry exists. */
+function checkReadableFile(filePath, label, required) {
+  var lst = lstatOrNull(filePath);
+  if (!lst) {
+    if (required) throw toolError(label + ' does not exist');
+    return false;
+  }
+  var real;
+  try { real = fs.realpathSync(filePath); } catch (e) {
+    throw toolError(label + ' cannot be resolved (broken symlink or unreadable path); access refused');
+  }
+  var root = allowRootReal();
+  if (root !== null && !insideRoot(root, real)) {
+    throw toolError(label + ' resolves outside RATHOR_MCP_ALLOW_ROOT; access refused');
+  }
+  var st;
+  try { st = fs.statSync(real); } catch (e) { throw toolError(label + ' cannot be inspected; access refused'); }
+  if (!st.isFile()) throw toolError(label + ' is not a regular file; access refused');
+  return true;
+}
+
 function rejectPrivateKeyPem(keyPath) {
   var text;
   try { text = fs.readFileSync(keyPath, 'utf8'); } catch (e) { throw toolError('cannot read verify_key_path: ' + e.code); }
@@ -210,10 +248,15 @@ var TOOLS = [
       var keyPath = null;
       if (typeof args.verify_key_path === 'string' && args.verify_key_path !== '') {
         keyPath = guardPath(args.verify_key_path, 'verify_key_path', true);
+        checkReadableFile(keyPath, 'verify_key_path', true);
         rejectPrivateKeyPem(keyPath);
       }
       if (requireSig && !keyPath) throw toolError('require_signature is true but verify_key_path was not supplied (fail closed)');
-      var sigPresent = fs.existsSync(path.join(dir, lib.SIGNATURE_FILE));
+      // Bundle-internal entries are checked individually: symlinks inside an allowed bundle
+      // must not reach files outside RATHOR_MCP_ALLOW_ROOT, and non-regular files are refused.
+      checkReadableFile(path.join(dir, 'events.jsonl'), 'bundle file events.jsonl', false);
+      checkReadableFile(path.join(dir, 'manifest.json'), 'bundle file manifest.json', false);
+      var sigPresent = checkReadableFile(path.join(dir, lib.SIGNATURE_FILE), 'bundle file signature.json', false);
       if (requireSig && !sigPresent) throw toolError('require_signature is true but the bundle has no signature.json (fail closed; possible signature stripping)');
       var b;
       try { b = lib.readBundleDir(dir); } catch (e) { throw toolError('cannot read bundle in bundle_dir: ' + e.message); }

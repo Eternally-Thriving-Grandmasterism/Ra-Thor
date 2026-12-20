@@ -235,6 +235,82 @@ process.env.RATHOR_MCP_ALLOW_ROOT = path.join(tmp, 'missing-root');
 ok(tool('rathor_verify_audit_bundle', { bundle_dir: insideBundle }).isError, 'allow root: unresolvable root fails closed');
 if (savedRoot === undefined) delete process.env.RATHOR_MCP_ALLOW_ROOT; else process.env.RATHOR_MCP_ALLOW_ROOT = savedRoot;
 
+/* ---------- Bundle-internal symlink escape and non-regular files ---------- */
+var escRoot = path.join(tmp, 'esc-root');
+fs.mkdirSync(escRoot);
+var outsideDir = path.join(tmp, 'esc-outside');
+fs.mkdirSync(outsideDir);
+var secretManifest = path.join(outsideDir, 'secret-manifest.json');
+fs.writeFileSync(secretManifest, 'SECRET-OUTSIDE-MANIFEST not json\n');
+var outsideEvents = path.join(outsideDir, 'events.jsonl');
+fs.copyFileSync(path.join(signedDir, 'events.jsonl'), outsideEvents);
+var outsideSig = path.join(outsideDir, 'signature.json');
+fs.copyFileSync(path.join(signedDir, 'signature.json'), outsideSig);
+function escBundle(name, file, target) {
+  var d = path.join(escRoot, name);
+  copyDir(signedDir, d);
+  if (file) { fs.rmSync(path.join(d, file)); fs.symlinkSync(target, path.join(d, file)); }
+  return d;
+}
+var escManifest = escBundle('m', 'manifest.json', secretManifest);
+var escEvents = escBundle('e', 'events.jsonl', outsideEvents);
+var escSig = escBundle('s', 'signature.json', outsideSig);
+var escDangling = escBundle('d', 'manifest.json', path.join(outsideDir, 'does-not-exist.json'));
+var escInsideTarget = path.join(escRoot, 'inside-manifest.json');
+fs.copyFileSync(path.join(signedDir, 'manifest.json'), escInsideTarget);
+var escInside = escBundle('i', 'manifest.json', escInsideTarget);
+fs.copyFileSync(key.pub, path.join(escRoot, 'k.pub.pem'));
+var escKey = path.join(escRoot, 'k.pub.pem');
+process.env.RATHOR_MCP_ALLOW_ROOT = escRoot;
+[['manifest.json', escManifest], ['events.jsonl', escEvents], ['signature.json', escSig]].forEach(function (c) {
+  var rr = tool('rathor_verify_audit_bundle', { bundle_dir: c[1], verify_key_path: escKey, require_signature: true });
+  var txt = JSON.stringify(rr.body);
+  ok(rr.isError && /outside RATHOR_MCP_ALLOW_ROOT/.test(rr.body.error) && rr.body.error.indexOf(c[0]) !== -1, 'bundle-internal symlink ' + c[0] + ' to outside root rejected: ' + txt);
+  ok(txt.indexOf('SECRET-OUT') === -1 && txt.indexOf('Unexpected token') === -1, 'no outside content leaked for ' + c[0]);
+});
+v = tool('rathor_verify_audit_bundle', { bundle_dir: escDangling });
+ok(v.isError && /cannot be resolved/.test(v.body.error), 'dangling bundle-internal symlink rejected: ' + JSON.stringify(v.body));
+v = tool('rathor_verify_audit_bundle', { bundle_dir: escInside, verify_key_path: escKey, require_signature: true });
+ok(!v.isError && v.body.valid === true, 'bundle-internal symlink to a file inside the root still allowed: ' + JSON.stringify(v.body));
+if (savedRoot === undefined) delete process.env.RATHOR_MCP_ALLOW_ROOT; else process.env.RATHOR_MCP_ALLOW_ROOT = savedRoot;
+
+// Non-regular files
+var dirManifest = path.join(tmp, 'dir-manifest');
+copyDir(unsignedDir, dirManifest);
+fs.rmSync(path.join(dirManifest, 'manifest.json'));
+fs.mkdirSync(path.join(dirManifest, 'manifest.json'));
+v = tool('rathor_verify_audit_bundle', { bundle_dir: dirManifest });
+ok(v.isError && /not a regular file/.test(v.body.error), 'directory named manifest.json rejected: ' + JSON.stringify(v.body));
+v = tool('rathor_verify_audit_bundle', { bundle_dir: signedDir, verify_key_path: tmp });
+ok(v.isError && /not a regular file/.test(v.body.error), 'directory as verify_key_path rejected: ' + JSON.stringify(v.body));
+v = tool('rathor_verify_audit_bundle', { bundle_dir: path.join(unsignedDir, 'events.jsonl') });
+ok(v.isError && /not a directory/.test(v.body.error), 'file as bundle_dir rejected');
+
+var fifoBundle = path.join(tmp, 'fifo-bundle');
+copyDir(unsignedDir, fifoBundle);
+fs.rmSync(path.join(fifoBundle, 'events.jsonl'));
+var mk1 = cp.spawnSync('mkfifo', [path.join(fifoBundle, 'events.jsonl')]);
+var fifoKey = path.join(tmp, 'fifo-key.pem');
+var mk2 = cp.spawnSync('mkfifo', [fifoKey]);
+var haveFifo = mk1.status === 0 && mk2.status === 0;
+if (haveFifo) {
+  var t0 = Date.now();
+  var fifoRun = cp.spawnSync(process.execPath, ['-e',
+    'var s=require(' + JSON.stringify(serverPath) + ');' +
+    'console.log(JSON.stringify(s.handleMessage({jsonrpc:"2.0",id:1,method:"tools/call",params:{name:"rathor_verify_audit_bundle",arguments:{bundle_dir:' + JSON.stringify(fifoBundle) + '}}})));' +
+    'console.log(JSON.stringify(s.handleMessage({jsonrpc:"2.0",id:2,method:"tools/call",params:{name:"rathor_verify_audit_bundle",arguments:{bundle_dir:' + JSON.stringify(signedDir) + ',verify_key_path:' + JSON.stringify(fifoKey) + '}}})));'
+  ], { encoding: 'utf8', timeout: 5000 });
+  ok(fifoRun.status === 0 && !fifoRun.signal, 'FIFO checks return without hanging (' + (Date.now() - t0) + ' ms, signal ' + fifoRun.signal + ')');
+  var fl = fifoRun.stdout.split('\n').filter(Boolean).map(function (l) { return JSON.parse(l); });
+  fl.forEach(function (x) {
+    var b = JSON.parse(x.result.content[0].text);
+    ok(x.result.isError === true && /not a regular file/.test(b.error), 'FIFO rejected as non-regular file: ' + JSON.stringify(b));
+  });
+  ok(fl.length === 2, 'both FIFO probes answered');
+} else {
+  console.log('mkfifo unavailable; FIFO checks skipped');
+}
+
 /* ---------- Spawned stdio process ---------- */
 function runChild(inputBuf, env) {
   return new Promise(function (resolve) {
