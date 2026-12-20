@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "rathor": {
+      "command": "node",
+      "args": [
+        "./tools/rathor-mcp/server.js"
+      ],
+      "env": {
+        "RATHOR_MCP_ALLOW_ROOT": "./audit-bundles"
+      }
+    }
+  }
+}
