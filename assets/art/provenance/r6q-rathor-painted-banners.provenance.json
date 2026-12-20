@@ -1,0 +1,1337 @@
+{
+ "format": "rathor-art-provenance/1",
+ "sealed_manifest": {
+  "name": "r6q take-427 base render fig08a0 (pose 08 hammer-raised hero, az 0) manifest",
+  "sha256": "ee2e85fe17e0140a943148f6d06d44357386da83fa44b1d5e7712702b18bfdaa"
+ },
+ "gate": {
+  "verdict": "PASS",
+  "date": "2026-12-17",
+  "notes": "All 18 banner/thumbnail masters pass the unmodified qc_gate.py --view front --scope art --mode portrait --figures 1 (+ --format banner16x9 for banners) on the exact shipped file (gate of record, Dec 17 2026 ~00:05 ET). K1 is MANUAL on every master (machine could not locate the hammer head; checked by eye: hammer in his right hand, picture-left). Derived sizes are fixed Lanczos downscales of the gated master: derived, not gated. No thresholds or rows changed. RATHOR.AI is the only figure."
+ },
+ "files": [
+  {
+   "path": "assets/art/hero-briefing-rathor-painted-r6q-1920.webp",
+   "sha256": "32fdc01333b9d6adbf5d8cc51c121146ed50f18e9128bc613d326bdc5705bd5c",
+   "role": "master, gated (exact file)",
+   "job": "r6q-briefing"
+  },
+  {
+   "path": "assets/art/hero-briefing-rathor-painted-r6q-768.webp",
+   "sha256": "a84b89e29904e37027314a93eda9fc08ac0127930ecc4ee40f93cf75f3e44ae5",
+   "role": "derived, not gated",
+   "job": "r6q-briefing",
+   "master_sha256": "32fdc01333b9d6adbf5d8cc51c121146ed50f18e9128bc613d326bdc5705bd5c",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-briefing-rathor-painted-r6q-480.webp",
+   "sha256": "58237a1fe85484cb8109cb607374d0fcb0a24633d4583acc8953538560ddbb25",
+   "role": "derived, not gated",
+   "job": "r6q-briefing",
+   "master_sha256": "32fdc01333b9d6adbf5d8cc51c121146ed50f18e9128bc613d326bdc5705bd5c",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-contact-rathor-painted-r6q-1920.webp",
+   "sha256": "151d0b60159944613961c60ababd523cb7e7a2b42d1bb122610644e475dbdc2a",
+   "role": "master, gated (exact file)",
+   "job": "r6q-contact"
+  },
+  {
+   "path": "assets/art/hero-contact-rathor-painted-r6q-768.webp",
+   "sha256": "f47034bbca7e7c5fcda1f4832076039d5635a6b6d047c60fa3af8f0753a46179",
+   "role": "derived, not gated",
+   "job": "r6q-contact",
+   "master_sha256": "151d0b60159944613961c60ababd523cb7e7a2b42d1bb122610644e475dbdc2a",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-contact-rathor-painted-r6q-480.webp",
+   "sha256": "1395e4a40e5295c8ee39b4666b0961f0dad604a6a56a4b79fe9aa849b194c4c5",
+   "role": "derived, not gated",
+   "job": "r6q-contact",
+   "master_sha256": "151d0b60159944613961c60ababd523cb7e7a2b42d1bb122610644e475dbdc2a",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-docs-rathor-painted-r6q-1920.webp",
+   "sha256": "6f3b6523009494ffac22dbeb312ff7336b0038aa78893bd7a2e07d8ddb5b0c19",
+   "role": "master, gated (exact file)",
+   "job": "r6q-docs"
+  },
+  {
+   "path": "assets/art/hero-docs-rathor-painted-r6q-768.webp",
+   "sha256": "c1e41de7c4ce5b272d42d2d3cef9f2be5d8f10c88554cba86982175337d18965",
+   "role": "derived, not gated",
+   "job": "r6q-docs",
+   "master_sha256": "6f3b6523009494ffac22dbeb312ff7336b0038aa78893bd7a2e07d8ddb5b0c19",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-docs-rathor-painted-r6q-480.webp",
+   "sha256": "1293a6aaa8b191c4e7d8a0d44b5f8e3866022bd985bbf935e4f7bf170727787d",
+   "role": "derived, not gated",
+   "job": "r6q-docs",
+   "master_sha256": "6f3b6523009494ffac22dbeb312ff7336b0038aa78893bd7a2e07d8ddb5b0c19",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-employ-rathor-painted-r6q-1920.webp",
+   "sha256": "d784d4163262e8de3b9b189c1e4b25fa3850e5528c63a85dfc9880e57787eece",
+   "role": "master, gated (exact file)",
+   "job": "r6q-employ"
+  },
+  {
+   "path": "assets/art/hero-employ-rathor-painted-r6q-768.webp",
+   "sha256": "a68dd94145320e9f7eda8c523a5f22873e1b03c337051d1c5fba34125265a10c",
+   "role": "derived, not gated",
+   "job": "r6q-employ",
+   "master_sha256": "d784d4163262e8de3b9b189c1e4b25fa3850e5528c63a85dfc9880e57787eece",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-employ-rathor-painted-r6q-480.webp",
+   "sha256": "b84982a7c1fad896859f987de78a71a319c6c0db5ba33c5609d525f3fea0cdd7",
+   "role": "derived, not gated",
+   "job": "r6q-employ",
+   "master_sha256": "d784d4163262e8de3b9b189c1e4b25fa3850e5528c63a85dfc9880e57787eece",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-examples-rathor-painted-r6q-1920.webp",
+   "sha256": "3ce53a7809a93c2bd7d9fd52aabc7371a3e88f9992ee2e1ee0da639f55c96edb",
+   "role": "master, gated (exact file)",
+   "job": "r6q-examples"
+  },
+  {
+   "path": "assets/art/hero-examples-rathor-painted-r6q-768.webp",
+   "sha256": "98c8d1065f7f364a59f79767f3544e95dda243830aedd4f27e8a1158d48e1500",
+   "role": "derived, not gated",
+   "job": "r6q-examples",
+   "master_sha256": "3ce53a7809a93c2bd7d9fd52aabc7371a3e88f9992ee2e1ee0da639f55c96edb",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-examples-rathor-painted-r6q-480.webp",
+   "sha256": "42434dc9ddeeae6e3bd3d9ae7408811a6209a51ddaae2d9d3abe5c202a04bd12",
+   "role": "derived, not gated",
+   "job": "r6q-examples",
+   "master_sha256": "3ce53a7809a93c2bd7d9fd52aabc7371a3e88f9992ee2e1ee0da639f55c96edb",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-forge-rathor-painted-r6q-1920.webp",
+   "sha256": "eb5eb479cd86ed20e116bbb11d481bb949d97dbb21fc21e4215e1ae98a804af9",
+   "role": "master, gated (exact file)",
+   "job": "r6q-forge"
+  },
+  {
+   "path": "assets/art/hero-forge-rathor-painted-r6q-768.webp",
+   "sha256": "33e324972cdfb037c494d7011be1baebcb8a8c049b4722b3cad7f8bb889f00c9",
+   "role": "derived, not gated",
+   "job": "r6q-forge",
+   "master_sha256": "eb5eb479cd86ed20e116bbb11d481bb949d97dbb21fc21e4215e1ae98a804af9",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-forge-rathor-painted-r6q-480.webp",
+   "sha256": "104d8171bd84c6eee425d2e56b3817f8d7e71205687e2de1d45c190cbe60f96e",
+   "role": "derived, not gated",
+   "job": "r6q-forge",
+   "master_sha256": "eb5eb479cd86ed20e116bbb11d481bb949d97dbb21fc21e4215e1ae98a804af9",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-gox-rathor-painted-r6q-1920.webp",
+   "sha256": "100697b41f5643de3d69ae0b7e1202596b681d2522d744efedf0262be8a1b904",
+   "role": "master, gated (exact file)",
+   "job": "r6q-gox"
+  },
+  {
+   "path": "assets/art/hero-gox-rathor-painted-r6q-768.webp",
+   "sha256": "6251abfd12a8ff00207991cf97f461997654e980c5ed6f608e2587d3ca1f5fef",
+   "role": "derived, not gated",
+   "job": "r6q-gox",
+   "master_sha256": "100697b41f5643de3d69ae0b7e1202596b681d2522d744efedf0262be8a1b904",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-gox-rathor-painted-r6q-480.webp",
+   "sha256": "f4779f67e9fdb3c57b807be59a78a9726ef8503caf90b1a41ec2e44deea74020",
+   "role": "derived, not gated",
+   "job": "r6q-gox",
+   "master_sha256": "100697b41f5643de3d69ae0b7e1202596b681d2522d744efedf0262be8a1b904",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-launch-rathor-painted-r6q-1920.webp",
+   "sha256": "688483623813d5d7461bbc02eabc9d9fa4622387c36f8828db9bfca75e0ede84",
+   "role": "master, gated (exact file)",
+   "job": "r6q-launch"
+  },
+  {
+   "path": "assets/art/hero-launch-rathor-painted-r6q-768.webp",
+   "sha256": "74d30dccdb40624ffa9d2238c461fbd05e76c63a00e75f9a32eacd6f6371820c",
+   "role": "derived, not gated",
+   "job": "r6q-launch",
+   "master_sha256": "688483623813d5d7461bbc02eabc9d9fa4622387c36f8828db9bfca75e0ede84",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-launch-rathor-painted-r6q-480.webp",
+   "sha256": "4f0906b5d79d50fafa7291f237dc9044724f19fd376e5ab182b7930895c7db4c",
+   "role": "derived, not gated",
+   "job": "r6q-launch",
+   "master_sha256": "688483623813d5d7461bbc02eabc9d9fa4622387c36f8828db9bfca75e0ede84",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-moment-rathor-painted-r6q-1920.webp",
+   "sha256": "13da6fc186d09bec85ddf45f6f97160b04e8a4399033219b5aaba9698a2706e9",
+   "role": "master, gated (exact file)",
+   "job": "r6q-moment"
+  },
+  {
+   "path": "assets/art/hero-moment-rathor-painted-r6q-768.webp",
+   "sha256": "1bb20fac400d36b655a2c55774a2a5e8fa0441189b81d5f066eb4af5e7852474",
+   "role": "derived, not gated",
+   "job": "r6q-moment",
+   "master_sha256": "13da6fc186d09bec85ddf45f6f97160b04e8a4399033219b5aaba9698a2706e9",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-moment-rathor-painted-r6q-480.webp",
+   "sha256": "657dcb56300f074654de291ac5b63e0e3287d895bf7ca2324f301f86d5b5cc16",
+   "role": "derived, not gated",
+   "job": "r6q-moment",
+   "master_sha256": "13da6fc186d09bec85ddf45f6f97160b04e8a4399033219b5aaba9698a2706e9",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-pilot-rathor-painted-r6q-1920.webp",
+   "sha256": "e92f370ada7c95bd65bc376c8166c6431c965aa5cad83e3de500c4e04f95b678",
+   "role": "master, gated (exact file)",
+   "job": "r6q-pilot"
+  },
+  {
+   "path": "assets/art/hero-pilot-rathor-painted-r6q-768.webp",
+   "sha256": "3210fbf0c878e0950ba939e77a72e36975fbe3169f9b1adaa6b1a5c5eb957f46",
+   "role": "derived, not gated",
+   "job": "r6q-pilot",
+   "master_sha256": "e92f370ada7c95bd65bc376c8166c6431c965aa5cad83e3de500c4e04f95b678",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-pilot-rathor-painted-r6q-480.webp",
+   "sha256": "749532c0ab6f2d1b644b3c3975cb709e389b01bf522b19d1a428fc2f580eff77",
+   "role": "derived, not gated",
+   "job": "r6q-pilot",
+   "master_sha256": "e92f370ada7c95bd65bc376c8166c6431c965aa5cad83e3de500c4e04f95b678",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-privacy-rathor-painted-r6q-1920.webp",
+   "sha256": "c7978f54f3b222bf1627f692c1a236eecefd8398baaf67b50cbc841b4ef968cf",
+   "role": "master, gated (exact file)",
+   "job": "r6q-privacy"
+  },
+  {
+   "path": "assets/art/hero-privacy-rathor-painted-r6q-768.webp",
+   "sha256": "6cfaa9e7b66aec751ba91e918a1562d838803656b6405bfbdb39b83c1c05f3e1",
+   "role": "derived, not gated",
+   "job": "r6q-privacy",
+   "master_sha256": "c7978f54f3b222bf1627f692c1a236eecefd8398baaf67b50cbc841b4ef968cf",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-privacy-rathor-painted-r6q-480.webp",
+   "sha256": "cd60473eb9a99e5e5f6a7185db89c7928c168d71e9a0e1d20894e23a1a64f367",
+   "role": "derived, not gated",
+   "job": "r6q-privacy",
+   "master_sha256": "c7978f54f3b222bf1627f692c1a236eecefd8398baaf67b50cbc841b4ef968cf",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-science-rathor-painted-r6q-1920.webp",
+   "sha256": "04143a3079a3e44eee1ede38894b9bf309bb8b814f227862b15ff3e9e2bd8f43",
+   "role": "master, gated (exact file)",
+   "job": "r6q-science"
+  },
+  {
+   "path": "assets/art/hero-science-rathor-painted-r6q-768.webp",
+   "sha256": "bf0559a1747fa094fce36e014dfdd8efbf94248c3683ee56b3d62a513366c090",
+   "role": "derived, not gated",
+   "job": "r6q-science",
+   "master_sha256": "04143a3079a3e44eee1ede38894b9bf309bb8b814f227862b15ff3e9e2bd8f43",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-science-rathor-painted-r6q-480.webp",
+   "sha256": "18ac1033d2e6ac1e63611872ec915dba1e1896e32ce88176dbae75d8d4366552",
+   "role": "derived, not gated",
+   "job": "r6q-science",
+   "master_sha256": "04143a3079a3e44eee1ede38894b9bf309bb8b814f227862b15ff3e9e2bd8f43",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-thanks-rathor-painted-r6q-1920.webp",
+   "sha256": "6fe47b742cde3ffe8e40901360b23f966b88e83d652f3539e81df5a3e0af1ce8",
+   "role": "master, gated (exact file)",
+   "job": "r6q-thanks"
+  },
+  {
+   "path": "assets/art/hero-thanks-rathor-painted-r6q-768.webp",
+   "sha256": "d28825fc1d9b295cb87dbf90a8d43ce75ca17b55cd2fd91fb7c1d6ea2e810cc4",
+   "role": "derived, not gated",
+   "job": "r6q-thanks",
+   "master_sha256": "6fe47b742cde3ffe8e40901360b23f966b88e83d652f3539e81df5a3e0af1ce8",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-thanks-rathor-painted-r6q-480.webp",
+   "sha256": "51d7149fa2fe1ba1c603700c51ceb4eecee0dc9163d9ee51eb6617a97b67ec70",
+   "role": "derived, not gated",
+   "job": "r6q-thanks",
+   "master_sha256": "6fe47b742cde3ffe8e40901360b23f966b88e83d652f3539e81df5a3e0af1ce8",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/thumb-contact-rathor-painted-r6q-1440.webp",
+   "sha256": "b27d67c257bd2301513cbd3c4650323f83b96e219d787acc1780f6a6367f265f",
+   "role": "derived, not gated",
+   "job": "r6q-thumb-contact",
+   "master_sha256": "4a954ab2695be2e0291dec4290ac2ab247539ad32377776034b14e11a623e436",
+   "resize": "PIL Image.open(master).convert('RGB').resize((1440,630), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/thumb-contact-rathor-painted-r6q-768.webp",
+   "sha256": "7db91cb7e9ae650cf9c723656f1104992b9446d7f6d7875991c4d37d9ecc439f",
+   "role": "derived, not gated",
+   "job": "r6q-thumb-contact",
+   "master_sha256": "4a954ab2695be2e0291dec4290ac2ab247539ad32377776034b14e11a623e436",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,336), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/thumb-contact-rathor-painted-r6q-480.webp",
+   "sha256": "716d504fee80c7def577ff9a3c6824e52038224f0593522dce5c6d37e5004fc2",
+   "role": "derived, not gated",
+   "job": "r6q-thumb-contact",
+   "master_sha256": "4a954ab2695be2e0291dec4290ac2ab247539ad32377776034b14e11a623e436",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,210), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/thumb-employ-rathor-painted-r6q-1440.webp",
+   "sha256": "c6eee9045ebd55b129440e1cf74b9d435c7722879b2524b90c92c953f59aa100",
+   "role": "derived, not gated",
+   "job": "r6q-thumb-employ",
+   "master_sha256": "e1c8d01d7962b6c2772b5cd8851f01fc2f782c5bbf1093f2b16f318f0f260318",
+   "resize": "PIL Image.open(master).convert('RGB').resize((1440,630), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/thumb-employ-rathor-painted-r6q-768.webp",
+   "sha256": "661d6b258c5a4b88897df85987dfd26deb9c16b1c7e3d6e3c08519cc03417e45",
+   "role": "derived, not gated",
+   "job": "r6q-thumb-employ",
+   "master_sha256": "e1c8d01d7962b6c2772b5cd8851f01fc2f782c5bbf1093f2b16f318f0f260318",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,336), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/thumb-employ-rathor-painted-r6q-480.webp",
+   "sha256": "b4285c1cf2fc3ffb27ba49c427bf6efb245371c1a01d592c5df9956c8efab9ba",
+   "role": "derived, not gated",
+   "job": "r6q-thumb-employ",
+   "master_sha256": "e1c8d01d7962b6c2772b5cd8851f01fc2f782c5bbf1093f2b16f318f0f260318",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,210), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/thumb-forge-rathor-painted-r6q-1440.webp",
+   "sha256": "0416f8ec69bd5d914cfc117b0b3dd5025da3b1a3feb5adce51a3a0b820e2861d",
+   "role": "derived, not gated",
+   "job": "r6q-thumb-forge",
+   "master_sha256": "7112a093ed0d4165c099ab69ae93ace615464ba6dbaead5643d721febeb22079",
+   "resize": "PIL Image.open(master).convert('RGB').resize((1440,630), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/thumb-forge-rathor-painted-r6q-768.webp",
+   "sha256": "5b7d2d1938e8bb2065297be6c414dda67f2a25d16fe9858244a0e75a1b7569ea",
+   "role": "derived, not gated",
+   "job": "r6q-thumb-forge",
+   "master_sha256": "7112a093ed0d4165c099ab69ae93ace615464ba6dbaead5643d721febeb22079",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,336), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/thumb-forge-rathor-painted-r6q-480.webp",
+   "sha256": "10d06c395246789fbfd7f347922b00b864b90aba69d015fe5f063d85697fec84",
+   "role": "derived, not gated",
+   "job": "r6q-thumb-forge",
+   "master_sha256": "7112a093ed0d4165c099ab69ae93ace615464ba6dbaead5643d721febeb22079",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,210), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/thumb-launch-rathor-painted-r6q-1440.webp",
+   "sha256": "ecb3dbf1588f17d6d51a3834affbea320c83373c2273b48a23521d85fcab37be",
+   "role": "derived, not gated",
+   "job": "r6q-thumb-launch",
+   "master_sha256": "b42d2d98b1a217de6fc73abcbfcf34bf7b9b3942ee6242b3d5481ae74abeb0e9",
+   "resize": "PIL Image.open(master).convert('RGB').resize((1440,630), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/thumb-launch-rathor-painted-r6q-768.webp",
+   "sha256": "86ddf98070255aefa58ea192b5df15ce10526e58280f992063de11dcfdbe7ab6",
+   "role": "derived, not gated",
+   "job": "r6q-thumb-launch",
+   "master_sha256": "b42d2d98b1a217de6fc73abcbfcf34bf7b9b3942ee6242b3d5481ae74abeb0e9",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,336), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/thumb-launch-rathor-painted-r6q-480.webp",
+   "sha256": "92c74f09e7932c17fd95292be505f2f44beea8f0dcdbbcc0846db582c72f73a4",
+   "role": "derived, not gated",
+   "job": "r6q-thumb-launch",
+   "master_sha256": "b42d2d98b1a217de6fc73abcbfcf34bf7b9b3942ee6242b3d5481ae74abeb0e9",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,210), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-updates-rathor-painted-r6q-1920.webp",
+   "sha256": "5e8fe9560609f065ad4d1b07eb24b32059c669c525dba23a1998feb0f0172c09",
+   "role": "master, gated (exact file)",
+   "job": "r6q-updates"
+  },
+  {
+   "path": "assets/art/hero-updates-rathor-painted-r6q-768.webp",
+   "sha256": "e612344f02859ebf0e1e8bb6609d62dfe65b4508e4b79fa00542520532a952cc",
+   "role": "derived, not gated",
+   "job": "r6q-updates",
+   "master_sha256": "5e8fe9560609f065ad4d1b07eb24b32059c669c525dba23a1998feb0f0172c09",
+   "resize": "PIL Image.open(master).convert('RGB').resize((768,432), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  },
+  {
+   "path": "assets/art/hero-updates-rathor-painted-r6q-480.webp",
+   "sha256": "3fe669f7792a746ec49152f4449fc4ffe77430dc1856c2bf872717db3cb67144",
+   "role": "derived, not gated",
+   "job": "r6q-updates",
+   "master_sha256": "5e8fe9560609f065ad4d1b07eb24b32059c669c525dba23a1998feb0f0172c09",
+   "resize": "PIL Image.open(master).convert('RGB').resize((480,270), Image.Resampling.LANCZOS).save(path,'WEBP',quality=90,method=6)"
+  }
+ ],
+ "r6q": {
+  "model": {
+   "path": "rathor-v3.4-rigged.blend (take 427)",
+   "sha256": "7e275dfccacf3f207304ab6777a791aaa49f1b7149f1dbe2c30a73d08a1f2b1f"
+  },
+  "base_renders": {
+   "fig08a0": {
+    "still_sha256": "95715f31b7a998aeab5313b29fa5c7a2a0a4301f51d58903d18411ffca4064d6",
+    "manifest_sha256": "ee2e85fe17e0140a943148f6d06d44357386da83fa44b1d5e7712702b18bfdaa",
+    "gate": "qc_gate --view 3d-base --base fig08a0.manifest.json: AUTO-PASS (K1/K2 manual)",
+    "used_for": "all 18 banners/thumbnails"
+   },
+   "figA10": {
+    "still_sha256": "6621f61f0f346cc0716d3f9240fce327291e7fa93747b7777959a6580ff5a3d0",
+    "manifest_sha256": "da1856584a9fcdcb9632d3fe748d8f4f6452c53dbb40f72e5f8e1b9ccc357ebd",
+    "gate": "qc_gate --view 3d-base: AUTO-PASS",
+    "used_for": "hero attempt only (HELD, not shipped)",
+    "stance_disclosure": "rig rest pose = approved A10 standing stance (ref-pack A10-hero-3d-v3.4-MASTER-APPROVED.jpg sha256 66c129278ce2eb2c4bae49b8f5c8d077b38fb83d384ee12cadf7ced61e6c65b6); not used on any shipped banner"
+   }
+  },
+  "painted_figure": {
+   "file": "fig08a0-P2.png",
+   "sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+   "method": "free local tools only: OpenCV mean-shift + bilateral painted forms over the cleared take-427 base, ink line art from the base edges, emerald only on the Eye/slit components (specks removed in P2), pommel locked as 2D line art (gold ankh in open-top dark-bronze U, K2 open-U 0.75 vs closed-ring 0.68 on the neutral reference); alpha = exact base silhouette",
+   "neutral_reference_gate": "fig08a0-P2 on (52,34,44): S1 r=1.70d score 161, H2 1%/1%, H3 -4.43/-4.50d, H4 2.04x (FAIL on the neutral reference only), K2 PASS, K3 PASS; reference only, not the gate of record"
+  },
+  "plates": {
+   "generator": "src/plates2.py (TEX=3), dark arch-free night valley, live-site deep desaturated purple (S<=58, V>=30), no gold, no discs/sunbursts, no figures",
+   "sha256": {
+    "dk-331-2400x1350.png": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+    "dk-332-2400x1350.png": "69cfbc6bf92d0c968db75f3eb23c6a9a527fc4ff2bd8e0c09925bd6fa5561228",
+    "dk-333-2400x1350.png": "5854c95a224cfebe42924e7ffc24965cae47e616ec8dbf46de47e3cabba6f61c",
+    "dk-334-2400x1350.png": "aca3cccde844df71b96914564cbf47b0f04d25a4a054f364fdd0eda3acd7fd73",
+    "dk-335-2400x1350.png": "02e423c09e888d04a65eb9a3d896088e04f385285a7155686d891ca48490ae4c",
+    "dk-336-2400x1350.png": "e03d511e4ef90dff1b9da13272a02e5456794f2252cc399903a1a68ba1cf18fc"
+   },
+   "used": {
+    "dk-331": "14 jobs",
+    "dk-334": "gox, employ",
+    "dk-336": "science, briefing"
+   }
+  },
+  "plate_sensitivity_info": [
+   "INFO (earlier r6p t3, AI-painted figure): H4 swung 1.97x vs 1.52x with the plate behind the same figure.",
+   "INFO r6q: at a fixed scale the pixel H4 is plate-independent (2.016x on flat, mean-grey and dk-331..334 plates at FH 0.42) but swings 1.966x-2.095x with the figure scale (FH 0.355-0.49, non-monotonic resampling jitter); banners use FH 0.37 (H4 ~1.97x). Pixel H4 also moves with r/d quantisation (r 1.70d vs 1.75d).",
+   "INFO r6q: K3 depends on plate texture energy (90th-percentile gradient reference): smooth dark plates (TEX 1-2) fail K3 with arcs r~7 ring-r through the halo from the figure's own edges; TEX 3 passes. K3/K4 also flipped between jobs with identical geometry and different grain seeds.",
+   "INFO r6q: plate dk-333 tripped K4 (rock texture read as people at (991,746)/(1043,743)); swapped, full composite re-run.",
+   "INFO r6q: re-encoding the 18 passing masters as lossy WEBP q92 flipped 16 of 18 gate verdicts (H4/K3/K4); masters therefore ship lossless (pixel-identical to the gated composite)."
+  ],
+  "local_fix": "Dec 11 policy: <=0.5% world-only stray-colour fix with an explicit tight figure mask; applied=false on all 18 (0 pixels changed; 0 figure-mask pixels changed, asserted)",
+  "jobs": {
+   "briefing": {
+    "pages": "briefing.html",
+    "format": "banner16x9",
+    "replaces": "hero-briefing-bridge-landing-canon34",
+    "gated_master": {
+     "path": "assets/art/hero-briefing-rathor-painted-r6q-1920.webp",
+     "sha256": "32fdc01333b9d6adbf5d8cc51c121146ed50f18e9128bc613d326bdc5705bd5c",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "ec91c7c12395d05692183990da720e4c0415329ef307346d156c5fe32cf0a46e",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-briefing-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-briefing --out qc/ship-briefing --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['120', '136'] deg",
+     "E2": "PASS L 1.09, R 1.10",
+     "S1": "PASS r=1.75d score 136",
+     "H1": "PASS L 60% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.34d R -4.50d",
+     "H4": "PASS 1.98x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.86 D (ring top y=490, edge y=0, outer D 71 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.47 < 0.50)",
+     "K2": "PASS open-U 0.78 vs closed-ring 0.69 at (1229, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-336-2400x1350.png",
+     "plate_sha256": "e03d511e4ef90dff1b9da13272a02e5456794f2252cc399903a1a68ba1cf18fc",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      1037,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 2983780931,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "contact": {
+    "pages": "contact.html",
+    "format": "banner16x9",
+    "replaces": "hero-contact-comms-district",
+    "gated_master": {
+     "path": "assets/art/hero-contact-rathor-painted-r6q-1920.webp",
+     "sha256": "151d0b60159944613961c60ababd523cb7e7a2b42d1bb122610644e475dbdc2a",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "4722fe415b57af506d57cd41493f2be2d9a9fa6def9cbe9b2f76bf36a7cc101a",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-contact-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-contact --out qc/ship-contact --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['118', '136'] deg",
+     "E2": "PASS L 1.09, R 1.10",
+     "S1": "PASS r=1.75d score 135",
+     "H1": "PASS L 59% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.35d R -4.46d",
+     "H4": "PASS 1.97x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.81 D (ring top y=490, edge y=0, outer D 72 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.77 vs closed-ring 0.68 at (1228, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      1037,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 1281549880,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "docs": {
+    "pages": "docs",
+    "format": "banner16x9",
+    "replaces": "hero-docs-archive-light-canon34",
+    "gated_master": {
+     "path": "assets/art/hero-docs-rathor-painted-r6q-1920.webp",
+     "sha256": "6f3b6523009494ffac22dbeb312ff7336b0038aa78893bd7a2e07d8ddb5b0c19",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "731959b27d03ff46188c9f89d70001fff77bd238348ead50f380d170c49600d0",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-docs-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-docs --out qc/ship-docs --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['119', '136'] deg",
+     "E2": "PASS L 1.09, R 1.10",
+     "S1": "PASS r=1.75d score 139",
+     "H1": "PASS L 61% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.35d R -4.46d",
+     "H4": "PASS 1.97x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.81 D (ring top y=490, edge y=0, outer D 72 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.47 < 0.50)",
+     "K2": "PASS open-U 0.78 vs closed-ring 0.68 at (499, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      307,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 1364667319,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "employ": {
+    "pages": "employ.html",
+    "format": "banner16x9",
+    "replaces": "hero-employ-commission-hall-canon34",
+    "gated_master": {
+     "path": "assets/art/hero-employ-rathor-painted-r6q-1920.webp",
+     "sha256": "d784d4163262e8de3b9b189c1e4b25fa3850e5528c63a85dfc9880e57787eece",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "fe7aa27f20cf2b0ba8fb06103a867e13385a581bd30a3f005ff3be16754b097f",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-employ-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-employ --out qc/ship-employ --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['118', '136'] deg",
+     "E2": "PASS L 1.08, R 1.10",
+     "S1": "PASS r=1.75d score 132",
+     "H1": "PASS L 60% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.34d R -4.50d",
+     "H4": "PASS 1.98x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.86 D (ring top y=490, edge y=0, outer D 71 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.47 < 0.50)",
+     "K2": "PASS open-U 0.77 vs closed-ring 0.69 at (537, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-334-2400x1350.png",
+     "plate_sha256": "aca3cccde844df71b96914564cbf47b0f04d25a4a054f364fdd0eda3acd7fd73",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      345,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 4163541768,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "examples": {
+    "pages": "examples.html",
+    "format": "banner16x9",
+    "replaces": "hero-examples-workbench-canon34",
+    "gated_master": {
+     "path": "assets/art/hero-examples-rathor-painted-r6q-1920.webp",
+     "sha256": "3ce53a7809a93c2bd7d9fd52aabc7371a3e88f9992ee2e1ee0da639f55c96edb",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "d2fdd36554e59d405f1be73ff1ef9615a5abf6b77c53337c2198b77f8f584651",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-examples-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-examples --out qc/ship-examples --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['119', '136'] deg",
+     "E2": "PASS L 1.09, R 1.10",
+     "S1": "PASS r=1.75d score 137",
+     "H1": "PASS L 61% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.34d R -4.45d",
+     "H4": "PASS 1.96x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.86 D (ring top y=490, edge y=0, outer D 71 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.77 vs closed-ring 0.68 at (499, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      307,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 2077273413,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "forge": {
+    "pages": "web-forge.html",
+    "format": "banner16x9",
+    "replaces": "hero-forge-anvil-lattice-canon34",
+    "gated_master": {
+     "path": "assets/art/hero-forge-rathor-painted-r6q-1920.webp",
+     "sha256": "eb5eb479cd86ed20e116bbb11d481bb949d97dbb21fc21e4215e1ae98a804af9",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "1a945845611214f248f0e5c7aab3b765adf06331c3a3a5b1d82ef3b7bd159a39",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-forge-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-forge --out qc/ship-forge --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['119', '136'] deg",
+     "E2": "PASS L 1.09, R 1.10",
+     "S1": "PASS r=1.75d score 133",
+     "H1": "PASS L 60% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.35d R -4.46d",
+     "H4": "PASS 1.97x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.69 D (ring top y=489, edge y=0, outer D 73 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.76 vs closed-ring 0.67 at (594, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      403,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 4077143596,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "gox": {
+    "pages": "go-x.html",
+    "format": "banner16x9",
+    "replaces": "hero-gox-storm-signal-canon34",
+    "gated_master": {
+     "path": "assets/art/hero-gox-rathor-painted-r6q-1920.webp",
+     "sha256": "100697b41f5643de3d69ae0b7e1202596b681d2522d744efedf0262be8a1b904",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "0716b4cddbdb643a21accdd142da77b186611bc18506f6a434c706054bcf93e6",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-gox-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-gox --out qc/ship-gox --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['119', '136'] deg",
+     "E2": "PASS L 1.09, R 1.10",
+     "S1": "PASS r=1.75d score 140",
+     "H1": "PASS L 60% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.35d R -4.46d",
+     "H4": "PASS 1.97x",
+     "P8": "PASS 1% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.81 D (ring top y=490, edge y=0, outer D 72 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.77 vs closed-ring 0.68 at (1266, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-334-2400x1350.png",
+     "plate_sha256": "aca3cccde844df71b96914564cbf47b0f04d25a4a054f364fdd0eda3acd7fd73",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      1075,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 2400807197,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "launch": {
+    "pages": "Launch-Ra-Thor.html",
+    "format": "banner16x9",
+    "replaces": "hero-launch-lattice-terrace-canon34",
+    "gated_master": {
+     "path": "assets/art/hero-launch-rathor-painted-r6q-1920.webp",
+     "sha256": "688483623813d5d7461bbc02eabc9d9fa4622387c36f8828db9bfca75e0ede84",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "35ee9ba525a42c3a4b4a4ef4c9272ea10a1c66bd1d655e3ba8f600bb9e173b52",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-launch-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-launch --out qc/ship-launch --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['118', '136'] deg",
+     "E2": "PASS L 1.09, R 1.10",
+     "S1": "PASS r=1.75d score 135",
+     "H1": "PASS L 59% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.35d R -4.46d",
+     "H4": "PASS 1.97x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.81 D (ring top y=490, edge y=0, outer D 72 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.49 < 0.50)",
+     "K2": "PASS open-U 0.77 vs closed-ring 0.68 at (1228, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      1037,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 2042058741,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "moment": {
+    "pages": "micro-moment.html",
+    "format": "banner16x9",
+    "replaces": "hero-moment-research-garden",
+    "gated_master": {
+     "path": "assets/art/hero-moment-rathor-painted-r6q-1920.webp",
+     "sha256": "13da6fc186d09bec85ddf45f6f97160b04e8a4399033219b5aaba9698a2706e9",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "66804ebc0357f46f0331113b4099b728c8bbea929554a0de79dd372dcbbb63f1",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-moment-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-moment --out qc/ship-moment --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['120', '136'] deg",
+     "E2": "PASS L 1.09, R 1.09",
+     "S1": "PASS r=1.75d score 136",
+     "H1": "PASS L 60% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.35d R -4.46d",
+     "H4": "PASS 1.97x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.63 D (ring top y=489, edge y=0, outer D 74 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.78 vs closed-ring 0.68 at (537, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      345,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 898402466,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "pilot": {
+    "pages": "pilot.html",
+    "format": "banner16x9",
+    "replaces": "hero-pilot-scoped-workbench-canon34",
+    "gated_master": {
+     "path": "assets/art/hero-pilot-rathor-painted-r6q-1920.webp",
+     "sha256": "e92f370ada7c95bd65bc376c8166c6431c965aa5cad83e3de500c4e04f95b678",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "3113a7f5e0d17dca36d937712f8cc45891b144d9eb1ffc053944e7ebfc9716c8",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-pilot-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-pilot --out qc/ship-pilot --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['118', '136'] deg",
+     "E2": "PASS L 1.09, R 1.10",
+     "S1": "PASS r=1.75d score 139",
+     "H1": "PASS L 60% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.35d R -4.46d",
+     "H4": "PASS 1.97x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.81 D (ring top y=490, edge y=0, outer D 72 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.78 vs closed-ring 0.68 at (499, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      307,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 2367577938,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "privacy": {
+    "pages": "privacy.html",
+    "format": "banner16x9",
+    "replaces": "hero-privacy-sealed-vault",
+    "gated_master": {
+     "path": "assets/art/hero-privacy-rathor-painted-r6q-1920.webp",
+     "sha256": "c7978f54f3b222bf1627f692c1a236eecefd8398baaf67b50cbc841b4ef968cf",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "85c9d5ccb10bc12fe1c558a7c74f3d18dafdce1abc25c62764fba5b70f756adf",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-privacy-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-privacy --out qc/ship-privacy --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['120', '136'] deg",
+     "E2": "PASS L 1.09, R 1.10",
+     "S1": "PASS r=1.75d score 136",
+     "H1": "PASS L 60% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.35d R -4.46d",
+     "H4": "PASS 1.97x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.63 D (ring top y=489, edge y=0, outer D 74 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.78 vs closed-ring 0.68 at (537, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      345,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 3280214280,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "science": {
+    "pages": "science-watches.html",
+    "format": "banner16x9",
+    "replaces": "hero-science-weather-observatory",
+    "gated_master": {
+     "path": "assets/art/hero-science-rathor-painted-r6q-1920.webp",
+     "sha256": "04143a3079a3e44eee1ede38894b9bf309bb8b814f227862b15ff3e9e2bd8f43",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "0078abafcee97cb9f31f61a3f728cade0cd460e6943fb7c4ce768567affb1f4b",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-science-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-science --out qc/ship-science --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['119', '136'] deg",
+     "E2": "PASS L 1.08, R 1.10",
+     "S1": "PASS r=1.75d score 134",
+     "H1": "PASS L 60% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.34d R -4.45d",
+     "H4": "PASS 1.96x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.86 D (ring top y=490, edge y=0, outer D 71 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.77 vs closed-ring 0.68 at (499, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-336-2400x1350.png",
+     "plate_sha256": "e03d511e4ef90dff1b9da13272a02e5456794f2252cc399903a1a68ba1cf18fc",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      307,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 3624772249,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "thanks": {
+    "pages": "thanks.html",
+    "format": "banner16x9",
+    "replaces": "hero-thanks-message-relay",
+    "gated_master": {
+     "path": "assets/art/hero-thanks-rathor-painted-r6q-1920.webp",
+     "sha256": "6fe47b742cde3ffe8e40901360b23f966b88e83d652f3539e81df5a3e0af1ce8",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "1ebd8e1bdaee10fddf7dbbe44ba33a3fca4474ba892049a06394cd523f76bda3",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-thanks-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-thanks --out qc/ship-thanks --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['120', '136'] deg",
+     "E2": "PASS L 1.09, R 1.10",
+     "S1": "PASS r=1.75d score 136",
+     "H1": "PASS L 60% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.35d R -4.46d",
+     "H4": "PASS 1.97x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.69 D (ring top y=489, edge y=0, outer D 73 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.78 vs closed-ring 0.68 at (537, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      345,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 115684958,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "thumb-contact": {
+    "pages": "Launch-Ra-Thor.html",
+    "format": "thumb 16:7",
+    "replaces": "thumb-contact-comms-district",
+    "gated_master": {
+     "path": "not in repo (box: r6/ship-thumb-masters-not-in-repo/thumb-contact-rathor-painted-r6q-1680.webp)",
+     "sha256": "4a954ab2695be2e0291dec4290ac2ab247539ad32377776034b14e11a623e436",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "f6f65941c4a10a3e7b4af558a543a8a9839745b3c8907f32614911dfba6fafa5",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/thumb-contact-rathor-painted-r6q-1680.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-thumb-contact --out qc/ship-thumb-contact",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['136', '134'] deg",
+     "E2": "PASS L 1.10, R 1.11",
+     "S1": "PASS r=1.75d score 134",
+     "H1": "PASS L 62% R 56%",
+     "H2": "PASS L 2% R 2%",
+     "H3": "PASS L -4.32d R -4.43d",
+     "H4": "PASS 1.96x",
+     "P8": "INFO 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 2.90 D (ring top y=196, edge y=0, outer D 68 px, halo via eye-slits (S1))",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.78 vs closed-ring 0.69 at (765, 544)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.52,
+     "scale": 0.40810533138060795,
+     "box": [
+      583,
+      23,
+      514,
+      686
+     ],
+     "grain_seed": 837016820,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "thumb-employ": {
+    "pages": "Launch-Ra-Thor.html",
+    "format": "thumb 16:7",
+    "replaces": "thumb-employ-commission-hall-canon34",
+    "gated_master": {
+     "path": "not in repo (box: r6/ship-thumb-masters-not-in-repo/thumb-employ-rathor-painted-r6q-1680.webp)",
+     "sha256": "e1c8d01d7962b6c2772b5cd8851f01fc2f782c5bbf1093f2b16f318f0f260318",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "befee8ca3d87022b233603eca15ad991e7b12718ee7a8119bb45e5ab29e959fc",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/thumb-employ-rathor-painted-r6q-1680.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-thumb-employ --out qc/ship-thumb-employ",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['136', '134'] deg",
+     "E2": "PASS L 1.11, R 1.11",
+     "S1": "PASS r=1.75d score 134",
+     "H1": "PASS L 64% R 56%",
+     "H2": "PASS L 2% R 2%",
+     "H3": "PASS L -4.32d R -4.43d",
+     "H4": "PASS 1.96x",
+     "P8": "INFO 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 2.90 D (ring top y=196, edge y=0, outer D 68 px, halo via eye-slits (S1))",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.78 vs closed-ring 0.69 at (765, 544)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.52,
+     "scale": 0.40810533138060795,
+     "box": [
+      583,
+      23,
+      514,
+      686
+     ],
+     "grain_seed": 4021542161,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "thumb-forge": {
+    "pages": "examples.html,Launch-Ra-Thor.html",
+    "format": "thumb 16:7",
+    "replaces": "thumb-forge-anvil-lattice-canon34",
+    "gated_master": {
+     "path": "not in repo (box: r6/ship-thumb-masters-not-in-repo/thumb-forge-rathor-painted-r6q-1680.webp)",
+     "sha256": "7112a093ed0d4165c099ab69ae93ace615464ba6dbaead5643d721febeb22079",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "d6361441e1988b1bc0312367b8ae130b525484698854cad62330fc2f80a8b438",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/thumb-forge-rathor-painted-r6q-1680.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-thumb-forge --out qc/ship-thumb-forge",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['136', '134'] deg",
+     "E2": "PASS L 1.10, R 1.10",
+     "S1": "PASS r=1.75d score 134",
+     "H1": "PASS L 62% R 56%",
+     "H2": "PASS L 2% R 2%",
+     "H3": "PASS L -4.32d R -4.43d",
+     "H4": "PASS 1.96x",
+     "P8": "INFO 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 2.90 D (ring top y=196, edge y=0, outer D 68 px, halo via eye-slits (S1))",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.78 vs closed-ring 0.69 at (765, 544)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.52,
+     "scale": 0.40810533138060795,
+     "box": [
+      583,
+      23,
+      514,
+      686
+     ],
+     "grain_seed": 2225806844,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "thumb-launch": {
+    "pages": "examples.html",
+    "format": "thumb 16:7",
+    "replaces": "thumb-launch-lattice-terrace-canon34",
+    "gated_master": {
+     "path": "not in repo (box: r6/ship-thumb-masters-not-in-repo/thumb-launch-rathor-painted-r6q-1680.webp)",
+     "sha256": "b42d2d98b1a217de6fc73abcbfcf34bf7b9b3942ee6242b3d5481ae74abeb0e9",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "258d8c24c238c4d371351130afa2ff56d9d54cb2f197b1e17c74948d3a5a089c",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/thumb-launch-rathor-painted-r6q-1680.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-thumb-launch --out qc/ship-thumb-launch",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['136', '134'] deg",
+     "E2": "PASS L 1.10, R 1.11",
+     "S1": "PASS r=1.75d score 134",
+     "H1": "PASS L 62% R 56%",
+     "H2": "PASS L 2% R 2%",
+     "H3": "PASS L -4.32d R -4.43d",
+     "H4": "PASS 1.96x",
+     "P8": "INFO 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 2.90 D (ring top y=196, edge y=0, outer D 68 px, halo via eye-slits (S1))",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.78 vs closed-ring 0.69 at (765, 544)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.52,
+     "scale": 0.40810533138060795,
+     "box": [
+      583,
+      23,
+      514,
+      686
+     ],
+     "grain_seed": 4279446138,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   },
+   "updates": {
+    "pages": "constellation-week.html",
+    "format": "banner16x9",
+    "replaces": "hero-updates-observation-tower",
+    "gated_master": {
+     "path": "assets/art/hero-updates-rathor-painted-r6q-1920.webp",
+     "sha256": "5e8fe9560609f065ad4d1b07eb24b32059c669c525dba23a1998feb0f0172c09",
+     "encoding": "WEBP lossless (pixel-identical to the q4 PNG composite, asserted)"
+    },
+    "png_composite_sha256": "e1ed3a1a4a1efd4e87f0c710952d16c2fa49d87e394d8285b70641b9b38cbf40",
+    "verdict": "AUTO-PASS (exact shipped master re-gated)",
+    "gate_cmd": "/workspace/rathor-canon-lock/qc_gate.py ship/assets/art/hero-updates-rathor-painted-r6q-1920.webp --view front --scope art --mode portrait --figures 1 --job r6q-ship-updates --out qc/ship-updates --format banner16x9",
+    "rows": {
+     "P1": "PASS 98.2%",
+     "E1": "PASS hue ['120', '136'] deg",
+     "E2": "PASS L 1.08, R 1.10",
+     "S1": "PASS r=1.75d score 136",
+     "H1": "PASS L 59% R 54%",
+     "H2": "PASS L 1% R 2%",
+     "H3": "PASS L -4.35d R -4.46d",
+     "H4": "PASS 1.96x",
+     "P8": "PASS 2% near-black (max(R,G,B) < 25)",
+     "HR1": "PASS 6.86 D (ring top y=490, edge y=0, outer D 71 px, halo via eye-slits (S1))",
+     "FH1": "PASS 38% of frame height",
+     "K1": "MANUAL hammer head not located (score 0.48 < 0.50)",
+     "K2": "PASS open-U 0.78 vs closed-ring 0.69 at (1228, 853)",
+     "K3": "PASS no circle/disc/arc within 1.5 halo-widths (glow 1%)",
+     "K4": "PASS 1 figure(s): RATHOR.AI + 0 other (none); allowed 1"
+    },
+    "composite": {
+     "plate": "dk-331-2400x1350.png",
+     "plate_sha256": "6bd7a667420352a38dcaeb309b84d70d0390e137d6e9367620b23af092e8712a",
+     "fig": "fig08a0-P2.png",
+     "fig_sha256": "0464da13511e4e038426bf244f61a7cd9c28b7538fc311986598fbbb2ff83547",
+     "target_fh": 0.37,
+     "scale": 0.42668469497564354,
+     "box": [
+      1037,
+      309,
+      538,
+      717
+     ],
+     "grain_seed": 1162351408,
+     "stray_fix_applied": false,
+     "fig_mask_pixels_changed": 0
+    }
+   }
+  },
+  "hero": {
+   "status": "HELD (not shipped)",
+   "attempts": [
+    {
+     "take": "q4",
+     "FH1": "70% PASS",
+     "HR1": "0.54 D PASS",
+     "H3": "L -3.98d R -4.02d FAIL (-4.95..-4.00)",
+     "H4": "2.00x FAIL (1.68..1.98)",
+     "K2": "PASS 0.74 vs 0.66",
+     "K3": "PASS"
+    },
+    {
+     "take": "q5",
+     "FH1": "71% PASS",
+     "HR1": "0.48 D PASS",
+     "H3": "L -3.99d R -4.02d FAIL",
+     "H4": "2.00x FAIL",
+     "K2": "PASS 0.75 vs 0.68",
+     "K3": "PASS",
+     "K4": "PASS"
+    }
+   ]
+  }
+ }
+}
