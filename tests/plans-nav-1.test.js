@@ -18,8 +18,8 @@ var employAt = links.indexOf("{ href: '/employ.html', label: 'Employ' }");
 var plansAt = links.indexOf("{ href: '/plans.html', label: 'Plans' }");
 var paperAt = links.indexOf("{ href: '/docs/WHITEPAPER_v4.3.html', label: 'Whitepaper' }");
 assert(employAt !== -1 && plansAt !== -1 && paperAt !== -1, 'Employ, Plans and Whitepaper must all be in LINKS');
-assert(employAt < plansAt && plansAt < paperAt, 'Plans must sit after Employ and before Whitepaper in the top nav');
-assert((links.match(/href:/g) || []).length === 6, 'top nav is the six-link bar (NAV-TRIM-1)');
+assert(plansAt < employAt && employAt < paperAt, 'Plans must sit before Employ, and Employ before Whitepaper, in the top nav (COMICS-SALES-NAV-1)');
+assert((links.match(/href:/g) || []).length === 7, 'top nav is the seven-link bar (COMICS-SALES-NAV-1)');
 assert(links.indexOf("{ href: '/pilot.html'") === -1, 'Pilot is not in the trimmed top nav');
 
 var navKey = nav.slice(nav.indexOf('var NAV_KEY = {'), nav.indexOf('};', nav.indexOf('var NAV_KEY = {')));

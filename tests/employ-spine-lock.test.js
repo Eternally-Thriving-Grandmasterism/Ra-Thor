@@ -197,7 +197,7 @@ assert(briefingHtml.indexOf('fonts.googleapis') === -1, 'briefing.html must not 
 assert(briefingHtml.indexOf('we will house the working class') === -1, 'briefing.html must not promise to house the working class');
 assert(briefingHtml.indexOf('Ra-Thor ships fusion') === -1, 'briefing.html must not claim Ra-Thor ships fusion');
 var familyLinkBlock = familyNav.slice(familyNav.indexOf('var LINKS = ['), familyNav.indexOf('];', familyNav.indexOf('var LINKS = [')) + 2);
-assert((familyLinkBlock.match(/href:/g) || []).length === 6, 'family walk is the six-link bar: Home, Chat, Employ, Plans, Whitepaper, Contact (NAV-TRIM-1)');
+assert((familyLinkBlock.match(/href:/g) || []).length === 7, 'family walk is the seven-link bar: Home, Comics, Plans, Employ, Chat, Whitepaper, Contact (COMICS-SALES-NAV-1)');
 assert(familyLinkBlock.indexOf("{ href: '/pilot.html', label: 'Pilot' }") === -1, 'Pilot moved from the top bar to the footer (NAV-TRIM-1)');
 assert(familyNav.indexOf("'<a href=\"/pilot.html\"'") !== -1, 'Pilot stays in the fallback footer');
 assert(familyLinkBlock.indexOf("{ href: '/briefing.html'") === -1, 'family walk must not grow a briefing tab');

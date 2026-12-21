@@ -13,23 +13,25 @@ const root = path.join(__dirname, '..');
 function read(rel) { return fs.readFileSync(path.join(root, rel), 'utf8'); }
 const nav = read('js/family-nav-2026-08-22.js');
 const links = nav.slice(nav.indexOf('var LINKS = ['), nav.indexOf('];', nav.indexOf('var LINKS = [')) + 2);
+// COMICS-SALES-NAV-1 (Dec 21 2026, draft): Comics joins the top bar right after Home.
 const ORDER = [
   { href: '/', label: 'Home' },
-  { href: '/chat.html', label: 'Chat' },
-  { href: '/employ.html', label: 'Employ' },
+  { href: '/comics.html', label: 'Comics', highlight: true },
   { href: '/plans.html', label: 'Plans' },
+  { href: '/employ.html', label: 'Employ' },
+  { href: '/chat.html', label: 'Chat' },
   { href: '/docs/WHITEPAPER_v4.3.html', label: 'Whitepaper' },
   { href: '/contact.html', label: 'Contact' }
 ];
 ORDER.forEach(function (item, i) {
-  const needle = "{ href: '" + item.href + "', label: '" + item.label + "' }";
+  const needle = "{ href: '" + item.href + "', label: '" + item.label + "'";
   assert.ok(links.indexOf(needle) !== -1, 'top nav LINKS must include ' + item.label);
   if (i > 0) {
-    const prev = "{ href: '" + ORDER[i - 1].href + "', label: '" + ORDER[i - 1].label + "' }";
+    const prev = "{ href: '" + ORDER[i - 1].href + "', label: '" + ORDER[i - 1].label + "'";
     assert.ok(links.indexOf(prev) < links.indexOf(needle), item.label + ' must follow ' + ORDER[i - 1].label);
   }
 });
-assert.strictEqual((links.match(/href:/g) || []).length, 6, 'top nav is exactly six links');
+assert.strictEqual((links.match(/href:/g) || []).length, 7, 'top nav is exactly seven links (COMICS-SALES-NAV-1)');
 
 const MOVED = [
   { href: '/pilot.html', label: 'Pilot' },
@@ -240,7 +242,7 @@ function makeEl(tag) {
   const hrefs = [];
   bar.querySelectorAll('a[href]').forEach((a) => { hrefs.push(a.href); });
   bar.querySelectorAll('a[data-i18n]').forEach((a) => { byKey[a.getAttribute('data-i18n')] = a; });
-  assert.strictEqual(hrefs.length, 6, 'mounted top bar has exactly six links');
+  assert.strictEqual(hrefs.length, 7, 'mounted top bar has exactly seven links (COMICS-SALES-NAV-1)');
   assert.ok(!byKey.navExamples && !byKey.navLineage && !byKey.navPilot && !byKey.navMoments && !byKey.navPrivacy,
     'trimmed links must not stay on the top bar');
   assert.strictEqual(byKey.navChat && byKey.navChat.textContent, 'Chat' === fr.navChat ? 'Chat' : fr.navChat);
