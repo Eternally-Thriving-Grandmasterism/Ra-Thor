@@ -39,11 +39,14 @@
   if (window.__rtFamilyNav) return;
   window.__rtFamilyNav = true;
 
+  /* COMICS-SALES-NAV-1 (Dec 21 2026, draft for Mate's review): revenue pages one click away.
+     Top bar is Home, Comics, Plans, Employ, Chat, Whitepaper, Contact. Comics is highlighted. */
   var LINKS = [
     { href: '/', label: 'Home' },
-    { href: '/chat.html', label: 'Chat' },
-    { href: '/employ.html', label: 'Employ' },
+    { href: '/comics.html', label: 'Comics', highlight: true },
     { href: '/plans.html', label: 'Plans' },
+    { href: '/employ.html', label: 'Employ' },
+    { href: '/chat.html', label: 'Chat' },
     { href: '/docs/WHITEPAPER_v4.3.html', label: 'Whitepaper' },
     { href: '/contact.html', label: 'Contact' }
   ];
@@ -153,7 +156,16 @@
         a.setAttribute('data-i18n', navKey);
         a.__rtNavEn = item.label;
       }
-      styleLink(a, isHere(item.href));
+      styleLink(a, isHere(item.href) || (item.href === '/comics.html' && here === '/comics'));
+      if (item.highlight) {
+        a.className = 'rt-nav-comics';
+        a.setAttribute('data-rt-nav-highlight', 'comics');
+        if (!(isHere(item.href) || here === '/comics')) {
+          a.style.borderColor = 'var(--rt-gold-hot,#f5c84a)';
+          a.style.background = 'rgba(240,211,106,0.16)';
+          a.style.fontWeight = '800';
+        }
+      }
       nav.appendChild(a);
     });
 
