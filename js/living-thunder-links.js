@@ -70,35 +70,55 @@ window.LIVING_THUNDER_LINKS = {
       }
     }
   }
+  var timer = null;
+  var TOAST_CSS = 'position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);z-index:9999;box-sizing:border-box;width:max-content;max-width:min(92vw,34rem);padding:0.9rem 2.8rem 0.9rem 1.1rem;border-radius:0.8rem;border:2px solid #f0d36a;background:#1d1748;color:#f2edff;font:600 0.98rem/1.45 Inter,system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,0.55);text-align:center;';
+  var CLOSE_CSS = 'position:absolute;top:50%;right:0.35rem;transform:translateY(-50%);display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;min-width:2rem;min-height:2rem;margin:0;padding:0;background:none;border:0;border-radius:999px;box-shadow:none;color:#f0d36a;-webkit-text-fill-color:#f0d36a;font:700 1.5rem/1 Inter,system-ui,sans-serif;cursor:pointer;';
+  function hideSoon() {
+    if (timer) { clearTimeout(timer); timer = null; }
+    var n = document.getElementById('coming-soon');
+    if (n) n.style.display = 'none';
+  }
   function notice() {
     var n = document.getElementById('coming-soon');
     if (!n) {
-      n = document.getElementById('coming-soon') || document.createElement('div');
+      n = document.createElement('div');
       n.id = 'coming-soon';
       n.setAttribute('role', 'status');
       n.setAttribute('aria-live', 'polite');
-      n.style.cssText = 'position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);z-index:9999;max-width:min(92vw,34rem);padding:0.9rem 2.6rem 0.9rem 1.1rem;border-radius:0.8rem;border:2px solid #f0d36a;background:#1d1748;color:#f2edff;font:600 0.98rem/1.45 Inter,system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,0.55);text-align:center;';
-      var close = document.createElement('button');
-      close.type = 'button';
-      close.setAttribute('aria-label', 'Close notice');
-      close.textContent = '\u00d7';
-      close.style.cssText = 'position:absolute;top:0.25rem;right:0.5rem;background:none;border:0;color:#f0d36a;font-size:1.4rem;line-height:1;cursor:pointer;';
-      close.addEventListener('click', function () { n.style.display = 'none'; });
       var msg = document.createElement('span');
       msg.className = 'lt-coming-soon-text';
       n.appendChild(msg);
-      n.appendChild(close);
-      if (!n.parentNode) document.body.appendChild(n);
     }
+    if (!n.parentNode) document.body.appendChild(n);
+    /* COMING-SOON-CLOSE-1 (Dec 21 2026): both comics pages pre-render #coming-soon, so the
+       toast layout and the close button are applied to the existing box as well. */
+    var shown = n.style.display;
+    n.style.cssText = TOAST_CSS;
+    n.style.display = shown || 'none';
+    var close = n.querySelector('button.lt-coming-soon-close');
+    if (!close) {
+      close = document.createElement('button');
+      close.type = 'button';
+      close.className = 'lt-coming-soon-close';
+      close.setAttribute('aria-label', 'Close');
+      close.textContent = '\u00d7';
+      close.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        hideSoon();
+      });
+      n.appendChild(close);
+    }
+    close.style.cssText = CLOSE_CSS;
     return n;
   }
-  var timer = null;
   function showSoon() {
     var n = notice();
-    n.querySelector('.lt-coming-soon-text').textContent = SOON_TEXT;
+    var msg = n.querySelector('.lt-coming-soon-text');
+    if (msg) msg.textContent = SOON_TEXT;
     n.style.display = 'block';
     if (timer) clearTimeout(timer);
-    timer = setTimeout(function () { n.style.display = 'none'; }, 8000);
+    timer = setTimeout(function () { timer = null; hideSoon(); }, 8000);
   }
   function boot() {
     var cards = document.querySelectorAll('[data-lt-ca]');
@@ -119,6 +139,10 @@ window.LIVING_THUNDER_LINKS = {
       showSoon();
     });
     if (location.hash === '#coming-soon') showSoon();
+    /* Same-page jump to #coming-soon (no reload) shows the notice again. */
+    window.addEventListener('hashchange', function () {
+      if (location.hash === '#coming-soon') showSoon();
+    });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
