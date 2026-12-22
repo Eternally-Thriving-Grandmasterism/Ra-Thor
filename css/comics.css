@@ -182,3 +182,179 @@ html[data-theme="light"] .comics-sheet .lt-licensing a.lt-btn-secondary { color:
 /* Coming Soon notice: hidden until a placeholder buy link is clicked (JS) or #coming-soon is targeted (no JS). */
 #coming-soon { display: none; }
 #coming-soon:target { display: block; position: fixed; left: 50%; bottom: 1.2rem; transform: translateX(-50%); z-index: 9999; max-width: min(92vw, 34rem); padding: 0.9rem 1.1rem; border-radius: 0.8rem; border: 2px solid #f0d36a; background: #1d1748; color: #f2edff; font: 600 0.98rem/1.45 Inter, system-ui, sans-serif; text-align: center; }
+
+/* =====================================================================
+   COMICS-LUSH-1 (Dec 21 2026, draft, Gate B): Mate's review of comics.html.
+   Replaces the flat dusty blue-violet "VHS" panels with the rathor.ai
+   Living Thunder look: deep obsidian canvas, velvet-obsidian / imperial
+   indigo surfaces with soft gold depth, crisp gold hairline borders, warm
+   ivory text and rich gold headings. Modern satin-gold and obsidian
+   buttons (no glossy stripe, no thick border, no hard drop ledge, no
+   underlines). Season grid: 2 columns on phones, 3 on tablets, 5 on wide
+   desktop. Light mode gets warm ivory cards with deep ink and bronze gold.
+   ===================================================================== */
+.comics-sheet {
+  --cm-outline: rgba(245, 200, 74, 0.30);
+  --cm-panel:
+    radial-gradient(120% 90% at 50% -10%, rgba(245, 200, 74, 0.12) 0%, rgba(245, 200, 74, 0) 55%),
+    radial-gradient(90% 70% at 100% 100%, rgba(92, 58, 170, 0.22) 0%, rgba(92, 58, 170, 0) 60%),
+    linear-gradient(165deg, #17131f 0%, #110e1a 50%, #0b0912 100%);
+  --cm-panel-ink: #f6f1e4;
+  --cm-panel-soft: #d9cfbb;
+  --cm-gold: #f3d579;
+  --cm-gold-deep: #d4af45;
+  --cm-frame: linear-gradient(135deg, rgba(245, 200, 74, 0.85) 0%, rgba(255, 236, 170, 0.95) 50%, rgba(212, 175, 69, 0.85) 100%);
+  --cm-surface-deep: #0a0810;
+  --cm-hairline: rgba(245, 200, 74, 0.28);
+  --cm-hairline-strong: rgba(245, 200, 74, 0.5);
+  --cm-card-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 18px 40px -22px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(245, 200, 74, 0.06);
+  background:
+    radial-gradient(80% 40% at 50% 0%, rgba(245, 200, 74, 0.07) 0%, rgba(245, 200, 74, 0) 70%),
+    linear-gradient(180deg, #0c0a11 0%, #08070b 100%);
+  border: 1px solid var(--cm-hairline);
+  color: #f6f1e4;
+  --cm-ink: #f6f1e4;
+  --cm-head: #f3d579;
+  --cm-link: #f3d579;
+  --cm-shadow: 0 0 40px rgba(212, 168, 60, 0.10), 0 24px 50px -28px rgba(0, 0, 0, 0.8);
+  box-shadow: var(--cm-shadow);
+}
+html[data-theme="light"] .comics-sheet {
+  --cm-panel:
+    radial-gradient(120% 90% at 50% -10%, rgba(212, 175, 69, 0.16) 0%, rgba(212, 175, 69, 0) 55%),
+    linear-gradient(165deg, #fffdf8 0%, #fbf6ea 55%, #f6efdf 100%);
+  --cm-panel-ink: #1d1430;
+  --cm-panel-soft: #4a3d5e;
+  --cm-gold: #7a5410;
+  --cm-gold-deep: #b8902f;
+  --cm-frame: linear-gradient(135deg, rgba(184, 144, 47, 0.9) 0%, rgba(226, 190, 92, 0.95) 50%, rgba(160, 120, 30, 0.9) 100%);
+  --cm-surface-deep: #f3ecdc;
+  --cm-hairline: rgba(160, 120, 30, 0.38);
+  --cm-hairline-strong: rgba(140, 104, 24, 0.6);
+  --cm-card-shadow: 0 1px 0 rgba(255, 255, 255, 0.8) inset, 0 14px 30px -20px rgba(60, 40, 10, 0.35);
+  background:
+    radial-gradient(80% 40% at 50% 0%, rgba(212, 175, 69, 0.12) 0%, rgba(212, 175, 69, 0) 70%),
+    linear-gradient(180deg, #fffdf9 0%, #faf6ee 100%);
+  border-color: var(--cm-hairline);
+  color: #1d1430;
+  --cm-ink: #1d1430;
+  --cm-head: #6e4a0c;
+  --cm-link: #5a2ca0;
+  --cm-shadow: 0 18px 40px -26px rgba(60, 40, 10, 0.35);
+}
+
+/* Hero frame: thin luminous gold hairline instead of the heavy striped 5px band */
+.comics-card-frame { padding: 1px; background: var(--cm-frame); border: 0; border-radius: 1.15rem; box-shadow: 0 20px 50px -26px rgba(0, 0, 0, 0.8), 0 0 34px rgba(212, 168, 60, 0.12); }
+.comics-card-inner { background: var(--cm-panel); border: 0; border-radius: calc(1.15rem - 1px); box-shadow: none; }
+.comics-cover { background:
+    radial-gradient(70% 60% at 50% 40%, rgba(245, 200, 74, 0.12) 0%, rgba(245, 200, 74, 0) 70%),
+    linear-gradient(180deg, #0d0b13 0%, #08070b 100%); }
+html[data-theme="light"] .comics-cover { background:
+    radial-gradient(70% 60% at 50% 40%, rgba(212, 175, 69, 0.18) 0%, rgba(212, 175, 69, 0) 70%),
+    linear-gradient(180deg, #f7f0e0 0%, #efe5d0 100%); }
+.comics-cover img { border: 1px solid var(--cm-gold-deep); border-radius: 0.4rem; box-shadow: 0 0 0 1px rgba(245, 200, 74, 0.18), 0 16px 34px -12px rgba(0, 0, 0, 0.75); }
+
+/* Headings: luminous gold, no stacked retro bevel shadows */
+html:not([data-theme="light"]) .comics-h1 { text-shadow: 0 0 24px rgba(245, 200, 74, 0.22); }
+.comics-body h2 { text-shadow: none; }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .comics-body h2 { filter: drop-shadow(0 0 14px rgba(245, 200, 74, 0.18)); }
+  html[data-theme="light"] .comics-body h2 { background-image: none; -webkit-text-fill-color: #6e4a0c; color: #6e4a0c !important; filter: none; }
+}
+html[data-theme="light"] .comics-sheet .comics-body h2 { -webkit-text-fill-color: #6e4a0c; }
+html[data-theme] .comics-sheet .comics-body a { color: var(--cm-gold) !important; }
+
+/* Buy cards */
+.lt-buy { background: rgba(6, 5, 10, 0.55); border: 1px solid var(--cm-hairline-strong); border-radius: 0.9rem; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04); }
+html[data-theme="light"] .lt-buy { background: rgba(255, 255, 255, 0.75); }
+
+/* ---------- Buttons: modern satin gold + obsidian outline ---------- */
+html[data-theme] .comics-sheet a.lt-btn,
+html[data-theme] .comics-sheet a.lt-btn:hover,
+html[data-theme] .comics-sheet a.lt-btn:focus,
+html[data-theme] .comics-sheet a.lt-btn:active {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  letter-spacing: 0.01em;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, filter 0.18s ease;
+}
+.comics-sheet a.lt-btn-primary:not(.lt-btn-soon) {
+  background: linear-gradient(180deg, #f7d365 0%, #e5b537 100%);
+  border-color: rgba(140, 100, 20, 0.45);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 1px 2px rgba(10, 7, 4, 0.25), 0 8px 20px -8px rgba(212, 168, 60, 0.45);
+  font-weight: 700;
+}
+.comics-sheet a.lt-btn-primary:not(.lt-btn-soon):hover {
+  background: linear-gradient(180deg, #f9dc7c 0%, #ecc04a 100%);
+  filter: none;
+  transform: translateY(-1px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 2px 4px rgba(10, 7, 4, 0.22), 0 12px 26px -8px rgba(212, 168, 60, 0.55);
+}
+.comics-sheet a.lt-btn-primary:not(.lt-btn-soon):active { transform: translateY(0); }
+html[data-theme] .comics-sheet a.lt-btn-primary:not(.lt-btn-soon),
+html[data-theme] .comics-sheet a.lt-btn-primary:not(.lt-btn-soon):hover,
+html[data-theme] .comics-sheet a.lt-btn-primary:not(.lt-btn-soon):focus-visible { color: #14101f !important; -webkit-text-fill-color: #14101f; }
+
+/* Secondary / outline + Coming Soon placeholders */
+.comics-sheet a.lt-btn-soon,
+.comics-sheet a.lt-btn-secondary {
+  background: linear-gradient(180deg, #1b1726 0%, #110e19 100%);
+  border-color: rgba(245, 200, 74, 0.5);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 16px -8px rgba(0, 0, 0, 0.5);
+  font-weight: 700;
+}
+.comics-sheet a.lt-btn-soon:hover,
+.comics-sheet a.lt-btn-secondary:hover {
+  background: linear-gradient(180deg, #241f33 0%, #171322 100%);
+  border-color: rgba(245, 200, 74, 0.85);
+  transform: translateY(-1px);
+}
+html[data-theme] .comics-sheet a.lt-btn-soon,
+html[data-theme] .comics-sheet a.lt-btn-soon:hover,
+html[data-theme] .comics-sheet a.lt-btn-secondary,
+html[data-theme] .comics-sheet a.lt-btn-secondary:hover,
+html[data-theme="light"] .comics-sheet .lt-licensing a.lt-btn-secondary { color: #f8efd6 !important; -webkit-text-fill-color: #f8efd6; }
+html[data-theme="light"] .comics-sheet a.lt-btn-soon,
+html[data-theme="light"] .comics-sheet a.lt-btn-secondary { border-color: rgba(160, 120, 30, 0.7); }
+@media (prefers-reduced-motion: reduce) {
+  .comics-sheet a.lt-btn { transition: none; }
+  .comics-sheet a.lt-btn:hover { transform: none; }
+}
+
+/* Jump links: clean pills instead of underlined text */
+html[data-theme] .comics-sheet .lt-jump a { padding: 0.35rem 0.85rem; border-radius: 999px; border: 1px solid var(--cm-hairline); background: rgba(245, 200, 74, 0.05); text-decoration: none !important; text-decoration-line: none !important; color: var(--cm-link) !important; }
+.comics-sheet .lt-jump a:hover { border-color: var(--cm-hairline-strong); background: rgba(245, 200, 74, 0.12); }
+
+/* Season cards */
+.lt-season { border: 1px solid var(--cm-hairline); background: var(--cm-panel); box-shadow: var(--cm-card-shadow); border-radius: 0.9rem; transition: transform 0.2s ease, border-color 0.2s ease; }
+.lt-season:hover { transform: translateY(-2px); border-color: var(--cm-hairline-strong); }
+.lt-season-now { border-color: var(--cm-hairline-strong); box-shadow: 0 0 0 1px rgba(245, 200, 74, 0.35), 0 0 26px rgba(212, 168, 60, 0.16), var(--cm-card-shadow); }
+.lt-season img { border: 1px solid var(--cm-gold-deep); border-radius: 0.35rem; box-shadow: 0 10px 22px -10px rgba(0, 0, 0, 0.7); }
+.lt-tag { background: linear-gradient(180deg, #f7d365 0%, #e5b537 100%); color: #14101f; letter-spacing: 0.08em; padding: 0.18rem 0.7rem; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4); }
+.lt-tag-soon { background: rgba(245, 200, 74, 0.08); color: var(--cm-panel-soft); border: 1px solid var(--cm-hairline-strong); box-shadow: none; }
+
+.lt-roadmap { border: 1px solid var(--cm-hairline); background: rgba(245, 200, 74, 0.03); border-radius: 0.9rem; }
+
+/* Wholesale + licensing panels */
+.lt-wholesale, .lt-licensing { border: 1px solid var(--cm-hairline); background: var(--cm-panel); box-shadow: var(--cm-card-shadow); border-radius: 1.05rem; }
+.lt-terms li { border: 1px solid var(--cm-hairline); background: rgba(6, 5, 10, 0.45); border-radius: 0.7rem; }
+html[data-theme="light"] .lt-terms li { background: rgba(255, 255, 255, 0.7); }
+
+/* Coming Soon toast matches the new obsidian + gold */
+#coming-soon:target { border: 1px solid rgba(245, 200, 74, 0.6); background: #110e19; color: #f6f1e4; }
+
+/* ---------- Responsive season grid ----------
+   phones (<= 640px): 2 columns · tablets (641–1023px): 3 columns · wide desktop (>= 1024px): 5 columns.
+   Flexbox keeps every card the same width and centres a short last row. */
+.lt-seasons { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.9rem; }
+.lt-season { flex: 0 0 calc((100% - 0.9rem) / 2); max-width: calc((100% - 0.9rem) / 2); }
+@media (min-width: 641px) {
+  .lt-seasons { gap: 1rem; }
+  .lt-season { flex-basis: calc((100% - 2rem) / 3); max-width: calc((100% - 2rem) / 3); }
+}
+@media (min-width: 1024px) {
+  .lt-season { flex-basis: calc((100% - 4rem) / 5); max-width: calc((100% - 4rem) / 5); }
+}
