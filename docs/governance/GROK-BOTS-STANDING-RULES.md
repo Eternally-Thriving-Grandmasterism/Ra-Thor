@@ -98,7 +98,7 @@ Format: one rule per line, with the date it was set (2026 unless stated) and who
   - A10-wing-R-notch-ref-v3.png (R notch reference): `d027ad8f151155a339b22a550cb7307dcb5fabeca9c934ec0e5a8e59e8ba34ad`
   - A10-wing-L-notch-ref-v3.png (L notch reference): `8f83859b26e0b39ef97965768e523bb1c84977ff7456c97f7a0e71ac940212ee`
 
-## Zero-Exemption Hammer Canon Gate HM1-HM5 (Dec 21, 2026)
+## Zero-Exemption Hammer Canon Gate HM1-HM7 (Dec 21, 2026; expanded Dec 22, 2026)
 
 RATHOR.AI Canon v3.4 hammer lock. PATSAGi Councils 9-0 and Council Steward sign-off, Dec 21, 2026; the owner approved recording it here. Same zero-exemption rigour as the horn lock. Measurements are in panel units **u** = helm width at eye-slit level, taken from the locked A10 master.
 
@@ -107,7 +107,10 @@ RATHOR.AI Canon v3.4 hammer lock. PATSAGi Councils 9-0 and Council Steward sign-
 - **HM3 Grip and below-fist clearance:** the right gauntlet grips about 0.6 u below the collar bottom, leaving about 75-80% of the dark-and-gold banded haft extending cleanly below the fist. HARD FAIL: pommel crowded up against the gauntlet.
 - **HM4 Pommel:** open-top riveted gold U-cradle holding a standing gold ankh; pommel / L = 0.11-0.13 (about 0.88 u). HARD FAIL: closed ring, crescent or anchor read, bare ankh, orb, cap or spike, non-gold pommel.
 - **HM5 Waist-up / partial-frame haft exit:** frame edges hide the lower haft, they never shorten it. In waist-up crops the haft runs off the bottom border naturally with the pommel off-frame. HARD FAIL: a shrunken pommel squeezed in above the bottom border.
-- **Zero exemption:** HM1-HM5 allow no Rule 6 exemption, and no patching or stretching of a hammer. Any HM1-HM5 fail means a full regeneration with A10, the measured proportional overlay and the A5 helm crop attached, then a re-gate at final resolution. An asset that passes HM1-HM5 and all standing checks is accepted as-is.
+- **HM6 Rigid collinear shaft across grip:** the upper haft (collar to top of gauntlet) and lower haft (bottom of gauntlet to ankh pommel) must form one continuous, rigid, collinear straight line (`<= 3 degrees` angular deviation, zero lateral offset or step across the gripping fist, zero bowing or curving). HARD FAIL: any bend, kink, curve, or misaligned shaft emerging from the hand.
+- **HM7 90-degree orthogonal barrel-to-haft join:** in the hammer's structural plane, the haft enters the exact center underside of the cylindrical barrel (through the inverted-wedge gold collar flange) at a strict 90-degree perpendicular T-join (`90 +/- 5 degrees` in-plane; perspective tilt counts only when consistent with a genuine 3D foreshortened barrel). HARD FAIL: any visibly diagonal, canted, slanted, or off-center haft-to-barrel join.
+- **Mandatory high-res hammer zoom-in crop:** before any cover, panel, or site artwork is marked PASS or minted as canon, inspect a dedicated native-resolution tight crop of the full hammer (barrel head, collar join, gripping fist, full haft, and pommel) against HM1-HM7 — never pass hammer geometry from a full-page thumbnail alone.
+- **Zero exemption (HM1-HM7):** HM1-HM7 allow no Rule 6 exemption and no post-hoc patching or warping of a hammer. Any HM1-HM7 fail is a full regeneration with A10, the measured proportional overlay, and the A5 helm crop attached (plus a rigged 3D pose guide in strict 2D A10 comic style if a dynamic angle fails twice), then re-gated at native resolution on the hammer zoom-in crop.
 
 ## Standing A10 Warm Gold & Zero-VHS Color Rule (Dec 22, 2026)
 
