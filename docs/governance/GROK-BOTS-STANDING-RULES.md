@@ -97,3 +97,14 @@ Format: one rule per line, with the date it was set (2026 unless stated) and who
   - seg_a10_v3.py (segmentation script): `0d5bda40476437298e7577e2f7e275e69f0153a322583a81da65c7f7df59f7a8`
   - A10-wing-R-notch-ref-v3.png (R notch reference): `d027ad8f151155a339b22a550cb7307dcb5fabeca9c934ec0e5a8e59e8ba34ad`
   - A10-wing-L-notch-ref-v3.png (L notch reference): `8f83859b26e0b39ef97965768e523bb1c84977ff7456c97f7a0e71ac940212ee`
+
+## Zero-Exemption Hammer Canon Gate HM1-HM5 (Dec 21, 2026)
+
+RATHOR.AI Canon v3.4 hammer lock. PATSAGi Councils 9-0 and Council Steward sign-off, Dec 21, 2026; the owner approved recording it here. Same zero-exemption rigour as the horn lock. Measurements are in panel units **u** = helm width at eye-slit level, taken from the locked A10 master.
+
+- **HM1 Head:** canonical cylindrical barrel warhammer (A10/A9): silver-rimmed faceted crystal end faces with raised gold ankhs, central gold band, black-and-gold etched barrel, inverted-wedge gold collar flange, and upward-swept twin golden crown wings. Wing span about 0.67x head width; head w:h = 1.40 +/- 0.06; head width 1.9-2.0 u; head height 1.35-1.40 u. HARD FAIL: blocky or flat mallet heads, bird or eagle emblems on the barrel, off-model heads, missing or crushed wings, missing crystal-face ankhs.
+- **HM2 Full haft length:** total length L = 7.1-7.4 u; haft (collar bottom to ankh top) at least 4.1 u; haft / L = 0.55-0.61; haft / head height at least 2.9; haft / head width at least 2.0. Foreshortening counts only for a genuine 3D tilt. HARD FAIL: haft under 4.1 u when the pommel is visible.
+- **HM3 Grip and below-fist clearance:** the right gauntlet grips about 0.6 u below the collar bottom, leaving about 75-80% of the dark-and-gold banded haft extending cleanly below the fist. HARD FAIL: pommel crowded up against the gauntlet.
+- **HM4 Pommel:** open-top riveted gold U-cradle holding a standing gold ankh; pommel / L = 0.11-0.13 (about 0.88 u). HARD FAIL: closed ring, crescent or anchor read, bare ankh, orb, cap or spike, non-gold pommel.
+- **HM5 Waist-up / partial-frame haft exit:** frame edges hide the lower haft, they never shorten it. In waist-up crops the haft runs off the bottom border naturally with the pommel off-frame. HARD FAIL: a shrunken pommel squeezed in above the bottom border.
+- **Zero exemption:** HM1-HM5 allow no Rule 6 exemption, and no patching or stretching of a hammer. Any HM1-HM5 fail means a full regeneration with A10, the measured proportional overlay and the A5 helm crop attached, then a re-gate at final resolution. An asset that passes HM1-HM5 and all standing checks is accepted as-is.
