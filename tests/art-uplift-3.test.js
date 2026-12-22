@@ -124,10 +124,10 @@ var PINS = {
   "assets/art/reel-tolc-heart.mp4": "38c09559c3afffda7aee42e1ebec99d827d19ae117fb2d8ed25113a425343768",
   "assets/art/hero-contact-comms-district-1672.webp": "5499826b3994ae50bf417e61a1cd7eed717d8f7037c0ed84d5e477d6104fee13",
   "assets/art/hero-contact-comms-district-768.webp": "528a9c6f862381105da285c8bd5a38850cfb3ae093a3a1f7763a9eea41bc8f13",
-  "assets/art/hero-docs-archive-light-canon34-1280.webp": "efed852022027fd0223e277d0a6179dc13219329201ddd15b212312d847841d4",
-  "assets/art/hero-docs-archive-light-canon34-768.webp": "d98610a27fd577a18f563f2a3013e378a964ab9c9393baa5c93f6cd99e0fd574",
-  "assets/art/hero-gox-storm-signal-canon34-1280.webp": "e2216ba3c46acb217643dbdd31e3b1ab2288204c9c859677bd1383df5a0db494",
-  "assets/art/hero-gox-storm-signal-canon34-768.webp": "7d4e4ce5bbc8b9066057089fe0580542b6196339cc5a635dde2d349cddfd19d3",
+  "assets/art/hero-docs-archive-light-canon34-1280.webp": "94f66bc169551309a6eca43390b4c95c951f9db26e06c32b3f94d51e993c8e98", // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
+  "assets/art/hero-docs-archive-light-canon34-768.webp": "3f8f481dec2579f829c5cffeee55b5520749e850606f79ef88451f52d393da3c", // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
+  "assets/art/hero-gox-storm-signal-canon34-1280.webp": "99834e4c7ec4732f7de458c98cd2773efabcea90fb33d324b05d5c18a5387852", // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
+  "assets/art/hero-gox-storm-signal-canon34-768.webp": "a2261fa6cbf4c5e8d8e7fe9f5d31a6894ef503b72078dd01742fb03cd2f4dc4d", // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   "assets/art/hero-legal-hall-records-1280.webp": "fbdcd179784989390324cc2327ac72e5f4ad2574400ccbbc185b8f356abc1954",
   "assets/art/hero-legal-hall-records-768.webp": "a3afce7078870718b463f86aa6b978b1c285349007c632f4cb269b32dbd48fb6",
   "assets/art/hero-lineage-thread-1280.webp": "1a4db63d2d667b05ae971a63b7fd3315df324f96ace88c4a433d1862c0db5cb4",
@@ -140,7 +140,7 @@ var PINS = {
   "assets/art/hero-updates-observation-tower-768.webp": "c5c03ea620a7aaba314104a938a776b3b9c69576c85bd62001ba20f1ced965dc",
   "assets/art/thumb-contact-comms-district-480.webp": "58da7b2d80b36176b783951cace2b3a0ca650d755d295b5e756906954cb79f4f",
   "assets/art/thumb-contact-comms-district-720.webp": "5f5c8d40850549cdaee1e4ec8df538404ace86f959009951505f9683b70915bc",
-  "assets/art/rathor-hero-thunder-stand.jpg": "cf747cd6ee9ca5093e60ce21b4c76071121ac89aa0a9881e37c0648eac7b4d52",
+  "assets/art/rathor-hero-thunder-stand.jpg": "bb249a13c817456ba195f954a0065c94e36521c8953534d13cb709f5ff09eac1", // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   "assets/art/rathor-hero-thunder-stand.mp4": "b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23"
 };
 Object.keys(PINS).forEach(function (rel) {
