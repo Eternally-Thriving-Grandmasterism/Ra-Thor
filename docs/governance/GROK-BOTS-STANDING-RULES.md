@@ -108,3 +108,7 @@ RATHOR.AI Canon v3.4 hammer lock. PATSAGi Councils 9-0 and Council Steward sign-
 - **HM4 Pommel:** open-top riveted gold U-cradle holding a standing gold ankh; pommel / L = 0.11-0.13 (about 0.88 u). HARD FAIL: closed ring, crescent or anchor read, bare ankh, orb, cap or spike, non-gold pommel.
 - **HM5 Waist-up / partial-frame haft exit:** frame edges hide the lower haft, they never shorten it. In waist-up crops the haft runs off the bottom border naturally with the pommel off-frame. HARD FAIL: a shrunken pommel squeezed in above the bottom border.
 - **Zero exemption:** HM1-HM5 allow no Rule 6 exemption, and no patching or stretching of a hammer. Any HM1-HM5 fail means a full regeneration with A10, the measured proportional overlay and the A5 helm crop attached, then a re-gate at final resolution. An asset that passes HM1-HM5 and all standing checks is accepted as-is.
+
+## Standing A10 Warm Gold & Zero-VHS Color Rule (Dec 22, 2026)
+
+- **Standing A10 Warm Gold & Zero-VHS Color Rule:** never apply a post-generation color-grade hue shift that pushes A10's molten amber-gold (~31-34 degrees, G/R ~0.70-0.74) toward flat lemon-olive (~38-40 degrees) or dulls purple lightning into a muted VHS / Windows 98 look. Preserve the raw A10-matched molten gold, and apply any sky-tint cleanup strictly to non-gold background pixels only. Downscales and derivatives (for example 768w heroes and 480/720 card thumbnails) are straight Lanczos resizes of the approved source with no color adjustment. (Mate, Dec 22, 2026)
