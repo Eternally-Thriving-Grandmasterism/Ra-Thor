@@ -28,7 +28,7 @@ assert(!/US\s*\$\s*\d/.test(plans[0]) && plans[0].indexOf('buy.stripe.com') === 
   'Plans section does not restate prices or carry Buy links');
 
 var supporters = read('supporters.html');
-assert(supporters.indexOf('You can buy a Supporter Pass in the <a href="#supporter-pass" class="text-amber-300 underline">Supporter Pass section</a> above.') !== -1,
+assert(supporters.indexOf('You can buy a Supporter Pass on the <a href="#supporter-pass" class="text-amber-300 underline">Supporter Pass section</a> above.') !== -1,
   'supporters.html names list points to the Supporter Pass section on the same page');
 
 assert(supporters.indexOf('https://buy.stripe.com/dRm6oG1SYfni68N1jz8N202') !== -1, 'pinned Supporter Payment Links live on supporters.html');
