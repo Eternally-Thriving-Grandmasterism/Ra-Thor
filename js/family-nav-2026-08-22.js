@@ -371,7 +371,7 @@
               '<a href="/privacy.html"' + fk('navPrivacy') + '>Privacy</a>' +
               '<a href="/plans.html">Plans</a>' +
               '<a href="/licence.html"' + fk('navLicence') + '>Rathor.ai Commercial Licence</a>' +
-              '<a href="/#supporter-pass">Supporter Pass</a>' +
+              '<a href="/supporters.html#supporter-pass">Supporter Pass</a>' +
               '<a href="/supporters.html">Supporters</a>' +
               '<a href="/third-party-models.html">Third-party models</a>' +
               '<a href="/lineage.html"' + fk('navLineage') + '>Lineage</a>' +
