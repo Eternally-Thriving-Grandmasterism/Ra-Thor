@@ -1,6 +1,7 @@
 /* PLANS-PAGE-1: new English Plans page with Business and Supporter
  * side by side. The five pinned Payment Links appear byte-exact, the
- * landing no longer hosts the Buy buttons, the Supporter block stays on plans.html, and plans.html is not
+ * landing no longer hosts the Buy buttons, the Supporter block moved to supporters.html (SUPPORTERS-SPLIT-1),
+ * plans.html keeps a #supporter-pass pointer to supporters.html, and plans.html is not
  * added to sw.js or any precache list.
  * Contact: info@Rathor.ai
  */
@@ -15,6 +16,7 @@ var plans = read('plans.html');
 var home = read('index.html');
 var licence = read('licence.html');
 var sw = read('sw.js');
+var supporters = read('supporters.html');
 
 var ANCHORS = {
   PAYLINK_100: 'https://buy.stripe.com/bJe28qbty6QM7cR3rH8N200',
@@ -27,14 +29,26 @@ var ANCHORS = {
 Object.keys(ANCHORS).forEach(function (id) {
   var url = ANCHORS[id];
   var open = '<a class="rt-btn-ghost" href="' + url + '" rel="noopener" target="_blank" data-golive-link="' + id + '" data-checkout-href="' + url + '"';
-  assert.strictEqual(plans.split(open).length, 2, 'plans.html must carry ' + id + ' exactly once, byte-exact');
+  if (id.indexOf('PAYLINK_SP_') === 0) {
+    assert.strictEqual(supporters.split(open).length, 2, 'supporters.html must carry ' + id + ' exactly once, byte-exact');
+    assert.strictEqual(plans.split(open).length, 1, 'plans.html must no longer carry ' + id + ' (moved to supporters.html)');
+  } else {
+    assert.strictEqual(plans.split(open).length, 2, 'plans.html must carry ' + id + ' exactly once, byte-exact');
+  }
 });
 
 assert(plans.indexOf('src="/js/checkout-proxy-1.js"') !== -1, 'plans.html must load the unchanged checkout-proxy-1.js');
 assert(plans.indexOf('src="/js/family-nav-2026-08-22.js"') !== -1, 'plans.html must load the shared nav and footer');
+assert(supporters.indexOf('src="/js/checkout-proxy-1.js"') !== -1, 'supporters.html must load the unchanged checkout-proxy-1.js');
+assert(supporters.indexOf('src="/js/family-nav-2026-08-22.js"') !== -1, 'supporters.html must load the shared nav and footer');
 
-var spPlans = plans.match(/<section id="supporter-pass"[\s\S]*?<\/section>/);
-assert(spPlans, 'plans.html must carry #supporter-pass');
+var spPlans = supporters.match(/<section id="supporter-pass"[\s\S]*?<\/section>/);
+assert(spPlans, 'supporters.html must carry #supporter-pass');
+var spAlias = plans.match(/<section id="supporter-pass"[\s\S]*?<\/section>/);
+assert(spAlias, 'plans.html keeps the #supporter-pass anchor for older links');
+assert(spAlias[0].indexOf('href="/supporters.html#supporter-pass"') !== -1, 'plans.html #supporter-pass points to supporters.html');
+assert(plans.indexOf('href="/supporters.html"') !== -1, 'plans.html cross-links to supporters.html');
+assert(supporters.indexOf('href="/plans.html"') !== -1, 'supporters.html cross-links to plans.html');
 assert(home.indexOf('buy.stripe.com') === -1, 'landing Buy buttons have moved off index.html');
 assert(spPlans[0].indexOf('data-rt-supporter-disclosure') !== -1, 'disclosure sits inside #supporter-pass');
 assert(spPlans[0].indexOf('73 Kingmount Cres') !== -1, 'seller address sits inside #supporter-pass');
@@ -65,7 +79,7 @@ assert.strictEqual((questions[0].match(/<details>/g) || []).length, 4, '#questio
 assert(plans.indexOf('id="contact"') !== -1, 'plans.html has #contact');
 assert(!/\bid=["']compare["']/.test(plans) && plans.indexOf('#compare') === -1, 'plans.html has no #compare table');
 
-assert(plans.indexOf('>Plans<') !== -1, 'H1 is Plans');
+assert(plans.indexOf('>Commercial &amp; Free Use Licenses</h1>') !== -1, 'H1 is Commercial & Free Use Licenses');
 assert(sw.indexOf('plans.html') === -1 && sw.indexOf('/plans.html') === -1, 'plans.html is absent from sw.js');
 
 assert(plans.indexOf('lang="en"') !== -1, 'plans.html is English');
