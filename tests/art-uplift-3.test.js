@@ -149,7 +149,7 @@ Object.keys(PINS).forEach(function (rel) {
 var FIGS = {
   "contact.html": "630d366ab7bf7bec00753381e2f6cbfc55460ff1469c4f4ab7c96ac8f2765ddd",
   "lineage.html": "3ecae99d147f91e49e938d0c8d161e3b573ab02496208e2d24a12fc348aff2d5",
-  "go-x.html": "a64cf7b46fe1e3e6d5de8fa6f0a9aba7a27e8098770008452b7bd9142e891a46",
+  "go-x.html": "02fe7f1bc255fe9a29eef7d82faf8ebacac6ee23b859deaf0da80a202802a489", // post-merge follow-up (Dec 22 2026): re-pinned for the go-x hero alt synced to the HM1-HM5 scene (alt text only)
   "constellation-week.html": "60374213ea075381c2097dbcd185ac8d356cdf60192bc5e94d9ce07697ce8631",
   "science-watches.html": "3310ab0fd8f3f023923528433bfc3ee76ee1ef0b5574eabb8edc0a506987a778",
   "micro-moment.html": "877b5683b96318c69c32a9fdf22b7e600c9f60081365249c8750f1685bf55769"
