@@ -200,6 +200,29 @@
     /* LANG-HIDE-1: scoped to html.rt-lang-hide so setting RT_LANG_HIDE=false is the whole revert */
     html.rt-lang-hide #lang-selector { display: none !important; }
     html.rt-lang-hide #rathor-lang-offer { display: none !important; }
+    /* CHAT-VOICE-CHOICE-1: visible read-aloud control, off by default. */
+    .read-aloud-bar { display: flex; flex-direction: column; gap: 0.5rem; padding: 0.6rem 0.75rem; border-radius: 1rem; border: 1px solid rgba(240, 211, 106, 0.28); background: linear-gradient(180deg, rgba(46, 18, 87, 0.35), rgba(13, 11, 8, 0.9)); }
+    .read-aloud-row { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+    .read-aloud-label { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.82rem; font-weight: 700; color: #f0d36a; }
+    .read-aloud-label .rt-ico { width: 1.1rem; height: 1.1rem; }
+    .read-aloud-row:first-child .read-aloud-label { margin-right: auto; }
+    .read-aloud-toggle { min-width: 4.6rem; min-height: 2.25rem; padding: 0.35rem 0.95rem; border-radius: 999px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.01em; border: 1px solid rgba(240, 211, 106, 0.55); color: #f0d36a; background: rgba(13, 11, 8, 0.85); transition: background 0.15s, color 0.15s, box-shadow 0.15s; }
+    .read-aloud-toggle[aria-pressed="true"] { color: #1a1205; border-color: #f5c84a; background: linear-gradient(180deg, #f8d878, #e2ad35); box-shadow: 0 1px 0 rgba(255, 244, 200, 0.45) inset, 0 2px 10px rgba(226, 173, 53, 0.28); }
+    .read-aloud-voice { flex: 1 1 8rem; min-width: 0; min-height: 2.25rem; padding: 0.35rem 0.7rem; border-radius: 0.7rem; border: 1px solid rgba(240, 211, 106, 0.4); background: #0a0a0a; color: #fcd34d; font-size: 0.8rem; }
+    .read-aloud-mini { min-height: 2.25rem; padding: 0.35rem 0.85rem; border-radius: 0.7rem; border: 1px solid rgba(240, 211, 106, 0.4); color: #f0d36a; background: rgba(46, 18, 87, 0.45); font-size: 0.78rem; font-weight: 600; }
+    .read-aloud-toggle:hover, .read-aloud-mini:hover { border-color: #f5c84a; }
+    .read-aloud-toggle:focus-visible, .read-aloud-mini:focus-visible, .read-aloud-voice:focus-visible { outline: 2px solid #f5c84a; outline-offset: 2px; }
+    .read-aloud-status { margin: 0; font-size: 0.7rem; line-height: 1.35; color: rgba(255, 255, 255, 0.55); }
+    #voice-preset, #voice-name { width: 100%; min-height: 2.4rem; padding: 0.4rem 0.7rem; border-radius: 0.7rem; border: 1px solid rgba(240, 211, 106, 0.4); background: #0a0a0a; color: #fcd34d; font-size: 0.85rem; }
+    #voice-test, #voice-cancel { border: 1px solid rgba(240, 211, 106, 0.45); color: #f0d36a; background: rgba(46, 18, 87, 0.45); font-weight: 600; }
+    #voice-save { border: 1px solid #f5c84a; color: #1a1205; background: linear-gradient(180deg, #f8d878, #e2ad35); box-shadow: 0 1px 0 rgba(255, 244, 200, 0.45) inset; }
+    html[data-theme="light"] .read-aloud-bar { background: var(--rt-bg-card); }
+    html[data-theme="light"] .read-aloud-label, html[data-theme="light"] .read-aloud-mini { color: #2e1257; }
+    html[data-theme="light"] .read-aloud-toggle { color: #2e1257; background: #fbf8ee; border-color: #2e1257; }
+    html[data-theme="light"] .read-aloud-toggle[aria-pressed="true"] { color: #1a1205; background: linear-gradient(180deg, #f8d878, #e2ad35); border-color: #b8860b; }
+    html[data-theme="light"] .read-aloud-voice, html[data-theme="light"] #voice-preset, html[data-theme="light"] #voice-name { background: #ffffff; color: #2e1257; border-color: #2e1257; }
+    html[data-theme="light"] .read-aloud-status { color: #4b3a6b; }
+    html[data-theme="light"] #voice-test, html[data-theme="light"] #voice-cancel { color: #2e1257; background: #fbf8ee; border-color: #2e1257; }
   </style>
 </head>
 <body class="bg-black text-white min-h-screen flex flex-col">
@@ -239,13 +262,31 @@
         <button id="export-all-btn" class="ctrl-btn" type="button" aria-label="Export all sessions" title="Export all sessions" data-tip-title="Export all sessions" data-tip="Downloads every saved session as one JSON backup file to this device. Useful before clearing browser data or moving to another browser. Nothing is uploaded."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8l-5-5z"/><path d="M14 3v5h5"/><path d="M9 15h6"/><path d="M12.5 12.5L15 15l-2.5 2.5"/></svg><span class="ctrl-label" aria-hidden="true">All</span></button>
         <button id="import-session-btn" class="ctrl-btn" type="button" aria-label="Import sessions" title="Import sessions" data-tip-title="Import sessions" data-tip="Opens a file picker so you can restore sessions from a JSON backup exported earlier. The file is read on this device only."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V9"/><path d="M7 14l5-5 5 5"/><path d="M5 3h14"/></svg><span class="ctrl-label" aria-hidden="true">Import</span></button>
         <button id="copy-context-btn" class="ctrl-btn" data-i18n="chatCopyTitle" data-i18n-attr="title" type="button" aria-label="Copy context" title="Copy Context for any LLM" data-tip-title="Copy Context for any LLM" data-tip="Copies a clean system prompt plus this session's full history, and any attached documents, to your clipboard. Paste it into Grok or any external LLM to continue there with the full conversation."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="3" width="8" height="4" rx="1"/><path d="M16 5h2a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h2"/><path d="M9 12h6M9 16h4"/></svg><span class="ctrl-label" aria-hidden="true">Copy</span></button>
-        <button id="voice-settings-btn" class="ctrl-btn" type="button" aria-label="Voice settings" title="Voice and read-aloud settings" data-tip-title="Voice and read-aloud settings" data-tip="Opens Voice Settings, where you can turn read-aloud (text to speech) on or off and adjust pitch, rate and volume for spoken replies."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg><span class="ctrl-label" aria-hidden="true">Voice</span></button>
+        <button id="voice-settings-btn" class="ctrl-btn" type="button" aria-label="Voice settings" title="Voice and read-aloud settings" data-tip-title="Voice and read-aloud settings" data-tip="Opens Voice Settings, where you can turn read-aloud (text to speech) on or off, pick British Male or British Female, choose a device voice, and adjust pitch, rate and volume."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg><span class="ctrl-label" aria-hidden="true">Voice</span></button>
         <button id="encrypt-btn" class="ctrl-btn" type="button" aria-label="Passphrase encryption" title="Optional passphrase encryption" data-tip-title="Optional passphrase encryption" data-tip="Locks the session store on this device with a passphrase you choose (PBKDF2 + AES-GCM). You will need it each time you open Lattice Chat. If you forget it, the sessions cannot be recovered."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.2"/></svg><span class="ctrl-label" aria-hidden="true">Lock</span></button>
         <button id="chat-guide-btn" type="button" class="ctrl-btn chat-guide-btn" aria-expanded="false" aria-controls="chat-guide" aria-label="Button guide" title="Button guide" data-tip-title="Button guide" data-tip="Shows a list of every icon button on this page and what it does. Helpful on phones, where there is no hover."><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5"/><path d="M12 7.6h.01"/></svg><span class="chat-guide-label ctrl-label" aria-hidden="true">Guide</span></button>
         </div>
       </div>
     </div>
 
+    <!-- CHAT-VOICE-CHOICE-1: read-aloud is off by default; the visitor turns it on here and picks the voice. -->
+    <div id="read-aloud-bar" class="read-aloud-bar mb-2.5" role="group" aria-labelledby="read-aloud-label">
+      <div class="read-aloud-row">
+        <span id="read-aloud-label" class="read-aloud-label"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg> Read replies aloud</span>
+        <button type="button" id="read-aloud-toggle" class="read-aloud-toggle" aria-pressed="false" aria-describedby="read-aloud-status" data-tip-title="Read replies aloud" data-tip="Turns spoken replies on or off. It starts off, so RATHOR.AI never speaks unless you turn this on. Your choice stays on this device.">Off</button>
+      </div>
+      <div class="read-aloud-row">
+        <label for="read-aloud-voice" class="read-aloud-label">Voice</label>
+        <select id="read-aloud-voice" class="read-aloud-voice" aria-label="Read-aloud voice" data-tip-title="Read-aloud voice" data-tip="Picks the voice for spoken replies: Auto, British Male (Composed) or British Female (Clear). Picking a voice does not turn read-aloud on.">
+          <option value="auto">Auto</option>
+          <option value="en-gb-male">British Male (Composed)</option>
+          <option value="en-gb-female">British Female (Clear)</option>
+        </select>
+        <button type="button" id="read-aloud-test" class="read-aloud-mini" data-tip-title="Test voice" data-tip="Plays one short sample in the selected voice. This is the only time a voice plays while read-aloud is off.">Test</button>
+        <button type="button" id="read-aloud-more" class="read-aloud-mini" data-tip-title="More voice settings" data-tip="Opens Voice Settings for the device voice list, pitch, rate and volume.">More</button>
+      </div>
+      <p id="read-aloud-status" class="read-aloud-status" aria-live="polite">Read-aloud is off. Turn it on to hear replies.</p>
+    </div>
     <div class="mb-2.5 rounded-2xl border border-amber-400/25 bg-zinc-950/20 px-3 py-2.5">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
         <div class="min-w-0">
@@ -317,7 +358,7 @@
         <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8l-5-5z"/><path d="M14 3v5h5"/><path d="M9 15h6"/><path d="M12.5 12.5L15 15l-2.5 2.5"/></svg></span><span><strong>Export all sessions</strong> — Downloads every saved session as one JSON backup file to this device.</span></li>
         <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V9"/><path d="M7 14l5-5 5 5"/><path d="M5 3h14"/></svg></span><span><strong>Import sessions</strong> — Restores sessions from a JSON backup exported earlier. The file is read on this device only.</span></li>
         <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="3" width="8" height="4" rx="1"/><path d="M16 5h2a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h2"/><path d="M9 12h6M9 16h4"/></svg></span><span><strong>Copy Context</strong> — Copies a system prompt plus this session's history so you can paste it into Grok or any external LLM.</span></li>
-        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></span><span><strong>Voice settings</strong> — Turns read-aloud on or off and adjusts pitch, rate and volume.</span></li>
+        <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></span><span><strong>Voice settings</strong> — Turns read-aloud on or off, picks British Male or British Female, and adjusts pitch, rate and volume. Read-aloud starts off.</span></li>
         <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1.2"/></svg></span><span><strong>Passphrase encryption</strong> — Locks saved sessions on this device with a passphrase. If you forget it, they cannot be recovered.</span></li>
         <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8l-5-5z"/><path d="M14 3v5h5"/><path d="M8 13h8M8 17h6"/></svg></span><span><strong>Attach document</strong> — Adds a text document to this conversation so replies and Copy Context can use it.</span></li>
         <li><span class="chat-guide-ico"><svg class="rt-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v4M8 22h8"/></svg></span><span><strong>Voice input</strong> — Dictates your speech into the message box. Tap again to stop.</span></li>
@@ -356,8 +397,8 @@
       <h2 class="title-font text-xl text-amber-300 mb-2 thunder-glow">Voice Settings ⚡️</h2>
       <p class="text-xs text-white/50 mb-4">Uses your browser's built-in speech service. Some browsers, such as Chrome, send your voice to their own servers to recognize it. Some read-aloud voices are online too, and receive the text they read.</p>
       <div class="flex items-center gap-2 mb-4">
-        <input type="checkbox" id="tts-enabled" checked class="accent-amber-400 w-4 h-4">
-        <label for="tts-enabled" class="text-sm">Enable read-aloud (TTS)</label>
+        <input type="checkbox" id="tts-enabled" class="accent-amber-400 w-4 h-4">
+        <label for="tts-enabled" class="text-sm">Enable read-aloud (TTS), off unless you turn it on</label>
       </div>
       <label for="voice-preset" class="block text-sm text-amber-200/80 mb-1">Voice</label>
       <select id="voice-preset" class="mb-3">

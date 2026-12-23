@@ -78,7 +78,11 @@
   const ENCRYPT_FLAG = 'rathor-lattice-encrypted-v1';
 
   let store = { activeId: null, sessions: {} };
-  let voiceSettings = { enabled: true, pitch: 1.0, rate: 1.0, volume: 1.0, voicePreset: 'auto', voiceName: '' };
+  // CHAT-VOICE-CHOICE-1: read-aloud is off until the visitor turns it on.
+  // readAloudChoice is 'on' or 'off' only after an explicit choice on this version; older saved
+  // settings (where read-aloud defaulted to on) therefore load as off.
+  const VOICE_DEFAULTS = { enabled: false, pitch: 1.0, rate: 1.0, volume: 1.0, voicePreset: 'auto', voiceName: '', readAloudChoice: '' };
+  let voiceSettings = { ...VOICE_DEFAULTS };
   let cryptoKey = null;          // AES-GCM key, memory only, while this page is open
   let cryptoSalt = null;         // same PBKDF2 salt, same lifetime as cryptoKey
   let isEncrypted = false;
@@ -591,7 +595,24 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
   // lock is on writes a new version:1 envelope (same salt, fresh IV).
   // Plaintext is written only when the lock is off. This card has no turn-off control.
 
+  function updateEncryptIndicator() {
+    const on = isEncrypted === true;
+    const badge = document.getElementById('encrypt-status');
+    if (badge) badge.classList.toggle('hidden', !on);
+    if (encryptBtn) {
+      encryptBtn.classList.toggle('encrypted', on);
+      const label = encryptBtn.querySelector('.ctrl-label');
+      if (label) label.textContent = on ? 'Locked' : 'Lock';
+      encryptBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+  }
+
   async function enableEncryption() {
+    if (isEncrypted && cryptoKey) {
+      addNotice('Your sessions are already locked with your passphrase. ⚡️');
+      updateEncryptIndicator();
+      return;
+    }
     if (isEncrypted && !cryptoKey) return;
     const pass = prompt('Choose a strong passphrase to encrypt all sessions.\n\nWARNING: If you forget this passphrase the data cannot be recovered.');
     if (!pass || pass.length < 6) {
@@ -617,6 +638,7 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
       isEncrypted = begun.isEncrypted === true;
       localStorage.setItem(STORE_KEY, begun.body);
       localStorage.setItem(ENCRYPT_FLAG, begun.flag);
+      updateEncryptIndicator();
       addMessage('Session store is now encrypted with your passphrase. ⚡️ On the next page load you will be asked to unlock it.\n\nRemember: forgetting the passphrase makes the data unrecoverable.', 'rathor');
     } catch (err) {
       console.error('[Ra-Thor encrypt]', err);
@@ -643,6 +665,7 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
       refreshSessionSelect();
       renderHistory();
       postLoadInit();
+      updateEncryptIndicator();
       addNotice('Lattice unlocked. ⚡️ Sessions are available for this browser session.');
     } else {
       if (unlockError) unlockError.classList.remove('hidden');
@@ -676,9 +699,15 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
   function loadSettings() {
     try {
       const raw = localStorage.getItem(SETTINGS_KEY);
-      if (raw) voiceSettings = { ...voiceSettings, ...JSON.parse(raw) };
+      if (raw) {
+        const saved = JSON.parse(raw);
+        if (saved && typeof saved === 'object') voiceSettings = { ...VOICE_DEFAULTS, ...saved };
+      }
     } catch (e) {}
     normalizeVoiceSettings();
+    if (voiceSettings.readAloudChoice === 'on') voiceSettings.enabled = true;
+    else if (voiceSettings.readAloudChoice === 'off') voiceSettings.enabled = false;
+    else { voiceSettings.enabled = false; voiceSettings.readAloudChoice = ''; }
     try {
       const raw = localStorage.getItem(BACKEND_KEY);
       if (raw) backendConfig = { ...backendConfig, ...JSON.parse(raw) };
@@ -1041,7 +1070,7 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
 
     if (msgDiv && extra && (extra.cutOff || extra.finishReason === 'length')) appendCutOffLine(msgDiv);
 
-    if (sender === 'rathor' && voiceSettings.enabled && !isStreaming) {
+    if (sender === 'rathor' && persist && voiceSettings.enabled && !isStreaming) {
       setTimeout(() => speak(text.replace(/\n/g, ' ')), 180);
     }
 
@@ -3120,7 +3149,7 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
     recognition.onend = () => {
       isListening = false;
       if (micBtn) micBtn.classList.remove('listening');
-      if (chatInput && chatInput.value.trim()) setTimeout(() => sendMessage(), 300);
+      // Voice input only types into the message box; the visitor presses Send (matches the button tip).
     };
     recognition.onerror = () => { isListening = false; if (micBtn) micBtn.classList.remove('listening'); };
   }
@@ -3285,10 +3314,17 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
     if (pitchEl) voiceSettings.pitch = parseFloat(pitchEl.value);
     if (rateEl) voiceSettings.rate = parseFloat(rateEl.value);
     if (volumeEl) voiceSettings.volume = parseFloat(volumeEl.value);
-    if (enabledEl) voiceSettings.enabled = enabledEl.checked;
+    if (enabledEl) {
+      voiceSettings.enabled = enabledEl.checked;
+      voiceSettings.readAloudChoice = enabledEl.checked ? 'on' : 'off';
+    }
     const presetEl = document.getElementById('voice-preset');
     const nameEl = document.getElementById('voice-name');
-    if (presetEl) voiceSettings.voicePreset = presetEl.value;
+    if (presetEl) {
+      const previous = voiceSettings.voicePreset;
+      voiceSettings.voicePreset = presetEl.value;
+      if (VOICE_PRESETS.indexOf(voiceSettings.voicePreset) !== -1 && voiceSettings.voicePreset !== previous) retuneForPreset(previous, voiceSettings.voicePreset);
+    }
     if (nameEl) voiceSettings.voiceName = nameEl.value;
     normalizeVoiceSettings();
     saveSettings();
@@ -3305,7 +3341,7 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
     if (enabledEl) enabledEl.checked = voiceSettings.enabled;
     const presetEl = document.getElementById('voice-preset');
     const nameEl = document.getElementById('voice-name');
-    if (presetEl) presetEl.value = voiceSettings.voicePreset || 'auto';
+    if (presetEl) { presetEl.value = voiceSettings.voicePreset || 'auto'; panelPreset = presetEl.value; }
     populateVoiceList();
     if (nameEl) nameEl.value = voiceSettings.voiceName || '';
   }
@@ -3454,6 +3490,93 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
     });
   }
 
+  // CHAT-VOICE-CHOICE-1: visible read-aloud control on the chat page.
+  const readAloudToggle = document.getElementById('read-aloud-toggle');
+  const readAloudVoice = document.getElementById('read-aloud-voice');
+  const readAloudStatus = document.getElementById('read-aloud-status');
+  const VOICE_LABELS = { 'auto': 'Auto', 'en-gb-male': 'British Male (Composed)', 'en-gb-female': 'British Female (Clear)' };
+
+  function currentVoiceLabel() {
+    if (voiceSettings.voiceName) return voiceSettings.voiceName;
+    return VOICE_LABELS[voiceSettings.voicePreset] || 'Auto';
+  }
+
+  // Leaving British Male (Composed) restores default pitch/rate when they are still the male tuning.
+  function retuneForPreset(previousPreset, nextPreset) {
+    if (nextPreset === 'en-gb-male') {
+      voiceSettings.pitch = BRITISH_MALE_TUNING.pitch;
+      voiceSettings.rate = BRITISH_MALE_TUNING.rate;
+      return;
+    }
+    if (previousPreset === 'en-gb-male'
+        && Math.abs(voiceSettings.pitch - BRITISH_MALE_TUNING.pitch) < 0.001
+        && Math.abs(voiceSettings.rate - BRITISH_MALE_TUNING.rate) < 0.001) {
+      voiceSettings.pitch = 1.0;
+      voiceSettings.rate = 1.0;
+    }
+  }
+
+  function renderReadAloudBar() {
+    const on = voiceSettings.enabled === true;
+    if (readAloudToggle) {
+      readAloudToggle.setAttribute('aria-pressed', on ? 'true' : 'false');
+      readAloudToggle.textContent = on ? 'On' : 'Off';
+    }
+    if (readAloudVoice) readAloudVoice.value = voiceSettings.voicePreset || 'auto';
+    if (readAloudStatus) {
+      let line = on
+        ? 'Read-aloud is on. New replies are spoken in the ' + currentVoiceLabel() + ' voice.'
+        : 'Read-aloud is off. Turn it on to hear replies.';
+      if (!on && voiceSettings.voicePreset && voiceSettings.voicePreset !== 'auto') {
+        line = 'Read-aloud is off. ' + currentVoiceLabel() + ' is selected; turn read-aloud on to hear it.';
+      }
+      if (!window.speechSynthesis) line = 'Read-aloud is not available in this browser.';
+      readAloudStatus.textContent = line;
+    }
+    const enabledEl = document.getElementById('tts-enabled');
+    if (enabledEl && !document.getElementById('voice-settings-overlay')?.classList.contains('active')) enabledEl.checked = on;
+  }
+
+  function stopSpeaking() {
+    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
+  }
+
+  if (readAloudToggle) {
+    readAloudToggle.addEventListener('click', () => {
+      const turnOn = !(voiceSettings.enabled === true);
+      voiceSettings.enabled = turnOn;
+      voiceSettings.readAloudChoice = turnOn ? 'on' : 'off';
+      saveSettings();
+      if (!turnOn) stopSpeaking();
+      renderReadAloudBar();
+      if (turnOn && window.speechSynthesis) speak('Read-aloud is on. Voice: ' + currentVoiceLabel() + '.');
+    });
+  }
+  if (readAloudVoice) {
+    readAloudVoice.addEventListener('change', () => {
+      const preset = readAloudVoice.value;
+      const previous = voiceSettings.voicePreset;
+      voiceSettings.voicePreset = VOICE_PRESETS.indexOf(preset) === -1 ? 'auto' : preset;
+      voiceSettings.voiceName = '';
+      retuneForPreset(previous, voiceSettings.voicePreset);
+      normalizeVoiceSettings();
+      saveSettings();
+      renderReadAloudBar();
+    });
+  }
+  document.getElementById('read-aloud-more')?.addEventListener('click', () => {
+    syncUIFromSettings();
+    voiceOverlay?.classList.add('active');
+  });
+  document.getElementById('read-aloud-test')?.addEventListener('click', () => {
+    if (!window.speechSynthesis) return;
+    speakWithSettings(VOICE_TEST_LINE, {
+      pitch: voiceSettings.pitch, rate: voiceSettings.rate, volume: voiceSettings.volume,
+      voicePreset: readAloudVoice ? readAloudVoice.value : voiceSettings.voicePreset,
+      voiceName: voiceSettings.voiceName || ''
+    });
+  });
+
   const voiceOverlay = document.getElementById('voice-settings-overlay');
   if (voiceSettingsBtn) {
     voiceSettingsBtn.addEventListener('click', () => {
@@ -3464,16 +3587,32 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
   document.getElementById('voice-save')?.addEventListener('click', () => {
     applyVoiceSettingsFromUI();
     voiceOverlay?.classList.remove('active');
+    if (!voiceSettings.enabled) stopSpeaking();
+    renderReadAloudBar();
     if (voiceSettings.enabled) speak('Voice settings saved. Thunder ready.');
   });
   document.getElementById('voice-cancel')?.addEventListener('click', () => {
     voiceOverlay?.classList.remove('active');
+    syncUIFromSettings();
   });
 
+  let panelPreset = 'auto';
   document.getElementById('voice-preset')?.addEventListener('change', (e) => {
     const nameEl = document.getElementById('voice-name');
     if (nameEl) nameEl.value = '';
-    if (e.target.value !== 'en-gb-male') return;
+    const previousPanelPreset = panelPreset;
+    panelPreset = e.target.value;
+    if (e.target.value !== 'en-gb-male') {
+      const pitchEl = document.getElementById('voice-pitch');
+      const rateEl = document.getElementById('voice-rate');
+      if (previousPanelPreset === 'en-gb-male' && pitchEl && rateEl
+          && Math.abs(parseFloat(pitchEl.value) - BRITISH_MALE_TUNING.pitch) < 0.001
+          && Math.abs(parseFloat(rateEl.value) - BRITISH_MALE_TUNING.rate) < 0.001) {
+        pitchEl.value = 1.0; document.getElementById('pitch-value').textContent = pitchEl.value;
+        rateEl.value = 1.0; document.getElementById('rate-value').textContent = rateEl.value;
+      }
+      return;
+    }
     const pitchEl = document.getElementById('voice-pitch');
     const rateEl = document.getElementById('voice-rate');
     if (pitchEl) { pitchEl.value = BRITISH_MALE_TUNING.pitch; document.getElementById('pitch-value').textContent = pitchEl.value; }
@@ -3528,12 +3667,14 @@ License: AG-SML v1.2 (non-revenue personal / research). Organizations license.`;
   // ─── Init ─────────────────────────────────────────────────────────────────
   window.addEventListener('DOMContentLoaded', async () => {
     loadSettings();
+    renderReadAloudBar();
     renderLocalServerPresets();
     renderNetMode();
 
     // Check if store is encrypted
     if (isStoreEncrypted()) {
       isEncrypted = true;
+      updateEncryptIndicator();
       cryptoKey = null;
       cryptoSalt = null;
       if (unlockOverlay) unlockOverlay.classList.add('active');
