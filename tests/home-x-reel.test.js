@@ -118,7 +118,7 @@ var js = read('js/home-x-reel.js');
 assert(js.indexOf('reel-sentinel-architecture.mp4') !== -1, 'script must name the sentinel mp4');
 assert(js.indexOf('reel-tolc-heart.mp4') !== -1, 'script must name the tolc mp4');
 assert(js.indexOf('reel-rathor-winged-hammer.mp4') === -1, 'script must not name the retired hammer mp4');
-// LM-275 (PATSAGi Councils 9-0, Dec 23 2026): the four session-card reel-grok-* loops and posters are unlinked; the files stay on disk (pinned above), unreferenced.
+// PATSAGi Councils 9-0, Dec 23 2026): the four session-card reel-grok-* loops and posters are unlinked; the files stay on disk (pinned above), unreferenced.
 assert(js.indexOf('reel-grok-') === -1, 'script must not name any unlinked reel-grok-* mp4');
 assert(js.indexOf('reel-grok-handshake-v34.mp4') === -1, 'script no longer names the handshake v3.4 mp4');
 assert(js.indexOf('reel-grok-x-v35.mp4') === -1, 'script no longer names the x v3.5 mp4');
@@ -182,7 +182,7 @@ function cardSlice(startId, endId) {
   return html.slice(open, end);
 }
 
-// LM-275 (PATSAGi Councils 9-0, Dec 23 2026): each session card keeps its text and link but carries no reel figure, poster or video.
+// PATSAGi Councils 9-0, Dec 23 2026): each session card keeps its text and link but carries no reel figure, poster or video.
 function assertCardUnlinked(slice, key, titleId, ctaId, sessionHref, newTab) {
   assert(slice.indexOf('rt-home-clip-card') !== -1, key + ' card keeps the card shell');
   assert(slice.indexOf('id="' + titleId + '"') !== -1 && slice.indexOf('data-i18n="') !== -1, key + ' card copy keys stay');

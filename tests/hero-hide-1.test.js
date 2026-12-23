@@ -27,7 +27,7 @@ assert(html.indexOf('rt-x-reel-parked-hammer') === -1 && html.indexOf('data-rt-r
 assert(live.indexOf('data-rt-reel="hammer"') === -1 && live.indexOf('reel-rathor-winged-hammer') === -1, 'no live hammer reel');
 assert(live.indexOf('class="rt-x-reel-grid rt-reel-two"') !== -1, 'reel grid is the two-reel grid');
 ['sentinel', 'tolc'].forEach(function (k) { assert(live.indexOf('data-rt-reel="' + k + '"') !== -1, 'lattice reel stays: ' + k); });
-// LM-275 (PATSAGi Councils 9-0, Dec 23 2026): the four session-card reel-grok-* figures (videos and posters) are unlinked; the files stay on disk, unreferenced.
+// PATSAGi Councils 9-0, Dec 23 2026): the four session-card reel-grok-* figures (videos and posters) are unlinked; the files stay on disk, unreferenced.
 ['handshake', 'xsession', 'build', 'employ'].forEach(function (k) { assert(live.indexOf('data-rt-reel="' + k + '"') === -1, 'session-card reel is unlinked: ' + k); });
 assert(live.indexOf('reel-grok-') === -1, 'no live reel-grok-* media on the home page');
 

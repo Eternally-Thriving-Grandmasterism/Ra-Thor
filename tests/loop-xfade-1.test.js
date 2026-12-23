@@ -30,7 +30,7 @@ assert((js.match(/createElement\('video'\)/g) || []).length === 1, 'one clone fa
 var html = read('index.html').toString('utf8');
 var tags = html.match(/<video\b[^>]*>/g) || [];
 var opted = tags.filter(function (t) { return t.indexOf('data-loop-xfade') !== -1; });
-assert(opted.length === 2, 'exactly two opted-in videos (TOLC and sentinel; four session-card reels unlinked, LM-275), got ' + opted.length);
+assert(opted.length === 2, 'exactly two opted-in videos (TOLC and sentinel; four session-card reels were unlinked), got ' + opted.length);
 opted.forEach(function (t) { assert(/\bloop\b/.test(t), 'opted-in video must loop'); });
 var reelAt = html.indexOf('<section id="rt-x-reel"');
 var reel = html.slice(reelAt, html.indexOf('</section>', reelAt));
@@ -60,7 +60,7 @@ var CARDS = {
   build: ['8a2ea4bf8d78440cad7aa282f5e22a1ff0026718bfac34e30e222874e61bc7c7', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
   employ: ['876b07175dcf9b14bc544308339ef1d699b4e166a4b36882c9218746215b804d', 'employ-cta', '/employ.html']
 };
-// LM-275 (PATSAGi Councils 9-0, Dec 23 2026): the four session-card reel figures are unlinked; each card keeps its button href.
+// PATSAGi Councils 9-0, Dec 23 2026): the four session-card reel figures are unlinked; each card keeps its button href.
 var CARD_TITLES = { handshake: 'grok-title', xsession: 'x-title', build: 'vibe-title', employ: 'employ-title' };
 Object.keys(CARDS).forEach(function (k) {
   var start = html.indexOf('id="' + CARD_TITLES[k] + '"');
@@ -76,7 +76,7 @@ Object.keys(CARDS).forEach(function (k) {
 });
 
 var FILES = {
-  'js/home-x-reel.js': '7a5681b88a1e6a22922e5eeb2e00699767d6aa1e73414e276e85bf39532aa3ea',
+  'js/home-x-reel.js': '9c8b7be1f028c143d6139f0e9de85b8272634e92bfd1953f0b055bef15460241',
   'js/home-hero.js': '80684a540224853b52707caba01a66ea01afdd1ee7888dfbdc3e93c6fb9acdf9',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
