@@ -5,6 +5,12 @@
 //! `emit_policy_hints` writes the envelope by rename so a reader does not see
 //! a partial file. Powrush-MMO is a separate repository. This module does not
 //! apply the hint there.
+//!
+//! Contract docs in Powrush-MMO, pinned to commit 7ff0bfa (links only; not copied here):
+//! - Emission: https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/blob/7ff0bfaa59a353db0cf615ff0801bef3aeade904/docs/RA_THOR_POLICY_HINT_EMISSION.md
+//! - Feedback loop: https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/blob/7ff0bfaa59a353db0cf615ff0801bef3aeade904/docs/RA_THOR_FEEDBACK_LOOP.md
+//! - Soft policy SNR: https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/blob/7ff0bfaa59a353db0cf615ff0801bef3aeade904/docs/RA_THOR_SOFT_POLICY_SNR.md
+//! - Telemetry export: https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/blob/7ff0bfaa59a353db0cf615ff0801bef3aeade904/docs/RA_THOR_TELEMETRY_EXPORT.md
 //! Contact: info@Rathor.ai
 
 use serde::{Deserialize, Serialize};
