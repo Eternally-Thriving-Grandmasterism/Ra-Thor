@@ -184,7 +184,7 @@ fs.readdirSync(path.join(root, 'assets/art')).filter(function (n) { return n.ind
 
 /* 4. Locked files: landing hero, reels, crossfade helper, service worker, claim lock, chat prompt. */
 var LOCKED = {
-  'js/home-x-reel.js': '9c8b7be1f028c143d6139f0e9de85b8272634e92bfd1953f0b055bef15460241',
+  'js/home-x-reel.js': '1425c2bf5ee3c1d72b06ce82c76a1df53fcb650f968c0b90fd44934f4c63cbc1',
   'js/home-hero.js': '80684a540224853b52707caba01a66ea01afdd1ee7888dfbdc3e93c6fb9acdf9',
   'js/loop-xfade.js': '751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757',
   'sw.js': '774efa43031b801c1274e2d29a6216d08749a2eb3f3ed17922864bd25ab905b9',

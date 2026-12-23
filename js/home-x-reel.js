@@ -3,7 +3,7 @@
  * approved posters; the older card mp4s stay on disk, unreferenced. Each muted mp4 is attached only when the
  * shared hero gate allows it and the frame is near the viewport.
  * The same gate covers the home-card clips.
- * PATSAGi Councils 9-0, Dec 23 2026): the four session-card loops (reel names carry a legacy product token) are unlinked because their pommels are
+ * PATSAGi Councils 9-0, Dec 23 2026: the four session-card loops (reel names carry a legacy product token) are unlinked because their pommels are
  * off canon. The card videos and posters stay on disk, unreferenced, until new canon reels pass QC. The TOLC and sentinel reels are unchanged.
  * Without this script the pictures remain.
  * Contact: info@Rathor.ai
