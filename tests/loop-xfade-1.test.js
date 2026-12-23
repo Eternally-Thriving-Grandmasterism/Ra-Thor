@@ -30,7 +30,7 @@ assert((js.match(/createElement\('video'\)/g) || []).length === 1, 'one clone fa
 var html = read('index.html').toString('utf8');
 var tags = html.match(/<video\b[^>]*>/g) || [];
 var opted = tags.filter(function (t) { return t.indexOf('data-loop-xfade') !== -1; });
-assert(opted.length === 6, 'exactly six opted-in videos, got ' + opted.length);
+assert(opted.length === 2, 'exactly two opted-in videos (TOLC and sentinel; four session-card reels unlinked, LM-275), got ' + opted.length);
 opted.forEach(function (t) { assert(/\bloop\b/.test(t), 'opted-in video must loop'); });
 var reelAt = html.indexOf('<section id="rt-x-reel"');
 var reel = html.slice(reelAt, html.indexOf('</section>', reelAt));
@@ -60,22 +60,24 @@ var CARDS = {
   build: ['8a2ea4bf8d78440cad7aa282f5e22a1ff0026718bfac34e30e222874e61bc7c7', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
   employ: ['876b07175dcf9b14bc544308339ef1d699b4e166a4b36882c9218746215b804d', 'employ-cta', '/employ.html']
 };
+// LM-275 (PATSAGi Councils 9-0, Dec 23 2026): the four session-card reel figures are unlinked; each card keeps its button href.
+var CARD_TITLES = { handshake: 'grok-title', xsession: 'x-title', build: 'vibe-title', employ: 'employ-title' };
 Object.keys(CARDS).forEach(function (k) {
-  var a = html.lastIndexOf('<div class="card-hover', html.indexOf('data-rt-reel="' + k + '"'));
+  var start = html.indexOf('id="' + CARD_TITLES[k] + '"');
+  assert(start !== -1, k + ' card title stays');
+  var a = html.lastIndexOf('<div class="card-hover', start);
   var b = html.indexOf('</div>\n        <div class="card-hover', a);
   var e = b === -1 ? html.indexOf('See how to employ →</a>', a) + 29 : b;
   var card = html.slice(a, e);
-  var vids = card.match(/<video\b[^>]*>/g) || [];
-  assert(vids.length === 1 && vids[0].indexOf(' data-loop-xfade') !== -1, k + ' session reel is opted in');
-  assert(sha(card.split(' data-loop-xfade').join('')) === CARDS[k][0], k + ' session card differs from main only by data-loop-xfade');
+  assert(card.indexOf('data-rt-reel=') === -1 && (card.match(/<video\b/g) || []).length === 0, k + ' session reel is unlinked');
   var ctaAt = card.indexOf('id="' + CARDS[k][1] + '"');
   var ctaTag = card.slice(card.lastIndexOf('<', ctaAt), card.indexOf('>', ctaAt) + 1);
   assert(ctaTag.indexOf('href="' + CARDS[k][2] + '"') !== -1, k + ' href unchanged');
 });
 
 var FILES = {
-  'js/home-x-reel.js': 'f64b95ea2c32943f4754b703cac120121a31cdbed191b8b00c8e9c66c8a3f706',
-  'js/home-hero.js': 'c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22',
+  'js/home-x-reel.js': '7a5681b88a1e6a22922e5eeb2e00699767d6aa1e73414e276e85bf39532aa3ea',
+  'js/home-hero.js': '80684a540224853b52707caba01a66ea01afdd1ee7888dfbdc3e93c6fb9acdf9',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
   'assets/art/reel-grok-x.mp4': '893e9f8ec3cf932d10b9bd2957654395cf1e4e268aef9897de8bcd8ace42549d',
@@ -105,4 +107,4 @@ Object.keys(FILES).forEach(function (f) {
   assert(sha(read(f)) === FILES[f], f + ' must stay byte-identical');
 });
 
-console.log('loop-xfade-1: ok (6 opted in, hero untouched, session reels attribute-only)');
+console.log('loop-xfade-1: ok (2 opted in, hero untouched, session-card reels unlinked)');

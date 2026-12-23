@@ -184,8 +184,8 @@ fs.readdirSync(path.join(root, 'assets/art')).filter(function (n) { return n.ind
 
 /* 4. Locked files: landing hero, reels, crossfade helper, service worker, claim lock, chat prompt. */
 var LOCKED = {
-  'js/home-x-reel.js': 'f64b95ea2c32943f4754b703cac120121a31cdbed191b8b00c8e9c66c8a3f706',
-  'js/home-hero.js': 'c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22',
+  'js/home-x-reel.js': '7a5681b88a1e6a22922e5eeb2e00699767d6aa1e73414e276e85bf39532aa3ea',
+  'js/home-hero.js': '80684a540224853b52707caba01a66ea01afdd1ee7888dfbdc3e93c6fb9acdf9',
   'js/loop-xfade.js': '751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757',
   'sw.js': '774efa43031b801c1274e2d29a6216d08749a2eb3f3ed17922864bd25ab905b9',
   'PUBLIC_CLAIM.lock.md': '4fabc4cda98d36d14430e34cf87ccdd5c1fc6606ecb4075249e0d7a6daa1b075',
@@ -221,7 +221,7 @@ var home = read('index.html');
 // RATHORAI-HERO-V3-1: video tags re-pinned; only the hero video's poster changed (the v3 poster).
 // HERO-V3-CAPE-1: re-pinned; only the hero video's poster changed (the cape poster).
 var vids = home.match(/<video\b[^>]*>/g) || [];
-assert(vids.length === 7 && sha(vids.join('\n')) === '895ff7522c1263e84702d398341ef99c3dfa973480931fdc4f7229051b0983ec',
-  'home video tags (hero Boss Mode loop, 4 session reels, 2 X reels (parked winged-hammer reel retired legacy winged-hammer reel (Dec 22 2026) removed); HERO-BOSS-MODE-LOOP-1 restored the hero loop) incl. data-loop-xfade stay byte-identical');
+assert(vids.length === 3 && sha(vids.join('\n')) === '7c617872cb8556810a08d1fa3fa0a2fa5df1ecf6fffb0b360448d6a1f5f13969',
+  'home video tags (hero video shell, 2 X reels; LM-275 unlinked the 4 session reels (parked winged-hammer reel retired legacy winged-hammer reel (Dec 22 2026) removed); HERO-BOSS-MODE-LOOP-1 restored the hero loop) incl. data-loop-xfade stay byte-identical');
 
 console.log('art-uplift-2.test.js ok (' + HERO_PAGES.length + ' heroes, ' + Object.keys(usedThumbs).length + ' thumbnail files)');

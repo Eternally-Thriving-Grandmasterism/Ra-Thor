@@ -91,12 +91,12 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "c118d541be31f74421dc4754b98afc415fd909512637b088ec3c4a40d19035d1",
+  "index.html": "b4a13ee6a4c4a1ee0110eea97874c6930284cf4c95b764b2e5bc2364e4c2151c",
   "licence.html": "dda0a5732ff161c3c3046fe5e36aaa1ef2b343833f48ea0bde24f1ec4f6fb8ef",
   "third-party-models.html": "5ac9c8fd6a6af1beca99049fa9fe50ae53a6a3ce311635f4c0daf5aaac0855b1",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
-  "js/home-x-reel.js": "f64b95ea2c32943f4754b703cac120121a31cdbed191b8b00c8e9c66c8a3f706",
-  "js/home-hero.js": "c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22",
+  "js/home-x-reel.js": "7a5681b88a1e6a22922e5eeb2e00699767d6aa1e73414e276e85bf39532aa3ea",
+  "js/home-hero.js": "80684a540224853b52707caba01a66ea01afdd1ee7888dfbdc3e93c6fb9acdf9",
   "sw.js": "774efa43031b801c1274e2d29a6216d08749a2eb3f3ed17922864bd25ab905b9",
   "PUBLIC_CLAIM.lock.md": "4fabc4cda98d36d14430e34cf87ccdd5c1fc6606ecb4075249e0d7a6daa1b075",
   "js/chat.js": "b5e7261049e866a48c2f314f17aa7886630ac52f4b1d7e40b22c3ed44d4272b9",

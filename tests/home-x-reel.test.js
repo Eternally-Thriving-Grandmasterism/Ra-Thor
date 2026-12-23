@@ -118,13 +118,11 @@ var js = read('js/home-x-reel.js');
 assert(js.indexOf('reel-sentinel-architecture.mp4') !== -1, 'script must name the sentinel mp4');
 assert(js.indexOf('reel-tolc-heart.mp4') !== -1, 'script must name the tolc mp4');
 assert(js.indexOf('reel-rathor-winged-hammer.mp4') === -1, 'script must not name the retired hammer mp4');
-assert(js.indexOf('reel-grok-handshake-v40.mp4') !== -1, 'script must name the handshake v40 mp4');
+// LM-275 (PATSAGi Councils 9-0, Dec 23 2026): the four session-card reel-grok-* loops and posters are unlinked; the files stay on disk (pinned above), unreferenced.
+assert(js.indexOf('reel-grok-') === -1, 'script must not name any unlinked reel-grok-* mp4');
 assert(js.indexOf('reel-grok-handshake-v34.mp4') === -1, 'script no longer names the handshake v3.4 mp4');
-assert(js.indexOf('reel-grok-build-v34.mp4') !== -1, 'script must name the build v3.4 mp4');
-assert(js.indexOf('reel-grok-x-v40.mp4') !== -1, 'script must name the x v40 mp4');
 assert(js.indexOf('reel-grok-x-v35.mp4') === -1, 'script no longer names the x v3.5 mp4');
 assert(js.indexOf('reel-grok-x-v34.mp4') === -1, 'script no longer names the x v3.4 mp4');
-assert(js.indexOf('reel-grok-employ-v35.mp4') !== -1, 'script must name the employ v3.5 mp4');
 assert(js.indexOf('reel-grok-employ-v34.mp4') === -1, 'script no longer names the employ v3.4 mp4');
 assert(js.indexOf('video.twimg.com') === -1, 'script must not leave a video.twimg.com src');
 assert(js.indexOf("document.querySelectorAll('[data-rt-reel]')") !== -1, 'card clips use the same reel wiring');
@@ -184,30 +182,17 @@ function cardSlice(startId, endId) {
   return html.slice(open, end);
 }
 
-function assertClip(slice, key, poster, alt, ctaId, sessionHref, postUrl, newTab) {
-  assert(slice.indexOf('rt-home-clip-card') !== -1, key + ' card keeps the clip shell');
-  assert(slice.indexOf('data-rt-reel="' + key + '"') !== -1, key + ' frame must be present');
-  assert(slice.indexOf('data-rt-reel="' + key + '"') < slice.indexOf('id="' + ctaId + '"'), key + ' clip sits above the button');
-  assert(slice.indexOf(poster) !== -1, key + ' poster must be on the card');
-  assert(slice.indexOf('width="960"') !== -1 && slice.indexOf('height="644"') !== -1, key + ' poster must set width and height');
-  assert(slice.indexOf('alt="' + alt + '"') !== -1, key + ' alt must describe the picture');
-  assert(slice.indexOf('loading="lazy"') !== -1, key + ' poster img is lazy');
-  assert(slice.indexOf('Draft visual. Not a product.') === -1, key + ' has no disclaimer caption');
-  assert(slice.indexOf('<figcaption') === -1, key + ' has no caption');
+// LM-275 (PATSAGi Councils 9-0, Dec 23 2026): each session card keeps its text and link but carries no reel figure, poster or video.
+function assertCardUnlinked(slice, key, titleId, ctaId, sessionHref, newTab) {
+  assert(slice.indexOf('rt-home-clip-card') !== -1, key + ' card keeps the card shell');
+  assert(slice.indexOf('id="' + titleId + '"') !== -1 && slice.indexOf('data-i18n="') !== -1, key + ' card copy keys stay');
+  assert(slice.indexOf('data-rt-reel=') === -1, key + ' card carries no reel frame');
+  assert(slice.indexOf('<figure') === -1 && slice.indexOf('<video') === -1 && slice.indexOf('<img') === -1, key + ' card carries no figure, poster or video');
+  assert(slice.indexOf('reel-grok-') === -1, key + ' card references no reel-grok-* media');
   assert(slice.indexOf('Infinitely Winning') === -1, key + ' must not say Infinitely Winning');
   assert(slice.indexOf('AGSi') === -1, key + ' must not state AGSi');
-  assert(slice.indexOf('data-i18n="') !== -1, key + ' card copy keys stay');
-  var videos = slice.match(/<video\b[^>]*>/g);
-  assert(videos && videos.length === 1, key + ' has one video shell');
-  assert(videos[0].indexOf('muted') !== -1, key + ' video must be muted');
-  assert(videos[0].indexOf('autoplay') !== -1, key + ' video must autoplay');
-  assert(videos[0].indexOf('loop') !== -1, key + ' video must loop');
-  assert(videos[0].indexOf('playsinline') !== -1, key + ' video must be playsinline');
-  assert(videos[0].indexOf('preload="none"') !== -1, key + ' video preload must be none');
-  assert(videos[0].indexOf('aria-hidden="true"') !== -1, key + ' video duplicates the alt and must be aria-hidden');
-  assert(videos[0].indexOf('controls') === -1, key + ' video must not show controls');
-  assert(videos[0].indexOf('src=') === -1, key + ' video shell must not embed a src');
   var ctaAt = slice.indexOf('id="' + ctaId + '"');
+  assert(ctaAt !== -1, key + ' button stays');
   var ctaTag = slice.slice(slice.lastIndexOf('<', ctaAt), slice.indexOf('>', ctaAt) + 1);
   assert(ctaTag.indexOf('<a ') === 0, key + ' session control stays a link');
   assert(ctaTag.indexOf('href="' + sessionHref + '"') !== -1, key + ' session href stays on the button');
@@ -219,51 +204,31 @@ function assertClip(slice, key, poster, alt, ctaId, sessionHref, postUrl, newTab
 }
 
 var grokCard = cardSlice('grok-title', 'x-title');
-assertClip(
-  grokCard,
-  'handshake',
-  'reel-grok-handshake-v40-poster.webp',
-  'RATHOR.AI, a black-and-gold armored guardian, shakes hands with a crystal figure traced in gold in a dark marble hall.',
-  'grok-cta',
+assertCardUnlinked(grokCard, 'handshake', 'grok-title', 'grok-cta',
   'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'
 );
 var buildCard = cardSlice('vibe-title', 'employ-title');
-assertClip(
-  buildCard,
-  'build',
-  'reel-grok-build-poster.webp',
-  'RATHOR.AI, a black-and-gold armored guardian with an Eye-of-Horus halo, pours golden light from his winged hammer onto an anvil where a crystal figure traced in gold builds a glowing wireframe, in a dark marble hall.',
-  'vibe-cta',
+assertCardUnlinked(buildCard, 'build', 'vibe-title', 'vibe-cta',
   'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'
 );
 var xCard = cardSlice('x-title', 'vibe-title');
-assertClip(
-  xCard,
-  'xsession',
-  'reel-grok-x-v40-poster.webp',
-  'RATHOR.AI, a black-and-gold armored guardian, stands beside a crystal figure traced in gold under beams of golden light.',
-  'x-cta',
+assertCardUnlinked(xCard, 'xsession', 'x-title', 'x-cta',
   '/go-x.html',
-  'https://x.com/AlphaProMega/status/2107689413517979810',
   true
 );
 var employCard = cardSlice('employ-title', 'rathor-v14-cta');
-assertClip(
-  employCard,
-  'employ',
-  'reel-grok-employ-v35-poster.webp',
-  'RATHOR.AI, a black-and-gold armored guardian with an Eye-of-Horus halo, holds his winged hammer and shield beside a crystal figure traced in light, in front of three ankh-topped doorways joined by a glowing gold path.',
-  'employ-cta',
+assertCardUnlinked(employCard, 'employ', 'employ-title', 'employ-cta',
   '/employ.html',
-  'https://x.com/AlphaProMega/status/2107689413517979810',
   false
 );
 assert(html.indexOf('<a href="/go-x.html" target="_blank" rel="noopener" class="card-hover') === -1, 'X card is not one link');
 assert(html.indexOf('<a href="/employ.html" class="card-hover') === -1, 'employ card is not one link');
 assert(grokCard.indexOf('2107689413517979810') === -1 && grokCard.indexOf('data-rt-reel="xsession"') === -1, 'grok card stays the handshake clip');
 assert(buildCard.indexOf('2107689413517979810') === -1 && buildCard.indexOf('data-rt-reel="employ"') === -1, 'build card stays the hammer clip');
-assert(reelApi.CLIPS.xsession === '/assets/art/reel-grok-x-v40.mp4', 'xsession key points at the local mp4');
-assert(reelApi.CLIPS.employ === '/assets/art/reel-grok-employ-v35.mp4', 'employ key points at the local mp4');
+assert(reelApi.CLIPS.xsession === undefined && reelApi.CLIPS.handshake === undefined, 'unlinked session-card keys are gone');
+assert(reelApi.CLIPS.employ === undefined && reelApi.CLIPS.build === undefined, 'unlinked build and employ keys are gone');
+assert(reelApi.CLIPS.sentinel === '/assets/art/reel-sentinel-architecture.mp4' && reelApi.CLIPS.tolc === '/assets/art/reel-tolc-heart.mp4', 'sentinel and TOLC clips stay wired');
+assert(html.indexOf('reel-grok-') === -1, 'index references no reel-grok-* media');
 assert(reel.indexOf('reel-grok-') === -1 && reel.indexOf('2107582671530475617') === -1 && reel.indexOf('2107689413517979810') === -1, 'intro reel does not take the card clips');
 assert(html.indexOf('Draft visual. Not a product.') === -1, 'home page has no disclaimer caption');
 

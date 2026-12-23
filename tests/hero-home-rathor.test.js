@@ -148,7 +148,11 @@ order.forEach(function (token) {
 
 var js = read('js/home-hero.js');
 assert(js.indexOf('hero-home-rathor') === -1, 'script must stop naming the older hero');
-assert(js.indexOf("var MP4 = '/assets/art/rathorai-hero-boss-mode-loop.mp4';") !== -1, 'script must name the Boss Mode mp4');
+// HERO-BOSS-MODE-UNLINK-1 (PATSAGi Councils 9-0, Dec 23 2026): the Boss Mode loop is unlinked, retiring Mate's Dec 12 2026 choice; Home shows the sealed Canon v3.4 still. The mp4 stays on disk (pinned above). No cape or v3 fallback.
+assert(js.indexOf("var MP4 = '';") !== -1, 'script must attach no live hero loop (Boss Mode loop unlinked)');
+assert(js.indexOf('if (!MP4) return;') !== -1, 'hero attach must stop when no live loop is wired');
+assert(js.indexOf('rathorai-hero-boss-mode-loop.mp4') === -1, 'script must not name the unlinked Boss Mode mp4');
+assert(js.indexOf("'/assets/art/rathorai-hero-cape-loop") === -1 && js.indexOf("'/assets/art/rathorai-hero-v3-loop") === -1, 'script must not fall back to the older cape or v3 loops');
 assert(js.indexOf("var POSTER = '/assets/art/rathorai-hero-canon34-720x960.jpg';") !== -1, 'script must name the Canon v3.4 still as the poster');
 assert(js.indexOf("'/assets/art/rathor-hero-thunder-stand") === -1, 'script must not load the older thunder stand hero');
 assert(js.indexOf('rathor-hero-living-thunder.mp4 and .jpg') !== -1, 'script must name the living thunder backup in a comment');
