@@ -148,7 +148,13 @@ order.forEach(function (token) {
 
 var js = read('js/home-hero.js');
 assert(js.indexOf('hero-home-rathor') === -1, 'script must stop naming the older hero');
-assert(js.indexOf("var MP4 = '/assets/art/rathorai-hero-boss-mode-loop.mp4';") !== -1, 'script must name the Boss Mode mp4');
+// Sealed Home still layered loop (Dec 23 2026): the live hero loop is the corrected sealed-still layered loop; the Boss Mode, cape and v3 loops stay on disk, unreferenced, with no fallback.
+assert(js.indexOf("var MP4 = '/assets/art/rathorai-home-hero-loop-sealed-still-layered-corrected-720x960.mp4';") !== -1, 'script must name the sealed-still layered loop mp4');
+assert(js.indexOf("rathorai-hero-boss-mode-loop.mp4") === -1, 'script must not attach the Boss Mode mp4');
+assert(js.indexOf("'/assets/art/rathorai-hero-cape-loop") === -1 && js.indexOf("'/assets/art/rathorai-hero-v3-loop") === -1, 'script must not fall back to the older cape or v3 loops');
+var layeredMp4 = path.join(root, 'assets/art/rathorai-home-hero-loop-sealed-still-layered-corrected-720x960.mp4');
+assert(fs.existsSync(layeredMp4), 'sealed-still layered loop mp4 must exist');
+assert(require('crypto').createHash('sha256').update(fs.readFileSync(layeredMp4)).digest('hex') === 'e61f563cf6d5a38c606e8fb94af2b66bda97f3ff5630cc06a1c08d4fddc2a918', 'sealed-still layered loop mp4 must be the accepted delivery copy byte for byte');
 assert(js.indexOf("var POSTER = '/assets/art/rathorai-hero-canon34-720x960.jpg';") !== -1, 'script must name the Canon v3.4 still as the poster');
 assert(js.indexOf("'/assets/art/rathor-hero-thunder-stand") === -1, 'script must not load the older thunder stand hero');
 assert(js.indexOf('rathor-hero-living-thunder.mp4 and .jpg') !== -1, 'script must name the living thunder backup in a comment');

@@ -96,7 +96,7 @@ var PINS = {
   "third-party-models.html": "5ac9c8fd6a6af1beca99049fa9fe50ae53a6a3ce311635f4c0daf5aaac0855b1",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "f64b95ea2c32943f4754b703cac120121a31cdbed191b8b00c8e9c66c8a3f706",
-  "js/home-hero.js": "c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22",
+  "js/home-hero.js": "ba0b9c924ff76abcaa219b86c0e2032e43bc9c66964020b5cdeff476309531c1",
   "sw.js": "774efa43031b801c1274e2d29a6216d08749a2eb3f3ed17922864bd25ab905b9",
   "PUBLIC_CLAIM.lock.md": "4fabc4cda98d36d14430e34cf87ccdd5c1fc6606ecb4075249e0d7a6daa1b075",
   "js/chat.js": "b5e7261049e866a48c2f314f17aa7886630ac52f4b1d7e40b22c3ed44d4272b9",
