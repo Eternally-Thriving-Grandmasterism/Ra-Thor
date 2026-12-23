@@ -22,7 +22,8 @@ assert(live.indexOf('class="rt-home-hero-layout"') !== -1, 'layout no longer use
 assert(live.indexOf('rt-hero-bolt-only') === -1, 'no live bolt-only layout class');
 assert(/<h1 id="hero-headline"[^>]*>RATHOR\.AI™<\/h1>\s*<span class="hero-bolt"/.test(live), 'wordmark with the bolt stays');
 
-assert(/<template id="rt-x-reel-parked-hammer">[\s\S]*data-rt-reel="hammer"[\s\S]*<\/template>/.test(html), 'hammer reel is parked in a template');
+// Retired (Dec 22 2026): the parked winged-hammer reel template is removed from index.html; its art files stay on disk, byte-identical and unreferenced.
+assert(html.indexOf('rt-x-reel-parked-hammer') === -1 && html.indexOf('data-rt-reel="hammer"') === -1 && html.indexOf('reel-rathor-winged-hammer') === -1, 'parked hammer reel template is removed');
 assert(live.indexOf('data-rt-reel="hammer"') === -1 && live.indexOf('reel-rathor-winged-hammer') === -1, 'no live hammer reel');
 assert(live.indexOf('class="rt-x-reel-grid rt-reel-two"') !== -1, 'reel grid is the two-reel grid');
 ['sentinel', 'tolc'].forEach(function (k) { assert(live.indexOf('data-rt-reel="' + k + '"') !== -1, 'lattice reel stays: ' + k); });
