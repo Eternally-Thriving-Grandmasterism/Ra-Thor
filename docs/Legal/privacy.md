@@ -10,7 +10,6 @@ Rathor.ai (formerly Ra-Thor; rathor.ai) is designed with a fundamental commitmen
 
 Autonomicity Games Inc. respects your privacy and operates under the non-bypassable **TOLC 8 Mercy Gates**.
 
-Workspace identity remains **14.15.6**. Lattice Chat surface string may read v14.18.x; product identity stays 14.15.6. Capable · bounded · corrigible. Independent of xAI — not affiliated with, sponsored by, or endorsed by xAI.
 
 ## Data Collection
 
@@ -102,6 +101,5 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 
 **Rathor.ai is built under the Autonomicity Games Sovereign Mercy License (AG-SML) v1.2.**
 
-Workspace 14.15.6. Independent of xAI.
 
 *Thunder locked. Privacy respected.*
