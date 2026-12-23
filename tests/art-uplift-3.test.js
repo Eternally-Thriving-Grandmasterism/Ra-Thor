@@ -24,7 +24,7 @@
  * CANON-V34-OG-CARD-1 (RATHOR.AI + PATSAGi Councils ruling, Dec 12 2026, 9:53 AM ET): index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-canon34-1200x630.png, Canon v3.4 A10 card); hero markup unchanged. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1).
  * FOOTER-CREDIT-CLEANUP-1 (Councils ruling Dec 12 2026, 9:53 AM ET): index.html re-pinned for the footer credit "Hero image: Created with Grok" (no link); hero markup unchanged. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1, CANON-V34-OG-CARD-1).
  * HERO-BOSS-MODE-LOOP-1 (Mate, Dec 12 2026, 2:45 PM ET: "Use this it's great"; Legal Mate PASS): index.html re-pinned for the Boss Mode video shell and the plain-text footer credit "Hero image and video: Created with Grok" (no link); js/home-hero.js re-pinned for the Boss Mode loop and Canon v3.4 poster; the untouched Grok original is archived under assets/art/provenance/. Re-pinned again after merging main (FOOTER-COPYRIGHT-AGI-1, CANON-V34-OG-CARD-1, FOOTER-CREDIT-CLEANUP-1).
- * ECI-COPY-1: index.html re-pinned for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (Mate t267u, Dec 10 2026; was "source light, mercy thunder, creative ethical intelligence."); sw.js re-pinned for LOCK 20261210a; hero markup unchanged.
+ * ECI-COPY-1: index.html re-pinned for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (Mate t267u, Dec 10 2026; was "source light, mercy thunder, creative ethical intelligence."); sw.js re-pinned for LOCK 20261218a; hero markup unchanged.
  * CANON-V34-HOME-STILLS-4 (Mate, Dec 12 2026, 10:26 PM ET: "Open PR A now for the 4 already-approved stills (Cards 1, 2, 4, and 5)..."): the handshake, xsession, employ and winged-hammer reel posters re-pinned to the Canon v3.4 stills; index.html re-pinned for the winged-hammer poster alt (RA-THOR to RATHOR.AI); build poster, all MP4s and the footer credit unchanged.
  * CANON-V34-HOME-CARD3-1 (Mate, Dec 13 2026, t422u: "Approved card 3"; Gate B: "merge it and open the Card 3 follow-up PR right after"): the build reel poster re-pinned to the Canon v3.4 Card 3 still; index.html re-pinned for the build and employ poster alts (now RATHOR.AI and the v3.4 art); all MP4s and the footer credit unchanged.
  * A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the handshake and xsession poster alts (now RATHOR.AI and the v3.4 art); posters, MP4s and the footer credit unchanged.
@@ -91,13 +91,13 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "ee762ef963e3afac9b729789b0ba4323dd939f9071fb856d4b5acf56ac49cdf8",
+  "index.html": "c118d541be31f74421dc4754b98afc415fd909512637b088ec3c4a40d19035d1",
   "licence.html": "dda0a5732ff161c3c3046fe5e36aaa1ef2b343833f48ea0bde24f1ec4f6fb8ef",
   "third-party-models.html": "5ac9c8fd6a6af1beca99049fa9fe50ae53a6a3ce311635f4c0daf5aaac0855b1",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
-  "js/home-x-reel.js": "36b1d4a021feb253989b145cce91bef53da4f9e952a371d6463a0462c6d1e044",
+  "js/home-x-reel.js": "f64b95ea2c32943f4754b703cac120121a31cdbed191b8b00c8e9c66c8a3f706",
   "js/home-hero.js": "c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22",
-  "sw.js": "6a9176f618d1e1b9fd72bb68e1458d5127c9dae729f99931305f115cd4d203b5",
+  "sw.js": "774efa43031b801c1274e2d29a6216d08749a2eb3f3ed17922864bd25ab905b9",
   "PUBLIC_CLAIM.lock.md": "4fabc4cda98d36d14430e34cf87ccdd5c1fc6606ecb4075249e0d7a6daa1b075",
   "js/chat.js": "2ce2b796072fdd0d2df4d5ab56a393a54dbb15cddf7d5033b66f54fb5f6e1c2d",
   "assets/art/reel-grok-build-poster.webp": "299fb5c1ff353fa49dd660fd30f028d5d7cf92bdd36853c24f634aca585eb27f",
@@ -124,10 +124,10 @@ var PINS = {
   "assets/art/reel-tolc-heart.mp4": "38c09559c3afffda7aee42e1ebec99d827d19ae117fb2d8ed25113a425343768",
   "assets/art/hero-contact-comms-district-1672.webp": "5499826b3994ae50bf417e61a1cd7eed717d8f7037c0ed84d5e477d6104fee13",
   "assets/art/hero-contact-comms-district-768.webp": "528a9c6f862381105da285c8bd5a38850cfb3ae093a3a1f7763a9eea41bc8f13",
-  "assets/art/hero-docs-archive-light-canon34-1280.webp": "efed852022027fd0223e277d0a6179dc13219329201ddd15b212312d847841d4",
-  "assets/art/hero-docs-archive-light-canon34-768.webp": "d98610a27fd577a18f563f2a3013e378a964ab9c9393baa5c93f6cd99e0fd574",
-  "assets/art/hero-gox-storm-signal-canon34-1280.webp": "e2216ba3c46acb217643dbdd31e3b1ab2288204c9c859677bd1383df5a0db494",
-  "assets/art/hero-gox-storm-signal-canon34-768.webp": "7d4e4ce5bbc8b9066057089fe0580542b6196339cc5a635dde2d349cddfd19d3",
+  "assets/art/hero-docs-archive-light-canon34-1280.webp": "04fbb56f293114f4b2dfe266619de26b40210af61b6c3eed4959c8782434b59f", // Canon hero shield & pommel refresh (Dec 22 2026): re-pinned to regenerated A10/A5 2D hero
+  "assets/art/hero-docs-archive-light-canon34-768.webp": "afc0fc823b4a6db13ea0b13e91eaf684a8ec8c6f07602969161081d2e7525524", // Canon hero shield & pommel refresh (Dec 22 2026): re-pinned to regenerated A10/A5 2D hero
+  "assets/art/hero-gox-storm-signal-canon34-1280.webp": "99834e4c7ec4732f7de458c98cd2773efabcea90fb33d324b05d5c18a5387852", // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
+  "assets/art/hero-gox-storm-signal-canon34-768.webp": "a2261fa6cbf4c5e8d8e7fe9f5d31a6894ef503b72078dd01742fb03cd2f4dc4d", // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   "assets/art/hero-legal-hall-records-1280.webp": "fbdcd179784989390324cc2327ac72e5f4ad2574400ccbbc185b8f356abc1954",
   "assets/art/hero-legal-hall-records-768.webp": "a3afce7078870718b463f86aa6b978b1c285349007c632f4cb269b32dbd48fb6",
   "assets/art/hero-lineage-thread-1280.webp": "1a4db63d2d667b05ae971a63b7fd3315df324f96ace88c4a433d1862c0db5cb4",
@@ -140,7 +140,7 @@ var PINS = {
   "assets/art/hero-updates-observation-tower-768.webp": "c5c03ea620a7aaba314104a938a776b3b9c69576c85bd62001ba20f1ced965dc",
   "assets/art/thumb-contact-comms-district-480.webp": "58da7b2d80b36176b783951cace2b3a0ca650d755d295b5e756906954cb79f4f",
   "assets/art/thumb-contact-comms-district-720.webp": "5f5c8d40850549cdaee1e4ec8df538404ace86f959009951505f9683b70915bc",
-  "assets/art/rathor-hero-thunder-stand.jpg": "cf747cd6ee9ca5093e60ce21b4c76071121ac89aa0a9881e37c0648eac7b4d52",
+  "assets/art/rathor-hero-thunder-stand.jpg": "bb249a13c817456ba195f954a0065c94e36521c8953534d13cb709f5ff09eac1", // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   "assets/art/rathor-hero-thunder-stand.mp4": "b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23"
 };
 Object.keys(PINS).forEach(function (rel) {
@@ -149,7 +149,7 @@ Object.keys(PINS).forEach(function (rel) {
 var FIGS = {
   "contact.html": "630d366ab7bf7bec00753381e2f6cbfc55460ff1469c4f4ab7c96ac8f2765ddd",
   "lineage.html": "3ecae99d147f91e49e938d0c8d161e3b573ab02496208e2d24a12fc348aff2d5",
-  "go-x.html": "a64cf7b46fe1e3e6d5de8fa6f0a9aba7a27e8098770008452b7bd9142e891a46",
+  "go-x.html": "02fe7f1bc255fe9a29eef7d82faf8ebacac6ee23b859deaf0da80a202802a489", // post-merge follow-up (Dec 22 2026): re-pinned for the go-x hero alt synced to the HM1-HM5 scene (alt text only)
   "constellation-week.html": "60374213ea075381c2097dbcd185ac8d356cdf60192bc5e94d9ce07697ce8631",
   "science-watches.html": "3310ab0fd8f3f023923528433bfc3ee76ee1ef0b5574eabb8edc0a506987a778",
   "micro-moment.html": "877b5683b96318c69c32a9fdf22b7e600c9f60081365249c8750f1685bf55769"

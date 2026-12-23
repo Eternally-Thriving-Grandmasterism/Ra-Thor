@@ -18,7 +18,9 @@ var GOLIVE = {
   },
   'plans.html': {
     PAYLINK_100: 'https://buy.stripe.com/bJe28qbty6QM7cR3rH8N200',
-    PAYLINK_400: 'https://buy.stripe.com/cNifZg1SY8YUbt73rH8N201',
+    PAYLINK_400: 'https://buy.stripe.com/cNifZg1SY8YUbt73rH8N201'
+  },
+  'supporters.html': {
     PAYLINK_SP_1M: 'https://buy.stripe.com/dRm6oG1SYfni68N1jz8N202',
     PAYLINK_SP_3M: 'https://buy.stripe.com/14AbJ0apu2Aw7cR1jz8N203',
     PAYLINK_SP_12M: 'https://buy.stripe.com/4gMdR80OU5MI54Jfap8N204'

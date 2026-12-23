@@ -184,14 +184,14 @@ fs.readdirSync(path.join(root, 'assets/art')).filter(function (n) { return n.ind
 
 /* 4. Locked files: landing hero, reels, crossfade helper, service worker, claim lock, chat prompt. */
 var LOCKED = {
-  'js/home-x-reel.js': '36b1d4a021feb253989b145cce91bef53da4f9e952a371d6463a0462c6d1e044',
+  'js/home-x-reel.js': 'f64b95ea2c32943f4754b703cac120121a31cdbed191b8b00c8e9c66c8a3f706',
   'js/home-hero.js': 'c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22',
   'js/loop-xfade.js': '751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757',
-  'sw.js': '6a9176f618d1e1b9fd72bb68e1458d5127c9dae729f99931305f115cd4d203b5',
+  'sw.js': '774efa43031b801c1274e2d29a6216d08749a2eb3f3ed17922864bd25ab905b9',
   'PUBLIC_CLAIM.lock.md': '4fabc4cda98d36d14430e34cf87ccdd5c1fc6606ecb4075249e0d7a6daa1b075',
   'js/chat.js': '2ce2b796072fdd0d2df4d5ab56a393a54dbb15cddf7d5033b66f54fb5f6e1c2d',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
-  'assets/art/rathor-hero-thunder-stand.jpg': 'cf747cd6ee9ca5093e60ce21b4c76071121ac89aa0a9881e37c0648eac7b4d52',
+  'assets/art/rathor-hero-thunder-stand.jpg': 'bb249a13c817456ba195f954a0065c94e36521c8953534d13cb709f5ff09eac1', // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
   'assets/art/reel-grok-x.mp4': '893e9f8ec3cf932d10b9bd2957654395cf1e4e268aef9897de8bcd8ace42549d',
   'assets/art/reel-grok-build.mp4': '524970b0752e6050c36c6acf7cfd9608c90e745bd6521c35eb3227f0cb89622f',
@@ -221,7 +221,7 @@ var home = read('index.html');
 // RATHORAI-HERO-V3-1: video tags re-pinned; only the hero video's poster changed (the v3 poster).
 // HERO-V3-CAPE-1: re-pinned; only the hero video's poster changed (the cape poster).
 var vids = home.match(/<video\b[^>]*>/g) || [];
-assert(vids.length === 8 && sha(vids.join('\n')) === 'a4be3b835dbf8114bf780b612b53d187ed10e76cdd4f003a1d478db59a057639',
-  'home video tags (hero Boss Mode loop, 4 session reels, 3 X reels; HERO-BOSS-MODE-LOOP-1 restored the hero loop) incl. data-loop-xfade stay byte-identical');
+assert(vids.length === 7 && sha(vids.join('\n')) === '895ff7522c1263e84702d398341ef99c3dfa973480931fdc4f7229051b0983ec',
+  'home video tags (hero Boss Mode loop, 4 session reels, 2 X reels (parked winged-hammer reel retired legacy winged-hammer reel (Dec 22 2026) removed); HERO-BOSS-MODE-LOOP-1 restored the hero loop) incl. data-loop-xfade stay byte-identical');
 
 console.log('art-uplift-2.test.js ok (' + HERO_PAGES.length + ' heroes, ' + Object.keys(usedThumbs).length + ' thumbnail files)');

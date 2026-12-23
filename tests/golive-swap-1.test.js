@@ -37,7 +37,7 @@ if (!swapped) {
   assert(w.status === 3 && /refused/.test(w.stdout), '--write refuses while values or copy are missing');
   assert(!fs.existsSync(path.join(root, 'terms/supporter-pass-v1.0.pdf')), 'the refused write must not create the PDF');
 } else {
-  assert(count(read('licence.html'), 'data-golive-link=') === 2 && count(read('plans.html'), 'data-golive-link=') === 5 && count(read('index.html'), 'data-golive-link=') === 0, 'after the swap: the pinned anchors live on licence.html and plans.html, not the landing page');
+  assert(count(read('licence.html'), 'data-golive-link=') === 2 && count(read('plans.html'), 'data-golive-link=') === 2 && count(read('supporters.html'), 'data-golive-link=') === 3 && count(read('index.html'), 'data-golive-link=') === 0, 'after the swap: the pinned anchors live on licence.html and plans.html, not the landing page');
 }
 
 var sw = require('../scripts/golive-swap.js');

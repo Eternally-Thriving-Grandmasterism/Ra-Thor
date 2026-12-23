@@ -90,21 +90,18 @@ assert(reel.indexOf('rel="noopener"') !== -1 && reel.indexOf('target="_blank"') 
 var alts = [
   ['464', '664', 'A luminous blue-white humanoid figure stands between a bright sun and a spiral galaxy, inside glowing circles and geometric marks.'],
   ['640', '952', 'A blue lightning-lined robot figure holds out an open hand under a glowing pink heart with the word TOLC.'],
-  ['960', '644', 'RATHOR.AI, a black-and-gold armored guardian with an Eye-of-Horus halo, raises his winged hammer in front of a glowing green-and-gold ring.']
 ];
 alts.forEach(function (row) {
   assert(reel.indexOf('width="' + row[0] + '"') !== -1 && reel.indexOf('height="' + row[1] + '"') !== -1, row[0] + ' poster must set width and height');
   assert(reel.indexOf('alt="' + row[2] + '"') !== -1, 'alt must describe the picture');
 });
-assert((reel.match(/loading="lazy"/g) || []).length === 3, 'each poster img is lazy');
+assert((reel.match(/loading="lazy"/g) || []).length === 2, 'each poster img is lazy');
 assert((reel.match(/<figcaption\b/g) || []).length === 2, 'only the two captioned posts have figcaptions');
-assert(reel.indexOf('data-rt-reel="hammer"') !== -1, 'hammer frame must be present');
-var hammerAt = reel.indexOf('data-rt-reel="hammer"');
-var hammerFig = reel.slice(hammerAt, reel.indexOf('</figure>', hammerAt));
-assert(hammerFig.indexOf('<figcaption') === -1, 'hammer has no caption');
+// Retired (Dec 22 2026): the legacy winged-hammer reel is removed from the home page entirely.
+assert(html.indexOf('data-rt-reel="hammer"') === -1 && html.indexOf('reel-rathor-winged-hammer') === -1 && html.indexOf('rt-x-reel-parked-hammer') === -1, 'legacy hammer reel is removed');
 
 var videos = reel.match(/<video\b[^>]*>/g);
-assert(videos && videos.length === 3, 'three video shells');
+assert(videos && videos.length === 2, 'two video shells');
 videos.forEach(function (tag) {
   assert(tag.indexOf('muted') !== -1, 'video must be muted');
   assert(tag.indexOf('autoplay') !== -1, 'video must autoplay');
@@ -120,7 +117,7 @@ assert(html.indexOf('@media (prefers-reduced-motion: reduce)') !== -1 && html.in
 var js = read('js/home-x-reel.js');
 assert(js.indexOf('reel-sentinel-architecture.mp4') !== -1, 'script must name the sentinel mp4');
 assert(js.indexOf('reel-tolc-heart.mp4') !== -1, 'script must name the tolc mp4');
-assert(js.indexOf('reel-rathor-winged-hammer.mp4') !== -1, 'script must name the hammer mp4');
+assert(js.indexOf('reel-rathor-winged-hammer.mp4') === -1, 'script must not name the retired hammer mp4');
 assert(js.indexOf('reel-grok-handshake-v40.mp4') !== -1, 'script must name the handshake v40 mp4');
 assert(js.indexOf('reel-grok-handshake-v34.mp4') === -1, 'script no longer names the handshake v3.4 mp4');
 assert(js.indexOf('reel-grok-build-v34.mp4') !== -1, 'script must name the build v3.4 mp4');

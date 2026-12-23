@@ -28,10 +28,11 @@ assert(!/US\s*\$\s*\d/.test(plans[0]) && plans[0].indexOf('buy.stripe.com') === 
   'Plans section does not restate prices or carry Buy links');
 
 var supporters = read('supporters.html');
-assert(supporters.indexOf('You can buy a Supporter Pass on the <a href="/plans.html#supporter-pass" class="text-amber-300 underline">Plans page</a>.') !== -1,
-  'supporters.html carries the exact Plans page sentence');
+assert(supporters.indexOf('You can buy a Supporter Pass on the <a href="#supporter-pass" class="text-amber-300 underline">Supporter Pass section</a> above.') !== -1,
+  'supporters.html names list points to the Supporter Pass section on the same page');
 
-assert(read('plans.html').indexOf('https://buy.stripe.com/dRm6oG1SYfni68N1jz8N202') !== -1, 'pinned Supporter Payment Links stay on plans.html');
+assert(supporters.indexOf('https://buy.stripe.com/dRm6oG1SYfni68N1jz8N202') !== -1, 'pinned Supporter Payment Links live on supporters.html');
+assert(read('plans.html').indexOf('PAYLINK_SP_') === -1, 'Supporter Payment Links are no longer on plans.html');
 assert(read('plans.html').indexOf('https://buy.stripe.com/bJe28qbty6QM7cR3rH8N200') !== -1, 'pinned licence Payment Links stay on plans.html');
 
 console.log('home-plans-entry-1: no Buy links on index.html, Plans section points to /plans.html, supporters.html line exact');
