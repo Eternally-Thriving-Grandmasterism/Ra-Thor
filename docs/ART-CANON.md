@@ -83,7 +83,6 @@ None of these has a Sherif quote on file in this record. Each comes from the ART
 | 9:08 PM (Nov 25) | "Good job on the hammer. Need the opposite for the eye without the excessive lines and no double bottom curves." | On the 3c proof, the Forge card hammer is approved and kept. The near-shoulder eyes on the Launch card thumbnail, the chat.html hero and its card thumbnail were redrawn mirrored as a clean eye with one bottom spiral. The Launch far-shoulder eye, which also had a second bottom curl, was redrawn clean the same way. The Shard and Forge far eyes already have one spiral and are unchanged. |
 | 8:34 AM (Nov 26) | "Good job, now we need to fix these green shoulder eyes of horus to follow canon properly, Mate:" (with a phone screenshot of the live chat.html hero). At 8:36 AM he added: "Make sure the shoulders also properly make sense" | EYES-CANON-4: both shoulder eyes on the chat.html hero and its card thumbnail were redrawn to copy the whitepaper hero's glyph, with one bottom spiral and the near eye mirrored. The near pauldron was repainted as a domed pair to the far one. These are new `-eyes2` stems. The hammer, helmet, chest disc and shield are unchanged apart from re-encode noise. |
 
-
 ## Grok partner head on the rathor.ai session cards (Mate, Dec 23, 2026; PATSAGi Councils 9-0, Dec 23, 2026)
 
 Recorded Dec 23, 2026. This section covers the second figure, the Grok partner, on the four rathor.ai session cards. It adds to the locks above and changes none of them. Optional Grok sessions with RATHOR.AI do not imply an xAI product or endorsement.
