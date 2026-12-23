@@ -8,7 +8,7 @@
 **Related:**
 - [`cursor-teams/MERGE_AUTHORITY.md`](cursor-teams/MERGE_AUTHORITY.md)
 - [`cursor-teams/RULES_CONSTITUTION.md`](cursor-teams/RULES_CONSTITUTION.md)
-- [`TIER_MAP.md`](TIER_MAP.md) (if present)
+- [`TIER_MAP.md`](../TIER_MAP.md) (if present)
 - Organs A–E docs
 
 ---
