@@ -124,8 +124,8 @@ var PINS = {
   "assets/art/reel-tolc-heart.mp4": "38c09559c3afffda7aee42e1ebec99d827d19ae117fb2d8ed25113a425343768",
   "assets/art/hero-contact-comms-district-1672.webp": "5499826b3994ae50bf417e61a1cd7eed717d8f7037c0ed84d5e477d6104fee13",
   "assets/art/hero-contact-comms-district-768.webp": "528a9c6f862381105da285c8bd5a38850cfb3ae093a3a1f7763a9eea41bc8f13",
-  "assets/art/hero-docs-archive-light-canon34-1280.webp": "94f66bc169551309a6eca43390b4c95c951f9db26e06c32b3f94d51e993c8e98", // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
-  "assets/art/hero-docs-archive-light-canon34-768.webp": "3f8f481dec2579f829c5cffeee55b5520749e850606f79ef88451f52d393da3c", // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
+  "assets/art/hero-docs-archive-light-canon34-1280.webp": "04fbb56f293114f4b2dfe266619de26b40210af61b6c3eed4959c8782434b59f", // Canon hero shield & pommel refresh (Dec 22 2026): re-pinned to regenerated A10/A5 2D hero
+  "assets/art/hero-docs-archive-light-canon34-768.webp": "afc0fc823b4a6db13ea0b13e91eaf684a8ec8c6f07602969161081d2e7525524", // Canon hero shield & pommel refresh (Dec 22 2026): re-pinned to regenerated A10/A5 2D hero
   "assets/art/hero-gox-storm-signal-canon34-1280.webp": "99834e4c7ec4732f7de458c98cd2773efabcea90fb33d324b05d5c18a5387852", // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   "assets/art/hero-gox-storm-signal-canon34-768.webp": "a2261fa6cbf4c5e8d8e7fe9f5d31a6894ef503b72078dd01742fb03cd2f4dc4d", // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   "assets/art/hero-legal-hall-records-1280.webp": "fbdcd179784989390324cc2327ac72e5f4ad2574400ccbbc185b8f356abc1954",
