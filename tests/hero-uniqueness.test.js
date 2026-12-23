@@ -298,10 +298,10 @@ var supplied = {
   'assets/art/hero-contact-comms-district-768.webp': 76200,
   'assets/art/hero-moment-research-garden-1672.webp': 245016,
   'assets/art/hero-moment-research-garden-768.webp': 82366,
-  'assets/art/hero-docs-archive-light-canon34-1280.webp': 254326, // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
-  'assets/art/hero-docs-archive-light-canon34-768.webp': 110098, // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
-  'assets/art/hero-examples-workbench-canon34-1280.webp': 157990,
-  'assets/art/hero-examples-workbench-canon34-768.webp': 70810,
+  'assets/art/hero-docs-archive-light-canon34-1280.webp': 290922, // Canon hero shield & pommel refresh (Dec 22 2026): regenerated A10/A5 2D hero
+  'assets/art/hero-docs-archive-light-canon34-768.webp': 110828, // Canon hero shield & pommel refresh (Dec 22 2026): regenerated A10/A5 2D hero
+  'assets/art/hero-examples-workbench-canon34-1280.webp': 310218, // Canon hero shield & pommel refresh (Dec 22 2026): regenerated A10/A5 2D hero
+  'assets/art/hero-examples-workbench-canon34-768.webp': 115602, // Canon hero shield & pommel refresh (Dec 22 2026): regenerated A10/A5 2D hero
   'assets/art/hero-gox-storm-signal-canon34-1280.webp': 378952, // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   'assets/art/hero-gox-storm-signal-canon34-768.webp': 114288, // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   'assets/art/hero-legal-hall-records-1280.webp': 91930,
