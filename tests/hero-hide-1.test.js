@@ -22,7 +22,8 @@ assert(live.indexOf('class="rt-home-hero-layout"') !== -1, 'layout no longer use
 assert(live.indexOf('rt-hero-bolt-only') === -1, 'no live bolt-only layout class');
 assert(/<h1 id="hero-headline"[^>]*>RATHOR\.AI™<\/h1>\s*<span class="hero-bolt"/.test(live), 'wordmark with the bolt stays');
 
-assert(/<template id="rt-x-reel-parked-hammer">[\s\S]*data-rt-reel="hammer"[\s\S]*<\/template>/.test(html), 'hammer reel is parked in a template');
+// Retired (Dec 22 2026): the parked winged-hammer reel template is removed from index.html; its art files stay on disk, byte-identical and unreferenced.
+assert(html.indexOf('rt-x-reel-parked-hammer') === -1 && html.indexOf('data-rt-reel="hammer"') === -1 && html.indexOf('reel-rathor-winged-hammer') === -1, 'parked hammer reel template is removed');
 assert(live.indexOf('data-rt-reel="hammer"') === -1 && live.indexOf('reel-rathor-winged-hammer') === -1, 'no live hammer reel');
 assert(live.indexOf('class="rt-x-reel-grid rt-reel-two"') !== -1, 'reel grid is the two-reel grid');
 ['sentinel', 'tolc'].forEach(function (k) { assert(live.indexOf('data-rt-reel="' + k + '"') !== -1, 'lattice reel stays: ' + k); });
@@ -30,7 +31,7 @@ assert(live.indexOf('class="rt-x-reel-grid rt-reel-two"') !== -1, 'reel grid is 
 
 // Art files stay byte-identical (parked, not changed).
 var pins = {
-  'assets/art/rathor-hero-thunder-stand.jpg': 'cf747cd6ee9ca5093e60ce21b4c76071121ac89aa0a9881e37c0648eac7b4d52',
+  'assets/art/rathor-hero-thunder-stand.jpg': 'bb249a13c817456ba195f954a0065c94e36521c8953534d13cb709f5ff09eac1', // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-rathor-winged-hammer.mp4': '5061aa72c0b649cab2c8c7da0ccef053006cca27c01da09f64f21bacb88e7789',
   'assets/art/reel-rathor-winged-hammer-poster.webp': 'de2964f6e48e13dd12f6294fc9760d6175b24661aed293bc43d92f1ed8f8efe1'

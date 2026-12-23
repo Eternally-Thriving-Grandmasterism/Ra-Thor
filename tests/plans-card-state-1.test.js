@@ -12,6 +12,7 @@ function read(rel) { return fs.readFileSync(path.join(root, rel), 'utf8'); }
 var css = read('css/rathor-theme.css');
 var plans = read('plans.html');
 var home = read('index.html');
+var supporters = read('supporters.html');
 
 assert(plans.indexOf('rt-plans-business-card') === -1,
   'plans.html must not pre-highlight one chooser card with rt-plans-business-card');
@@ -94,7 +95,8 @@ var ANCHORS = {
 Object.keys(ANCHORS).forEach(function (id) {
   var url = ANCHORS[id];
   var open = '<a class="rt-btn-ghost" href="' + url + '" rel="noopener" target="_blank" data-golive-link="' + id + '" data-checkout-href="' + url + '"';
-  assert.strictEqual(plans.split(open).length, 2, 'plans.html must keep ' + id + ' byte-exact');
+  var page = id.indexOf('PAYLINK_SP_') === 0 ? supporters : plans;
+  assert.strictEqual(page.split(open).length, 2, (id.indexOf('PAYLINK_SP_') === 0 ? 'supporters.html' : 'plans.html') + ' must keep ' + id + ' byte-exact');
 });
 
 console.log('plans-card-state-1: shared rt-plan-choice class, hover gated by (hover: hover), five Payment Links unchanged');

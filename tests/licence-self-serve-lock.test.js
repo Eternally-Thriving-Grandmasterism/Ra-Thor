@@ -109,7 +109,9 @@ var GOLIVE_LINKS = {
   },
   "plans.html": {
     "PAYLINK_100": "https://buy.stripe.com/bJe28qbty6QM7cR3rH8N200",
-    "PAYLINK_400": "https://buy.stripe.com/cNifZg1SY8YUbt73rH8N201",
+    "PAYLINK_400": "https://buy.stripe.com/cNifZg1SY8YUbt73rH8N201"
+  },
+  "supporters.html": {
     "PAYLINK_SP_1M": "https://buy.stripe.com/dRm6oG1SYfni68N1jz8N202",
     "PAYLINK_SP_3M": "https://buy.stripe.com/14AbJ0apu2Aw7cR1jz8N203",
     "PAYLINK_SP_12M": "https://buy.stripe.com/4gMdR80OU5MI54Jfap8N204"
@@ -250,15 +252,16 @@ var home = read('index.html');
 assert(home.indexOf('buy.stripe.com') === -1, 'index.html no longer carries Payment Links; they live on plans.html');
 assert(home.indexOf('id="plans"') !== -1 && home.indexOf('href="/plans.html"') !== -1, 'index.html has a Plans section linking to /plans.html');
 assert(home.indexOf('id="supporter-pass"') !== -1, 'index.html keeps the #supporter-pass alias');
-var spMatch = read('plans.html').match(/<section id="supporter-pass"[\s\S]*?<\/section>/);
-assert(spMatch, 'plans.html must carry #supporter-pass');
+var spMatch = read('supporters.html').match(/<section id="supporter-pass"[\s\S]*?<\/section>/);
+assert(spMatch, 'supporters.html must carry #supporter-pass');
+assert(read('plans.html').indexOf('PAYLINK_SP_') === -1, 'plans.html no longer carries the Supporter Pass buy buttons (moved to supporters.html)');
 var sp = spMatch[0];
-assert((sp.match(/data-golive-link=/g) || []).length === 3 && !/data-checkout-test-link|TEST_PAYMENT_LINK/.test(sp), 'plans.html supporter section: exactly the pinned buy links, no placeholder left');
+assert((sp.match(/data-golive-link=/g) || []).length === 3 && !/data-checkout-test-link|TEST_PAYMENT_LINK/.test(sp), 'supporters.html supporter section: exactly the pinned buy links, no placeholder left');
 var spStripped = sp;
 ['PAYLINK_SP_1M', 'PAYLINK_SP_3M', 'PAYLINK_SP_12M'].forEach(function (id) {
-  var url = GOLIVE_LINKS['plans.html'][id];
+  var url = GOLIVE_LINKS['supporters.html'][id];
   var anchor = '<a class="rt-btn-ghost" href="' + url + '" rel="noopener" target="_blank" data-golive-link="' + id + '" data-checkout-href="' + url + '"';
-  assert(sp.split(anchor).length === 2, 'plans.html #supporter-pass must carry ' + id + ' exactly once, exactly as pinned');
+  assert(sp.split(anchor).length === 2, 'supporters.html #supporter-pass must carry ' + id + ' exactly once, exactly as pinned');
   spStripped = spStripped.replace(anchor, '<a class="rt-btn-ghost" data-golive-link="' + id + '"');
 });
 assert(!/\bhref="(?!mailto:|tel:|\/supporter-terms\.html|\/privacy\.html|https:\/\/rathor\.ai)/.test(spStripped), 'supporter section links only to mailto, tel, the terms and privacy pages, plus the pinned buy links');
@@ -284,7 +287,7 @@ assert(((sp + sterms + supporters + priv).match(/https?:\/\/[^\s"'<>]*discord[^\
 assert(!/\b(?:pk|sk|rk|whsec)_[A-Za-z0-9]|\bacct_[A-Za-z0-9]|\bprice_[A-Za-z0-9]{6,}|\bprod_[A-Za-z0-9]{6,}|\bplink_/.test(sp + sterms + supporters), 'no Stripe key or object id on supporter pages');
 // Banned wording on every supporter page (Legal Mate 04 section 1).
 var banned = /\bdonat|\binvest|\breturns?\b|\bequity\b|\bprofit|priority|early access|coming soon|exclusive|future feature/i;
-[['plans.html #supporter-pass', sp], ['supporter-terms.html', sterms], ['supporters.html', supporters]].forEach(function (pair) {
+[['supporters.html #supporter-pass', sp], ['supporter-terms.html', sterms], ['supporters.html', supporters]].forEach(function (pair) {
   assert(!banned.test(pair[1].replace(/<[^>]+>/g, ' ')), pair[0] + ' uses banned wording: ' + (pair[1].replace(/<[^>]+>/g, ' ').match(banned) || [''])[0]);
 });
 var supPrivSec = priv.match(/<section id="supporter-pass"[\s\S]*?<\/section>/)[0].replace(/<[^>]+>/g, ' ');

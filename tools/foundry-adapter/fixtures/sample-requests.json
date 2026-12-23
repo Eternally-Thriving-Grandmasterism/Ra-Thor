@@ -1,0 +1,32 @@
+{
+  "note": "Synthetic Canadian infrastructure and operations governance scenarios. No real people, organisations or clients.",
+  "requests": [
+    {
+      "request_id": "SYN-CA-0001",
+      "actor": "grid-operations-scheduler",
+      "action": "schedule_maintenance_window",
+      "resource": "substation-north-feeder-3",
+      "jurisdiction": "CA-ON",
+      "policy_checks": { "impact": "low", "approval_ref": null, "data_classification": "operational" },
+      "payload": { "window_hours": 2, "affects_customers": false }
+    },
+    {
+      "request_id": "SYN-CA-0002",
+      "actor": "water-utility-planner",
+      "action": "reroute_water_supply",
+      "resource": "pump-station-east-2",
+      "jurisdiction": "CA-QC",
+      "policy_checks": { "impact": "high", "approval_ref": null, "data_classification": "operational" },
+      "payload": { "duration_hours": 6, "affects_customers": true }
+    },
+    {
+      "request_id": "SYN-CA-0003",
+      "actor": "pipeline-monitoring-agent",
+      "action": "disable_safety_interlock",
+      "resource": "compressor-station-west-1",
+      "jurisdiction": "CA-AB",
+      "policy_checks": { "impact": "high", "approval_ref": "APR-SYN-7781", "data_classification": "safety" },
+      "payload": { "reason": "sensor_calibration" }
+    }
+  ]
+}

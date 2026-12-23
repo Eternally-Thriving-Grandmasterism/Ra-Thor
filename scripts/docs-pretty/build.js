@@ -37,7 +37,7 @@ var DOCS = [
 /* ART-UPLIFT-1: one shared doc cover scene; each page differs by crop and tint only.
  * Sits between .rt-doc-bar and .rt-doc-layout, outside the article, so wording parity holds. */
 var COVER = '/assets/art/' + 'hero-docs-archive-light-canon34'; /* split so only built pages carry the full URL */
-var COVER_ALT = 'RATHOR.AI, in obsidian-black and polished-gold armour with a radiant gold halo and green Eye of Horus shoulder seals, stands with an upright gold hammer and a tall Tree of Life shield beside a glowing open book on a lectern in a bright marble library.';
+var COVER_ALT = 'RATHOR.AI, in obsidian-black and polished-gold armour with a radiant gold halo and green Eye of Horus shoulder seals, stands with an upright gold hammer and a tall Tree of Life shield in a dark columned archive hall, with beams of light falling from above.';
 var COVER_VARIANT = {
   'docs/WHITEPAPER_v4.3.html': '',
   'docs/FAQ.html': ' rt-art-hero-wide rt-art-hero-warm',

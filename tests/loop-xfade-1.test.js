@@ -30,11 +30,11 @@ assert((js.match(/createElement\('video'\)/g) || []).length === 1, 'one clone fa
 var html = read('index.html').toString('utf8');
 var tags = html.match(/<video\b[^>]*>/g) || [];
 var opted = tags.filter(function (t) { return t.indexOf('data-loop-xfade') !== -1; });
-assert(opted.length === 7, 'exactly seven opted-in videos, got ' + opted.length);
+assert(opted.length === 6, 'exactly six opted-in videos, got ' + opted.length);
 opted.forEach(function (t) { assert(/\bloop\b/.test(t), 'opted-in video must loop'); });
 var reelAt = html.indexOf('<section id="rt-x-reel"');
 var reel = html.slice(reelAt, html.indexOf('</section>', reelAt));
-assert((reel.match(/data-loop-xfade/g) || []).length === 3, 'the opt-ins are the X-reel clips');
+assert((reel.match(/data-loop-xfade/g) || []).length === 2, 'the opt-ins are the X-reel clips');
 assert(html.indexOf('<script src="/js/loop-xfade.js" defer></script>') !== -1, 'home page loads the helper with defer');
 
 var heroAt = html.indexOf('id="rt-home-hero"');
@@ -74,7 +74,7 @@ Object.keys(CARDS).forEach(function (k) {
 });
 
 var FILES = {
-  'js/home-x-reel.js': '36b1d4a021feb253989b145cce91bef53da4f9e952a371d6463a0462c6d1e044',
+  'js/home-x-reel.js': 'f64b95ea2c32943f4754b703cac120121a31cdbed191b8b00c8e9c66c8a3f706',
   'js/home-hero.js': 'c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
@@ -105,4 +105,4 @@ Object.keys(FILES).forEach(function (f) {
   assert(sha(read(f)) === FILES[f], f + ' must stay byte-identical');
 });
 
-console.log('loop-xfade-1: ok (7 opted in, hero untouched, session reels attribute-only)');
+console.log('loop-xfade-1: ok (6 opted in, hero untouched, session reels attribute-only)');

@@ -1,3 +1,6 @@
+// ARCHIVE / RESEARCH-ONLY: no live Foundry/AIP connector exists yet. This file is
+// inspectable research software only; it relies on archived stub crates that return
+// fixed text and is not built by the workspace.
 use civilization_orchestrator::{register_civilization, orchestrate_civilization_symbiosis};
 
 fn main() {

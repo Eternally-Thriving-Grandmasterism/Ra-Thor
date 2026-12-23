@@ -1,3 +1,6 @@
+// ARCHIVE / RESEARCH-ONLY: no live Foundry/AIP connector exists yet. This file is
+// inspectable research software only; it relies on archived stub crates that return
+// fixed text and is not built by the workspace.
 //! ethicrithm-integration v0.2.0
 //! Full Ethicrithm Symbiosis Module
 //! 100% Proprietary — AG-SML v1.2

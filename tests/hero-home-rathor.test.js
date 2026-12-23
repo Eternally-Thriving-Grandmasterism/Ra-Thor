@@ -40,8 +40,8 @@ assert(fs.existsSync(standMp4), 'thunder stand mp4 must exist');
 assert(fs.existsSync(standPoster), 'thunder stand poster must exist');
 assert(fs.statSync(standMp4).size === 5603173, 'thunder stand mp4 must stay the 5603173-byte silent loop-crossfaded web encode');
 assert(fs.statSync(standMp4).size <= 6 * 1024 * 1024, 'thunder stand mp4 stays at or under 6 MB');
-assert(fs.statSync(standPoster).size === 119824, 'thunder stand poster is the 640×954 encode');
-assert(fs.statSync(standPoster).size < 150000, 'thunder stand poster stays under 150 KB');
+assert(fs.statSync(standPoster).size === 294462, 'thunder stand poster is the 640×954 Canon v3.4 HM1-HM5 encode (PR #119, Dec 22 2026)');
+assert(fs.statSync(standPoster).size < 300000, 'thunder stand poster stays under 300 KB (budget raised from 150 KB for the 294462-byte Canon v3.4 HM1-HM5 file, PR #119, Dec 22 2026)');
 
 // HERO-V3-1: the canon v3 hero media are new files, so the cache-first service worker never serves a stale copy under an old name.
 var v3Mp4 = path.join(root, 'assets/art/rathorai-hero-v3-loop.mp4');
