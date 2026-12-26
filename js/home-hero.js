@@ -14,11 +14,11 @@
   // HERO-V3-CAPE-1: the cape canon loop is the live hero. The first v3 loop
   // (rathorai-hero-v3-loop.mp4 and -poster.jpg) stays on disk, unchanged.
   // HERO-BOSS-MODE-LOOP-1 (Mate, Dec 12 2026): the Boss Mode Grok Imagine loop is the live hero; the cape and v3 loops stay on disk, unreferenced.
-  // HERO-BOSS-MODE-UNLINK-1 (PATSAGi Councils 9-0, Dec 23 2026): the Boss Mode loop is unlinked from the live Home hero,
-  // retiring Mate's Dec 12 2026 choice, because its pommel and hammer head are off canon. The sealed Canon v3.4 still
-  // rathorai-hero-canon34-720x960.jpg is what Home shows. The Boss Mode mp4 stays on disk, unreferenced. No loop is attached
-  // until a new canon loop passes QC; the older cape and v3 loops are not used as a fallback.
-  var MP4 = '';
+  // Sealed Home still layered loop (PATSAGi Councils accept, Dec 23 2026; Mate approved wiring): the live hero is the
+  // sealed-still layered loop of rathorai-hero-canon34-720x960.jpg. Only the cape hem, halo glow, clouds and distant
+  // lightning move; the figure, hammer and shield are the sealed still. The Boss Mode, cape and v3 loops stay on disk,
+  // unreferenced, and none of them is a fallback.
+  var MP4 = '/assets/art/rathorai-home-hero-loop-sealed-still-layered-corrected-720x960.mp4';
   var POSTER = '/assets/art/rathorai-hero-canon34-720x960.jpg';
 
   function heroVideoAllowed(env) {
@@ -164,7 +164,6 @@
     video.addEventListener('error', giveUp, true);
 
     function attach() {
-      if (!MP4) return; // HERO-BOSS-MODE-UNLINK-1: no live loop, the still stays
       if (gaveUp) return;
       if (video.getAttribute('data-rt-live') === '1') return;
       if (!heroLoopAllowed(readEnv())) return;

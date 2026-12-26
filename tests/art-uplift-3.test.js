@@ -91,15 +91,15 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "b4a13ee6a4c4a1ee0110eea97874c6930284cf4c95b764b2e5bc2364e4c2151c",
+  "index.html": "eab01fb4f08075d86ee3a399f8a3131d96e8fd7b750bd3abccb2f1e39958c8d4",
   "licence.html": "dda0a5732ff161c3c3046fe5e36aaa1ef2b343833f48ea0bde24f1ec4f6fb8ef",
   "third-party-models.html": "5ac9c8fd6a6af1beca99049fa9fe50ae53a6a3ce311635f4c0daf5aaac0855b1",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "1425c2bf5ee3c1d72b06ce82c76a1df53fcb650f968c0b90fd44934f4c63cbc1",
-  "js/home-hero.js": "80684a540224853b52707caba01a66ea01afdd1ee7888dfbdc3e93c6fb9acdf9",
+  "js/home-hero.js": "ba0b9c924ff76abcaa219b86c0e2032e43bc9c66964020b5cdeff476309531c1",
   "sw.js": "774efa43031b801c1274e2d29a6216d08749a2eb3f3ed17922864bd25ab905b9",
   "PUBLIC_CLAIM.lock.md": "4fabc4cda98d36d14430e34cf87ccdd5c1fc6606ecb4075249e0d7a6daa1b075",
-  "js/chat.js": "b5e7261049e866a48c2f314f17aa7886630ac52f4b1d7e40b22c3ed44d4272b9",
+  "js/chat.js": "fd6be15785134c6f55065245850036c1d84cd9c2dd3325b9e40f8bbb6b650f8d",
   "assets/art/reel-grok-build-poster.webp": "299fb5c1ff353fa49dd660fd30f028d5d7cf92bdd36853c24f634aca585eb27f",
   "assets/art/reel-grok-build.mp4": "524970b0752e6050c36c6acf7cfd9608c90e745bd6521c35eb3227f0cb89622f",
   "assets/art/reel-grok-employ-poster.webp": "7d26d5ffa9306b7b68f4e103253b2ba699233b73251497f6ade024dfc1447257",
