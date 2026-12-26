@@ -40,7 +40,7 @@
     }
     .rt-plans-choose { display: grid; gap: 0.85rem; }
     @media (min-width: 640px) {
-      .rt-plans-choose { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .rt-plans-choose { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     .rt-plans-choose .card-link { text-align: left; }
     /* Same look as the landing FAQ accordion, without the class
@@ -74,11 +74,6 @@
           <h2 class="text-xl font-semibold text-amber-300 mb-2">For your organisation</h2>
           <p class="text-sm text-white/80 leading-relaxed">Small organisations can buy a self-serve 12-month commercial licence. You can renew anytime by buying a new licence; nothing renews automatically.</p>
           <a class="stretched-link mt-4 inline-flex text-amber-300 font-semibold" href="#business">Commercial licence</a>
-        </div>
-        <div class="card-link rt-card-uniform rt-plan-choice rounded-2xl p-6">
-          <h2 class="text-xl font-semibold text-amber-300 mb-2">Supporter Pass</h2>
-          <p class="text-sm text-white/80 leading-relaxed">Want to back the mission as a Supporter instead? The optional one-time Supporter Pass is on the Supporters page. You can renew anytime by buying a new pass; nothing renews automatically.</p>
-          <a class="stretched-link mt-4 inline-flex text-amber-300 font-semibold" href="/supporters.html#supporter-pass">Supporters</a>
         </div>
         <div class="card-link rt-card-uniform rt-plan-choice rounded-2xl p-6">
           <h2 class="text-xl font-semibold text-amber-300 mb-2">Free for personal and research</h2>
@@ -125,15 +120,6 @@
     </section>
 
     </div>
-
-  <!-- SUPPORTERS-SPLIT-1: the Supporter Pass tiers moved to /supporters.html. This anchor keeps older /plans.html#supporter-pass links working. -->
-  <section id="supporter-pass" class="rt-card-uniform bg-zinc-950 border border-amber-300/20 rounded-3xl p-8 sm:p-10 mb-8" aria-labelledby="supporter-pass-heading">
-    <h2 id="supporter-pass-heading" class="text-xl font-semibold text-amber-300 mb-4">Rathor.ai Supporter Pass</h2>
-    <p class="text-white/80 leading-relaxed mb-3">Want to back the mission as a Supporter instead? The optional one-time Supporter Pass now has its own page: <a href="/supporters.html#supporter-pass" class="text-amber-300 underline">Supporters</a>. A Supporter Pass is not a licence.</p>
-    <p class="flex flex-wrap gap-3">
-      <a href="/supporters.html#supporter-pass" class="rt-btn-ghost">Go to Supporters</a>
-    </p>
-  </section>
 
     <section id="free" class="rt-card-uniform bg-zinc-950 border border-amber-300/20 rounded-3xl p-8 sm:p-10 mb-8" aria-labelledby="free-heading">
       <h2 id="free-heading" class="text-xl font-semibold text-amber-300 mb-4">Free for personal and research</h2>
