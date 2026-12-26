@@ -32,7 +32,7 @@ Rathor.ai helps build Powrush-MMO, our game, which lives in its own separate rep
 
 ## How to try it
 
-1. **Chat.** Open [/chat.html](https://rathor.ai/chat.html). Pick a model that runs in your browser (the first download comes from Hugging Face and GitHub and needs the network), or connect a local server such as Ollama or LM Studio. Sessions stay on your device. On a phone, you can also copy a clean system prompt and history, then paste it into Grok, Claude, Gemini, ChatGPT, or any model.
+1. **Chat.** Open [/chat.html](https://rathor.ai/chat.html). Pick a model that runs in your browser (the first download comes from Hugging Face and GitHub and needs the network), or connect a local server such as Ollama or LM Studio. Sessions stay on your device. On a phone, you can also copy a clean system prompt and history, then paste it into Grok or any other model.
 2. **Standalone.** Install Rathor.ai from the [home page](https://rathor.ai/) on this device. No store. Offline-ready.
 3. **Offline.** Once installed, cached pages and Lattice Chat sessions on this device stay local. With Offline only on, models already on this device still work. No Rathor.ai backend.
 4. **Employ.** Follow the five steps on [rathor.ai/employ.html](https://rathor.ai/employ.html), or read the [briefing](https://rathor.ai/briefing.html).
@@ -81,7 +81,7 @@ The Living Cosmic Tick and the self-evolution cascade remain July design notes a
 
 - [`PUBLIC_CLAIM.lock.md`](../PUBLIC_CLAIM.lock.md): what may be said in public
 - [`docs/EMPLOY.md`](EMPLOY.md): how to employ
-- [`docs/ADOPT.md`](ADOPT.md): how to wrap Grok, Claude, ChatGPT, Gemini, Cursor or a local server
+- [`docs/ADOPT.md`](ADOPT.md): how to wrap Grok, a coding agent, a local server, or any other model
 - [`docs/PUBLIC_EMPLOY_BRIEFING.md`](PUBLIC_EMPLOY_BRIEFING.md): the public briefing
 - [`docs/OPTIONAL_MODEL.md`](OPTIONAL_MODEL.md): the optional-model contract
 - [`docs/LAYER_0_RUNTIME_BOUNDARY.md`](LAYER_0_RUNTIME_BOUNDARY.md): the Layer 0 boundary

@@ -92,7 +92,7 @@ OLD.forEach(function (stem) {
 });
 var PINS = {
   "index.html": "eab01fb4f08075d86ee3a399f8a3131d96e8fd7b750bd3abccb2f1e39958c8d4",
-  "licence.html": "dda0a5732ff161c3c3046fe5e36aaa1ef2b343833f48ea0bde24f1ec4f6fb8ef",
+  "licence.html": "3ff14b981e832b0ff0800f9a1c1944a6579f6efa78dc5616495f29e40d3fa2c7",
   "third-party-models.html": "5ac9c8fd6a6af1beca99049fa9fe50ae53a6a3ce311635f4c0daf5aaac0855b1",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "1425c2bf5ee3c1d72b06ce82c76a1df53fcb650f968c0b90fd44934f4c63cbc1",
