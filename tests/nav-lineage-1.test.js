@@ -18,6 +18,8 @@ const ORDER = [
   { href: '/', label: 'Home' },
   { href: '/comics.html', label: 'Comics', highlight: true },
   { href: '/plans.html', label: 'Plans' },
+  // SUPPORTERS-NAV-1 (Dec 25 2026, draft): Supporters joins the top bar right beside Plans.
+  { href: '/supporters.html', label: 'Supporters' },
   { href: '/employ.html', label: 'Employ' },
   { href: '/chat.html', label: 'Chat' },
   { href: '/docs/WHITEPAPER_v4.3.html', label: 'Whitepaper' },
@@ -31,7 +33,7 @@ ORDER.forEach(function (item, i) {
     assert.ok(links.indexOf(prev) < links.indexOf(needle), item.label + ' must follow ' + ORDER[i - 1].label);
   }
 });
-assert.strictEqual((links.match(/href:/g) || []).length, 7, 'top nav is exactly seven links (COMICS-SALES-NAV-1)');
+assert.strictEqual((links.match(/href:/g) || []).length, 8, 'top nav is exactly eight links (SUPPORTERS-NAV-1)');
 
 const MOVED = [
   { href: '/pilot.html', label: 'Pilot' },
@@ -242,7 +244,7 @@ function makeEl(tag) {
   const hrefs = [];
   bar.querySelectorAll('a[href]').forEach((a) => { hrefs.push(a.href); });
   bar.querySelectorAll('a[data-i18n]').forEach((a) => { byKey[a.getAttribute('data-i18n')] = a; });
-  assert.strictEqual(hrefs.length, 7, 'mounted top bar has exactly seven links (COMICS-SALES-NAV-1)');
+  assert.strictEqual(hrefs.length, 8, 'mounted top bar has exactly eight links (SUPPORTERS-NAV-1)');
   assert.ok(!byKey.navExamples && !byKey.navLineage && !byKey.navPilot && !byKey.navMoments && !byKey.navPrivacy,
     'trimmed links must not stay on the top bar');
   assert.strictEqual(byKey.navChat && byKey.navChat.textContent, 'Chat' === fr.navChat ? 'Chat' : fr.navChat);

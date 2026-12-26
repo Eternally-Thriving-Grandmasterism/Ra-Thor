@@ -115,7 +115,7 @@ assert(linkBlock.indexOf("{ href: '/employ.html', label: 'Employ' }") !== -1, 'f
 assert(linkBlock.indexOf("{ href: '/plans.html', label: 'Plans' }") !== -1, 'family walk must keep Plans');
 assert(linkBlock.indexOf("{ href: '/docs/WHITEPAPER_v4.3.html', label: 'Whitepaper' }") !== -1, 'family walk must include Whitepaper (WHITEPAPER-V43-1)');
 assert(linkBlock.indexOf("{ href: '/contact.html', label: 'Contact' }") !== -1, 'family walk must keep Contact');
-assert((linkBlock.match(/href:/g) || []).length === 7, 'family walk is the seven-link bar (COMICS-SALES-NAV-1)');
+assert((linkBlock.match(/href:/g) || []).length === 8, 'family walk is the eight-link bar (SUPPORTERS-NAV-1)');
 ['/examples.html', '/micro-moment.html', '/lineage.html', '/privacy.html', '/pilot.html'].forEach(function (href) {
   assert(linkBlock.indexOf(href) === -1, href + ' moved from the top bar to the footer (NAV-TRIM-1)');
   assert(familyNav.indexOf("'<a href=\"" + href + "\"'") !== -1, href + ' stays in the fallback footer');
