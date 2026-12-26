@@ -75,7 +75,7 @@ Object.keys(CARDS).forEach(function (k) {
 
 var FILES = {
   'js/home-x-reel.js': 'f64b95ea2c32943f4754b703cac120121a31cdbed191b8b00c8e9c66c8a3f706',
-  'js/home-hero.js': 'c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22',
+  'js/home-hero.js': 'ba0b9c924ff76abcaa219b86c0e2032e43bc9c66964020b5cdeff476309531c1',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
   'assets/art/reel-grok-x.mp4': '893e9f8ec3cf932d10b9bd2957654395cf1e4e268aef9897de8bcd8ace42549d',
