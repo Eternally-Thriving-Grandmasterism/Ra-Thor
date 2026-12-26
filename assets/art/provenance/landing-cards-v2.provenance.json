@@ -1,0 +1,45 @@
+{
+  "format": "rathor-art-provenance/1",
+  "sealed_manifest": {
+    "name": "landing-cards-v2-hm-scale-lock-2026-12-26",
+    "notes": "Mate Gate C approved (Dec 26, 2026): 4 new 3:2 hand-inked 2D landing-card posters and deterministic sealed-still seamless H.264 loops under HM-SCALE-LOCK (1.40:1 smooth cylindrical barrel + transparent open-top riveted HM4 pommel) and ED4."
+  },
+  "gate": {
+    "verdict": "PASS",
+    "date": "2026-12-26"
+  },
+  "files": [
+    {
+      "path": "assets/art/card-live-session-poster.webp",
+      "sha256": "ecbc7ae5bf173a0f24e8db00b54c7c0b022798c670e354dc7b067249e13aa4d7"
+    },
+    {
+      "path": "assets/art/card-live-session.mp4",
+      "sha256": "a6ec1855944af11cc104a891d21c7ae50c5096cbf6e41992024c52f55ab5c09e"
+    },
+    {
+      "path": "assets/art/card-continue-x-poster.webp",
+      "sha256": "4d8bebb3c097b6ecf564204d86a0a045a97f478059459ab111d875afe64b7f4b"
+    },
+    {
+      "path": "assets/art/card-continue-x.mp4",
+      "sha256": "ccde2c41411da28bbdfa2edff8f80efd8057e3471d59425d262cd46f963a7351"
+    },
+    {
+      "path": "assets/art/card-forge-build-poster.webp",
+      "sha256": "5157923605eb90b84844b43c39ee4d7a09cf6c0ffcbb4491b31c5654bfd71df4"
+    },
+    {
+      "path": "assets/art/card-forge-build.mp4",
+      "sha256": "be5048c89b26f9cfb6f46158c88b1e2826a8adb57f2d79dd43acfa22386ebe67"
+    },
+    {
+      "path": "assets/art/card-employ-poster.webp",
+      "sha256": "9c2dbaec6b2c9a934597db407ddf2f59e62939875d7caee05b8f615008aeb6fe"
+    },
+    {
+      "path": "assets/art/card-employ.mp4",
+      "sha256": "ba714bf388f6b52324d0fb8c608927dedc67a6149fc4d427bce2e20ed5905c23"
+    }
+  ]
+}

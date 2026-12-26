@@ -55,10 +55,10 @@ assert(sha(hero) === 'c7388f415e4f679286b0a5e13f54ccfd5033a2cdea981f0ad5e4f40bfe
 // A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): handshake and xsession re-pinned for the v3.4 poster alts (alt text only; reels, posters, hrefs and JS unchanged).
 // LM-94-EMPLOY-LOOP-V35 (Mate, Dec 14 2026): employ re-pinned for the v35 poster src only (alt, href, reel wiring unchanged); handshake unchanged.
 var CARDS = {
-  handshake: ['ee79a2726094b3700d80616b7f705043ec5ea200fb50f465a011bab872a91699', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
-  xsession: ['2fea22ecf57407e22e723fbb536f4a1e8bc6807f4856e3411316638091886b43', 'x-cta', '/go-x.html'],
-  build: ['8a2ea4bf8d78440cad7aa282f5e22a1ff0026718bfac34e30e222874e61bc7c7', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
-  employ: ['876b07175dcf9b14bc544308339ef1d699b4e166a4b36882c9218746215b804d', 'employ-cta', '/employ.html']
+  handshake: ['676109efa953bdaf0ff44233a1cc8567c78cafd6da0949b1f1daed41b9914a08', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
+  xsession: ['57f71491eb213759c0d9beffec565feb4e917d617dc0eece34b7460007e50f55', 'x-cta', '/go-x.html'],
+  build: ['b11cca6dd25f30f67420c76b04268ed50254850d2bccc2e293479746e1ebcff5', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
+  employ: ['cae6b7f9d36d412ad5ebef079cca9fcb30f3516ab61e1ba658b6b0699006bb8e', 'employ-cta', '/employ.html']
 };
 Object.keys(CARDS).forEach(function (k) {
   var a = html.lastIndexOf('<div class="card-hover', html.indexOf('data-rt-reel="' + k + '"'));
@@ -74,7 +74,7 @@ Object.keys(CARDS).forEach(function (k) {
 });
 
 var FILES = {
-  'js/home-x-reel.js': 'f64b95ea2c32943f4754b703cac120121a31cdbed191b8b00c8e9c66c8a3f706',
+  'js/home-x-reel.js': '3fa3799c264601e3b1aa233f93e6bc48a9ac4e44e4417b39e319c9d1b672f391',
   'js/home-hero.js': 'ba0b9c924ff76abcaa219b86c0e2032e43bc9c66964020b5cdeff476309531c1',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
@@ -99,7 +99,16 @@ var FILES = {
   'assets/art/reel-grok-employ-v34.mp4': '64983d95dc4f9916263f6fa365af5e136e6da096ac4021ccf75d7e925ab96d3b',
   'assets/art/reel-sentinel-architecture.mp4': 'c0355b1e5ad0382b0220f6e2e33b54185d6ea01e6c2a1af5b6b6a49734f47c4e',
   'assets/art/reel-tolc-heart.mp4': '38c09559c3afffda7aee42e1ebec99d827d19ae117fb2d8ed25113a425343768',
-  'assets/art/reel-rathor-winged-hammer.mp4': '5061aa72c0b649cab2c8c7da0ccef053006cca27c01da09f64f21bacb88e7789'
+  'assets/art/reel-rathor-winged-hammer.mp4': '5061aa72c0b649cab2c8c7da0ccef053006cca27c01da09f64f21bacb88e7789',
+  // Canon HM-SCALE-LOCK (Mate Gate C, Dec 26 2026): 4 new 3:2 hand-inked 2D landing-card posters & sealed-still seamless loops (zero "grok" in filenames).
+  'assets/art/card-live-session-poster.webp': 'ecbc7ae5bf173a0f24e8db00b54c7c0b022798c670e354dc7b067249e13aa4d7',
+  'assets/art/card-live-session.mp4': 'a6ec1855944af11cc104a891d21c7ae50c5096cbf6e41992024c52f55ab5c09e',
+  'assets/art/card-continue-x-poster.webp': '4d8bebb3c097b6ecf564204d86a0a045a97f478059459ab111d875afe64b7f4b',
+  'assets/art/card-continue-x.mp4': 'ccde2c41411da28bbdfa2edff8f80efd8057e3471d59425d262cd46f963a7351',
+  'assets/art/card-forge-build-poster.webp': '5157923605eb90b84844b43c39ee4d7a09cf6c0ffcbb4491b31c5654bfd71df4',
+  'assets/art/card-forge-build.mp4': 'be5048c89b26f9cfb6f46158c88b1e2826a8adb57f2d79dd43acfa22386ebe67',
+  'assets/art/card-employ-poster.webp': '9c2dbaec6b2c9a934597db407ddf2f59e62939875d7caee05b8f615008aeb6fe',
+  'assets/art/card-employ.mp4': 'ba714bf388f6b52324d0fb8c608927dedc67a6149fc4d427bce2e20ed5905c23'
 };
 Object.keys(FILES).forEach(function (f) {
   assert(sha(read(f)) === FILES[f], f + ' must stay byte-identical');
