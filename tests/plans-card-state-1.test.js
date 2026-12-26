@@ -1,4 +1,4 @@
-/* PLANS-CARD-STATE-1: the three Plans chooser cards and the two
+/* PLANS-CARD-STATE-1: the two Plans chooser cards and the two
  * landing Plans cards share one highlight class. Hover is gated
  * behind @media (hover: hover). Contact: info@Rathor.ai
  */
@@ -22,12 +22,12 @@ assert(!/\.rt-plans-business-card\s*\{/.test(plans) && !/\.rt-plans-business-car
 var choose = plans.match(/<section id="choose"[\s\S]*?<\/section>/);
 assert(choose, 'plans.html must keep #choose');
 var chooseCards = choose[0].match(/class="[^"]*\bcard-link\b[^"]*"/g) || [];
-assert.strictEqual(chooseCards.length, 3, '#choose must have three clickable cards');
+assert.strictEqual(chooseCards.length, 2, '#choose must have two clickable cards');
 chooseCards.forEach(function (cls, i) {
   assert(/\brt-plan-choice\b/.test(cls), 'chooser card ' + (i + 1) + ' must use the shared rt-plan-choice class');
   assert(/\brt-card-uniform\b/.test(cls), 'chooser card ' + (i + 1) + ' must keep rt-card-uniform');
 });
-assert.strictEqual((choose[0].match(/class="stretched-link/g) || []).length, 3,
+assert.strictEqual((choose[0].match(/class="stretched-link/g) || []).length, 2,
   'each chooser card keeps a stretched-link');
 assert(!/\bid=["'][^"']+["']/.test(choose[0].replace(/<section id="choose"/, '<section ')),
   'chooser cards have no ids that would pre-highlight via :target');

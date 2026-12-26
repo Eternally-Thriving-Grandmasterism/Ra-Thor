@@ -1,7 +1,7 @@
-/* PLANS-PAGE-1: new English Plans page with Business and Supporter
+/* PLANS-PAGE-1: new English Plans page with Business and Free use
  * side by side. The five pinned Payment Links appear byte-exact, the
  * landing no longer hosts the Buy buttons, the Supporter block moved to supporters.html (SUPPORTERS-SPLIT-1),
- * plans.html keeps a #supporter-pass pointer to supporters.html, and plans.html is not
+ * plans.html no longer shows the supporters cards (they live on supporters.html), and plans.html is not
  * added to sw.js or any precache list.
  * Contact: info@Rathor.ai
  */
@@ -44,9 +44,8 @@ assert(supporters.indexOf('src="/js/family-nav-2026-08-22.js"') !== -1, 'support
 
 var spPlans = supporters.match(/<section id="supporter-pass"[\s\S]*?<\/section>/);
 assert(spPlans, 'supporters.html must carry #supporter-pass');
-var spAlias = plans.match(/<section id="supporter-pass"[\s\S]*?<\/section>/);
-assert(spAlias, 'plans.html keeps the #supporter-pass anchor for older links');
-assert(spAlias[0].indexOf('href="/supporters.html#supporter-pass"') !== -1, 'plans.html #supporter-pass points to supporters.html');
+assert(plans.indexOf('id="supporter-pass"') === -1, 'plans.html no longer carries the Supporter Pass card (it lives on supporters.html)');
+assert(plans.indexOf('>Supporter Pass</h2>') === -1, 'plans.html chooser no longer carries the Supporter Pass card');
 assert(plans.indexOf('href="/supporters.html"') !== -1, 'plans.html cross-links to supporters.html');
 assert(supporters.indexOf('href="/plans.html"') !== -1, 'supporters.html cross-links to plans.html');
 assert(home.indexOf('buy.stripe.com') === -1, 'landing Buy buttons have moved off index.html');
@@ -67,7 +66,7 @@ assert(biz[0].indexOf('tel:+16504447224') !== -1 && biz[0].indexOf('tel:+1416904
 assert(biz[0].indexOf('data-golive-link="PAYLINK_100"') !== -1 && biz[0].indexOf('data-golive-link="PAYLINK_400"') !== -1, 'licence Buy anchors sit in #business');
 assert(biz[0].indexOf('PAYLINK_SP_') === -1, 'Supporter Buy anchors do not sit in #business');
 
-assert(plans.indexOf('id="business"') < plans.indexOf('id="supporter-pass"'), '#business comes before #supporter-pass');
+assert(plans.indexOf('id="business"') < plans.indexOf('id="free"'), '#business comes before #free');
 assert(plans.indexOf('id="plans-top"') !== -1, 'plans.html has #plans-top');
 assert(plans.indexOf('id="choose"') !== -1, 'plans.html has #choose');
 assert(plans.indexOf('id="free"') !== -1, 'plans.html has #free');
@@ -92,4 +91,4 @@ assert(plans.indexOf('discord.gg/neUQMsTn6A') === -1, 'Supporter Discord invite 
   assert(fs.existsSync(path.join(root, f)), f + ' must remain in the repo');
 });
 
-console.log('plans-page-1: five anchors byte-exact, disclosure in #supporter-pass, paid-once bullet and terms/privacy in #business, #business before #supporter-pass, no faq-accordion, exactly 4 FAQ items, no #compare, absent from sw.js');
+console.log('plans-page-1: five anchors byte-exact, disclosure in #supporter-pass, paid-once bullet and terms/privacy in #business, #business before #free, no faq-accordion, exactly 4 FAQ items, no #compare, absent from sw.js');
