@@ -189,7 +189,7 @@ var LOCKED = {
   'js/loop-xfade.js': '751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757',
   'sw.js': '774efa43031b801c1274e2d29a6216d08749a2eb3f3ed17922864bd25ab905b9',
   'PUBLIC_CLAIM.lock.md': '4fabc4cda98d36d14430e34cf87ccdd5c1fc6606ecb4075249e0d7a6daa1b075',
-  'js/chat.js': 'b5e7261049e866a48c2f314f17aa7886630ac52f4b1d7e40b22c3ed44d4272b9',
+  'js/chat.js': 'fd6be15785134c6f55065245850036c1d84cd9c2dd3325b9e40f8bbb6b650f8d',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/rathor-hero-thunder-stand.jpg': 'bb249a13c817456ba195f954a0065c94e36521c8953534d13cb709f5ff09eac1', // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
