@@ -46,7 +46,16 @@ var files = {
   'assets/art/reel-grok-x-v40-poster.webp': 229562,
   // LM-94 (Mate, Dec 14 2026: approved the employ remake; handshake stays v34): canon remake of the How to employ loop (Grok Imagine image-to-video from the v3.4 card still); the employ v34 loop and old poster stay on disk, unreferenced.
   'assets/art/reel-grok-employ-v35.mp4': 870111,
-  'assets/art/reel-grok-employ-v35-poster.webp': 127130
+  'assets/art/reel-grok-employ-v35-poster.webp': 127130,
+  // Canon HM-SCALE-LOCK (Mate Gate C, Dec 26 2026): 4 new 3:2 hand-inked 2D landing-card posters & sealed-still loops (zero "grok" in filenames); older loops/posters stay on disk, unreferenced.
+  'assets/art/card-live-session-poster.webp': 202390,
+  'assets/art/card-live-session.mp4': 1479544,
+  'assets/art/card-continue-x-poster.webp': 166502,
+  'assets/art/card-continue-x.mp4': 1315019,
+  'assets/art/card-forge-build-poster.webp': 193178,
+  'assets/art/card-forge-build.mp4': 1430780,
+  'assets/art/card-employ-poster.webp': 201508,
+  'assets/art/card-employ.mp4': 1440565
 };
 Object.keys(files).forEach(function (rel) {
   var full = path.join(root, rel);
@@ -118,13 +127,17 @@ var js = read('js/home-x-reel.js');
 assert(js.indexOf('reel-sentinel-architecture.mp4') !== -1, 'script must name the sentinel mp4');
 assert(js.indexOf('reel-tolc-heart.mp4') !== -1, 'script must name the tolc mp4');
 assert(js.indexOf('reel-rathor-winged-hammer.mp4') === -1, 'script must not name the retired hammer mp4');
-assert(js.indexOf('reel-grok-handshake-v40.mp4') !== -1, 'script must name the handshake v40 mp4');
+assert(js.indexOf('card-live-session.mp4') !== -1, 'script must name the card-live-session mp4');
+assert(js.indexOf('reel-grok-handshake-v40.mp4') === -1, 'script no longer names the handshake v40 mp4');
 assert(js.indexOf('reel-grok-handshake-v34.mp4') === -1, 'script no longer names the handshake v3.4 mp4');
-assert(js.indexOf('reel-grok-build-v34.mp4') !== -1, 'script must name the build v3.4 mp4');
-assert(js.indexOf('reel-grok-x-v40.mp4') !== -1, 'script must name the x v40 mp4');
+assert(js.indexOf('card-forge-build.mp4') !== -1, 'script must name the card-forge-build mp4');
+assert(js.indexOf('reel-grok-build-v34.mp4') === -1, 'script no longer names the build v3.4 mp4');
+assert(js.indexOf('card-continue-x.mp4') !== -1, 'script must name the card-continue-x mp4');
+assert(js.indexOf('reel-grok-x-v40.mp4') === -1, 'script no longer names the x v40 mp4');
 assert(js.indexOf('reel-grok-x-v35.mp4') === -1, 'script no longer names the x v3.5 mp4');
 assert(js.indexOf('reel-grok-x-v34.mp4') === -1, 'script no longer names the x v3.4 mp4');
-assert(js.indexOf('reel-grok-employ-v35.mp4') !== -1, 'script must name the employ v3.5 mp4');
+assert(js.indexOf('card-employ.mp4') !== -1, 'script must name the card-employ mp4');
+assert(js.indexOf('reel-grok-employ-v35.mp4') === -1, 'script no longer names the employ v3.5 mp4');
 assert(js.indexOf('reel-grok-employ-v34.mp4') === -1, 'script no longer names the employ v3.4 mp4');
 assert(js.indexOf('video.twimg.com') === -1, 'script must not leave a video.twimg.com src');
 assert(js.indexOf("document.querySelectorAll('[data-rt-reel]')") !== -1, 'card clips use the same reel wiring');
@@ -189,7 +202,7 @@ function assertClip(slice, key, poster, alt, ctaId, sessionHref, postUrl, newTab
   assert(slice.indexOf('data-rt-reel="' + key + '"') !== -1, key + ' frame must be present');
   assert(slice.indexOf('data-rt-reel="' + key + '"') < slice.indexOf('id="' + ctaId + '"'), key + ' clip sits above the button');
   assert(slice.indexOf(poster) !== -1, key + ' poster must be on the card');
-  assert(slice.indexOf('width="960"') !== -1 && slice.indexOf('height="644"') !== -1, key + ' poster must set width and height');
+  assert(slice.indexOf('width="960"') !== -1 && slice.indexOf('height="640"') !== -1, key + ' poster must set width and height');
   assert(slice.indexOf('alt="' + alt + '"') !== -1, key + ' alt must describe the picture');
   assert(slice.indexOf('loading="lazy"') !== -1, key + ' poster img is lazy');
   assert(slice.indexOf('Draft visual. Not a product.') === -1, key + ' has no disclaimer caption');
@@ -222,8 +235,8 @@ var grokCard = cardSlice('grok-title', 'x-title');
 assertClip(
   grokCard,
   'handshake',
-  'reel-grok-handshake-v40-poster.webp',
-  'RATHOR.AI, a black-and-gold armored guardian, shakes hands with a crystal figure traced in gold in a dark marble hall.',
+  'card-live-session-poster.webp',
+  'RATHOR.AI, a black-and-gold armored guardian with warhammer and tower shield, shakes hands with a smiling gold-traced crystal partner inside a glowing sanctuary circle.',
   'grok-cta',
   'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'
 );
@@ -231,8 +244,8 @@ var buildCard = cardSlice('vibe-title', 'employ-title');
 assertClip(
   buildCard,
   'build',
-  'reel-grok-build-poster.webp',
-  'RATHOR.AI, a black-and-gold armored guardian with an Eye-of-Horus halo, pours golden light from his winged hammer onto an anvil where a crystal figure traced in gold builds a glowing wireframe, in a dark marble hall.',
+  'card-forge-build-poster.webp',
+  'RATHOR.AI, a black-and-gold armored guardian with warhammer and tower shield, stands beside a smiling gold-traced crystal partner shaping a glowing golden wireframe lattice on a dark forge anvil.',
   'vibe-cta',
   'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'
 );
@@ -240,8 +253,8 @@ var xCard = cardSlice('x-title', 'vibe-title');
 assertClip(
   xCard,
   'xsession',
-  'reel-grok-x-v40-poster.webp',
-  'RATHOR.AI, a black-and-gold armored guardian, stands beside a crystal figure traced in gold under beams of golden light.',
+  'card-continue-x-poster.webp',
+  'RATHOR.AI, a black-and-gold armored guardian with warhammer and tower shield, stands beside a smiling gold-traced crystal partner sending golden sparks into a stormy night sky.',
   'x-cta',
   '/go-x.html',
   'https://x.com/AlphaProMega/status/2107689413517979810',
@@ -251,8 +264,8 @@ var employCard = cardSlice('employ-title', 'rathor-v14-cta');
 assertClip(
   employCard,
   'employ',
-  'reel-grok-employ-v35-poster.webp',
-  'RATHOR.AI, a black-and-gold armored guardian with an Eye-of-Horus halo, holds his winged hammer and shield beside a crystal figure traced in light, in front of three ankh-topped doorways joined by a glowing gold path.',
+  'card-employ-poster.webp',
+  'RATHOR.AI, a black-and-gold armored guardian with golden eye halo, warhammer and notched tower shield, stands beside a smiling gold-traced crystal partner holding a glowing golden lattice sphere in a dark hall.',
   'employ-cta',
   '/employ.html',
   'https://x.com/AlphaProMega/status/2107689413517979810',
@@ -262,8 +275,8 @@ assert(html.indexOf('<a href="/go-x.html" target="_blank" rel="noopener" class="
 assert(html.indexOf('<a href="/employ.html" class="card-hover') === -1, 'employ card is not one link');
 assert(grokCard.indexOf('2107689413517979810') === -1 && grokCard.indexOf('data-rt-reel="xsession"') === -1, 'grok card stays the handshake clip');
 assert(buildCard.indexOf('2107689413517979810') === -1 && buildCard.indexOf('data-rt-reel="employ"') === -1, 'build card stays the hammer clip');
-assert(reelApi.CLIPS.xsession === '/assets/art/reel-grok-x-v40.mp4', 'xsession key points at the local mp4');
-assert(reelApi.CLIPS.employ === '/assets/art/reel-grok-employ-v35.mp4', 'employ key points at the local mp4');
+assert(reelApi.CLIPS.xsession === '/assets/art/card-continue-x.mp4', 'xsession key points at the local mp4');
+assert(reelApi.CLIPS.employ === '/assets/art/card-employ.mp4', 'employ key points at the local mp4');
 assert(reel.indexOf('reel-grok-') === -1 && reel.indexOf('2107582671530475617') === -1 && reel.indexOf('2107689413517979810') === -1, 'intro reel does not take the card clips');
 assert(html.indexOf('Draft visual. Not a product.') === -1, 'home page has no disclaimer caption');
 
