@@ -39,11 +39,16 @@
   if (window.__rtFamilyNav) return;
   window.__rtFamilyNav = true;
 
+  /* COMICS-SALES-NAV-1 (Dec 21 2026, draft for Mate's review): revenue pages one click away.
+     Top bar is Home, Comics, Plans, Employ, Chat, Whitepaper, Contact.
+     NAV-UNIFORM-1 (Dec 21 2026): every top-bar link shares one default style; only the
+     current page gets the active pill (aria-current="page"). Comics is no longer highlighted. */
   var LINKS = [
     { href: '/', label: 'Home' },
-    { href: '/chat.html', label: 'Chat' },
-    { href: '/employ.html', label: 'Employ' },
+    { href: '/comics.html', label: 'Comics' },
     { href: '/plans.html', label: 'Plans' },
+    { href: '/employ.html', label: 'Employ' },
+    { href: '/chat.html', label: 'Chat' },
     { href: '/docs/WHITEPAPER_v4.3.html', label: 'Whitepaper' },
     { href: '/contact.html', label: 'Contact' }
   ];
@@ -153,7 +158,7 @@
         a.setAttribute('data-i18n', navKey);
         a.__rtNavEn = item.label;
       }
-      styleLink(a, isHere(item.href));
+      styleLink(a, isHere(item.href) || (item.href === '/comics.html' && here === '/comics'));
       nav.appendChild(a);
     });
 
@@ -366,7 +371,7 @@
               '<a href="/privacy.html"' + fk('navPrivacy') + '>Privacy</a>' +
               '<a href="/plans.html">Plans</a>' +
               '<a href="/licence.html"' + fk('navLicence') + '>Rathor.ai Commercial Licence</a>' +
-              '<a href="/#supporter-pass">Supporter Pass</a>' +
+              '<a href="/supporters.html#supporter-pass">Supporter Pass</a>' +
               '<a href="/supporters.html">Supporters</a>' +
               '<a href="/third-party-models.html">Third-party models</a>' +
               '<a href="/lineage.html"' + fk('navLineage') + '>Lineage</a>' +

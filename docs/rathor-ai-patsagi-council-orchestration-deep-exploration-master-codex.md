@@ -35,7 +35,7 @@ https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/new/main/docs/ratho
 9. Monorepo Architecture Council – Self-healing structure  
 10. Ethical Defense & Sovereign AI Council – PQC + PUF protection  
 11. Creative Freedom & Entertainment Council – ASRE + gaming  
-12. Global Wholesome Role Expansion Council – Human role replacement  
+12. Global Wholesome Role Expansion Council – Support for wholesome human roles  
 13. NEXi Overseer Lattice Masters – Meta-coordination and hotfix orchestration
 
 ## Key PATSAGi Orchestration Table

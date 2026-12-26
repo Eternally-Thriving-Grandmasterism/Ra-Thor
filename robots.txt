@@ -13,3 +13,4 @@ Sitemap: https://rathor.ai/sitemap.xml
 Disallow: /tmp/
 Disallow: /.git/
 Disallow: /node_modules/
+Disallow: /docs/archive/

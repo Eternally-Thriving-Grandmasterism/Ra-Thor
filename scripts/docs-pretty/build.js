@@ -37,7 +37,7 @@ var DOCS = [
 /* ART-UPLIFT-1: one shared doc cover scene; each page differs by crop and tint only.
  * Sits between .rt-doc-bar and .rt-doc-layout, outside the article, so wording parity holds. */
 var COVER = '/assets/art/' + 'hero-docs-archive-light-canon34'; /* split so only built pages carry the full URL */
-var COVER_ALT = 'RATHOR.AI, in obsidian-black and polished-gold armour with a radiant gold halo and green Eye of Horus shoulder seals, stands with an upright gold hammer and a tall Tree of Life shield beside a glowing open book on a lectern in a bright marble library.';
+var COVER_ALT = 'RATHOR.AI, in obsidian-black and polished-gold armour with a radiant gold halo and green Eye of Horus shoulder seals, stands with an upright gold hammer and a tall Tree of Life shield in a dark columned archive hall, with beams of light falling from above.';
 var COVER_VARIANT = {
   'docs/WHITEPAPER_v4.3.html': '',
   'docs/FAQ.html': ' rt-art-hero-wide rt-art-hero-warm',
@@ -327,9 +327,14 @@ function page(doc, r) {
     '  <meta property="og:url" content="' + esc(url) + '">',
     '  <meta property="og:title" content="' + esc(title) + ' — Rathor.ai">',
     '  <meta property="og:description" content="' + esc(desc) + '">',
-    '  <meta property="og:image" content="https://rathor.ai/icons/rathorai-og-canon34-1200x630.png">',
+    '  <meta property="og:image" content="https://rathor.ai/icons/rathorai-og-canon34-safe-1200x630.png">',
+    '  <meta property="og:image:width" content="1200">',
+    '  <meta property="og:image:height" content="630">',
+    '  <meta property="og:image:type" content="image/png">',
+    '  <meta property="og:image:alt" content="RATHOR.AI in black and gold armour with his winged hammer and tree-of-life shield, beside the RATHOR.AI wordmark">',
     '  <meta name="twitter:card" content="summary_large_image">',
-    '  <meta name="twitter:image" content="https://rathor.ai/icons/rathorai-og-canon34-1200x630.png">',
+    '  <meta name="twitter:image" content="https://rathor.ai/icons/rathorai-og-canon34-safe-1200x630.png">',
+    '  <meta name="twitter:image:alt" content="RATHOR.AI in black and gold armour with his winged hammer and tree-of-life shield, beside the RATHOR.AI wordmark">',
     '  <link rel="canonical" href="' + esc(url) + '">',
     '  <link rel="alternate" type="text/markdown" href="' + esc(raw) + '">',
     '  <link rel="manifest" href="/manifest.json">',

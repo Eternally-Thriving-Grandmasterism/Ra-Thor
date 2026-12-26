@@ -39,6 +39,11 @@ var files = {
   // LM-93 (Mate, Dec 13 2026): Mate's own Grok Imagine loop for the Continue on X card; the v34 loop and old poster stay on disk, unreferenced.
   'assets/art/reel-grok-x-v35.mp4': 1400452,
   'assets/art/reel-grok-x-v35-poster.webp': 235272,
+  // Mate (Dec 17 2026, "Just use this"): Grok Imagine v40 loops + 2D posters for Open a Live Session and Continue on X; older loops/posters stay on disk, unreferenced.
+  'assets/art/reel-grok-handshake-v40.mp4': 1401572,
+  'assets/art/reel-grok-handshake-v40-poster.webp': 233138,
+  'assets/art/reel-grok-x-v40.mp4': 1439814,
+  'assets/art/reel-grok-x-v40-poster.webp': 229562,
   // LM-94 (Mate, Dec 14 2026: approved the employ remake; handshake stays v34): canon remake of the How to employ loop (Grok Imagine image-to-video from the v3.4 card still); the employ v34 loop and old poster stay on disk, unreferenced.
   'assets/art/reel-grok-employ-v35.mp4': 870111,
   'assets/art/reel-grok-employ-v35-poster.webp': 127130
@@ -85,21 +90,18 @@ assert(reel.indexOf('rel="noopener"') !== -1 && reel.indexOf('target="_blank"') 
 var alts = [
   ['464', '664', 'A luminous blue-white humanoid figure stands between a bright sun and a spiral galaxy, inside glowing circles and geometric marks.'],
   ['640', '952', 'A blue lightning-lined robot figure holds out an open hand under a glowing pink heart with the word TOLC.'],
-  ['960', '644', 'RATHOR.AI, a black-and-gold armored guardian with an Eye-of-Horus halo, raises his winged hammer in front of a glowing green-and-gold ring.']
 ];
 alts.forEach(function (row) {
   assert(reel.indexOf('width="' + row[0] + '"') !== -1 && reel.indexOf('height="' + row[1] + '"') !== -1, row[0] + ' poster must set width and height');
   assert(reel.indexOf('alt="' + row[2] + '"') !== -1, 'alt must describe the picture');
 });
-assert((reel.match(/loading="lazy"/g) || []).length === 3, 'each poster img is lazy');
+assert((reel.match(/loading="lazy"/g) || []).length === 2, 'each poster img is lazy');
 assert((reel.match(/<figcaption\b/g) || []).length === 2, 'only the two captioned posts have figcaptions');
-assert(reel.indexOf('data-rt-reel="hammer"') !== -1, 'hammer frame must be present');
-var hammerAt = reel.indexOf('data-rt-reel="hammer"');
-var hammerFig = reel.slice(hammerAt, reel.indexOf('</figure>', hammerAt));
-assert(hammerFig.indexOf('<figcaption') === -1, 'hammer has no caption');
+// Retired (Dec 22 2026): the legacy winged-hammer reel is removed from the home page entirely.
+assert(html.indexOf('data-rt-reel="hammer"') === -1 && html.indexOf('reel-rathor-winged-hammer') === -1 && html.indexOf('rt-x-reel-parked-hammer') === -1, 'legacy hammer reel is removed');
 
 var videos = reel.match(/<video\b[^>]*>/g);
-assert(videos && videos.length === 3, 'three video shells');
+assert(videos && videos.length === 2, 'two video shells');
 videos.forEach(function (tag) {
   assert(tag.indexOf('muted') !== -1, 'video must be muted');
   assert(tag.indexOf('autoplay') !== -1, 'video must autoplay');
@@ -115,10 +117,12 @@ assert(html.indexOf('@media (prefers-reduced-motion: reduce)') !== -1 && html.in
 var js = read('js/home-x-reel.js');
 assert(js.indexOf('reel-sentinel-architecture.mp4') !== -1, 'script must name the sentinel mp4');
 assert(js.indexOf('reel-tolc-heart.mp4') !== -1, 'script must name the tolc mp4');
-assert(js.indexOf('reel-rathor-winged-hammer.mp4') !== -1, 'script must name the hammer mp4');
-assert(js.indexOf('reel-grok-handshake-v34.mp4') !== -1, 'script must name the handshake v3.4 mp4');
+assert(js.indexOf('reel-rathor-winged-hammer.mp4') === -1, 'script must not name the retired hammer mp4');
+assert(js.indexOf('reel-grok-handshake-v40.mp4') !== -1, 'script must name the handshake v40 mp4');
+assert(js.indexOf('reel-grok-handshake-v34.mp4') === -1, 'script no longer names the handshake v3.4 mp4');
 assert(js.indexOf('reel-grok-build-v34.mp4') !== -1, 'script must name the build v3.4 mp4');
-assert(js.indexOf('reel-grok-x-v35.mp4') !== -1, 'script must name the x v3.5 mp4');
+assert(js.indexOf('reel-grok-x-v40.mp4') !== -1, 'script must name the x v40 mp4');
+assert(js.indexOf('reel-grok-x-v35.mp4') === -1, 'script no longer names the x v3.5 mp4');
 assert(js.indexOf('reel-grok-x-v34.mp4') === -1, 'script no longer names the x v3.4 mp4');
 assert(js.indexOf('reel-grok-employ-v35.mp4') !== -1, 'script must name the employ v3.5 mp4');
 assert(js.indexOf('reel-grok-employ-v34.mp4') === -1, 'script no longer names the employ v3.4 mp4');
@@ -218,7 +222,7 @@ var grokCard = cardSlice('grok-title', 'x-title');
 assertClip(
   grokCard,
   'handshake',
-  'reel-grok-handshake-poster.webp',
+  'reel-grok-handshake-v40-poster.webp',
   'RATHOR.AI, a black-and-gold armored guardian, shakes hands with a crystal figure traced in gold in a dark marble hall.',
   'grok-cta',
   'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'
@@ -236,7 +240,7 @@ var xCard = cardSlice('x-title', 'vibe-title');
 assertClip(
   xCard,
   'xsession',
-  'reel-grok-x-v35-poster.webp',
+  'reel-grok-x-v40-poster.webp',
   'RATHOR.AI, a black-and-gold armored guardian, stands beside a crystal figure traced in gold under beams of golden light.',
   'x-cta',
   '/go-x.html',
@@ -258,7 +262,7 @@ assert(html.indexOf('<a href="/go-x.html" target="_blank" rel="noopener" class="
 assert(html.indexOf('<a href="/employ.html" class="card-hover') === -1, 'employ card is not one link');
 assert(grokCard.indexOf('2107689413517979810') === -1 && grokCard.indexOf('data-rt-reel="xsession"') === -1, 'grok card stays the handshake clip');
 assert(buildCard.indexOf('2107689413517979810') === -1 && buildCard.indexOf('data-rt-reel="employ"') === -1, 'build card stays the hammer clip');
-assert(reelApi.CLIPS.xsession === '/assets/art/reel-grok-x-v35.mp4', 'xsession key points at the local mp4');
+assert(reelApi.CLIPS.xsession === '/assets/art/reel-grok-x-v40.mp4', 'xsession key points at the local mp4');
 assert(reelApi.CLIPS.employ === '/assets/art/reel-grok-employ-v35.mp4', 'employ key points at the local mp4');
 assert(reel.indexOf('reel-grok-') === -1 && reel.indexOf('2107582671530475617') === -1 && reel.indexOf('2107689413517979810') === -1, 'intro reel does not take the card clips');
 assert(html.indexOf('Draft visual. Not a product.') === -1, 'home page has no disclaimer caption');

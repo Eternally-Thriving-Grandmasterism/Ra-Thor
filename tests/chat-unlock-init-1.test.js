@@ -128,6 +128,8 @@ function makeSandbox(encrypted) {
     'function warnIfPlaintextUnderFlag() { counts.warn++; }',
     'function addNotice() {}',
     'function loadSettings() {}',
+    'function renderReadAloudBar() {}',
+    'function updateEncryptIndicator() {}',
     'function renderLocalServerPresets() {}',
     'function renderNetMode() {}',
     'function sendMessage() {}',

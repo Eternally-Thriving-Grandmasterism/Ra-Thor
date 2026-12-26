@@ -184,14 +184,14 @@ fs.readdirSync(path.join(root, 'assets/art')).filter(function (n) { return n.ind
 
 /* 4. Locked files: landing hero, reels, crossfade helper, service worker, claim lock, chat prompt. */
 var LOCKED = {
-  'js/home-x-reel.js': '9a3652d96eb995667f5d9c1f2a1159e96355919977b8063ccd9f9b5d2feebc19',
-  'js/home-hero.js': 'c0ee0c67f7919a437e4528a8a12d8cf8b90d5e87f9834d55d97724e32e87ae22',
+  'js/home-x-reel.js': 'f64b95ea2c32943f4754b703cac120121a31cdbed191b8b00c8e9c66c8a3f706',
+  'js/home-hero.js': 'ba0b9c924ff76abcaa219b86c0e2032e43bc9c66964020b5cdeff476309531c1',
   'js/loop-xfade.js': '751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757',
-  'sw.js': '6a9176f618d1e1b9fd72bb68e1458d5127c9dae729f99931305f115cd4d203b5',
+  'sw.js': '774efa43031b801c1274e2d29a6216d08749a2eb3f3ed17922864bd25ab905b9',
   'PUBLIC_CLAIM.lock.md': '4fabc4cda98d36d14430e34cf87ccdd5c1fc6606ecb4075249e0d7a6daa1b075',
-  'js/chat.js': 'b5e7261049e866a48c2f314f17aa7886630ac52f4b1d7e40b22c3ed44d4272b9',
+  'js/chat.js': 'fd6be15785134c6f55065245850036c1d84cd9c2dd3325b9e40f8bbb6b650f8d',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
-  'assets/art/rathor-hero-thunder-stand.jpg': 'cf747cd6ee9ca5093e60ce21b4c76071121ac89aa0a9881e37c0648eac7b4d52',
+  'assets/art/rathor-hero-thunder-stand.jpg': 'bb249a13c817456ba195f954a0065c94e36521c8953534d13cb709f5ff09eac1', // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
   'assets/art/reel-grok-x.mp4': '893e9f8ec3cf932d10b9bd2957654395cf1e4e268aef9897de8bcd8ace42549d',
   'assets/art/reel-grok-build.mp4': '524970b0752e6050c36c6acf7cfd9608c90e745bd6521c35eb3227f0cb89622f',
@@ -201,6 +201,10 @@ var LOCKED = {
   'assets/art/reel-grok-x-v34.mp4': 'e7ea0db9d27e768eac3cb6ae5817ae59b9289044b10891d0e8b83e1c2d08f71e',
   'assets/art/reel-grok-x-v35.mp4': '76e0ac281595083ab9fe60d6f627e0dbe80dffc130450b7c824eac166d9937e7',
   'assets/art/reel-grok-x-v35-poster.webp': '4b452357157e2afd5c00c351b4bf027d2b210423c59217e2552a361c3c6edcaa',
+  'assets/art/reel-grok-handshake-v40.mp4': '93d5f6de7a0d5ba821669363f8a3aaed7a4158c9ff630c9dec4e25ec1a7e3bf3',
+  'assets/art/reel-grok-handshake-v40-poster.webp': 'a384ed6a66709d8b5fd79a87a3d05aca8335e91384a0d93d62459eaba7f2c433',
+  'assets/art/reel-grok-x-v40.mp4': 'b65f6787c26230717db9f6184f6c31fa399905dfada4464efac36347a08e2922',
+  'assets/art/reel-grok-x-v40-poster.webp': '75631e3ef8ceb23c6fe48766be062b4e6439b4eda509530e237c682a27819dcc',
   'assets/art/reel-grok-employ-v35.mp4': 'b01797b0df134a2e047982d3e3b38c8dd906dc307ea8ef647da99e6c9bf79a49',
   'assets/art/reel-grok-employ-v35-poster.webp': '0c911f41d065629b2d0968a6d21665024cb8c8af3aad9dd7d04a072747224b23',
   'assets/art/reel-grok-build-v34.mp4': '7635ab6e078d5d8de15f1bf6d4bf23f6f5c74a920db285ba0da1baa485b6873b',
@@ -217,7 +221,7 @@ var home = read('index.html');
 // RATHORAI-HERO-V3-1: video tags re-pinned; only the hero video's poster changed (the v3 poster).
 // HERO-V3-CAPE-1: re-pinned; only the hero video's poster changed (the cape poster).
 var vids = home.match(/<video\b[^>]*>/g) || [];
-assert(vids.length === 8 && sha(vids.join('\n')) === 'a4be3b835dbf8114bf780b612b53d187ed10e76cdd4f003a1d478db59a057639',
-  'home video tags (hero Boss Mode loop, 4 session reels, 3 X reels; HERO-BOSS-MODE-LOOP-1 restored the hero loop) incl. data-loop-xfade stay byte-identical');
+assert(vids.length === 7 && sha(vids.join('\n')) === '895ff7522c1263e84702d398341ef99c3dfa973480931fdc4f7229051b0983ec',
+  'home video tags (hero Boss Mode loop, 4 session reels, 2 X reels (parked winged-hammer reel retired legacy winged-hammer reel (Dec 22 2026) removed); HERO-BOSS-MODE-LOOP-1 restored the hero loop) incl. data-loop-xfade stay byte-identical');
 
 console.log('art-uplift-2.test.js ok (' + HERO_PAGES.length + ' heroes, ' + Object.keys(usedThumbs).length + ' thumbnail files)');

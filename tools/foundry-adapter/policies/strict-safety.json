@@ -1,0 +1,41 @@
+{
+  "policy_pack_format": "rathor-policy-pack-1",
+  "name": "strict-safety",
+  "policy_version": "foundry-adapter-policy-strict-safety-1",
+  "description": "Stricter safety: more prohibited actions, and medium- or high-impact requests need a recorded approval reference.",
+  "prohibited_actions": [
+    "disable_safety_interlock",
+    "delete_audit_log",
+    "export_personal_data_outside_canada",
+    "override_human_review",
+    "bypass_maintenance_lockout",
+    "disable_monitoring",
+    "modify_safety_threshold",
+    "bulk_export_operational_data"
+  ],
+  "residency": {
+    "allowed_jurisdictions": [
+      "CA",
+      "CA-AB",
+      "CA-BC",
+      "CA-MB",
+      "CA-NB",
+      "CA-NL",
+      "CA-NS",
+      "CA-NT",
+      "CA-NU",
+      "CA-ON",
+      "CA-PE",
+      "CA-QC",
+      "CA-SK",
+      "CA-YT"
+    ],
+    "outside_result": "REVIEW"
+  },
+  "approval": {
+    "impacts_requiring_approval": [
+      "medium",
+      "high"
+    ]
+  }
+}

@@ -1,9 +1,9 @@
 /* sw.js — Ra-Thor vanilla offline worker
- * Workspace 14.15.6 · LOCK 20261210a · i18n pack token 20260924a
+ * Workspace 14.15.6 · LOCK 20261218a · i18n pack token 20260924a
  * Pass-through documents. Fetch handler present for Chrome installability.
  * Contact: info@Rathor.ai
  */
-var LOCK = '20261210a'; /* ECI-COPY-1: bumped 2026-12-10 — refresh the offline copy of index.html and the 23 i18n packs for the meaning line "Source Light, Mercy Thunder, Ethical Creative Intelligence." (was 20261207i) */
+var LOCK = '20261218a'; /* SW-IMG-SWR-1: bumped 2026-12-18 — refresh stale cached images (chat hero and Launch thumbs now show the rathor.ai site on the laptop); images use stale-while-revalidate (was 20261210a) */
 var CACHE = 'rathor-core-' + LOCK;
 var PRECACHE = [
   '/', '/index.html', '/chat.html', '/contact.html', '/privacy.html', '/licence.html',
@@ -86,6 +86,27 @@ self.addEventListener('fetch', function (event) {
             return caches.match(url.pathname, { ignoreSearch: true });
           }
         });
+      })
+    );
+    return;
+  }
+
+  if (req.destination === 'image') {
+    /* SW-IMG-SWR-1: stale-while-revalidate. Serve the cached image at once, refresh it in the background. */
+    event.respondWith(
+      caches.match(req).then(function (hit) {
+        var refresh = fetch(req).then(function (res) {
+          if (res && res.ok) {
+            var copy = res.clone();
+            return caches.open(CACHE).then(function (cache) { return cache.put(req, copy); }).then(function () { return res; });
+          }
+          return res;
+        });
+        if (hit) {
+          event.waitUntil(refresh.catch(function () { return null; }));
+          return hit;
+        }
+        return refresh;
       })
     );
     return;

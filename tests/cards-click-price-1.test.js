@@ -12,6 +12,7 @@ function read(rel) { return fs.readFileSync(path.join(root, rel), 'utf8'); }
 
 var css = read('css/rathor-theme.css');
 var plans = read('plans.html');
+var supporters = read('supporters.html');
 
 var ANCHORS = {
   PAYLINK_100: 'https://buy.stripe.com/bJe28qbty6QM7cR3rH8N200',
@@ -24,7 +25,8 @@ var ANCHORS = {
 Object.keys(ANCHORS).forEach(function (id) {
   var url = ANCHORS[id];
   var open = '<a class="rt-btn-ghost" href="' + url + '" rel="noopener" target="_blank" data-golive-link="' + id + '" data-checkout-href="' + url + '"';
-  assert.strictEqual(plans.split(open).length, 2, 'plans.html must keep ' + id + ' byte-exact');
+  var page = id.indexOf('PAYLINK_SP_') === 0 ? supporters : plans;
+  assert.strictEqual(page.split(open).length, 2, (id.indexOf('PAYLINK_SP_') === 0 ? 'supporters.html' : 'plans.html') + ' must keep ' + id + ' byte-exact');
 });
 
 function tiles() {
@@ -32,6 +34,8 @@ function tiles() {
   var out = [];
   var m;
   while ((m = re.exec(plans))) out.push(m[0]);
+  re.lastIndex = 0;
+  while ((m = re.exec(supporters))) out.push(m[0]);
   return out;
 }
 

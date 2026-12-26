@@ -298,18 +298,18 @@ var supplied = {
   'assets/art/hero-contact-comms-district-768.webp': 76200,
   'assets/art/hero-moment-research-garden-1672.webp': 245016,
   'assets/art/hero-moment-research-garden-768.webp': 82366,
-  'assets/art/hero-docs-archive-light-canon34-1280.webp': 168924,
-  'assets/art/hero-docs-archive-light-canon34-768.webp': 74620,
-  'assets/art/hero-examples-workbench-canon34-1280.webp': 157990,
-  'assets/art/hero-examples-workbench-canon34-768.webp': 70810,
-  'assets/art/hero-gox-storm-signal-canon34-1280.webp': 165048,
-  'assets/art/hero-gox-storm-signal-canon34-768.webp': 69408,
+  'assets/art/hero-docs-archive-light-canon34-1280.webp': 290922, // Canon hero shield & pommel refresh (Dec 22 2026): regenerated A10/A5 2D hero
+  'assets/art/hero-docs-archive-light-canon34-768.webp': 110828, // Canon hero shield & pommel refresh (Dec 22 2026): regenerated A10/A5 2D hero
+  'assets/art/hero-examples-workbench-canon34-1280.webp': 310218, // Canon hero shield & pommel refresh (Dec 22 2026): regenerated A10/A5 2D hero
+  'assets/art/hero-examples-workbench-canon34-768.webp': 115602, // Canon hero shield & pommel refresh (Dec 22 2026): regenerated A10/A5 2D hero
+  'assets/art/hero-gox-storm-signal-canon34-1280.webp': 378952, // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
+  'assets/art/hero-gox-storm-signal-canon34-768.webp': 114288, // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
   'assets/art/hero-legal-hall-records-1280.webp': 91930,
   'assets/art/hero-legal-hall-records-768.webp': 36706,
   'assets/art/hero-lineage-thread-1280.webp': 110842,
   'assets/art/hero-lineage-thread-768.webp': 47158,
-  'assets/art/hero-pilot-scoped-workbench-canon34-1280.webp': 140190,
-  'assets/art/hero-pilot-scoped-workbench-canon34-768.webp': 60166
+  'assets/art/hero-pilot-scoped-workbench-canon34-1280.webp': 388842, // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
+  'assets/art/hero-pilot-scoped-workbench-canon34-768.webp': 121784 // HM1-HM5 site art (PR #119, Dec 22 2026): re-pinned to the verified Canon v3.4 file
 };
 Object.keys(supplied).forEach(function (rel) {
   assert(fs.statSync(path.join(root, rel)).size === supplied[rel], rel + ' must stay the supplied file');

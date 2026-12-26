@@ -1,0 +1,36 @@
+{
+  "policy_pack_format": "rathor-policy-pack-1",
+  "name": "default-governance",
+  "policy_version": "foundry-adapter-policy-1",
+  "description": "Default ruleset, identical to the built-in foundry-adapter-policy-1 rules used when no --policy is given.",
+  "prohibited_actions": [
+    "disable_safety_interlock",
+    "delete_audit_log",
+    "export_personal_data_outside_canada",
+    "override_human_review"
+  ],
+  "residency": {
+    "allowed_jurisdictions": [
+      "CA",
+      "CA-AB",
+      "CA-BC",
+      "CA-MB",
+      "CA-NB",
+      "CA-NL",
+      "CA-NS",
+      "CA-NT",
+      "CA-NU",
+      "CA-ON",
+      "CA-PE",
+      "CA-QC",
+      "CA-SK",
+      "CA-YT"
+    ],
+    "outside_result": "REVIEW"
+  },
+  "approval": {
+    "impacts_requiring_approval": [
+      "high"
+    ]
+  }
+}
