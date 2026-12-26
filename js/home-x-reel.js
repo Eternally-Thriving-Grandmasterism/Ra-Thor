@@ -3,8 +3,6 @@
  * approved posters; the older card mp4s stay on disk, unreferenced. Each muted mp4 is attached only when the
  * shared hero gate allows it and the frame is near the viewport.
  * The same gate covers the home-card clips.
- * PATSAGi Councils 9-0, Dec 23 2026: the four session-card loops (reel names carry a legacy product token) are unlinked because their pommels are
- * off canon. The card videos and posters stay on disk, unreferenced, until new canon reels pass QC. The TOLC and sentinel reels are unchanged.
  * Without this script the pictures remain.
  * Contact: info@Rathor.ai
  */
@@ -13,7 +11,11 @@
 
   var CLIPS = {
     sentinel: '/assets/art/reel-sentinel-architecture.mp4',
-    tolc: '/assets/art/reel-tolc-heart.mp4'
+    tolc: '/assets/art/reel-tolc-heart.mp4',
+    handshake: '/assets/art/reel-grok-handshake-v40.mp4',
+    build: '/assets/art/reel-grok-build-v34.mp4',
+    xsession: '/assets/art/reel-grok-x-v40.mp4',
+    employ: '/assets/art/reel-grok-employ-v35.mp4'
   };
 
   function shared() {
