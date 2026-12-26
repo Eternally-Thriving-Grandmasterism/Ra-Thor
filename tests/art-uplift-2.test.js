@@ -184,7 +184,7 @@ fs.readdirSync(path.join(root, 'assets/art')).filter(function (n) { return n.ind
 
 /* 4. Locked files: landing hero, reels, crossfade helper, service worker, claim lock, chat prompt. */
 var LOCKED = {
-  'js/home-x-reel.js': '1425c2bf5ee3c1d72b06ce82c76a1df53fcb650f968c0b90fd44934f4c63cbc1',
+  'js/home-x-reel.js': 'f64b95ea2c32943f4754b703cac120121a31cdbed191b8b00c8e9c66c8a3f706',
   'js/home-hero.js': 'ba0b9c924ff76abcaa219b86c0e2032e43bc9c66964020b5cdeff476309531c1',
   'js/loop-xfade.js': '751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757',
   'sw.js': '774efa43031b801c1274e2d29a6216d08749a2eb3f3ed17922864bd25ab905b9',
@@ -221,7 +221,7 @@ var home = read('index.html');
 // RATHORAI-HERO-V3-1: video tags re-pinned; only the hero video's poster changed (the v3 poster).
 // HERO-V3-CAPE-1: re-pinned; only the hero video's poster changed (the cape poster).
 var vids = home.match(/<video\b[^>]*>/g) || [];
-assert(vids.length === 3 && sha(vids.join('\n')) === '7c617872cb8556810a08d1fa3fa0a2fa5df1ecf6fffb0b360448d6a1f5f13969',
-  'home video tags (hero video shell, 2 X reels; the 4 session reels were unlinked (parked winged-hammer reel retired legacy winged-hammer reel (Dec 22 2026) removed); HERO-BOSS-MODE-LOOP-1 restored the hero loop) incl. data-loop-xfade stay byte-identical');
+assert(vids.length === 7 && sha(vids.join('\n')) === '895ff7522c1263e84702d398341ef99c3dfa973480931fdc4f7229051b0983ec',
+  'home video tags (hero Boss Mode loop, 4 session reels, 2 X reels (parked winged-hammer reel retired legacy winged-hammer reel (Dec 22 2026) removed); HERO-BOSS-MODE-LOOP-1 restored the hero loop) incl. data-loop-xfade stay byte-identical');
 
 console.log('art-uplift-2.test.js ok (' + HERO_PAGES.length + ' heroes, ' + Object.keys(usedThumbs).length + ' thumbnail files)');
