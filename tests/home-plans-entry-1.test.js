@@ -18,7 +18,9 @@ var plans = home.match(/<section id="plans"[\s\S]*?<\/section>/);
 assert(plans, 'index.html must have a #plans section');
 assert(plans[0].indexOf('href="/plans.html"') !== -1, 'Plans section links to /plans.html');
 assert(plans[0].indexOf('href="/plans.html#business"') !== -1, 'Plans section links to /plans.html#business');
-assert(plans[0].indexOf('href="/plans.html#supporter-pass"') !== -1, 'Plans section links to /plans.html#supporter-pass');
+assert(plans[0].indexOf('href="/supporters.html#supporter-pass"') !== -1, 'Plans section Supporter Pass card links to /supporters.html#supporter-pass');
+assert(home.indexOf('href="/plans.html#supporter-pass"') === -1 && home.indexOf('href="/#supporter-pass"') === -1, 'index.html no longer routes Supporter Pass through Plans or the Home alias');
+assert(home.indexOf('<a href="/supporters.html#supporter-pass" class="hover:text-amber-200">Supporter Pass</a>') !== -1, 'Home footer Supporter Pass link points to /supporters.html#supporter-pass');
 assert(plans[0].indexOf('id="supporter-pass"') !== -1, 'Plans section keeps the #supporter-pass alias');
 assert(plans[0].indexOf('Commercial licence') !== -1 && plans[0].indexOf('Supporter Pass') !== -1,
   'Plans section presents the commercial licence and the Supporter Pass as equals');
