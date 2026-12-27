@@ -17,7 +17,7 @@ var nav = read('js/family-nav-2026-08-22.js');
 var links = nav.slice(nav.indexOf('var LINKS = ['), nav.indexOf('];', nav.indexOf('var LINKS = [')) + 2);
 var entries = links.match(/\{ href: '[^']+', label: '[^']+' \}/g) || [];
 var labels = entries.map(function (e) { return /label: '([^']+)'/.exec(e)[1]; });
-assert.deepStrictEqual(labels, ['Home', 'Comics', 'Plans', 'Supporters', 'Employ', 'Chat', 'Whitepaper', 'Contact'],
+assert.deepStrictEqual(labels, ['Home', 'Comics', 'Plans', 'Supporters', 'Employ', 'Chat', 'Whitepaper', 'Lineage', 'Contact'],
   'top nav order is Home, Comics, Plans, Supporters, Employ, Chat, Whitepaper, Contact');
 assert(links.indexOf("{ href: '/supporters.html', label: 'Supporters' }") !== -1, 'Supporters links to /supporters.html');
 var navKey = nav.slice(nav.indexOf('var NAV_KEY = {'), nav.indexOf('};', nav.indexOf('var NAV_KEY = {')));
@@ -78,7 +78,7 @@ function byLabel(anchors, label) {
 ['/supporters.html', '/plans.html', '/index.html', '/'].forEach(function (p) {
   var anchors = mount(p);
   assert.deepStrictEqual(anchors.map(function (a) { return a.textContent; }),
-    ['Home', 'Comics', 'Plans', 'Supporters', 'Employ', 'Chat', 'Whitepaper', 'Contact'],
+    ['Home', 'Comics', 'Plans', 'Supporters', 'Employ', 'Chat', 'Whitepaper', 'Lineage', 'Contact'],
     'mounted top bar order on ' + p);
   var sup = byLabel(anchors, 'Supporters');
   var plans = byLabel(anchors, 'Plans');

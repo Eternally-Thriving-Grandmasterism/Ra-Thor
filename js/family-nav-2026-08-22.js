@@ -45,7 +45,11 @@
      current page gets the active pill (aria-current="page"). Comics is no longer highlighted.
      SUPPORTERS-NAV-1 (Dec 25 2026, draft for Mate's review): top bar adds Supporters right beside
      Plans, linking /supporters.html (English label, same pattern as Plans and Whitepaper).
-     Top bar is Home, Comics, Plans, Supporters, Employ, Chat, Whitepaper, Contact. */
+     Top bar is Home, Comics, Plans, Supporters, Employ, Chat, Whitepaper, Contact.
+     LINEAGE-NAV-2 (Dec 27 2026, draft for Mate's review): top bar adds Lineage after Whitepaper and
+     before Contact, linking /lineage.html (English label, same pattern as Plans, Supporters and
+     Whitepaper). Lineage stays in every footer Directory too.
+     Top bar is Home, Comics, Plans, Supporters, Employ, Chat, Whitepaper, Lineage, Contact. */
   var LINKS = [
     { href: '/', label: 'Home' },
     { href: '/comics.html', label: 'Comics' },
@@ -54,6 +58,7 @@
     { href: '/employ.html', label: 'Employ' },
     { href: '/chat.html', label: 'Chat' },
     { href: '/docs/WHITEPAPER_v4.3.html', label: 'Whitepaper' },
+    { href: '/lineage.html', label: 'Lineage' },
     { href: '/contact.html', label: 'Contact' }
   ];
 
