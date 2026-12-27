@@ -15,7 +15,7 @@
  *
  *  WHILE A VALUE IS '#coming-soon' (or empty):
  *    the button stays a real, clickable placeholder link. Clicking it shows:
- *    "Coming soon on Amazon.ca & Amazon.com — currently in final Amazon KDP review"
+ *    "RATHOR.AI™: Living Thunder · Issue 1 in production. Not on sale yet."
  *
  *  RULES: never paste a guessed or placeholder ASIN. Only https://www.amazon.ca/
  *  and https://www.amazon.com/ URLs are accepted; anything else stays Coming Soon.
@@ -31,7 +31,7 @@ window.LIVING_THUNDER_LINKS = {
 
 (function () {
   var L = window.LIVING_THUNDER_LINKS || {};
-  var SOON_TEXT = 'Coming soon on Amazon.ca & Amazon.com — currently in final Amazon KDP review';
+  var SOON_TEXT = 'RATHOR.AI™: Living Thunder · Issue 1 in production. Not on sale yet.';
   function ok(u, host) {
     return typeof u === 'string' && u.indexOf('https://' + host + '/') === 0 && u.length > ('https://' + host + '/').length;
   }
@@ -60,7 +60,7 @@ window.LIVING_THUNDER_LINKS = {
     if (!primary) return;
     if (caOk) setLink(primary, ca, 'Buy on Amazon.ca', true);
     else if (usOk) setLink(primary, us, 'Buy on Amazon.com', true);
-    else setLink(primary, '#coming-soon', 'Coming Soon on Amazon', false);
+    else setLink(primary, '#coming-soon', 'In production', false);
     if (usLink) {
       if (caOk && usOk) {
         setLink(usLink, us, 'Buy on Amazon.com (US$)', true);
