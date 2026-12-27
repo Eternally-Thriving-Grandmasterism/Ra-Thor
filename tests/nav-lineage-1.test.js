@@ -23,6 +23,8 @@ const ORDER = [
   { href: '/employ.html', label: 'Employ' },
   { href: '/chat.html', label: 'Chat' },
   { href: '/docs/WHITEPAPER_v4.3.html', label: 'Whitepaper' },
+  // LINEAGE-NAV-2 (Dec 27 2026, draft): Lineage joins the top bar after Whitepaper, before Contact.
+  { href: '/lineage.html', label: 'Lineage' },
   { href: '/contact.html', label: 'Contact' }
 ];
 ORDER.forEach(function (item, i) {
@@ -33,13 +35,12 @@ ORDER.forEach(function (item, i) {
     assert.ok(links.indexOf(prev) < links.indexOf(needle), item.label + ' must follow ' + ORDER[i - 1].label);
   }
 });
-assert.strictEqual((links.match(/href:/g) || []).length, 8, 'top nav is exactly eight links (SUPPORTERS-NAV-1)');
+assert.strictEqual((links.match(/href:/g) || []).length, 9, 'top nav is exactly nine links (LINEAGE-NAV-2)');
 
 const MOVED = [
   { href: '/pilot.html', label: 'Pilot' },
   { href: '/micro-moment.html', label: 'Moments' },
   { href: '/examples.html', label: 'Examples' },
-  { href: '/lineage.html', label: 'Lineage' },
   { href: '/privacy.html', label: 'Privacy' }
 ];
 MOVED.forEach(function (item) {
@@ -244,8 +245,8 @@ function makeEl(tag) {
   const hrefs = [];
   bar.querySelectorAll('a[href]').forEach((a) => { hrefs.push(a.href); });
   bar.querySelectorAll('a[data-i18n]').forEach((a) => { byKey[a.getAttribute('data-i18n')] = a; });
-  assert.strictEqual(hrefs.length, 8, 'mounted top bar has exactly eight links (SUPPORTERS-NAV-1)');
-  assert.ok(!byKey.navExamples && !byKey.navLineage && !byKey.navPilot && !byKey.navMoments && !byKey.navPrivacy,
+  assert.strictEqual(hrefs.length, 9, 'mounted top bar has exactly nine links (LINEAGE-NAV-2)');
+  assert.ok(!byKey.navExamples && !byKey.navPilot && !byKey.navMoments && !byKey.navPrivacy,
     'trimmed links must not stay on the top bar');
   assert.strictEqual(byKey.navChat && byKey.navChat.textContent, 'Chat' === fr.navChat ? 'Chat' : fr.navChat);
   assert.strictEqual(byKey.navEmploy && byKey.navEmploy.textContent, fr.navEmploy);
