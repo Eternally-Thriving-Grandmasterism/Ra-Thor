@@ -21,6 +21,7 @@ The lattice supplies mercy checks, PATSAGi Councils, and a white-hat ingest shel
 **Cosmic Loop:** bound as a **controlled flag**.  
 **PATSAGi Councils:** standing mercy-checked deliberation in this repo — architecture, not a warranty that every decision is automatically correct.  
 **Dual-repo:** this lattice · [Powrush-MMO](https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO) the human game repo (separate, not a lattice crate).  
+**Lineage continuation:** [Rathorai](https://github.com/Eternally-Thriving-Grandmasterism/Rathorai) is the public, source-available (AG-SML v1.2) monorepo and the active continuation of the RATHOR.AI governance and audit core.  
 **Micro-Moment Temporal Comprehension Engine** — recovers quick video events that sparse VLMs miss.  
 **X-Grok Summon Comfort Protocol** — public tweet summon posture.  
 **Contact:** [info@Rathor.ai](mailto:info@Rathor.ai)  

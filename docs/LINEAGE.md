@@ -60,6 +60,9 @@ APMCheck v1.2, the other v2.x releases and v4.0 are cited later, but no commit o
 ## Era 4: Fresh public baseline (2026-10-29 →)
 On 2026-10-29 the monorepo was re-published as this public repo, [Eternally-Thriving-Grandmasterism/Ra-Thor](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor), with fresh history. The earlier history stays private in Ra-Thor-Archive. **[Commit evidence]**
 
+## Lineage continuation: Rathorai (December 2026)
+The public, source-available (AG-SML v1.2) monorepo [Eternally-Thriving-Grandmasterism/Rathorai](https://github.com/Eternally-Thriving-Grandmasterism/Rathorai) is the active continuation of the RATHOR.AI governance and audit core: governance evaluation, the policy-pack SDK, offline verification of RT-RECEIPT-v1 receipts and RT-KEYRING-v1 keys, the MCP server, and tamper-evident audit bundles. See also the [lineage page on rathor.ai](https://rathor.ai/lineage.html).
+
 ## Concept threads (as the repos tell it)
 - **APMCheck / Quad+Check** → QSA-AGi validation (simulated) → ESA fusion → Rathor.ai Mercy-Checks / FENCA.
 - **Anti-hallucination**: the APM-v3 "Classic Core" layer → mercy-gated checks and claim discipline in Rathor.ai.
