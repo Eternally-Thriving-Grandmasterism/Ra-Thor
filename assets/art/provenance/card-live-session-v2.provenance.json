@@ -1,0 +1,21 @@
+{
+  "format": "rathor-art-provenance/1",
+  "sealed_manifest": {
+    "name": "card-live-session-v2-forward-calm-2026-12-26",
+    "notes": "Mate approved (Dec 26, 2026, 7:16 PM ET): forward-only seamless Open a Live Session loop with the crystal partner's calmer smile and calmer, blinking eyes, plus the matching softer-eyes 960x640 poster. Card 1 only; Cards 2-4 unchanged."
+  },
+  "gate": {
+    "verdict": "PASS",
+    "date": "2026-12-26"
+  },
+  "files": [
+    {
+      "path": "assets/art/card-live-session-v2-poster.webp",
+      "sha256": "2f6ceaaabf77aa793f7ba258a6f58f9f40bb3414f2691fce9f220f24f157c337"
+    },
+    {
+      "path": "assets/art/card-live-session-v2.mp4",
+      "sha256": "bfb73cf249c7e7a9263af3d7ebab68422ff929c3a3b10a7fa82614abb34953da"
+    }
+  ]
+}

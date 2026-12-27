@@ -46,7 +46,10 @@ var files = {
   'assets/art/reel-grok-x-v40-poster.webp': 229562,
   // LM-94 (Mate, Dec 14 2026: approved the employ remake; handshake stays v34): canon remake of the How to employ loop (Grok Imagine image-to-video from the v3.4 card still); the employ v34 loop and old poster stay on disk, unreferenced.
   'assets/art/reel-grok-employ-v35.mp4': 870111,
-  'assets/art/reel-grok-employ-v35-poster.webp': 127130
+  'assets/art/reel-grok-employ-v35-poster.webp': 127130,
+  // Mate, Dec 26 2026, 7:16 PM ET: forward-only calm Open a Live Session loop and matching softer-eyes poster (zero "grok" in filenames); older handshake loops/posters stay on disk, unreferenced.
+  'assets/art/card-live-session-v2-poster.webp': 201448,
+  'assets/art/card-live-session-v2.mp4': 2450163
 };
 Object.keys(files).forEach(function (rel) {
   var full = path.join(root, rel);
@@ -118,7 +121,8 @@ var js = read('js/home-x-reel.js');
 assert(js.indexOf('reel-sentinel-architecture.mp4') !== -1, 'script must name the sentinel mp4');
 assert(js.indexOf('reel-tolc-heart.mp4') !== -1, 'script must name the tolc mp4');
 assert(js.indexOf('reel-rathor-winged-hammer.mp4') === -1, 'script must not name the retired hammer mp4');
-assert(js.indexOf('reel-grok-handshake-v40.mp4') !== -1, 'script must name the handshake v40 mp4');
+assert(js.indexOf('card-live-session-v2.mp4') !== -1, 'script must name the card-live-session-v2 mp4');
+assert(js.indexOf('reel-grok-handshake-v40.mp4') === -1, 'script no longer names the handshake v40 mp4');
 assert(js.indexOf('reel-grok-handshake-v34.mp4') === -1, 'script no longer names the handshake v3.4 mp4');
 assert(js.indexOf('reel-grok-build-v34.mp4') !== -1, 'script must name the build v3.4 mp4');
 assert(js.indexOf('reel-grok-x-v40.mp4') !== -1, 'script must name the x v40 mp4');
@@ -189,7 +193,8 @@ function assertClip(slice, key, poster, alt, ctaId, sessionHref, postUrl, newTab
   assert(slice.indexOf('data-rt-reel="' + key + '"') !== -1, key + ' frame must be present');
   assert(slice.indexOf('data-rt-reel="' + key + '"') < slice.indexOf('id="' + ctaId + '"'), key + ' clip sits above the button');
   assert(slice.indexOf(poster) !== -1, key + ' poster must be on the card');
-  assert(slice.indexOf('width="960"') !== -1 && slice.indexOf('height="644"') !== -1, key + ' poster must set width and height');
+  var posterHeight = key === 'handshake' ? 'height="640"' : 'height="644"';
+  assert(slice.indexOf('width="960"') !== -1 && slice.indexOf(posterHeight) !== -1, key + ' poster must set width and height');
   assert(slice.indexOf('alt="' + alt + '"') !== -1, key + ' alt must describe the picture');
   assert(slice.indexOf('loading="lazy"') !== -1, key + ' poster img is lazy');
   assert(slice.indexOf('Draft visual. Not a product.') === -1, key + ' has no disclaimer caption');
@@ -222,8 +227,8 @@ var grokCard = cardSlice('grok-title', 'x-title');
 assertClip(
   grokCard,
   'handshake',
-  'reel-grok-handshake-v40-poster.webp',
-  'RATHOR.AI, a black-and-gold armored guardian, shakes hands with a crystal figure traced in gold in a dark marble hall.',
+  'card-live-session-v2-poster.webp',
+  'RATHOR.AI, a black-and-gold armored guardian with warhammer and tower shield, shakes hands with a smiling gold-traced crystal partner inside a glowing sanctuary circle.',
   'grok-cta',
   'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'
 );
