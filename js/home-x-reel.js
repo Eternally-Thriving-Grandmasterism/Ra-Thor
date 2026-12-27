@@ -12,7 +12,7 @@
   var CLIPS = {
     sentinel: '/assets/art/reel-sentinel-architecture.mp4',
     tolc: '/assets/art/reel-tolc-heart.mp4',
-    handshake: '/assets/art/reel-grok-handshake-v40.mp4',
+    handshake: '/assets/art/card-live-session-v2.mp4',
     build: '/assets/art/reel-grok-build-v34.mp4',
     xsession: '/assets/art/reel-grok-x-v40.mp4',
     employ: '/assets/art/reel-grok-employ-v35.mp4'

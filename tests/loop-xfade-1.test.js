@@ -55,7 +55,7 @@ assert(sha(hero) === 'c7388f415e4f679286b0a5e13f54ccfd5033a2cdea981f0ad5e4f40bfe
 // A11Y-HANDSHAKE-XSESSION-ALT-1 (PATSAGi Councils, Dec 13 2026, Band A): handshake and xsession re-pinned for the v3.4 poster alts (alt text only; reels, posters, hrefs and JS unchanged).
 // LM-94-EMPLOY-LOOP-V35 (Mate, Dec 14 2026): employ re-pinned for the v35 poster src only (alt, href, reel wiring unchanged); handshake unchanged.
 var CARDS = {
-  handshake: ['ee79a2726094b3700d80616b7f705043ec5ea200fb50f465a011bab872a91699', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
+  handshake: ['b98017c3e9ea7603698419e2b4164ac3bf4374239e6ee1aa0507e6de650f35af', 'grok-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_1f46e31d-9fe1-4982-a5e6-5a27e7517052'],
   xsession: ['2fea22ecf57407e22e723fbb536f4a1e8bc6807f4856e3411316638091886b43', 'x-cta', '/go-x.html'],
   build: ['8a2ea4bf8d78440cad7aa282f5e22a1ff0026718bfac34e30e222874e61bc7c7', 'vibe-cta', 'https://grok.com/share/c2hhcmQtMi1jb3B5_d08e02c6-9ceb-4e2a-b166-6dde971abcc0'],
   employ: ['876b07175dcf9b14bc544308339ef1d699b4e166a4b36882c9218746215b804d', 'employ-cta', '/employ.html']
@@ -74,7 +74,7 @@ Object.keys(CARDS).forEach(function (k) {
 });
 
 var FILES = {
-  'js/home-x-reel.js': 'f64b95ea2c32943f4754b703cac120121a31cdbed191b8b00c8e9c66c8a3f706',
+  'js/home-x-reel.js': '92d4d2ed560d8088080c84098956505bb4aca19512c6e3251d126add742721b2',
   'js/home-hero.js': 'ba0b9c924ff76abcaa219b86c0e2032e43bc9c66964020b5cdeff476309531c1',
   'assets/art/rathor-hero-thunder-stand.mp4': 'b9016229c3f1c4bd4654d9cae90d219346ae45ae18cab12b12e06a891c9b9f23',
   'assets/art/reel-grok-handshake.mp4': '984e4a96f88a464d561d6279d0ca71c30d5ae77858c3f226d4b02a7d669fddf1',
