@@ -251,7 +251,7 @@ window.translations["en"] = {
   "contactGuide3": "• <strong>Stewardship or partnership</strong> — clear context and proposal",
   "contactGuide4": "• <strong>General inquiries</strong> — as much relevant detail as possible",
   "contactGuide5": "• <strong>Science lattices</strong> — Fusion, High-Tc, Protein Design, Mercy Substrate, Daedalus-Skin, or Air Foundation research contact; same address, same TOLC 8 mercy checks. Research surfaces — not product warranties",
-  "contactGuideNote": "All communications are handled under the TOLC 8 mercy checks. Outputs and replies are drafts for human review — not a certified legal product.",
+  "contactGuideNote": "All communications are handled under the TOLC 8 mercy checks. A human reviews anything filed, sold, or used for public legal, medical or financial claims, or claims about real people. This is not a certified legal product.",
   "contactGuideSubject": "Commercial or pilot inquiries: use the subject <code class=\"text-amber-200\">Rathor.ai Pilot Inquiry — [Org]</code>.",
   "contactGuideTitle": "<i class=\"fa-solid fa-lightbulb\"></i>\n          What to include in your message",
   "contactInquiryFoot": "Submit opens your mail app to info@Rathor.ai. Nothing is uploaded to rathor.ai. Fallback: <a class=\"text-amber-300 underline\" href=\"mailto:info@Rathor.ai\">info@Rathor.ai</a>.",
