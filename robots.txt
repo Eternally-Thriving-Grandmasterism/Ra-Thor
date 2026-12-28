@@ -12,7 +12,7 @@ Disallow: /docs/archive/
 
 # AI crawlers, named explicitly. A group that names a crawler replaces the
 # "*" group for it, so each rule above is repeated here.
-# xAI publishes no official crawler token; GrokBot, xAI-Grok and xAI-SearchBot
+# We found no documented crawler token from xAI; GrokBot, xAI-Grok and xAI-SearchBot
 # are the names third-party crawler lists report for Grok.
 User-agent: GrokBot
 User-agent: xAI-Grok
