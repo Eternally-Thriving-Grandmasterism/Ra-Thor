@@ -15,10 +15,10 @@
  *
  *  WHILE A VALUE IS '#coming-soon' (or empty):
  *    the button stays a real, clickable placeholder link. Clicking it shows:
- *    "RATHOR.AI™: Living Thunder · Issue 1 in production. Not on sale yet."
+ *    "RATHOR.AI™: Living Thunder · 15 seasons planned · Season 1 in production"
  *
  *  RULES: never paste a guessed or placeholder ASIN. Only https://www.amazon.ca/
- *  and https://www.amazon.com/ URLs are accepted; anything else stays Coming Soon.
+ *  and https://www.amazon.com/ URLs are accepted; anything else stays In production.
  * ========================================================================== */
 window.LIVING_THUNDER_LINKS = {
   season1KindleCa:    '#coming-soon',
@@ -31,7 +31,7 @@ window.LIVING_THUNDER_LINKS = {
 
 (function () {
   var L = window.LIVING_THUNDER_LINKS || {};
-  var SOON_TEXT = 'RATHOR.AI™: Living Thunder · Issue 1 in production. Not on sale yet.';
+  var SOON_TEXT = 'RATHOR.AI™: Living Thunder · 15 seasons planned · Season 1 in production';
   function ok(u, host) {
     return typeof u === 'string' && u.indexOf('https://' + host + '/') === 0 && u.length > ('https://' + host + '/').length;
   }
