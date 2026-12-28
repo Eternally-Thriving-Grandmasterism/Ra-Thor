@@ -61,7 +61,8 @@ assert(employHtml.indexOf('ceo@acitygames.com') === -1, 'employ.html must not pr
 assert(employHtml.indexOf('14.15.6') !== -1, 'employ.html must name workspace 14.15.6');
 assert(employHtml.indexOf('inspect') !== -1, 'employ.html must keep inspect');
 assert(employHtml.indexOf('info@Rathor.ai') !== -1, 'employ.html must name info@Rathor.ai');
-assert(employHtml.indexOf('Outputs are drafts') !== -1, 'employ.html must keep Outputs are drafts');
+// LLMS-GROK-5 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask; Steward nit): employ.html now says "A human reviews anything filed, sold, or used for public legal, medical or financial claims, or claims about real people." instead of "Outputs are drafts."
+assert(employHtml.indexOf('A human reviews anything filed, sold, or used for public legal, medical or financial claims, or claims about real people.') !== -1, 'employ.html must keep the human-review line');
 assert(employHtml.indexOf('Intend') !== -1, 'employ.html loop must name Intend');
 assert(employHtml.indexOf('Act') !== -1, 'employ.html loop must name Act');
 assert(employMd.indexOf('Public voice lives on employ.html') !== -1, 'docs/EMPLOY.md must keep public voice on employ.html');

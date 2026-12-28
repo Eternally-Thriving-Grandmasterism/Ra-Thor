@@ -207,8 +207,8 @@ assert(tos.indexOf('buying for business purposes') !== -1, 'terms: business-purp
 assert(tos.indexOf('European Union, the United Kingdom, Russia, or sanctioned countries') !== -1, 'terms: EU/UK/Russia/sanctions block');
 assert(!/TEST_PAYMENT_LINK/.test(licence), 'no checkout placeholder left in licence.html');
 // RATHORAI-LEGAL-1b: product name reads Rathor.ai in the privacy and terms pages (name only; wording otherwise unchanged); terms title is 'Rathor.ai Commercial Licence Terms of Sale'.
-// LLMS-GROK-2 (Mate, Dec 27 2026, 10:54 PM ET): the <title> now reads 'RATHOR.AI™ Commercial Licence Terms of Sale — RATHOR.AI™'; the h1 keeps the LICENSE §2 name unchanged.
-// LLMS-GROK-3 (Mate, Dec 27 2026, 11:01 PM ET): one ™ mention per title, so the <title> now reads 'RATHOR.AI™ Commercial Licence Terms of Sale'; the h1 keeps the LICENSE §2 name unchanged.
+// LLMS-GROK-2 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask): the <title> now reads 'RATHOR.AI™ Commercial Licence Terms of Sale — RATHOR.AI™'; the h1 keeps the LICENSE §2 name unchanged.
+// LLMS-GROK-3 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask): one ™ mention per title, so the <title> now reads 'RATHOR.AI™ Commercial Licence Terms of Sale'; the h1 keeps the LICENSE §2 name unchanged.
 assert(tos.indexOf('<title>RATHOR.AI™ Commercial Licence Terms of Sale</title>') !== -1 && tos.indexOf('Rathor.ai Commercial Licence Terms of Sale</h1>') !== -1, 'terms title uses RATHOR.AI™ and h1 matches LICENSE §2 name');
 assert(licence.indexOf('acceptance of the Rathor.ai (formerly Ra-Thor) Commercial Licence Terms of Sale at checkout') !== -1, 'licence page quotes LICENSE §2 word for word');
 var priv = read('privacy.html');

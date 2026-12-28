@@ -304,7 +304,8 @@ function page(doc, r) {
   // LLMS-GROK-2 (Dec 27 2026): page <title> and og:title name the product RATHOR.AI™; the .md heading text is otherwise unchanged.
   title = title.replace(/Rathor\.ai/g, 'RATHOR.AI™');
   // LLMS-GROK-3 (Dec 27 2026): one ™ mention per docs <title>/og:title; whitepaper titles stay historical.
-  var siteSuffix = /^docs\/WHITEPAPER/.test(doc.html) || title.indexOf('RATHOR.AI™') === -1 ? ' — RATHOR.AI™' : '';
+  // LLMS-GROK-5 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask; Steward nit): v4.3 drops the doubled trailing ™; v4.2 stays historical.
+  var siteSuffix = doc.html === 'docs/WHITEPAPER_v4.2.html' || title.indexOf('RATHOR.AI™') === -1 ? ' — RATHOR.AI™' : '';
   if (doc.html === 'docs/LINEAGE.html') title = 'Lineage: AlphaProMega → RATHOR.AI™';
   var url = SITE + doc.html;
   var raw = '/' + doc.md;

@@ -33,9 +33,10 @@
  * A11Y-HOME-LEFTOVERS-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the shorter home hero alt and the history line '(now RATHOR.AI)'; assets, MP4s and the footer credit unchanged.
  * OG-SAFE-AREA-1 (Mate, Dec 15 2026: "The art is accidentally cropped in some thumbnails of Rathor.ai"; builder diagnosis: the LinkedIn ~1.49:1 comment-card crop cut the RATHOR.AI wordmark and figure): index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-canon34-safe-1200x630.png, same art reframed into a centred safe area) plus og:image:width/height/type/alt and twitter:image:alt; hero markup unchanged.
  * LLMS-GROK-1 (Mate, Dec 27 2026, 10:45 PM ET: revise llms.txt so X Grok can operate with rathor.ai properly and use the RATHOR.AI trademark): index.html re-pinned for a JSON-LD block (Organization, WebSite, SoftwareApplication named RATHOR.AI™) and a llms-full.txt alternate link in <head>; hero markup and visible copy unchanged.
- * LLMS-GROK-2 (Mate, Dec 27 2026, 10:54 PM ET: bring the related rathor.ai files in line with the RATHOR.AI™ name): index.html, licence.html and third-party-models.html re-pinned for <title>, og:title, og:site_name and twitter:title renamed from "Rathor.ai" to RATHOR.AI™; hero markup, share images and visible copy unchanged.
- * LLMS-GROK-3 (Mate, Dec 27 2026, 11:01 PM ET: custom instructions, single ™ per title, legacy titles, meta descriptions): index.html re-pinned for its meta description naming RATHOR.AI™; licence.html re-pinned for the doubled trailing " — RATHOR.AI™" removed from <title> and og:title; hero markup, share images and visible copy unchanged.
- * LLMS-GROK-4 (Mate, Dec 27 2026, 11:06 PM ET): index.html re-pinned for its meta description, og:description and twitter:description endings, now "A human reviews anything filed, sold, or used for public legal claims."; hero markup, share images and visible copy unchanged. */
+ * LLMS-GROK-2 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask: bring the related rathor.ai files in line with the RATHOR.AI™ name): index.html, licence.html and third-party-models.html re-pinned for <title>, og:title, og:site_name and twitter:title renamed from "Rathor.ai" to RATHOR.AI™; hero markup, share images and visible copy unchanged.
+ * LLMS-GROK-3 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask: custom instructions, single ™ per title, legacy titles, meta descriptions): index.html re-pinned for its meta description naming RATHOR.AI™; licence.html re-pinned for the doubled trailing " — RATHOR.AI™" removed from <title> and og:title; hero markup, share images and visible copy unchanged.
+ * LLMS-GROK-4 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask): index.html re-pinned for its meta description, og:description and twitter:description endings, now "A human reviews anything filed, sold, or used for public legal claims."; hero markup, share images and visible copy unchanged.
+ * LLMS-GROK-5 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask; Legal Mate edit): index.html re-pinned for its meta description, og:description and twitter:description endings, now "A human reviews anything filed, sold, or used for public legal, medical or financial claims, or claims about real people."; hero markup, share images and visible copy unchanged. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -95,7 +96,7 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "bf7dc4c94c68a14eb445f09d9543c78a44a98161110edfdc2d83650f32391d29",
+  "index.html": "4b453ad444ccdc812e223b5d5dc4d5373bf9ad21d730692c823eacbd2a7ca713",
   "licence.html": "d2a3f0da5d843365332a32557d249b5bad482e9f8cf19d874482e7aa253e2595",
   "third-party-models.html": "1969248902dee00c9489bcc4cda783f95767b762470feb3d59429d968704bd08",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
