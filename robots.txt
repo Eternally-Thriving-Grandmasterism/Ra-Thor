@@ -1,16 +1,34 @@
-# Rathor.ai — Eternal Mercy Thunder
-# Production robots.txt (v14.15.5)
-# Sole stewardship • Offline-first • AG-SML v1.2
+# RATHOR.AI™ (rathor.ai)
+# Production robots.txt
+# AI crawlers and AI assistants are welcome, including the fetchers Grok uses.
 # Contact: info@Rathor.ai
 
 User-agent: *
 Allow: /
-
-# Prefer the canonical domain
-Sitemap: https://rathor.ai/sitemap.xml
-
-# Disallow temporary / internal paths if any appear later
 Disallow: /tmp/
 Disallow: /.git/
 Disallow: /node_modules/
 Disallow: /docs/archive/
+
+# AI crawlers, named explicitly. A group that names a crawler replaces the
+# "*" group for it, so each rule above is repeated here.
+# xAI publishes no official crawler token; GrokBot, xAI-Grok and xAI-SearchBot
+# are the names third-party crawler lists report for Grok.
+User-agent: GrokBot
+User-agent: xAI-Grok
+User-agent: xAI-SearchBot
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: CCBot
+Allow: /
+Disallow: /tmp/
+Disallow: /.git/
+Disallow: /node_modules/
+Disallow: /docs/archive/
+
+Sitemap: https://rathor.ai/sitemap.xml
