@@ -33,7 +33,8 @@
  * A11Y-HOME-LEFTOVERS-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the shorter home hero alt and the history line '(now RATHOR.AI)'; assets, MP4s and the footer credit unchanged.
  * OG-SAFE-AREA-1 (Mate, Dec 15 2026: "The art is accidentally cropped in some thumbnails of Rathor.ai"; builder diagnosis: the LinkedIn ~1.49:1 comment-card crop cut the RATHOR.AI wordmark and figure): index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-canon34-safe-1200x630.png, same art reframed into a centred safe area) plus og:image:width/height/type/alt and twitter:image:alt; hero markup unchanged.
  * LLMS-GROK-1 (Mate, Dec 27 2026, 10:45 PM ET: revise llms.txt so X Grok can operate with rathor.ai properly and use the RATHOR.AI trademark): index.html re-pinned for a JSON-LD block (Organization, WebSite, SoftwareApplication named RATHOR.AI™) and a llms-full.txt alternate link in <head>; hero markup and visible copy unchanged.
- * LLMS-GROK-2 (Mate, Dec 27 2026, 10:54 PM ET: bring the related rathor.ai files in line with the RATHOR.AI™ name): index.html, licence.html and third-party-models.html re-pinned for <title>, og:title, og:site_name and twitter:title renamed from "Rathor.ai" to RATHOR.AI™; hero markup, share images and visible copy unchanged. */
+ * LLMS-GROK-2 (Mate, Dec 27 2026, 10:54 PM ET: bring the related rathor.ai files in line with the RATHOR.AI™ name): index.html, licence.html and third-party-models.html re-pinned for <title>, og:title, og:site_name and twitter:title renamed from "Rathor.ai" to RATHOR.AI™; hero markup, share images and visible copy unchanged.
+ * LLMS-GROK-3 (Mate, Dec 27 2026, 11:01 PM ET: custom instructions, single ™ per title, legacy titles, meta descriptions): index.html re-pinned for its meta description naming RATHOR.AI™; licence.html re-pinned for the doubled trailing " — RATHOR.AI™" removed from <title> and og:title; hero markup, share images and visible copy unchanged. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -93,8 +94,8 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "fd82fb241967afd1d80dd8101cf4d2ccf8e96061bfa0878e924be794f9895614",
-  "licence.html": "e58ddae6a155c531020d7c7651b9f40e6fb9ecb5aa4bdd43c77f22f829a848f7",
+  "index.html": "d0a2b2d96193ee354a277838c65d7effde04d2f53a3a472675e31ec2db2f17ce",
+  "licence.html": "d2a3f0da5d843365332a32557d249b5bad482e9f8cf19d874482e7aa253e2595",
   "third-party-models.html": "1969248902dee00c9489bcc4cda783f95767b762470feb3d59429d968704bd08",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "92d4d2ed560d8088080c84098956505bb4aca19512c6e3251d126add742721b2",
