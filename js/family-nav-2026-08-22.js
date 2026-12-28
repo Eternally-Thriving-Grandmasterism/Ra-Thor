@@ -470,7 +470,7 @@
   function lockForgeCopy() {
     if (here !== '/web-forge.html') return;
     try {
-      document.title = 'Rathor.ai Web-Forge • workspace 14.15.6';
+      document.title = 'RATHOR.AI™ Web-Forge • workspace 14.15.6';
       var nodes = document.querySelectorAll('h1, p, div, title');
       for (var i = 0; i < nodes.length; i++) {
         var el = nodes[i];

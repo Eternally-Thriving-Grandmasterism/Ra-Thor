@@ -301,6 +301,8 @@ function renderMarkdown(md, mdPath) {
 /* ---------- page ---------- */
 function page(doc, r) {
   var title = r.title || path.basename(doc.md);
+  // LLMS-GROK-2 (Dec 27 2026): page <title> and og:title name the product RATHOR.AI™; the .md heading text is otherwise unchanged.
+  title = title.replace(/Rathor\.ai/g, 'RATHOR.AI™');
   var url = SITE + doc.html;
   var raw = '/' + doc.md;
   var desc = 'Readable copy of ' + doc.md + ' from the Ra-Thor monorepo. The raw markdown stays at ' + raw + '.';
@@ -319,13 +321,13 @@ function page(doc, r) {
     '<head>',
     '  <meta charset="UTF-8">',
     '  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">',
-    '  <title>' + esc(title) + ' — Rathor.ai</title>',
+    '  <title>' + esc(title) + ' — RATHOR.AI™</title>',
     '  <meta name="description" content="' + esc(desc) + '">',
     '  <meta name="theme-color" content="#050505">',
     '  <meta name="color-scheme" content="dark light">',
     '  <meta property="og:type" content="article">',
     '  <meta property="og:url" content="' + esc(url) + '">',
-    '  <meta property="og:title" content="' + esc(title) + ' — Rathor.ai">',
+    '  <meta property="og:title" content="' + esc(title) + ' — RATHOR.AI™">',
     '  <meta property="og:description" content="' + esc(desc) + '">',
     '  <meta property="og:image" content="https://rathor.ai/icons/rathorai-og-canon34-safe-1200x630.png">',
     '  <meta property="og:image:width" content="1200">',
