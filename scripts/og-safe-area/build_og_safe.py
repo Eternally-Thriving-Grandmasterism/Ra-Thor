@@ -5,6 +5,7 @@
 # uniformly scaled), the backdrop is the live card's own purple glow refitted, and the gold border colours are sampled from it.
 # Layout: figure x 507-912 (inside the centre 630x630 square), text x 148-493 (inside a ~1.5:1 centre crop), 45 px halo headroom.
 
+import os
 from PIL import Image, ImageDraw, ImageFilter
 import numpy as np
 W,H=1200,630
@@ -60,7 +61,8 @@ new_bg=edge+(new_bg-edge)*fall[...,None]
 out=new_bg.copy()
 out[TY:TY+th,TX0:TX0+tw]+=dl
 # figure: approved master, resized (Lanczos) + 48 px edge blend below
-M=Image.open('/workspace/rathor-landing-shield-v3.4/canon-v3.4-release/rathor-ai-hero-3d-v3.4-MASTER-4x-3456x4608.png').convert('RGB').resize((FW,FH),Image.LANCZOS)
+MASTER_IMG=os.environ.get('RATHOR_MASTER_IMAGE','canon-v3.4-release/rathor-ai-hero-3d-v3.4-MASTER-4x-3456x4608.png')
+M=Image.open(MASTER_IMG).convert('RGB').resize((FW,FH),Image.LANCZOS)
 m=np.array(M).astype(np.float64)
 # 48 px edge blend into the backdrop: inside the 48 px band the master is mixed with the backdrop by brightness;
 # dim haze (luma < ~25) fades to the backdrop at the box edge so no box outline shows;
