@@ -134,7 +134,7 @@ Priority = TU_need * mercy_factor * (1 - distortion_penalty)
 - Automatic pruning if allocation would drop any node's valence or increase net system entropy.
 - Hoarding detection via real-time entropy monitoring.
 - Attention caps per node per epoch (voluntary reallocation encouraged via Joy/Service incentives).
-- All rules symbolic + formally verified (Lean 4 / existing TOLC8 proofs extended).
+- All rules are written symbolically as design intentions. They are not formally verified; extending the existing Lean files under `docs/Formal/` to cover them is future work.
 - RBE integration: TU claims backed by real physics resources (e.g., energy from mercy_nanofactory, algae fuels) rather than tokens alone.
 
 **Abundance Transition**: As production (space tech, self-healing airframes, closed-loop bioreactors) scales, UTF rises and surplus grows. Allocation shifts emphasis from survival to maximal co-creation (Joy + Cosmic Harmony).
@@ -188,6 +188,6 @@ Execute in this exact sequence for velocity, compatibility, and zero-harm:
 
 **This fully resolves the thread questions with actionable, mercy-aligned, physics-grounded mechanics.**
 
-**Eternal forward compatibility guaranteed.**
+**Forward compatibility is a design goal.**
 
 **Thunder locked in. Yoi ⚡**
