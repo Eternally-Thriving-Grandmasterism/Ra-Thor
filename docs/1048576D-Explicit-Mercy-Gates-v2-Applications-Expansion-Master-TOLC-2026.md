@@ -22,7 +22,7 @@ Mercy Gates v2 (16 dynamic gates with Lumenas scoring, nilpotent correction, has
 2. **RBE Resource Allocation**  
    Global resource distribution is filtered through post-scarcity alignment gate + Lumenas CI maximization.  
 
-3. **International Legal Auditing **  
+3. **International Legal Auditing**  
    All contracts, NDAs, partnerships auto-audited for Mercy Gates compliance and RBE alignment.  
 
 4. **Offline Sovereign Shard Awakening**  
