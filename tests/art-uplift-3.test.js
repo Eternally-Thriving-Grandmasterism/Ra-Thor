@@ -31,7 +31,12 @@
  * LM-93-X-LOOP-V35 (Mate, Dec 13 2026: "let's replace the other 3 with these for now"; only the Continue on X clip passed Canon QC): index.html re-pinned for the xsession poster src (reel-grok-x-v35-poster.webp); js/home-x-reel.js re-pinned for the xsession clip (reel-grok-x-v35.mp4); the v34 loop and old poster stay on disk, unreferenced.
  * LM-94-EMPLOY-LOOP-V35 (Mate, Dec 14 2026: approved the employ remake, rejected the handshake remake): index.html re-pinned for the employ poster src (reel-grok-employ-v35-poster.webp); js/home-x-reel.js re-pinned for the employ v35 clip; handshake unchanged; employ v34 loop and old poster stay on disk, unreferenced.
  * A11Y-HOME-LEFTOVERS-1 (PATSAGi Councils, Dec 13 2026, Band A): index.html re-pinned for the shorter home hero alt and the history line '(now RATHOR.AI)'; assets, MP4s and the footer credit unchanged.
- * OG-SAFE-AREA-1 (Mate, Dec 15 2026: "The art is accidentally cropped in some thumbnails of Rathor.ai"; builder diagnosis: the LinkedIn ~1.49:1 comment-card crop cut the RATHOR.AI wordmark and figure): index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-canon34-safe-1200x630.png, same art reframed into a centred safe area) plus og:image:width/height/type/alt and twitter:image:alt; hero markup unchanged. */
+ * OG-SAFE-AREA-1 (Mate, Dec 15 2026: "The art is accidentally cropped in some thumbnails of Rathor.ai"; builder diagnosis: the LinkedIn ~1.49:1 comment-card crop cut the RATHOR.AI wordmark and figure): index.html, licence.html and third-party-models.html re-pinned for the og:image/twitter:image URL (icons/rathorai-og-canon34-safe-1200x630.png, same art reframed into a centred safe area) plus og:image:width/height/type/alt and twitter:image:alt; hero markup unchanged.
+ * LLMS-GROK-1 (Mate, Dec 27 2026, 10:45 PM ET: revise llms.txt so X Grok can operate with rathor.ai properly and use the RATHOR.AI trademark): index.html re-pinned for a JSON-LD block (Organization, WebSite, SoftwareApplication named RATHOR.AI™) and a llms-full.txt alternate link in <head>; hero markup and visible copy unchanged.
+ * LLMS-GROK-2 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask: bring the related rathor.ai files in line with the RATHOR.AI™ name): index.html, licence.html and third-party-models.html re-pinned for <title>, og:title, og:site_name and twitter:title renamed from "Rathor.ai" to RATHOR.AI™; hero markup, share images and visible copy unchanged.
+ * LLMS-GROK-3 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask: custom instructions, single ™ per title, legacy titles, meta descriptions): index.html re-pinned for its meta description naming RATHOR.AI™; licence.html re-pinned for the doubled trailing " — RATHOR.AI™" removed from <title> and og:title; hero markup, share images and visible copy unchanged.
+ * LLMS-GROK-4 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask): index.html re-pinned for its meta description, og:description and twitter:description endings, now "A human reviews anything filed, sold, or used for public legal claims."; hero markup, share images and visible copy unchanged.
+ * LLMS-GROK-5 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask; Legal Mate edit): index.html re-pinned for its meta description, og:description and twitter:description endings, now "A human reviews anything filed, sold, or used for public legal, medical or financial claims, or claims about real people."; hero markup, share images and visible copy unchanged. */
 var fs = require('fs');
 var path = require('path');
 var crypto = require('crypto');
@@ -91,9 +96,9 @@ OLD.forEach(function (stem) {
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
 var PINS = {
-  "index.html": "e10a5fb7682119a4472d6ee7036eb14a220cf08c8d6fb5537261f5363dec974f",
-  "licence.html": "3ff14b981e832b0ff0800f9a1c1944a6579f6efa78dc5616495f29e40d3fa2c7",
-  "third-party-models.html": "5ac9c8fd6a6af1beca99049fa9fe50ae53a6a3ce311635f4c0daf5aaac0855b1",
+  "index.html": "4b453ad444ccdc812e223b5d5dc4d5373bf9ad21d730692c823eacbd2a7ca713",
+  "licence.html": "d2a3f0da5d843365332a32557d249b5bad482e9f8cf19d874482e7aa253e2595",
+  "third-party-models.html": "1969248902dee00c9489bcc4cda783f95767b762470feb3d59429d968704bd08",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",
   "js/home-x-reel.js": "92d4d2ed560d8088080c84098956505bb4aca19512c6e3251d126add742721b2",
   "js/home-hero.js": "ba0b9c924ff76abcaa219b86c0e2032e43bc9c66964020b5cdeff476309531c1",

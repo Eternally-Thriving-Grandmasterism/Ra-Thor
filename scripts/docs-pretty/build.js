@@ -301,6 +301,12 @@ function renderMarkdown(md, mdPath) {
 /* ---------- page ---------- */
 function page(doc, r) {
   var title = r.title || path.basename(doc.md);
+  // LLMS-GROK-2 (Dec 27 2026): page <title> and og:title name the product RATHOR.AI™; the .md heading text is otherwise unchanged.
+  title = title.replace(/Rathor\.ai/g, 'RATHOR.AI™');
+  // LLMS-GROK-3 (Dec 27 2026): one ™ mention per docs <title>/og:title; whitepaper titles stay historical.
+  // LLMS-GROK-5 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask; Steward nit): v4.3 drops the doubled trailing ™; v4.2 stays historical.
+  var siteSuffix = doc.html === 'docs/WHITEPAPER_v4.2.html' || title.indexOf('RATHOR.AI™') === -1 ? ' — RATHOR.AI™' : '';
+  if (doc.html === 'docs/LINEAGE.html') title = 'Lineage: AlphaProMega → RATHOR.AI™';
   var url = SITE + doc.html;
   var raw = '/' + doc.md;
   var desc = 'Readable copy of ' + doc.md + ' from the Ra-Thor monorepo. The raw markdown stays at ' + raw + '.';
@@ -319,13 +325,13 @@ function page(doc, r) {
     '<head>',
     '  <meta charset="UTF-8">',
     '  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">',
-    '  <title>' + esc(title) + ' — Rathor.ai</title>',
+    '  <title>' + esc(title) + siteSuffix + '</title>',
     '  <meta name="description" content="' + esc(desc) + '">',
     '  <meta name="theme-color" content="#050505">',
     '  <meta name="color-scheme" content="dark light">',
     '  <meta property="og:type" content="article">',
     '  <meta property="og:url" content="' + esc(url) + '">',
-    '  <meta property="og:title" content="' + esc(title) + ' — Rathor.ai">',
+    '  <meta property="og:title" content="' + esc(title) + siteSuffix + '">',
     '  <meta property="og:description" content="' + esc(desc) + '">',
     '  <meta property="og:image" content="https://rathor.ai/icons/rathorai-og-canon34-safe-1200x630.png">',
     '  <meta property="og:image:width" content="1200">',

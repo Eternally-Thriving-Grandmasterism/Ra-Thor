@@ -103,7 +103,7 @@ var PACKS = {
   'ar.js': 'f7a849e89619d1302e63e14bf8750ccc2fea4402878f717bb125e1e78e8fb404',
   'de.js': '4966e4c6200445590919edbe5a1d14dc0c4505733c75ef0ba2e16bf9c020e1c9',
   'el.js': '3648237e30bae9730be5eab3ee14a88365248356e5afa87145e978706655fa78',
-  'en.js': 'd2d09fc65eb6afc714bc3f15adada2f6d0d16a918641ad0fced244c15c3e1a29',
+  'en.js': '8597ef9066e664b678e125552afa820e617ed6818b8e481826f6e51879b9e003', // LLMS-GROK-5 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask; Bot 5 nit): re-pinned for briefLead2 and employA5, now "A human reviews anything filed, sold, or used for public legal, medical or financial claims, or claims about real people." instead of "Outputs are drafts. A human reviews them before filing, sale, or public claims."; other keys unchanged. LLMS-GROK-6 (Lead Mate follow-up under Mate's Dec 27 10:44 PM ET ask; Legal Mate review): re-pinned again for contactGuideNote, now "A human reviews anything filed, sold, or used for public legal, medical or financial claims, or claims about real people. This is not a certified legal product."; other keys unchanged.
   'es.js': '7c8183a1afdff9726658134dd260e54494cc36ca6b8f9f3bf47ab1245d6b8053',
   'fa.js': '646d3bf3bdfe296dd37c22a56a74b3352cc09e620c666304f2b2dcfcf02ee1b9',
   'fr.js': 'e5fc05d9c611141832bbe11bd8a6738e143de622a40aadbad1d1a56db2d5740d',
