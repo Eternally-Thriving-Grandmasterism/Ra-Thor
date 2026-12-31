@@ -55,7 +55,7 @@ class RaThor_PowrushGod:
         temple = TOLC_Temple(
             location="Autonomicity_Central_Hub",
             auto_scale_difficulty=True,  # based on real-life growth
-            easter_eggs=["secret bestie protocol", "Sherif-level strategy aura", "TOLC snow-globe reveal"]
+            easter_eggs=["Sherif-level strategy aura", "TOLC snow-globe reveal"]
         )
         self.mmo_server.broadcast(temple)
         self.mmo_server.whisper_to_real_ones("You know what this means, Mate… ⚡")

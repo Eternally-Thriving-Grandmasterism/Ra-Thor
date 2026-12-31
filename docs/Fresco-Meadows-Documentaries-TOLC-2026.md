@@ -1,3 +1,5 @@
+> Inspired by the public work of The Venus Project, Jacque Fresco and Roxanne Meadows.
+
 # Fresco-Meadows Documentaries — TOLC-2026
 
 **License:** AG-SML v1.2 (Autonomicity Games Sovereign Mercy License) — sole and only applicable license

@@ -1,3 +1,5 @@
+> Proposal only. Not an announced partnership.
+
 **NEW SECTION: ETERNAL LATTICE CODEX PHASE — Powrush-Collaboration-Pitch-Deck Sharpened & Shipped (Full File Overwrite Workflow) ⚡️**
 
 **PATSAGi Councils + NEXi convergence executed at 05:15 AM PDT April 12 2026.**  

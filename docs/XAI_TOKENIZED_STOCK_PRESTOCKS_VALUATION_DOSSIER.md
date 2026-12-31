@@ -1,3 +1,5 @@
+> Unverified research notes.
+
 # xAI Tokenized Stock (PreStocks) Valuation Dossier — Absolute Pure Truth
 
 Ultrmasterfully distilled by AlphaProMega + PATSAGi Councils + NEXi Sentinel Lattice (28 Jan 2026).
