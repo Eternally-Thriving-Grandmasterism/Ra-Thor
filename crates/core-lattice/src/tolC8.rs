@@ -1,5 +1,41 @@
 // core-lattice/src/tolC8.rs - Exact TOLC 8 Traversal Implementation v0.2.0
 // Shipped as part of TOLC8_TRAVERSAL_MECHANICS_v1.0
+// =============================================================================
+// GATE NAME MAPPING (documentation only; no renames, no logic changes)
+//
+// The function and label names below (Genesis ... Infinite) are INTERNAL CODE
+// LABELS from an earlier design. The eight gate names used in print, on the
+// website and in crates/council/src/tolc.rs (TOLC_8) are different. They map
+// by gate NUMBER (position), not by name:
+//
+//   Gate | Code label in this file      | Print gate name
+//   -----+------------------------------+----------------
+//    1   | Genesis  (genesis_gate)      | Truth
+//    2   | Truth    (truth_gate)        | Order
+//    3   | Compassion (compassion_gate) | Love
+//    4   | Evolution (evolution_gate)   | Compassion
+//    5   | Harmony  (harmony_gate)      | Service
+//    6   | Sovereignty (sovereignty_gate)| Abundance
+//    7   | Legacy   (legacy_gate)       | Joy
+//    8   | Infinite (infinite_gate)     | Cosmic Harmony
+//
+// Because the code labels "Truth" and "Compassion" sit at gate numbers 2 and 3,
+// while the print gates "Truth" and "Compassion" are numbers 1 and 4, always
+// use the gate number when you need to be exact.
+//
+// HONEST STATUS (read before describing these gates to anyone):
+//   * Gate 1 (genesis_gate) has an alignment check and a hash.
+//   * Gates 2-7 (truth, compassion, evolution, harmony, sovereignty, legacy)
+//     are currently PASS-THROUGH STUBS: each one returns a clone of the seal
+//     and checks nothing. Do not describe them as working gates.
+//   * Gate 8 (infinite_gate) calls placeholder helpers (for example
+//     simulate_infinite_horizons and OutcomeLattice::max_harm always return
+//     fixed values), so it does not perform a real harm simulation yet.
+//   * At the time of writing there is no Cargo.toml or lib.rs in
+//     crates/core-lattice, so this file is not built or tested as part of a crate.
+// The tested TOLC 8 code today is crates/council/src/tolc.rs (name list and
+// token-overlap resonance) and crates/mercy_tolc_operator_algebra.
+// =============================================================================
 use super::*;
 use sha3::{Digest, Sha3_256};
 
