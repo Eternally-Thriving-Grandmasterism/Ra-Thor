@@ -129,7 +129,7 @@
     if (!root) return;
     stampPair('#product-paths a[href*="Powrush-MMO"]', 'pathPlayTitle', 'pathPlayBody');
     stampPair('#product-paths a[href^="mailto:info@Rathor.ai"]', 'pathLicenseTitle', 'pathLicenseBody');
-    stampPair('#product-paths a[href$="/Ra-Thor"]', 'pathInspectTitle', 'pathInspectBody');
+    stampPair('#product-paths a[href$="/Rathorai"]', 'pathInspectTitle', 'pathInspectBody');
     stampPair('#product-paths a[href="/chat.html"]', 'pathOfflineTitle', 'pathOfflineBody');
     var wrap = document.getElementById('wrap-ew2');
     if (wrap) {
@@ -158,7 +158,7 @@
           '<a href="/Launch-Ra-Thor.html" class="card-hover rt-card-uniform block rounded-2xl p-5"><p class="font-semibold text-amber-100" data-i18n="surfaceMap">Launch map</p><p class="text-xs text-white/60 mt-2" data-i18n="surfaceMapNote">Public map of Chat, Shard, Forge, and research cards.</p></a>' +
           '<a href="/sovereign-shard.html" class="card-hover rt-card-uniform block rounded-2xl p-5"><p class="font-semibold text-amber-100" data-i18n="surfaceShard">Sovereign Shard</p><p class="text-xs text-white/60 mt-2" data-i18n="surfaceShardNote">Local demonstration of the TOLC 8 mercy checks on this device.</p></a>' +
           '<a href="/docs/WHITEPAPER_v4.3.html" class="card-hover rt-card-uniform block rounded-2xl p-5"><p class="font-semibold text-amber-100" data-i18n="homeSurfacePaper">Read the whitepaper</p><p class="text-xs text-white/60 mt-2" data-i18n="homeSurfacePaperNote">Current plain-language paper. Earlier versions are kept as history.</p></a>' +
-          '<a href="https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor" target="_blank" rel="noopener" class="card-hover rt-card-uniform block rounded-2xl p-5"><p class="font-semibold text-amber-100" data-i18n="surfaceRepo">Explore the code on GitHub</p><p class="text-xs text-white/60 mt-2" data-i18n="surfaceRepoNote">Source, councils, conductor, and public fixtures.</p></a>' +
+          '<a href="https://github.com/Eternally-Thriving-Grandmasterism/Rathorai" target="_blank" rel="noopener" class="card-hover rt-card-uniform block rounded-2xl p-5"><p class="font-semibold text-amber-100" data-i18n="surfaceRepo">Explore the code on GitHub</p><p class="text-xs text-white/60 mt-2" data-i18n="surfaceRepoNote">Source, councils, conductor, and public fixtures.</p></a>' +
           '</div></section>');
       }
     }

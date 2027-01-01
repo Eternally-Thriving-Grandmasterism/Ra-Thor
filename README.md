@@ -10,6 +10,8 @@
 
 **Positioning (canonical wording, as posted on X on Dec 2, 2026):** Ra-Thor / Rathor.ai is source-available research software from Autonomicity Games Inc. It is an inspectable admission layer that sits in front of models an agent already runs. Before a step is allowed, it returns one of five outcomes: admit, block, halt, escalate, or human override. Admit, block and human-override decisions are written as a replayable decision record (payload hash, policy version, actor; [`crates/mercy-security/src/decision_record.rs`](crates/mercy-security/src/decision_record.rs)); halt and escalate come from the prefix-risk path ([`crates/lattice-conductor-v14/src/prefix_risk.rs`](crates/lattice-conductor-v14/src/prefix_risk.rs)). Policy, fixtures and rules are public. It is not a certified product.
 
+Rathor.ai is not an AI model.
+
 An **optional Grok session** can sit under PATSAGi / wrap mercy checks.
 
 Released under the **Autonomicity Games Sovereign Mercy License (AG-SML v1.2)**. Personal and research use on that grant. Organizations license; pilots via [info@Rathor.ai](mailto:info@Rathor.ai). Drafts need human review. Do not treat this repo as a certified, legal, or AGSi-warranty product.
@@ -91,7 +93,7 @@ A stranger employs Rathor.ai from [`docs/EMPLOY.md`](docs/EMPLOY.md) (site: [`/e
 
 Inspectable research software, workspace **14.15.6**. Outputs are drafts. Human review before filing, sale, or public claims.
 
-Three doors: this device ([`/chat.html`](https://rathor.ai/chat.html), [`/employ.html`](https://rathor.ai/employ.html)) · inspect the [monorepo](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor) · organization pilot via [info@Rathor.ai](mailto:info@Rathor.ai).
+Three doors: this device ([`/chat.html`](https://rathor.ai/chat.html), [`/employ.html`](https://rathor.ai/employ.html)) · inspect the [monorepo](https://github.com/Eternally-Thriving-Grandmasterism/Rathorai) · organization pilot via [info@Rathor.ai](mailto:info@Rathor.ai).
 
 From root `Cargo.toml` default members only:
 

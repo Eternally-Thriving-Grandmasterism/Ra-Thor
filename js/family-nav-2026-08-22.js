@@ -386,7 +386,7 @@
               '<a href="/lineage.html"' + fk('navLineage') + '>Lineage</a>' +
               '<a href="/comics.html">Comics</a>' +
               '<a href="/science-watches.html">Science watches</a>' +
-              '<a href="https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor" target="_blank" rel="noopener"' + fk('homeMonorepo') + '>Source on GitHub</a>' +
+              '<a href="https://github.com/Eternally-Thriving-Grandmasterism/Rathorai" target="_blank" rel="noopener"' + fk('homeMonorepo') + '>Source on GitHub</a>' +
               '<a href="mailto:info@Rathor.ai">info@Rathor.ai</a>' +
             '</div>' +
           '</div>' +

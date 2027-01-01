@@ -90,8 +90,9 @@ OLD.forEach(function (stem) {
   var re = new RegExp(stem + '-\\d');
   files.forEach(function (f) { assert(!re.test(fs.readFileSync(f, 'utf8')), path.relative(root, f) + ' still names ' + stem); });
 });
+// MONOREPO-LINK-RATHORAI-1 (Mate, Jan 1 2027, 6:41 PM ET): index.html re-pinned after its Inspect card, footer "Source on GitHub" and "GitHub issues" links moved from Ra-Thor to Rathorai; hrefs only.
 var PINS = {
-  "index.html": "e10a5fb7682119a4472d6ee7036eb14a220cf08c8d6fb5537261f5363dec974f",
+  "index.html": "868d068dde97c5d55835bf8c099594bc3e63bd973cbf2273df09febe13718d2c",
   "licence.html": "3ff14b981e832b0ff0800f9a1c1944a6579f6efa78dc5616495f29e40d3fa2c7",
   "third-party-models.html": "5ac9c8fd6a6af1beca99049fa9fe50ae53a6a3ce311635f4c0daf5aaac0855b1",
   "js/loop-xfade.js": "751e2c59f83d35d6916169ab6ef24dd0958ea008a96256bb2052c28bdb60b757",

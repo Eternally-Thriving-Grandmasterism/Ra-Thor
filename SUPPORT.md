@@ -11,7 +11,7 @@ We are committed to providing fast, clear, and mercy-aligned support for the com
 
 ## Community Support
 
-- GitHub Issues: https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/issues  
+- GitHub Issues: https://github.com/Eternally-Thriving-Grandmasterism/Rathorai/issues  
 - Live website: https://rathor.ai  
 
 We respond to all inquiries as quickly as possible while maintaining the highest standards of the 7 Pure Laws and the Mercy Covenant.
