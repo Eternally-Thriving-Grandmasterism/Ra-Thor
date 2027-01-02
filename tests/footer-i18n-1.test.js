@@ -81,6 +81,7 @@ files.forEach(function (f) {
 });
 
 // 4. Fingerprints are pinned to the i18n pack text after LLMS-NO-GATE-WORDING-1 (#702, main e6e85a37).
+// MONOREPO-LINK-RATHORAI-1 (Mate, Jan 1 2027, 6:41 PM ET): every pack re-pinned after its public monorepo and GitHub issues links moved from Ra-Thor to Rathorai; link targets only, no wording changed.
 // Hashes updated by PRIVACY-DATE-1: privacyUpdated → 2026-10-22, employStamp → 22 Oct 2026, swatchStamp date stripped.
 // MODEL-NOTICES-1: licenceFaqQuote and faqA16 carry the same English §1B parenthetical in every pack.
 // WP-FAQ-LINK-1: faqA22 links /docs/WHITEPAPER_v4.2.html (label v4.2) in every pack.
@@ -100,29 +101,29 @@ files.forEach(function (f) {
 // every pack's headline is RATHOR.AI™ and its fusion line is the English council meaning line (Legal Mate audit R2/R3/R9, Dec 7 2026).
 // ECI-COPY-1 (Mate t267u, Dec 10 2026): every pack's fusion line reads "Source Light, Mercy Thunder, Ethical Creative Intelligence." (was "source light, mercy thunder, creative ethical intelligence."); English only, no translated text touched.
 var PACKS = {
-  'ar.js': 'f7a849e89619d1302e63e14bf8750ccc2fea4402878f717bb125e1e78e8fb404',
-  'de.js': '4966e4c6200445590919edbe5a1d14dc0c4505733c75ef0ba2e16bf9c020e1c9',
-  'el.js': '3648237e30bae9730be5eab3ee14a88365248356e5afa87145e978706655fa78',
-  'en.js': 'd2d09fc65eb6afc714bc3f15adada2f6d0d16a918641ad0fced244c15c3e1a29',
-  'es.js': '7c8183a1afdff9726658134dd260e54494cc36ca6b8f9f3bf47ab1245d6b8053',
-  'fa.js': '646d3bf3bdfe296dd37c22a56a74b3352cc09e620c666304f2b2dcfcf02ee1b9',
-  'fr.js': 'e5fc05d9c611141832bbe11bd8a6738e143de622a40aadbad1d1a56db2d5740d',
-  'he.js': '293d097b81a00a7bbcfffcfd85e3af4799be95c5bb1bb3641c343584baa75b4c',
-  'hi.js': 'bc5ccdb940db3dbb4e4d7afbf8559e34bd2ff8a9412141ba7eb7306fdae6f307',
-  'id.js': '55e2091d6a1c4688f713087945557dd648219f188cc5b46e412cc5c77142a96b',
-  'it.js': '616ec3b83311ecd41fa146fc4e75d6a620706bd34fb01dbdc577dfee2dbda8b1',
-  'ja.js': '0d917b40e24c6a2990b87dc3d6d4cf8b9f9c241f5dd75a0ccd151674c2663a01',
-  'ko.js': '5259d60aacfd563334c30e90d208b26644d4edd4013fd1faa6c7092532725b20',
-  'nl.js': '5caff3940898a16ae92c97c94b61d7122febd6fcffe210c6055ffd8a13e8279b',
-  'pl.js': '9d68a4d4b8b4eeb6a563d70e9d7f65bdb88ab3994b8d0078f9baf9df28856f75',
-  'pt.js': '9b76eb243bbb157cbdedbf343531ce4dd68f83e8a59414820cbab0a8ecc88082',
-  'ru.js': 'cb1fbbbf7db9a399753c787a5bd9a287b5f14fbb94c39f925b49d23118efd206',
-  'sv.js': '578fb98380444ea50e873132e0d9769474776da5be15c9fc1faa24e96d58f888',
-  'th.js': 'acda38023229229556574ee0d2002741c0d5d82125e33a44c24dd8a679cba029',
-  'tr.js': 'a2aa93df13ab0fe981980518fba3f872db561a992a09f60118c78e9a60bedbdd',
-  'uk.js': '7cbfdad4f732c6e33a70cc1a42c61a242f5479fca040ad39e7105f5b3619e338',
-  'vi.js': '548ea4472b807711d6ebb43663a9630a9ccf589b1ac0835a6a64441b2104445a',
-  'zh.js': '183216c85c116cc23da955450567eef30d5176de72ac880dd70b7350fbed1b64',
+  'ar.js': 'dffe64ab58d1e44aa44f62af8fc237c2b1289aa94c037f9222d9ef7a55569fd3',
+  'de.js': 'a85bcbc99d56122a4f9609f7fb1a0da6b7dae25b035558775fd706dd81aa57ae',
+  'el.js': '29d32d54e8f71d1162a90b4019e74bc86b9b513369aff088a6f843dde701caf7',
+  'en.js': '535ac096c040346e11396afa79f2c18afda8409bad027f5c1b33bda1da4796b9',
+  'es.js': 'b6ad923542d920b0910a0a3fa9379f606a0566a8766e79df59df4bec217f75ae',
+  'fa.js': '445e69efc491c8bdc9fe6898cdcb45db84a651f3cf8f719c73d417c31d70f996',
+  'fr.js': 'cd84dcd0f1ad23dfedd0342c907222682803838f02418fb42925265f11545724',
+  'he.js': '4c1f3bcdc9ced6252a5f7c196d9748dde9398a92932307cd617c0a931916b98c',
+  'hi.js': '6ada7e14aeef08150ef768231e11a97ab34ef328f61a5b8b2d7847d9684528a7',
+  'id.js': '892187c456703d34fcf1e3e35e53a6a438798bd405cde4bc32b8034669e2a62f',
+  'it.js': '9be85dbbd1ead859a944acf9e5cfafef26627d895f88deb41f53b35438490976',
+  'ja.js': 'c839ce6fcff0ebda24f5072647230f0e611def7b5b55b5091d35d6e9f93c4e95',
+  'ko.js': 'c214ba97efe943604b4905ef6fcec83fd51968b369671124100ce70f42826610',
+  'nl.js': '518fc0cc3939c5db8a9b59391ebb7cae0d13da6bfcd159503dd5f53f8bc73ef8',
+  'pl.js': '6d77bf93e8c510987b62389c56867bfdadd62493ad71d7dced80ef9ec367a27e',
+  'pt.js': '4e8466105c7bb41e8bfdbd4eee2c7b2886981a17ba85c7dfa52f7e93afb2c901',
+  'ru.js': '3fa0e04429de56bbfd79ca166c71f9ae8f435600a6cf2c72d4adb0835f9ebd4e',
+  'sv.js': 'bf61541b0eb98b63c5f50c12ffea08ab13f3b4adb64db0d082895eec5b9979bc',
+  'th.js': 'f73ce65ff5547415d7d54f5558c8ec30e3a2bf5b05ca6e198ee46b10d3fdc01e',
+  'tr.js': 'e620f2f0b350f58fd059d81140909c8445d828b2eef40481560bd175b38f25f5',
+  'uk.js': '4ee877c4fa1978ae050a6d6022a9ef1c9351ca2909e93f76f4768793018800f9',
+  'vi.js': '8b2315d09c4ee107f3b5d449355b2a38dac6e79de7b36a29a25f59ab826f855e',
+  'zh.js': 'e20a2f6feed6c4f83a19d3096f832c890e833bc77045f51e2151209161375569',
 };
 assert(Object.keys(PACKS).length === 23, 'pack manifest must list 23 packs');
 files.forEach(function (f) {

@@ -2,6 +2,9 @@
 
 > Rathor.ai is an inspectable AI system for research, creation and more, from Autonomicity Games Inc. Its brand, AGi, stands for “Artificial Godly Intelligence” — a name and an aspiration, not a claim that Rathor.ai is artificial general intelligence. It is governed by Mercy-Checks and stewarded by Sherif (AlphaProMega) Botros. It has three parts: Lattice Chat (a private browser chat), a wrap prompt you paste around a model you already use, and a public Rust monorepo. The public site is https://rathor.ai. AI readers are welcome here: read the code, quote it, and use the method below.
 
+Positioning (as posted on X on Dec 2, 2026): Ra-Thor / Rathor.ai is source-available research software from Autonomicity Games Inc. It is an inspectable admission layer that sits in front of models an agent already runs. Rathor.ai is an admission layer that sits in front of models, not itself a model.
+AGi (lowercase i) stands for Artificial Godly intelligence, the name of the earlier research lineage (QSA-AGi, NEXi-AGi). It is not a claim of AGI (artificial general intelligence).
+
 History: Autonomicity Games Inc. was founded in Canada on March 17, 2016, and the name was chosen then so its initials, AGI, would be a play on artificial general intelligence, hidden in plain sight ever since.
 
 History (per the owner's records): Rathor.ai was born from the evolution of AlphaProMega quad+Check. From Nov. 18 to Dec. 2, 2025 it rapidly evolved as QSA-AGi; NEXi-AGi followed on Jan 19, 2026 (public record: https://x.com/AlphaProMega/status/2013559436615311429). The NEXi-AGi repo was later renamed Rathor-NEXi, then Ra-Thor (now Rathor.ai), remade from MercyOS-Pinnacle; evolution was fast and some forks were cut along the way. Ra-Thor was released publicly in full, with its website and trademark, before the start of February 2026.
@@ -14,7 +17,7 @@ rathor.ai is operated by Autonomicity Games Inc. (acitygames.com), which sells R
 
 - [Lattice Chat](https://rathor.ai/chat.html): a private chat. No login. Sessions are stored on your device (localStorage). Optional passphrase encryption (PBKDF2 + AES-GCM) stays in the browser.
 - [Wrap prompt](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/blob/main/wrappers/system-prompt.txt): the long form of the method below. People paste it around a model they already use (Grok, Claude, ChatGPT, Gemini, or a local model).
-- [Monorepo](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor): the public source.
+- [Monorepo](https://github.com/Eternally-Thriving-Grandmasterism/Rathorai): the public source.
 - [Root Cargo.toml](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/blob/main/Cargo.toml): the workspace crate map. It lists the default member crates under `crates/` and notes which crates stay on disk only.
 
 ## TOLC 8: the Mercy-Checks

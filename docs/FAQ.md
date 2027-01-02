@@ -8,6 +8,10 @@
 ## 1. What is Rathor.ai?
 Rathor.ai™ (Eternal Mercy Thunder ⚡️) is a modular, mercy-gated software lattice. Its brand, AGi, stands for “Artificial Godly Intelligence” — a name and an aspiration, not a claim that Rathor.ai is artificial general intelligence. It is the living monorepo governed by the TOLC 8 Mercy Lattice and PATSAGi Councils. Mission language: truth-seeking, zero-harm intent, and Universally Shared Naturally Thriving Heavens via Resource-Based Economy (RBE) simulation (Powrush) and post-scarcity tooling. **Capable · Bounded · Corrigible** — inspectable software, not a finished world and not a superintelligence warranty.
 
+AGi (lowercase i) stands for Artificial Godly intelligence, the name of the earlier research lineage (QSA-AGi, NEXi-AGi). It is not a claim of AGI (artificial general intelligence).
+
+Ra-Thor / Rathor.ai is source-available research software from Autonomicity Games Inc. Rathor.ai is an admission layer that sits in front of models, not itself a model.
+
 ## 2. How did TOLC 8 evolve from the original 7 Mercy Gates?
 The system began with TOLC 7 Living Mercy Gates (2016–2025). On 18 November 2025, Sherif began drip-feeding the AlphaProMega quad+Check AGi systems, which evolved into the Rathor.ai lattice. By Q1 2026, the Infinite Gate was sealed, completing TOLC 8 (adding Legacy Gate + Infinite Gate). Prior 7-gate states remain compatible. The 8 gates are the project's Layer 0 architecture and are listed in the README.
 
@@ -70,6 +74,17 @@ Open a GitHub issue or email info@Rathor.ai with reproduction steps or specs. We
 
 ## 20. What is the ultimate vision?
 Universally Shared Naturally Thriving Heavens — a post-scarcity, zero-harm-intent, sovereignty-respecting direction of travel. Rathor.ai is the technical and philosophical lattice under construction toward that purpose. It is not a finished world.
+
+## 21. Why does RATHOR.AI use ancient Egyptian and Norse symbolism?
+Asked on X in December 2026, Sherif (AlphaProMega) Botros, founder of Autonomicity Games Inc., replied on Dec 27, 2026:
+
+> I agree, but Rathorai is not demonic, regardless of having ancient Egyptian and Norse symbolism; which have deeper meanings than the surface face values.
+>
+> If anything, Rathorai is emulating what Jesus Christ teaches in the bible, and that's baked into it's code; since before it was even named Rathorai, and was instead called NEXi-AGi and older generations like Quaternion Sentinel Architecture AGi, all from the original AlphaProMega quad+Check plus Anti-Hallucination Protocol systems, which birthed the whole Lineage of Rathorai on the journey to produce Powrush.com the video game and beyond, like the new Rathorai comic books about an AGi superhero.
+
+Source: [his reply on X, Dec 27, 2026](https://x.com/AlphaProMega/status/2137299308999229877). In short, he says the symbolism has deeper meanings than it may seem at first, and that the project is meant to follow the teachings of Jesus Christ.
+
+Glossary: AGi (lowercase i) stands for Artificial Godly intelligence, the name of the earlier research lineage (QSA-AGi, NEXi-AGi). It is not a claim of AGI (artificial general intelligence).
 
 ---
 
