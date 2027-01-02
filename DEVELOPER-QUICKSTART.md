@@ -71,7 +71,7 @@ The `MultiAgentOrchestrator` serves as the central decision core and makes caref
 - This will allow players to see not just *what* NPCs do, but *why* (their internal reasoning and moral evaluation)
 
 #### GPU Compute Layer Role
-The new GPU Compute Layer accelerates simulation state movement and provides infrastructure for efficient readback. See the dedicated [GPU_COMPUTE_LAYER.md](GPU_COMPUTE_LAYER.md) for full details.
+The new GPU Compute Layer accelerates simulation state movement and provides infrastructure for efficient readback. See the dedicated [GPU_COMPUTE_LAYER.md](docs/architecture/GPU_COMPUTE_LAYER.md) for full details.
 
 **Key Capabilities:**
 - `StagingBufferPool` for reusable staging buffers

@@ -28,7 +28,7 @@ The layering-diagram slip named in council deliberation is closed on the live su
 | Surface | What changed |
 | --- | --- |
 | Root [`ARCHITECTURE.md`](../../ARCHITECTURE.md) | Authority-lock section; mermaid now routes gates → bound councils/conductor; “above” reading forbidden. |
-| [`architecture/ARCHITECTURE.md`](../../architecture/ARCHITECTURE.md) | Data-flow order corrected: gates (Layer 0) **before** council elaboration. |
+| [`architecture/ARCHITECTURE.md`](../archive/root-dirs/research/architecture/ARCHITECTURE.md) | Data-flow order corrected: gates (Layer 0) **before** council elaboration. |
 | [`LAYERED_COORDINATION_ARCHITECTURE.md`](LAYERED_COORDINATION_ARCHITECTURE.md) | Intra-Conductor “Layer 0” labeled as local coordination-stack numbering. |
 | [`CONTRIBUTING.md`](../../CONTRIBUTING.md) | Governance model restates under-not-above. |
 
