@@ -10,7 +10,7 @@
 
 **Positioning (canonical wording, as posted on X on Dec 2, 2026):** Ra-Thor / Rathor.ai is source-available research software from Autonomicity Games Inc. It is an inspectable admission layer that sits in front of models an agent already runs. Before a step is allowed, it returns one of five outcomes: admit, block, halt, escalate, or human override. Admit, block and human-override decisions are written as a replayable decision record (payload hash, policy version, actor; [`crates/mercy-security/src/decision_record.rs`](crates/mercy-security/src/decision_record.rs)); halt and escalate come from the prefix-risk path ([`crates/lattice-conductor-v14/src/prefix_risk.rs`](crates/lattice-conductor-v14/src/prefix_risk.rs)). Policy, fixtures and rules are public. It is not a certified product.
 
-Rathor.ai is not an AI model.
+Rathor.ai is an admission layer that sits in front of models, not itself a model.
 
 An **optional Grok session** can sit under PATSAGi / wrap mercy checks.
 

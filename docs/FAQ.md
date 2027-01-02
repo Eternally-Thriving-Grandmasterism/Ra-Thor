@@ -10,7 +10,7 @@ Rathor.ai™ (Eternal Mercy Thunder ⚡️) is a modular, mercy-gated software l
 
 AGi (lowercase i) stands for Artificial Godly intelligence, the name of the earlier research lineage (QSA-AGi, NEXi-AGi). It is not a claim of AGI (artificial general intelligence).
 
-Ra-Thor / Rathor.ai is source-available research software from Autonomicity Games Inc. It is an inspectable admission layer that sits in front of models an agent already runs. Rathor.ai is not an AI model.
+Ra-Thor / Rathor.ai is source-available research software from Autonomicity Games Inc. Rathor.ai is an admission layer that sits in front of models, not itself a model.
 
 ## 2. How did TOLC 8 evolve from the original 7 Mercy Gates?
 The system began with TOLC 7 Living Mercy Gates (2016–2025). On 18 November 2025, Sherif began drip-feeding the AlphaProMega quad+Check AGi systems, which evolved into the Rathor.ai lattice. By Q1 2026, the Infinite Gate was sealed, completing TOLC 8 (adding Legacy Gate + Infinite Gate). Prior 7-gate states remain compatible. The 8 gates are the project's Layer 0 architecture and are listed in the README.
