@@ -82,7 +82,7 @@ Asked on X in December 2026, Sherif (AlphaProMega) Botros, founder of Autonomici
 >
 > If anything, Rathorai is emulating what Jesus Christ teaches in the bible, and that's baked into it's code; since before it was even named Rathorai, and was instead called NEXi-AGi and older generations like Quaternion Sentinel Architecture AGi, all from the original AlphaProMega quad+Check plus Anti-Hallucination Protocol systems, which birthed the whole Lineage of Rathorai on the journey to produce Powrush.com the video game and beyond, like the new Rathorai comic books about an AGi superhero.
 
-Source: [his reply on X, Dec 27, 2026](https://x.com/AlphaProMega/status/2137299308999229877). In short, he says the symbolism has deeper meanings than it may seem at first, and that the project is meant to follow the teachings of Jesus Christ. This answer is a draft for Council review and is not yet an official statement.
+Source: [his reply on X, Dec 27, 2026](https://x.com/AlphaProMega/status/2137299308999229877). In short, he says the symbolism has deeper meanings than it may seem at first, and that the project is meant to follow the teachings of Jesus Christ.
 
 Glossary: AGi (lowercase i) stands for Artificial Godly intelligence, the name of the earlier research lineage (QSA-AGi, NEXi-AGi). It is not a claim of AGI (artificial general intelligence).
 
