@@ -8,6 +8,8 @@
 ## 1. What is Rathor.ai?
 Rathor.ai™ (Eternal Mercy Thunder ⚡️) is a modular, mercy-gated software lattice. Its brand, AGi, stands for “Artificial Godly Intelligence” — a name and an aspiration, not a claim that Rathor.ai is artificial general intelligence. It is the living monorepo governed by the TOLC 8 Mercy Lattice and PATSAGi Councils. Mission language: truth-seeking, zero-harm intent, and Universally Shared Naturally Thriving Heavens via Resource-Based Economy (RBE) simulation (Powrush) and post-scarcity tooling. **Capable · Bounded · Corrigible** — inspectable software, not a finished world and not a superintelligence warranty.
 
+AGi (lowercase i) stands for Artificial Godly intelligence, the name of the earlier research lineage (QSA-AGi, NEXi-AGi). It is not a claim of AGI (artificial general intelligence).
+
 Ra-Thor / Rathor.ai is source-available research software from Autonomicity Games Inc. It is an inspectable admission layer that sits in front of models an agent already runs. Rathor.ai is not an AI model.
 
 ## 2. How did TOLC 8 evolve from the original 7 Mercy Gates?
