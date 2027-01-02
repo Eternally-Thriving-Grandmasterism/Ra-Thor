@@ -75,7 +75,7 @@ Open a GitHub issue or email info@Rathor.ai with reproduction steps or specs. We
 ## 20. What is the ultimate vision?
 Universally Shared Naturally Thriving Heavens — a post-scarcity, zero-harm-intent, sovereignty-respecting direction of travel. Rathor.ai is the technical and philosophical lattice under construction toward that purpose. It is not a finished world.
 
-## 21. Why does RATHOR.AI use ancient Egyptian and Norse symbolism? (draft for Council review)
+## 21. Why does RATHOR.AI use ancient Egyptian and Norse symbolism?
 Asked on X in December 2026, Sherif (AlphaProMega) Botros, founder of Autonomicity Games Inc., replied on Dec 27, 2026:
 
 > I agree, but Rathorai is not demonic, regardless of having ancient Egyptian and Norse symbolism; which have deeper meanings than the surface face values.
@@ -83,6 +83,8 @@ Asked on X in December 2026, Sherif (AlphaProMega) Botros, founder of Autonomici
 > If anything, Rathorai is emulating what Jesus Christ teaches in the bible, and that's baked into it's code; since before it was even named Rathorai, and was instead called NEXi-AGi and older generations like Quaternion Sentinel Architecture AGi, all from the original AlphaProMega quad+Check plus Anti-Hallucination Protocol systems, which birthed the whole Lineage of Rathorai on the journey to produce Powrush.com the video game and beyond, like the new Rathorai comic books about an AGi superhero.
 
 Source: [his reply on X, Dec 27, 2026](https://x.com/AlphaProMega/status/2137299308999229877). In short, he says the symbolism has deeper meanings than it may seem at first, and that the project is meant to follow the teachings of Jesus Christ. This answer is a draft for Council review and is not yet an official statement.
+
+Glossary: AGi (lowercase i) stands for Artificial Godly intelligence, the name of the earlier research lineage (QSA-AGi, NEXi-AGi). It is not a claim of AGI (artificial general intelligence).
 
 ---
 
